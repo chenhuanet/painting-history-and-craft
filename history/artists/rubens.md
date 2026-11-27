@@ -1,0 +1,41 @@
+---
+id: rubens
+collection: artists
+source_module: paint-history/artists_v2.py
+years: 1577–1640
+country_zh: 佛兰德斯
+country_en: Flanders
+movement: baroque
+hero: rubens-descent-from-cross-1614
+works:
+- rubens-descent-from-cross-1614
+- diana-and-her-nymphs-departing-for-the-hunt-1610
+- portrait-of-isabella-brant-1620
+- cle-1983-69-1634
+title_zh: 彼得·保罗·鲁本斯
+title_en: Peter Paul Rubens
+---
+
+## 中文
+
+**小传**
+
+- 鲁本斯是17世纪安特卫普最成功的画家之一，也是外交官和工作室主。他能把巨大的祭坛画、神话场面、肖像和狩猎图都用同一种饱满的身体语言组织起来；工作室的协作让“鲁本斯”成为一个品牌，也成为一种生产方式。
+- 《下十字架》把一具死去的身体从右上斜降到左下，红色、白色和肉色在暗背景里互相推挤；《伊莎贝拉·布兰特肖像》则把亲密画得很安静。鲁本斯的力量不在夸张，而在重量：每一块肌肉都像真的被地心吸住。
+
+**说明**
+
+看身体的走向：它是被抬起来，还是被放下去？
+
+---
+
+## English
+
+**小传**
+
+- Rubens was one of the most successful painters in seventeenth-century Antwerp, also a diplomat and workshop head. He could organise altarpieces, myths, portraits and hunts with the same full-bodied language; workshop collaboration made 'Rubens' a brand and a mode of production.
+- *The Descent from the Cross* drops a dead body diagonally from upper right to lower left, red, white and flesh pushing against a dark ground; the *Portrait of Isabella Brant* makes intimacy quiet. Rubens's power is not exaggeration but weight: every muscle seems held by gravity.
+
+**说明**
+
+Read the body's direction: is it lifted, or lowered?

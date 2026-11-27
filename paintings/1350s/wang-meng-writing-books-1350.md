@@ -1,0 +1,97 @@
+---
+id: wang-meng-writing-books-1350
+duplicate_of: writing-books-under-the-pine-trees-1303
+canonical_record: writing-books-under-the-pine-trees-1303
+duplicate_reason: 同一馆藏对象页与同一 image_sha256；2026-11-25 合并
+duplicate_checked_at: 2026-11-25
+collection: paintings
+content_type: painting
+type_evidence: 克利夫兰艺术博物馆开放数据著录为绘画（Album leaf; ink and color on paper）
+review_status: clean
+title: 《松荫著书图》
+year: 1350
+date_label: c. 1308–1385
+era: 14世纪
+kind: 尘世
+theme: 天地
+topic: 风景
+region: 中国
+medium: 纸本设色
+period: 1350s
+place: 中国 元
+china: true
+creator: 王蒙
+creator_status: named
+movement: 元代文人山水
+movement_en: Yuan Literati Landscape
+dimensions: 'Painting: 39.8 x 56.9 cm (15 11/16 x 22 3/8 in.)'
+dimensions_en: 'Painting: 39.8 x 56.9 cm (15 11/16 x 22 3/8 in.)'
+holding: 克利夫兰艺术博物馆
+holding_en: The Cleveland Museum of Art
+source: Cleveland Museum of Art (Open Access)
+source_short: 克利夫兰艺术博物馆
+source_url: https://clevelandart.org/art/1997.94
+page_url: https://clevelandart.org/art/1997.94
+page_url_basis: 馆方开放数据著录
+license: CC0 1.0
+license_status: cc0
+license_raw: CC0
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+tier: L0
+curation_tier: extension
+rights_status: CC0
+commercial_ok: true
+fetched_at: '2026-11-22T22:30:00'
+upstream: cleveland
+classification: P2 首批补画（馆方开放数据，AI 辅助核对）
+title_original: Writing Books under the Pine Trees
+title_en: Writing Books under the Pine Trees
+title_note: 中文题名按作品内容与通行译名整理
+image: https://pre19century.chenhua.net/paintings/1350s/wang-meng-writing-books-1350-ee70ba92.jpg
+source_image: https://openaccess-cdn.clevelandart.org/1997.94/1997.94_print.jpg
+image_sha256: 7bef3bd4787aea7c8bf4841b678459c2be0898894c9204fcbba41da7e90657eb
+image_width: 1600
+image_height: 1125
+image_bytes: 463297
+image_century: pre19century
+image_repo: pre19century
+image_processing: long-edge-1600-q82
+image_original_sha256: ee70ba927782ac33b999e8ce3da942249e0fc6a20fbdf3689bdeb4a17fca68f1
+license_snapshot:
+  fetched_at: '2026-11-22T22:30:00'
+  raw_license: CC0
+  credit: Wang Meng
+  description: Writing Books under the Pine Trees
+  source_ref: 1997.94
+  file_or_record: 1997.94
+evidence:
+  claim: 1350，《松荫著书图》，王蒙，克利夫兰艺术博物馆；馆方开放数据著录
+  basis: 克利夫兰艺术博物馆开放数据（题名、作者、年代、馆藏、许可逐项核对）
+  catalog_id: 1997.94
+  reference_url: https://clevelandart.org/art/1997.94
+  checked_at: '2026-11-22'
+  status: 已核对馆方开放数据
+audit:
+  run_id: p2-20261122
+  reviewer: AI 辅助核对馆方开放数据
+  human_review: false
+  checked_at: '2026-11-22T22:30:00'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: P2 薄弱流派补画，CC0 开放数据，图像与著录可追溯
+  checks_passed: 6
+  checks_applicable: 6
+image_alt_zh: 《松荫著书图》
+image_alt_en: Writing Books under the Pine Trees
+image_credit: 克利夫兰艺术博物馆
+year_basis: original
+object_year: null
+curation_theme: 山水与自然
+attribution_status: confirmed
+version_status: original
+provenance_note: ''
+medium_detail: 纸本水墨设色
+---
+![《松荫著书图》](https://pre19century.chenhua.net/paintings/1350s/wang-meng-writing-books-1350-ee70ba92.jpg)
+
+c. 1308–1385，中国 元。王蒙的绘画，今藏克利夫兰艺术博物馆。画面以博物馆公布的开放数据为准，人物、衣饰与光线都保留在作品自身的尺度里。

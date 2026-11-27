@@ -1,0 +1,58 @@
+---
+id: reading-vermeer-girl-pearl-earring-1665
+collection: readings
+source_module: paint-history/readings.py
+work: vermeer-girl-pearl-earring-1665
+chapter: 04-drama-and-power
+movement: baroque
+---
+
+## 中文
+
+**问题**
+
+一颗珍珠如何让整个房间安静？
+
+**论点**
+
+维米尔让女孩转过头来，嘴唇微开，眼睛看向我们；珍珠只是两笔高光，却把光、皮肤和空气都聚在一个点上。背景几乎空，安静因此有了形状。
+
+**背景**
+
+约1665年布面油画，藏于海牙莫瑞泰斯皇家美术馆。维米尔是荷兰黄金时代室内画的大师。
+
+**观看**
+
+- 先看眼睛：她在看我们吗？
+- 再看嘴唇：她要说话吗？
+- 最后看珍珠：它真的是珠子吗？
+
+**为什么**
+
+它证明极少的动作可以制造极强的心理张力。
+
+---
+
+## English
+
+**问题**
+
+How does one pearl quiet a whole room?
+
+**论点**
+
+Vermeer turns the girl's head toward us, lips slightly open, eyes on the viewer; the pearl is only two highlights, yet it gathers light, skin and air into one point. The background is almost empty, and silence takes shape.
+
+**背景**
+
+Oil on canvas, c. 1665, held by the Mauritshuis, The Hague. Vermeer is the master of Dutch Golden Age interior painting.
+
+**观看**
+
+- Read the eyes: is she looking at us?
+- Then read the lips: is she about to speak?
+- Finally read the pearl: is it really a pearl?
+
+**为什么**
+
+It proves a tiny action can produce enormous psychological tension.

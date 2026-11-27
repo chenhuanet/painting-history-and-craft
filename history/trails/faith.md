@@ -1,0 +1,46 @@
+---
+id: faith
+collection: trails
+source_module: paint-history/trails.py
+hero: duccio-maesta-1308
+title_zh: 信仰
+title_en: Faith
+---
+
+## 中文
+
+**路线**
+
+1. `duccio-maesta-1308` — 金底与正面性：圣像仍然是圣像，但脸开始有温度。
+2. `giotto-lamentation-1305` — 哀悼变成身体的重力，而不是手势的表演。
+3. `van-eyck-arnolfini-1434` — 婚礼的每一个物件都在为信仰作证。
+4. `caravaggio-calling-of-matthew-1600` — 神圣召唤发生在税吏的桌边。
+5. `michelangelo-creation-of-adam-1511` — 创造被画成一次即将发生的接触。
+
+**导言**
+
+从圣像到祭坛画，从敦煌到西斯廷，信仰给了绘画最稳定的题目，也给了它最严格的规则。这条小径看画家如何在规则里加入人的温度。
+
+**结语**
+
+信仰画最动人的时刻，往往是神性被人性稍微弄脏的时刻。
+
+---
+
+## English
+
+**Stops**
+
+1. `duccio-maesta-1308` — Gold ground and frontality: still an icon, but the face begins to warm.
+2. `giotto-lamentation-1305` — Mourning becomes the weight of bodies, not a performance of gestures.
+3. `van-eyck-arnolfini-1434` — Every object in the wedding serves as witness to faith.
+4. `caravaggio-calling-of-matthew-1600` — The divine call happens at a tax collector's table.
+5. `michelangelo-creation-of-adam-1511` — Creation is painted as a contact about to happen.
+
+**导言**
+
+From icon to altarpiece, from Dunhuang to the Sistine, faith gave painting its most stable subject and its strictest rules. This trail looks at how painters add human warmth inside those rules.
+
+**结语**
+
+The most moving moment in religious painting is often when divinity is slightly dirtied by humanity.
