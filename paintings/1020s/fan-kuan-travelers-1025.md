@@ -12,7 +12,7 @@ kind: 尘世
 theme: 天地
 topic: 风景
 region: 中国
-medium: 绢本水墨
+medium: 绢本设色
 period: 1020s
 place: 中国
 china: true
@@ -85,7 +85,7 @@ curation_theme: 山水与自然
 attribution_status: confirmed
 version_status: original
 provenance_note: ''
-medium_detail: 绢本水墨
+medium_detail: 绢本浅设色
 title_en: Travelers Among Mountains and Streams
 ---
 

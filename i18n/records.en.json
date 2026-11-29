@@ -224,11 +224,38 @@
     "holding": "The Metropolitan Museum of Art, New York",
     "dimensions": "121.3 × 108.6 cm"
   },
+  "fan-kuan-snow-forest-1025": {
+    "title": "Snow Scene with Cold Forest",
+    "note": "A large hanging scroll on three joined silk panels. Snow-covered peaks rise in layers; dense cold forest fills the middle ground; a temple and a village are tucked into the valley, with water and mist left as blank silk. The painting does not depict snow itself so much as the emptiness left after snow has pressed down on the world.\n\nIt is the most important traditionally attributed Fan Kuan painting in mainland China, and one of the Tianjin Museum's signature works.",
+    "creator": "Fan Kuan",
+    "medium": "Ink and colour on silk",
+    "movement": "Northern Song landscape",
+    "holding": "Tianjin Museum",
+    "dimensions": "193.5 × 160.3 cm"
+  },
+  "fan-kuan-sitting-alone-1025": {
+    "title": "Sitting Alone by a Stream",
+    "note": "Six old trees on a rocky bank, a thatched pavilion and a scholar seated alone facing the stream; layered peaks and a waterfall beyond. The mountain is large and the man small, but the man is not swallowed; the painting turns looking at a mountain into something you can sit down to do.\n\nThe scroll is traditionally attributed to Fan Kuan, though some scholars date it as late as the Southern Song.",
+    "creator": "Fan Kuan (attributed)",
+    "medium": "Ink and light colour on silk",
+    "movement": "Northern Song landscape",
+    "holding": "National Palace Museum, Taipei",
+    "dimensions": "156.1 × 106.3 cm"
+  },
+  "fan-kuan-autumn-waterfall-1025": {
+    "title": "Autumn Forest and Flying Waterfall",
+    "note": "A huge rock rises at the centre, autumn forest dense around it, a waterfall falling at its foot. It is darker and fuller than Travelers among Mountains and Streams, with little breathing space in the rock; water becomes a white line, roots grip the stone.\n\nThe scroll is traditionally attributed to Fan Kuan.",
+    "creator": "Fan Kuan (attributed)",
+    "medium": "Ink and light colour on silk",
+    "movement": "Northern Song landscape",
+    "holding": "National Palace Museum, Taipei",
+    "dimensions": "181 × 99.5 cm"
+  },
   "fan-kuan-travelers-1025": {
     "title": "Travelers Among Mountains and Streams",
     "note": "Travelers Among Mountains and Streams is the summit of Northern Song landscape. A vast central peak presses forward, its summit lost in mist; a waterfall falls at the right, and at the foot a path carries a train of pack donkeys and two travelers. The figures are almost invisible, placed low in the picture to measure the mountain's height.\n\nFan Kuan builds the weight of rock from dense \"raindrop\" texture strokes, layering ink until the mass feels like something that would actually block the road. He seeks not the picturesque but the pressure of a mountain that is simply there.",
     "creator": "Fan Kuan",
-    "medium": "Ink on silk",
+    "medium": "Ink and light colour on silk",
     "movement": "Northern Song landscape",
     "holding": "National Palace Museum, Taipei",
     "dimensions": "206.3 × 103.3 cm"
@@ -287,6 +314,60 @@
     "holding": "Museo del Prado, Madrid",
     "dimensions": "268 × 347 cm"
   },
+  "gris-still-life-checked-tablecloth-1915": {
+    "title": "Still Life with Checked Tablecloth",
+    "note": "A green checked tablecloth fills the canvas and establishes a grid; grapes, glasses, a beer bottle, a fruit dish and a copy of the Journal are fitted into it. The tabletop tilts outward, and shadows are painted as solid shapes as heavy as the objects.\n\nGris works like an architect: first the armature, then the things. The painting is a key work of Synthetic Cubism.",
+    "creator": "Juan Gris",
+    "medium": "Oil and graphite on canvas",
+    "movement": "Cubism",
+    "holding": "The Metropolitan Museum of Art, New York",
+    "dimensions": "116.2 × 89.2 cm"
+  },
+  "gleizes-bathers-1912": {
+    "title": "The Bathers",
+    "note": "Bathers, tree trunks, roofs and clouds are built from the same heavy geometric volumes; the people do not stand in the landscape, they grow out of it. The painting is a manifesto of salon Cubism: it can paint a group, and it can paint public space.",
+    "creator": "Albert Gleizes",
+    "medium": "Oil on canvas",
+    "movement": "Cubism",
+    "holding": "Musée d'Art Moderne de la Ville de Paris",
+    "dimensions": "105 × 171 cm"
+  },
+  "leger-woman-in-blue-1912": {
+    "title": "Woman in Blue",
+    "note": "The woman's arm is a cylinder, her shoulder a cone, the large blue planes both clothing and space. Léger was not satisfied with the grey-brown of Analytical Cubism; he brought the colour and volume of the machine age into the picture.",
+    "creator": "Fernand Léger",
+    "medium": "Oil on canvas",
+    "movement": "Cubism",
+    "holding": "Kunstmuseum Basel",
+    "dimensions": "193 × 129.9 cm"
+  },
+  "delaunay-red-tower-1911": {
+    "title": "Champs de Mars: The Red Tower",
+    "note": "The red Eiffel Tower is broken into slanting ironwork and colour planes; city roofs, sky and tower turn on the same plane. The tower has not fallen; the way of seeing it is turning. This route was later called Orphism.",
+    "creator": "Robert Delaunay",
+    "medium": "Oil on canvas",
+    "movement": "Cubism",
+    "holding": "Art Institute of Chicago",
+    "dimensions": "160.7 × 128.6 cm"
+  },
+  "picabia-udnie-1913": {
+    "title": "Udnie (Young American Girl, The Dance)",
+    "note": "Grey, black and white facets surround a central white-and-black form; green, blue and orange cut through like beats in a dance; the letters 'UDNIE' at the top pull the picture back toward the poster. It paints not a dancer but the speed of dancing.",
+    "creator": "Francis Picabia",
+    "medium": "Oil on canvas",
+    "movement": "Cubism",
+    "holding": "Centre Pompidou, Paris",
+    "dimensions": "290 × 300 cm"
+  },
+  "la-fresnaye-conquest-air-1913": {
+    "title": "The Conquest of the Air",
+    "note": "Three men sit around a table against a blue sky, white clouds and the silhouette of a biplane; figures, table and landscape are cut into bright geometric planes. Flight is not a myth but a daily event in progress; the optimism before the First World War is still shining here.",
+    "creator": "Roger de La Fresnaye",
+    "medium": "Oil on canvas",
+    "movement": "Cubism",
+    "holding": "The Museum of Modern Art, New York",
+    "dimensions": "235.9 × 195.6 cm"
+  },
   "gris-portrait-of-picasso-1912": {
     "title": "Portrait of Pablo Picasso",
     "creator": "Juan Gris",
@@ -302,6 +383,33 @@
     "era": "20th century",
     "note": "In 1912 Juan Gris painted the most famous portrait of his circle: Picasso. The face is cut into facets, front, side and top view appearing at once; grey-blue, ochre and cool white are pressed into an almost monochrome chord. Gris does not simply 'break' Picasso; he rebuilds the expression geometrically — eyes as two slopes, the nose a folded line, the hand a sheet of paper.\n\nDiagonals in the background interlock with the triangles of the collar, turning the portrait into architecture. It marks Analytical Cubism moving from dismantling objects to constructing a picture, and Gris becoming more than a follower."
   },
+  "gu-kaizhi-luo-river-400": {
+    "title": "Nymph of the Luo River",
+    "note": "The Palace Museum scroll follows Cao Zhi's Nymph of the Luo River in episodes: the poet meets the goddess, loves her and loses her. The composition is not a single view but a sequence; the handscroll is unrolled section by section, and the relations between figures change as it moves.\n\nDrapery is drawn in continuous 'high-antiquity' gossamer lines; rocks are outlined without texture strokes, a sign that landscape is still a setting rather than an independent subject. This detail shows a seated man with an attendant holding a canopy, enclosed by trees, rocks and water. The scroll is a Song copy; no autograph version by Gu Kaizhi survives.",
+    "creator": "Gu Kaizhi (attributed)",
+    "medium": "Ink and colour on silk",
+    "movement": "Six Dynasties painting",
+    "holding": "The Palace Museum, Beijing",
+    "dimensions": "27.1 × 572.8 cm"
+  },
+  "gu-kaizhi-lie-nv-renzhi-400": {
+    "title": "Wise and Benevolent Women",
+    "note": "Wise and Benevolent Women illustrates the 'benevolence and wisdom' chapter of Liu Xiang's Biographies of Exemplary Women. Twenty-eight figures survive in eight sections, each accompanied by a name and a eulogy. The figures stand in rows and relate through posture and glance rather than facial expression; drapery is drawn in the thicker iron-wire line, and some garments preserve Han-dynasty forms.\n\nThe scroll is a Southern Song copy, incomplete and in places misjoined, and is the earliest surviving copy of the composition.",
+    "creator": "Gu Kaizhi (attributed)",
+    "medium": "Ink and light colour on silk",
+    "movement": "Six Dynasties painting",
+    "holding": "The Palace Museum, Beijing",
+    "dimensions": "25.8 × 417.8 cm"
+  },
+  "gu-kaizhi-qin-making-400": {
+    "title": "Making the Qin",
+    "note": "Making the Qin is one of the rare early Chinese paintings devoted to craft. It shows literati making a qin: splitting the wood, twisting strings, tuning and testing the sound, with attendants holding fans. There is no central event; the handscroll lays the process out in one continuous space, so that the making of an instrument becomes a sequence to be read rather than a scene to be seen.\n\nThe scroll is a Song copy attributed to Gu Kaizhi; the title panel at the right reads 'Making a Qin' in seal script.",
+    "creator": "Gu Kaizhi (attributed)",
+    "medium": "Ink and colour on silk",
+    "movement": "Six Dynasties painting",
+    "holding": "The Palace Museum, Beijing",
+    "dimensions": "29.4 × 130 cm"
+  },
   "gu-kaizhi-admonitions-scroll-400": {
     "title": "Admonitions of the Instructress to the Court Ladies",
     "note": "Admonitions of the Instructress to the Court Ladies is among the earliest surviving Chinese handscrolls of figure painting, generally regarded as a Tang-dynasty copy after Gu Kaizhi. It illustrates twelve passages from Zhang Hua's Admonitions in the form of nine surviving scenes: Lady Feng shielding the emperor from a bear, Lady Ban declining the imperial carriage, and court ladies at their toilet or seated in conversation. Draperies lift and flow; lines are fine and unbroken, like silk spun by a silkworm.\n\nThere is no perspective and no shadow, yet rhythm of line, distance between figures and blank space organise the narrative. It is both a moral textbook and an image-history of palace women's lives. It entered Britain after the Boxer upheaval in 1900 and is now in the British Museum.",
@@ -309,7 +417,7 @@
     "medium": "Ink and colour on silk",
     "movement": "Six Dynasties painting",
     "holding": "British Museum, London",
-    "dimensions": "24.8 × 348.2 cm"
+    "dimensions": "24.37 × 343.75 cm"
   },
   "hiroshige-sudden-shower-1857": {
     "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake",

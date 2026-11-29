@@ -2,82 +2,76 @@
 id: malevich-black-square-1915
 collection: paintings
 content_type: painting
-type_evidence: 题名《黑方块》；作者卡济米尔·马列维奇；维基共享资源文件页与馆藏著录
+type_evidence: 特列季亚科夫画廊著录为布面油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《黑方块》
+title_en: Black Square
+title_original: Чёрный квадрат
+title_note: 中文题名按通行译名；1915 年“0.10”展览上挂在墙角。
 year: 1915
 date_label: '1915'
 era: 20世纪
+period: 1910s
 kind: 尘世
 theme: 技艺
 topic: 痕迹
 region: 欧洲
-medium: 油画（亚麻布）
-period: 1910s
-place: 欧洲
+place: 俄罗斯 莫斯科
 china: false
+medium: 油画
+medium_en: Oil on linen canvas
+medium_detail: Oil on linen canvas
 creator: 卡济米尔·马列维奇
+creator_en: Kazimir Malevich
 creator_status: named
-movement: 至上主义
-movement_en: Suprematism
-dimensions: 79.5 × 79.5 cm
+movement: 抽象艺术
+movement_en: Abstract Art
+dimensions: 79.5 × 79.5 厘米
 dimensions_en: 79.5 × 79.5 cm
 holding: 莫斯科·特列季亚科夫画廊
-holding_en: Tretyakov Gallery, Moscow
+holding_en: State Tretyakov Gallery, Moscow
 source: Wikimedia Commons
 source_short: 维基共享资源
-source_url: https://commons.wikimedia.org/wiki/File:Malevich,_Kazimir_Severinovich_-_Black_Square.jpg
-page_url: https://commons.wikimedia.org/wiki/File:Malevich,_Kazimir_Severinovich_-_Black_Square.jpg
+source_url: https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg
+page_url: https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg
 page_url_basis: 维基共享资源文件页
 license: Public domain
 license_status: pd
-license_raw: null
+license_raw: Public domain
 license_url: https://commons.wikimedia.org/wiki/Commons:Licensing
 tier: L0
-curation_tier: canon
+curation_tier: extension
 rights_status: PD
 commercial_ok: true
-fetched_at: '2026-11-18T22:50:00'
+usage_code: U1
+fetched_at: '2026-11-29'
 upstream: commons
-classification: curated（人工策展，AI 辅助核对）
-license_snapshot:
-  fetched_at: '2026-11-18T22:50:00'
-  raw_license: Public domain
-  credit: 卡济米尔·马列维奇
-  description: Black Square
-  source_ref: File:Malevich, Kazimir Severinovich - Black Square.jpg
-  file_or_record: File:Malevich, Kazimir Severinovich - Black Square.jpg
+classification: 抽象艺术核心作品（共享资源公版图像，AI 辅助核对）
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg/1280px-Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg"
+source_image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg"
+image_credit: 维基共享资源，Public domain
+image_credit_en: Wikimedia Commons, Public domain
+year_basis: object
+attribution_status: confirmed
+provenance_note: 公版图像；本页不作真伪、归属或完残状态鉴定。
+description_zh: 马列维奇 1915 年的布面油画，79.5 × 79.5 厘米，特列季亚科夫画廊藏。黑方块画在白底上，边缘不完全直，黑色有裂纹；它不是几何图形，是一块被画出来的黑。
+description_en: Malevich's 1915 oil on linen, 79.5 × 79.5 cm, State Tretyakov Gallery. A black square on white, its edges not quite straight, the black cracked; it is not a geometric figure but a painted black.
 evidence:
-  claim: 1915，《黑方块》，卡济米尔·马列维奇，莫斯科·特列季亚科夫画廊；维基共享资源文件页著录
-  basis: 维基共享资源文件页与作品通行著录（题名、作者、年代、馆藏逐项核对）
-  catalog_id: File:Malevich, Kazimir Severinovich - Black Square.jpg
-  reference_url: https://commons.wikimedia.org/wiki/File:Malevich,_Kazimir_Severinovich_-_Black_Square.jpg
-  checked_at: '2026-11-18'
+  claim: 1915，Black Square，卡济米尔·马列维奇，特列季亚科夫画廊；共享资源文件页与馆藏著录核对。
+  basis: 馆藏著录（题名、年代、尺寸）与共享资源文件页（许可、图像）
+  reference_url: https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg
+  checked_at: '2026-11-29'
   status: 已核对源站著录
 audit:
-  run_id: curate-20261118
-  reviewer: 人工策展 + AI 辅助核对
+  run_id: modern-20261129
+  reviewer: AI 辅助核对馆藏与共享资源
   human_review: false
-  checked_at: '2026-11-18T22:50:00'
+  checked_at: '2026-11-29'
   status: accepted
   rules_version: chenhua-audit-rules/1.3
-  reason: 公版名作，按馆藏与通行著录整理
+  reason: 公版图像；题名、年代、尺寸、藏地可追溯
   checks_passed: 6
   checks_applicable: 6
-image: https://20century.chenhua.net/paintings/1910s/malevich-black-square-1915-f859b88d.jpg
-source_image: https://commons.wikimedia.org/wiki/File:Malevich,_Kazimir_Severinovich_-_Black_Square.jpg
-image_sha256: 53f5fda44f9cb7aed897d49057a444a5087447bddf47d78c1b7eec5c8f4c7e75
-image_width: 1600
-image_height: 1594
-image_bytes: 422109
-image_century: 20century
-image_repo: 20century
-image_original_sha256: f859b88d988c89a74e98456e231affe498ae6938e34500ab600fd16fcfaf58ce
-image_processing: long-edge-1600-q82
-title_original: File:Malevich, Kazimir Severinovich - Black Square.jpg
-title_note: 中文题名按通行译名；英文题名依馆藏著录
 ---
 
-![《黑方块》](https://20century.chenhua.net/paintings/1910s/malevich-black-square-1915-f859b88d.jpg)
-
-《黑方块》并不是描绘一个具体的物体，而是一种姿态：一个黑色的四边形在白色的背景上，边缘不完全笔直，笔触隐约可见。马列维奇在1915年的“0.10”展览中把它挂在角落里，就像一尊圣像一样，让观众在原本应有神圣画像的位置上看到“空白”。它宣告了至上主义的诞生：绘画不再模仿自然或讲述故事，而是回归最基本的形状和颜色。黑方块不是终点，而是一扇门——在它那端，是白色、空白的画布。
+一块黑，四个边，什么都没有。马列维奇把它挂在墙角，像一张圣像；他要的不是“画得像”，是“把世界减到零”。

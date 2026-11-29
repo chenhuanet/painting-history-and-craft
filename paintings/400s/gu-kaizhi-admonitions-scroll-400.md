@@ -20,8 +20,8 @@ creator: 顾恺之（传）
 creator_status: named
 movement: 中国六朝绘画
 movement_en: Six Dynasties painting
-dimensions: 24.8 × 348.2 cm
-dimensions_en: 24.8 × 348.2 cm
+dimensions: 24.37 × 343.75 厘米
+dimensions_en: 24.37 × 343.75 cm
 holding: 伦敦·大英博物馆
 holding_en: British Museum, London
 source: Wikimedia Commons
@@ -82,15 +82,17 @@ image_credit: 维基共享资源
 year_basis: original
 object_year: null
 curation_theme: 人物与自我
-attribution_status: confirmed
+attribution_status: attributed
 version_status: copy
 provenance_note: ''
 medium_detail: 绢本设色
 title_en: Admonitions of the Instructress to the Court Ladies
+description_zh: 顾恺之（传）《女史箴图》的唐摹本，绢本设色，24.37 × 343.75 厘米，大英博物馆藏。现存九段；本图是“冯媛挡熊”一段：黑熊扑向御座，冯婕妤挡在熊前，卫士持戟赶来，衣带向外翻卷。
+description_en: "Tang-dynasty copy of the handscroll attributed to Gu Kaizhi, ink and colour on silk, 24.37 × 343.75 cm, The British Museum. Nine scenes survive; this detail shows Lady Feng facing the bear: the animal lunges at the imperial seat, she shields the emperor, guards rush in with halberds, and sashes lift into movement."
 ---
 
 ![《女史箴图》](https://pre19century.chenhua.net/paintings/400s/gu-kaizhi-admonitions-scroll-400-030252b7.jpg)
 
-《女史箴图》是现存最早的中国人物画手卷之一，一般认为是唐代摹本，原作作者是顾恺之。画中以九个存留下来的场景描绘了张华《女史箴》里的十二段故事：冯女护驾熊袭、班女辞帝车，以及宫女梳妆或坐着聊天下棋。衣纹轻盈飘动，线条细腻连贯，就像蚕丝般柔顺。
+《女史箴图》是现存最早的中国人物画手卷之一，一般认为是唐代摹本，原作作者是顾恺之。画中以九个存留下来的场景描绘了张华《女史箴》里的十二段故事：冯媛挡熊、班姬辞辇，以及宫女梳妆或坐着聊天下棋。衣纹轻盈飘动，线条细腻连贯，就像蚕丝般柔顺。
 
 画中没有透视和阴影，但通过线条的节奏、人物间的距离以及空白处来组织叙事。这幅作品既是道德教材，也像是一幅宫廷女性生活的影像史。它在1900年义和团事件后流入英国，现在收藏于大英博物馆。
