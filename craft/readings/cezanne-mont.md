@@ -1,0 +1,54 @@
+---
+id: reading-cezanne-mont-sainte-victoire-1904
+collection: readings
+source_module: paint-history/readings.py
+work: cezanne-mont-sainte-victoire-1904
+---
+
+## 中文
+
+**问题**
+
+同一座山为什么要画几十次？
+
+**论点**
+
+塞尚用平行的笔触把山、天空和前景压进同一个平面，轮廓不再封闭，山体像由许多小面拼成。重复不是复制，而是每次重新校准眼睛与对象之间的距离。
+
+**背景**
+
+1904 年布面油画，藏于费城艺术博物馆。圣维克多山在艾克斯附近，是塞尚反复画的母题。
+
+**观看**
+
+- 先看笔触：它们是描述还是建造？
+- 再看天空：为什么和山用同样的笔法？
+- 最后看前景：树和山谁更远？
+
+**为什么**
+
+系列并不累积一个最终肖似，而是暴露“看”是如何一笔一笔建起来的。
+
+---
+
+## English
+
+**问题**
+
+Why paint the same mountain dozens of times?
+
+**论点**
+
+Cézanne presses mountain, sky and foreground onto one plane with parallel strokes; contour no longer closes, and the mountain seems built from many small facets. Repetition is not copying but recalibrating the distance between eye and object each time.
+
+**背景**
+
+Oil on canvas, 1904, Philadelphia Museum of Art. Mont Sainte-Victoire near Aix was a motif Cézanne painted repeatedly.
+
+**观看**
+
+The strokes: description or construction? The sky: why the same touch as the mountain? The foreground: which is farther, tree or mountain?
+
+**为什么**
+
+The series does not accumulate a final likeness; it exposes how seeing is built stroke by stroke.

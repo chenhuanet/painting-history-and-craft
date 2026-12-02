@@ -1,0 +1,54 @@
+---
+id: reading-wood-american-gothic-1930
+collection: readings
+source_module: paint-history/readings.py
+work: wood-american-gothic-1930
+---
+
+## 中文
+
+**问题**
+
+两个农民为什么站在哥特式窗户前？
+
+**论点**
+
+伍德让父女（或夫妻）站在爱荷华农舍前，男人拿叉，女人围裙，背后是尖拱窗。人物表情僵硬，像被地方道德塑形；哥特窗把欧洲建筑符号移植到美国乡村。
+
+**背景**
+
+1930 年布面油画，藏于芝加哥艺术博物馆。作品后来成为美国地方主义的标志。
+
+**观看**
+
+- 先看叉子：它和窗框形成什么角度？
+- 再看脸：他们在看谁？
+- 最后看窗：哥特式为什么出现在农舍？
+
+**为什么**
+
+画更像在描绘关于美国乡村的神话，而不是农民本人。
+
+---
+
+## English
+
+**问题**
+
+Why do two farmers stand before a Gothic window?
+
+**论点**
+
+Wood places a man and woman before an Iowa farmhouse, he with a pitchfork, she in an apron, a pointed Gothic window behind. Their expressions are stiff, shaped by local morality; the Gothic window transplants a European architectural sign into rural America.
+
+**背景**
+
+Oil on canvas, 1930, Art Institute of Chicago. It later became an icon of American regionalism.
+
+**观看**
+
+The pitchfork: what angle does it make with the window? Faces: at whom do they look? The window: why Gothic on a farmhouse?
+
+**为什么**
+
+The painting is less a portrait of farmers than a portrait of a myth about rural America.

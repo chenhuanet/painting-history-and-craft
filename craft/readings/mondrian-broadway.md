@@ -1,0 +1,54 @@
+---
+id: reading-mondrian-broadway-boogie-woogie-1943
+collection: readings
+source_module: paint-history/readings.py
+work: mondrian-broadway-boogie-woogie-1943
+---
+
+## 中文
+
+**问题**
+
+蒙德里安为什么用格子画爵士乐？
+
+**论点**
+
+蒙德里安在纽约把黑色线条换成彩色小方块，格子不再稳定，而是彼此错位、闪动。标题里的“布吉伍吉”提示节奏：城市的交通和音乐被压进同一张网络。
+
+**背景**
+
+1943 年布面油画，藏于纽约现代艺术博物馆。蒙德里安 1940 年移居纽约后风格变化。
+
+**观看**
+
+- 先看线条：还有没有黑色？
+- 再看方块：哪些在跳？
+- 最后看标题：音乐在哪里？
+
+**为什么**
+
+这里的格子不是牢笼，而是被看见的切分音。
+
+---
+
+## English
+
+**问题**
+
+Why does Mondrian paint jazz as a grid?
+
+**论点**
+
+In New York Mondrian replaced black lines with small coloured rectangles; the grid no longer settles but shifts and flickers. The title's boogie-woogie points to rhythm: city traffic and music are pressed into one network.
+
+**背景**
+
+Oil on canvas, 1943, Museum of Modern Art, New York. Mondrian moved to New York in 1940 and his style changed.
+
+**观看**
+
+The lines: any black left? The rectangles: which ones jump? The title: where is the music?
+
+**为什么**
+
+The grid is not a cage here; it is syncopation made visible.

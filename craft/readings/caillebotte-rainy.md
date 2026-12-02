@@ -1,0 +1,54 @@
+---
+id: reading-caillebotte-paris-rainy-day-1877
+collection: readings
+source_module: paint-history/readings.py
+work: caillebotte-paris-rainy-day-1877
+---
+
+## 中文
+
+**问题**
+
+雨天的巴黎为什么像一张透视图？
+
+**论点**
+
+卡耶博特用两条强烈的斜线把街道压向远处，湿石板反光，伞和礼服被安排在网格里。人物擦肩而过却不交谈；城市是可以测量的，但人并不因此更近。
+
+**背景**
+
+1877 年布面油画，藏于芝加哥艺术博物馆。画的是都灵街与莫斯科街交叉口，奥斯曼改造后的新巴黎。
+
+**观看**
+
+- 先看斜线：它们把视线带向哪里？
+- 再看伞：为什么没有两张脸相对？
+- 最后看湿地面：反光属于谁？
+
+**为什么**
+
+透视组织了城市，却没有组织人；画的主题是几何与社交之间的缝。
+
+---
+
+## English
+
+**问题**
+
+Why does rainy Paris look like a perspective diagram?
+
+**论点**
+
+Caillebotte drives the street into depth with two strong diagonals; wet paving reflects, umbrellas and frock coats are placed on a grid. Figures pass without speaking; the city is measurable, yet people are no closer for it.
+
+**背景**
+
+Oil on canvas, 1877, Art Institute of Chicago. It shows the junction of rue de Turin and rue de Moscou in Haussmann's new Paris.
+
+**观看**
+
+The diagonals: where do they lead? Umbrellas: why no two faces meet? Wet ground: whose reflection?
+
+**为什么**
+
+Perspective organizes the city but not the people; the painting's subject is the gap between geometry and sociability.

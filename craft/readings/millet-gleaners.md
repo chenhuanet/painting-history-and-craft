@@ -1,0 +1,54 @@
+---
+id: reading-millet-the-gleaners-1857
+collection: readings
+source_module: paint-history/readings.py
+work: millet-the-gleaners-1857
+---
+
+## 中文
+
+**问题**
+
+拾穗为什么被画成三个重复的弯腰？
+
+**论点**
+
+米勒让三个农妇在收割后的田里捡拾剩余，身体一个比一个低，动作重复而不交流。远处的丰收堆得很高，近处的剩余却要弯腰才拿得到；重复让劳动变成节奏，也让贫困变得可见。
+
+**背景**
+
+1857 年布面油画，藏于巴黎奥赛博物馆。拾穗权是当时农村贫困与土地制度的敏感话题。
+
+**观看**
+
+- 先看三双手：它们离地面多近？
+- 再看远景：丰收属于谁？
+- 最后看光：为什么人物像剪影？
+
+**为什么**
+
+画没有替农妇说话，只让我们丈量丰收与饥饿之间的距离。
+
+---
+
+## English
+
+**问题**
+
+Why are the gleaners painted as three repeated bends?
+
+**论点**
+
+Millet places three peasant women in a harvested field, each bending lower than the last, the gesture repeated without conversation. The distant harvest is stacked high; the leftovers nearby must be reached by bending. Repetition turns labour into rhythm and makes poverty visible.
+
+**背景**
+
+Oil on canvas, 1857, Musée d'Orsay, Paris. Gleaning rights were a sensitive issue of rural poverty and land tenure.
+
+**观看**
+
+The three pairs of hands: how close to the ground? The background: whose harvest is it? Light: why do the figures read as silhouettes?
+
+**为什么**
+
+The painting does not speak for the women; it makes us measure the distance between harvest and hunger.

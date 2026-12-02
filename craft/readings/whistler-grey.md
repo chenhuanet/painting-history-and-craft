@@ -1,0 +1,54 @@
+---
+id: reading-whistler-arrangement-grey-black-1871
+collection: readings
+source_module: paint-history/readings.py
+work: whistler-arrangement-grey-black-1871
+---
+
+## 中文
+
+**问题**
+
+母亲的肖像为什么被叫作“灰与黑的协奏曲”？
+
+**论点**
+
+惠斯勒让母亲侧坐，身体几乎变成一块深色平面，背景是均匀的灰墙。窗帘、裙子和墙面的色阶被仔细安排，人物不再是叙事中心，而是构图里的一个音。
+
+**背景**
+
+1871 年布面油画，藏于巴黎奥赛博物馆。原题《灰与黑的协奏曲第一号》。
+
+**观看**
+
+- 先看灰色：墙、窗帘和裙子差多少？
+- 再看侧脸：她看向哪里？
+- 最后看画框：为什么留这么多空墙？
+
+**为什么**
+
+标题要求我们把画当音乐读，但坐着的人的沉默仍然是肖像。
+
+---
+
+## English
+
+**问题**
+
+Why is the portrait of the artist's mother called an arrangement in grey and black?
+
+**论点**
+
+Whistler seats his mother in profile until her body becomes a dark plane against an even grey wall. Curtain, dress and wall are tuned by value; the figure is no longer a narrative centre but one note in the composition.
+
+**背景**
+
+Oil on canvas, 1871, Musée d'Orsay, Paris. Originally titled Arrangement in Grey and Black No. 1.
+
+**观看**
+
+The greys: how far apart are wall, curtain, dress? The profile: where does she look? The frame: why so much empty wall?
+
+**为什么**
+
+The title tells us to read the picture as music, but the sitter's silence is still a portrait.
