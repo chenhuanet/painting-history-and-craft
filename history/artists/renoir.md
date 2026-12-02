@@ -1,0 +1,144 @@
+---
+id: renoir
+collection: artists
+site: paint
+tier: B
+title_zh: 皮埃尔-奥古斯特·雷诺阿
+title_en: Pierre-Auguste Renoir
+dek_zh: 他画光斑落在皮肤和裙子上，让幸福看起来也可以是一种观察方法。
+dek_en: He painted light falling on skin and dresses, making happiness look like a method of seeing.
+years_zh: 1841–1919
+years_en: 1841–1919
+difficulty: 入门
+hero: renoir-bal-moulin-galette-1876
+hero_caption_zh: 皮埃尔-奥古斯特·雷诺阿，《煎饼磨坊的舞会》，1876，巴黎·奥赛博物馆。
+hero_caption_en: 皮埃尔-奥古斯特·雷诺阿, 1876, Musée d'Orsay, Paris.
+hero_credit: 巴黎·奥赛博物馆 · Public domain
+image_pack: curation/image-packs/paint/renoir.json
+figures:
+- id: renoir-bal-moulin-galette-1876
+  kind: record
+  record: renoir-bal-moulin-galette-1876
+  caption_zh: 皮埃尔-奥古斯特·雷诺阿，《煎饼磨坊的舞会》，1876，巴黎·奥赛博物馆。
+  caption_en: 皮埃尔-奥古斯特·雷诺阿, 1876, Musée d'Orsay, Paris.
+  credit: 巴黎·奥赛博物馆 · Public domain
+- id: auto-9afb2e56
+  kind: record
+  record: auto-9afb2e56
+  caption_zh: 同期图版（非作者作品）：Wilhelm Leibl，“Portrait of an old woman LACMA 83.1.13”，1865，洛杉矶郡立美术馆。
+  caption_en: 'Period reference (not by the subject): Wilhelm Leibl, Portrait of an Old Woman, 1865, Los Angeles County Museum
+    of Art.'
+  credit: 洛杉矶郡立美术馆 · Public domain
+- id: monet-red-kerchief-1870
+  kind: record
+  record: monet-red-kerchief-1870
+  caption_zh: 同期图版（非作者作品）：克劳德·莫奈，《红围巾》，c. 1868–73，克利夫兰艺术博物馆。
+  caption_en: 'Period reference (not by the subject): 克劳德·莫奈, The Red Kerchief, c. 1868–73, The Cleveland Museum of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: whistler-arrangement-grey-black-1871
+  kind: record
+  record: whistler-arrangement-grey-black-1871
+  caption_zh: 同期图版（非作者作品）：詹姆斯·麦克尼尔·惠斯勒，《灰与黑的协奏曲：画家母亲肖像》，1871，巴黎·奥赛博物馆。
+  caption_en: 'Period reference (not by the subject): 詹姆斯·麦克尼尔·惠斯勒, 1871, Musée d''Orsay, Paris.'
+  credit: 巴黎·奥赛博物馆 · Public domain
+- id: courbet-cliff-etretat-1872
+  kind: record
+  record: courbet-cliff-etretat-1872
+  caption_zh: 同期图版（非作者作品）：居斯塔夫·库尔贝，《埃特勒塔的悬崖》，after 1872，克利夫兰艺术博物馆。
+  caption_en: 'Period reference (not by the subject): Gustave Courbet, The Cliff at Étretat, after 1872, The Cleveland Museum
+    of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+key_facts:
+- zh: 1841 年生于法国利摩日
+  en: Born in Limoges, France, in 1841
+- zh: 印象派核心成员
+  en: A core member of the Impressionists
+- zh: 晚年患关节炎仍坚持作画
+  en: Kept painting despite arthritis in old age
+sources:
+- title: 馆藏对象页：《煎饼磨坊的舞会》
+  url: https://commons.wikimedia.org/wiki/File%3ARenoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg
+- title: 馆藏对象页：Portrait of an old woman LACMA 83.1.13
+  url: https://commons.wikimedia.org/wiki/File:Portrait_of_an_old_woman_LACMA_83.1.1354c.jpg
+- title: 馆藏对象页：《红围巾》
+  url: https://clevelandart.org/art/1958.39
+related:
+- type: artists
+  id: monet
+  title: 克劳德·莫奈
+- type: artists
+  id: cezanne
+  title: 保罗·塞尚
+- type: artists
+  id: whistler
+  title: 詹姆斯·麦克尼尔·惠斯勒
+- type: chapters
+  id: 07-seeing-ordinary
+  title: 看见普通人：现实主义
+- type: artists
+  id: manet
+  title: 爱德华·马奈
+- type: artists
+  id: pissarro
+  title: 卡米耶·毕沙罗
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+雷诺阿是印象派的核心成员，早期画巴黎的舞会、划船和咖啡馆，用碎笔触捕捉移动的光。晚年关节炎严重，他把画笔绑在手上继续画，颜色更暖，形体更圆。
+
+页末另附 4 张同期图版（非本页作者作品），只作年代与风格参照。
+
+### 光斑
+
+树叶间的光落在他的人物身上，形成蓝紫与橙黄的斑点。阴影不是灰的，而是由反射色组成。
+
+### 舞会
+
+《煎饼磨坊的舞会》把人群画成一片移动的光与影，脸并不比帽子更重要。印象派的社会图景靠气氛，而不是靠个别肖像。
+
+### 晚年
+
+关节炎让他无法握笔，他用绑带把笔固定在手心。画面变得更红、更胖，有人说退步，也有人说那是对身体限制的诚实回应。
+
+{{figure:auto-9afb2e56}}
+
+{{figure:monet-red-kerchief-1870}}
+
+{{figure:whistler-arrangement-grey-black-1871}}
+
+{{figure:courbet-cliff-etretat-1872}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
+
+## English
+
+A core Impressionist, Renoir painted Parisian dances, boating parties and cafés, using broken strokes to catch moving light. Severe arthritis later led him to strap brushes to his hand; colour grew warmer and forms rounder.
+
+The last 4 plates are period references, not works by the subject of this page.
+
+### Dappled light
+
+Light through leaves falls on his figures as blue-violet and orange patches. Shadows are not grey but built from reflected colour.
+
+### The dance
+
+Bal du moulin de la Galette turns the crowd into moving light and shadow; faces matter no more than hats. The Impressionist social picture works through atmosphere, not individual portraits.
+
+### Late work
+
+Arthritis stopped him gripping a brush, so he strapped it to his palm. The pictures grew redder and fleshier; some call it decline, others an honest answer to bodily limits.
+
+{{figure:auto-9afb2e56}}
+
+{{figure:monet-red-kerchief-1870}}
+
+{{figure:whistler-arrangement-grey-black-1871}}
+
+{{figure:courbet-cliff-etretat-1872}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

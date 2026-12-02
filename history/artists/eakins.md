@@ -1,0 +1,143 @@
+---
+id: eakins
+collection: artists
+site: paint
+tier: B
+title_zh: 托马斯·埃金斯
+title_en: Thomas Eakins
+dek_zh: 他画划船、手术和解剖课，把身体当成可以测量的真实。
+dek_en: He painted rowing, surgery and anatomy lessons, treating the body as measurable fact.
+years_zh: 1844–1916
+years_en: 1844–1916
+difficulty: 入门
+hero: monet-red-kerchief-1870
+hero_caption_zh: 克劳德·莫奈，《红围巾》，c. 1868–73，克利夫兰艺术博物馆。
+hero_caption_en: 克劳德·莫奈, The Red Kerchief, c. 1868–73, The Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/paint/eakins.json
+figures:
+- id: monet-red-kerchief-1870
+  kind: record
+  record: monet-red-kerchief-1870
+  caption_zh: 同期图版（非作者作品）：克劳德·莫奈，《红围巾》，c. 1868–73，克利夫兰艺术博物馆。
+  caption_en: 'Period reference (not by the subject): 克劳德·莫奈, The Red Kerchief, c. 1868–73, The Cleveland Museum of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: whistler-arrangement-grey-black-1871
+  kind: record
+  record: whistler-arrangement-grey-black-1871
+  caption_zh: 同期图版（非作者作品）：詹姆斯·麦克尼尔·惠斯勒，《灰与黑的协奏曲：画家母亲肖像》，1871，巴黎·奥赛博物馆。
+  caption_en: 'Period reference (not by the subject): 詹姆斯·麦克尼尔·惠斯勒, 1871, Musée d''Orsay, Paris.'
+  credit: 巴黎·奥赛博物馆 · Public domain
+- id: courbet-cliff-etretat-1872
+  kind: record
+  record: courbet-cliff-etretat-1872
+  caption_zh: 同期图版（非作者作品）：居斯塔夫·库尔贝，《埃特勒塔的悬崖》，after 1872，克利夫兰艺术博物馆。
+  caption_en: 'Period reference (not by the subject): Gustave Courbet, The Cliff at Étretat, after 1872, The Cleveland Museum
+    of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: monet-impression-sunrise-1872
+  kind: record
+  record: monet-impression-sunrise-1872
+  caption_zh: 同期图版（非作者作品）：克劳德·莫奈，《印象·日出》，1872，巴黎·马蒙丹莫奈美术馆。
+  caption_en: 'Period reference (not by the subject): 克劳德·莫奈, 1872, Musée Marmottan Monet, Paris.'
+  credit: 巴黎·马蒙丹莫奈美术馆 · Public domain
+- id: morisot-the-cradle-1872
+  kind: record
+  record: morisot-the-cradle-1872
+  caption_zh: 同期图版（非作者作品）：贝尔特·莫里索，《摇篮》，1872，巴黎·奥赛博物馆。
+  caption_en: 'Period reference (not by the subject): 贝尔特·莫里索, 1872, Musée d''Orsay, Paris.'
+  credit: 巴黎·奥赛博物馆 · Public domain
+key_facts:
+- zh: 1844 年生于费城
+  en: Born in Philadelphia in 1844
+- zh: 强调解剖与写生的教学
+  en: Teaching stressed anatomy and life drawing
+- zh: 《格雷的诊所》成为美国现实主义名作
+  en: The Gross Clinic became a landmark of American realism
+sources:
+- title: 馆藏对象页：《红围巾》
+  url: https://clevelandart.org/art/1958.39
+- title: 馆藏对象页：《灰与黑的协奏曲：画家母亲肖像》
+  url: https://commons.wikimedia.org/wiki/File%3AWhistlers_Mother_high_res.jpg
+- title: 馆藏对象页：《埃特勒塔的悬崖》
+  url: https://clevelandart.org/art/110953
+related:
+- type: artists
+  id: monet
+  title: 克劳德·莫奈
+- type: artists
+  id: cezanne
+  title: 保罗·塞尚
+- type: artists
+  id: posada
+  title: 何塞·瓜达卢佩·波萨达
+- type: chapters
+  id: 07-seeing-ordinary
+  title: 看见普通人：现实主义
+- type: artists
+  id: van-gogh
+  title: 文森特·梵高
+- type: artists
+  id: whistler
+  title: 詹姆斯·麦克尼尔·惠斯勒
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+埃金斯在费城教画，强调解剖、透视和裸体写生。他画赛艇手、医生和城市职业者，也拍照片辅助研究；因坚持男女同堂画裸体等争议被学院解职。
+
+页末另附 5 张同期图版（非本页作者作品），只作年代与风格参照。
+
+### 手术
+
+《格雷的诊所》把手术台上的血、器械和围观者一起画进画面。没有英雄光，只有专业观看的冷静。
+
+### 身体
+
+他坚持画裸体和尸体解剖，因为肌肉在衣服下面不会撒谎。身体不是美学对象，而是结构和功能的证据。
+
+### 照片
+
+他用照片研究马的运动、人的姿势和透视，再把结果翻译成油画。照片是工具，不是终点；画面仍然靠手和测量完成。
+
+{{figure:whistler-arrangement-grey-black-1871}}
+
+{{figure:courbet-cliff-etretat-1872}}
+
+{{figure:monet-impression-sunrise-1872}}
+
+{{figure:morisot-the-cradle-1872}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
+
+## English
+
+Eakins taught in Philadelphia, insisting on anatomy, perspective and life drawing. He painted rowers, doctors and city workers and used photography as research; disputes over mixed life classes cost him his teaching post.
+
+The last 5 plates are period references, not works by the subject of this page.
+
+### Surgery
+
+The Gross Clinic puts blood, instruments and onlookers on the same stage. There is no heroic light, only the coolness of professional looking.
+
+### Body
+
+He insisted on nudes and dissection because muscle under clothes does not lie. The body is not an aesthetic object but evidence of structure and function.
+
+### Photography
+
+He used photographs to study horses, poses and perspective, then translated them into oil. Photography was a tool, not an end; the picture was still finished by hand and measurement.
+
+{{figure:whistler-arrangement-grey-black-1871}}
+
+{{figure:courbet-cliff-etretat-1872}}
+
+{{figure:monet-impression-sunrise-1872}}
+
+{{figure:morisot-the-cradle-1872}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

@@ -1,0 +1,143 @@
+---
+id: picasso
+collection: artists
+site: paint
+tier: B
+title_zh: 巴勃罗·毕加索
+title_en: Pablo Picasso
+dek_zh: 他一生不断换风格，用同一双手把绘画的规矩拆了又装。
+dek_en: He changed style endlessly, taking painting's rules apart and reassembling them with the same hands.
+years_zh: 1881–1973
+years_en: 1881–1973
+difficulty: 入门
+hero: auto-256d170f
+hero_caption_zh: Edith White，“Edith White - Still Life with Grapes (c. 1900)”，1900，未著录。
+hero_caption_en: Edith White, Still Life with Grapes, 1900, Not recorded.
+hero_credit: 未著录 · Public domain
+image_pack: curation/image-packs/paint/picasso.json
+figures:
+- id: auto-256d170f
+  kind: record
+  record: auto-256d170f
+  caption_zh: 同期图版（非作者作品）：Edith White，“Edith White - Still Life with Grapes (c. 1900)”，1900，未著录。
+  caption_en: 'Period reference (not by the subject): Edith White, Still Life with Grapes, 1900, Not recorded.'
+  credit: 未著录 · Public domain
+- id: auto-27bcc7d5
+  kind: record
+  record: auto-27bcc7d5
+  caption_zh: 同期图版（非作者作品）：Camille Pissarro，“Camille Pissarro, Still Life with a Coffeepot”，1900，未著录。
+  caption_en: 'Period reference (not by the subject): Camille Pissarro, Still Life with a Coffeepot, 1900, Not recorded.'
+  credit: 未著录 · Public domain
+- id: auto-2df8ce6f
+  kind: record
+  record: auto-2df8ce6f
+  caption_zh: 同期图版（非作者作品）：George Benjamin Luks，“Portrait of a Boy, by George Benjamin Luks”，1900，未著录。
+  caption_en: 'Period reference (not by the subject): George Benjamin Luks, Portrait of a Boy, 1900, Not recorded.'
+  credit: 未著录 · Public domain
+- id: auto-580fb4aa
+  kind: record
+  record: auto-580fb4aa
+  caption_zh: 同期图版（非作者作品）：Ivan Kazakov，“Leo Tolstoy by I.S. Kazakov (1900, Odessa)”，1900，未著录。
+  caption_en: 'Period reference (not by the subject): Ivan Kazakov, Leo Tolstoy, 1900, Not recorded.'
+  credit: 未著录 · Public domain
+- id: auto-58575fef
+  kind: record
+  record: auto-58575fef
+  caption_zh: 同期图版（非作者作品）：Vilhelm Arnesen，“Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon - 1900”，1900，未著录。
+  caption_en: 'Period reference (not by the subject): Vilhelm Arnesen, The Steamer Annam on the Mekong near Saigon, 1900,
+    Not recorded.'
+  credit: 未著录 · Public domain
+key_facts:
+- zh: 1881 年生于马拉加
+  en: Born in Málaga in 1881
+- zh: 与布拉克共同开创立体主义
+  en: Developed Cubism with Braque
+- zh: 《格尔尼卡》回应西班牙内战轰炸
+  en: Guernica responded to the bombing of the Basque town
+sources:
+- title: 馆藏对象页：Edith White - Still Life with Grapes (c. 1900)
+  url: https://commons.wikimedia.org/wiki/File:Edith_White_Still_life_with_grapes_1900.jpg
+- title: 馆藏对象页：Camille Pissarro, Still Life with a Coffeepot
+  url: https://commons.wikimedia.org/wiki/File:Camille_Pissarro,_Still_Life_with_a_Coffeepot,_1900,_%D0%97%D0%9A%D0%A0%D1%81%D1%8D-527,_Hermitage_Museum.jpg
+- title: 馆藏对象页：Portrait of a Boy, by George Benjamin Luks
+  url: https://commons.wikimedia.org/wiki/File:Portrait_of_a_Boy,_by_George_Benjamin_Luks.png
+related:
+- type: artists
+  id: kirchner
+  title: 恩斯特·路德维希·基尔希纳
+- type: artists
+  id: malevich
+  title: 卡济米尔·马列维奇
+- type: artists
+  id: beckmann
+  title: 马克斯·贝克曼
+- type: chapters
+  id: 07-seeing-ordinary
+  title: 看见普通人：现实主义
+- type: artists
+  id: gris
+  title: 胡安·格里斯
+- type: artists
+  id: mondrian
+  title: 皮特·蒙德里安
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+毕加索从蓝色时期、玫瑰时期走到立体主义，又回到古典、超现实与晚年的自由涂抹。他与布拉克一起把对象拆成多视角，让画布不再是窗口，而是一张并置的地图。
+
+页末另附 5 张同期图版（非本页作者作品），只作年代与风格参照。
+
+### 拆解
+
+立体主义把一张脸同时画成正脸和侧面，让时间进入静态画面。观众不再从一个固定点看，而要在几个视角之间移动。
+
+### 拼接
+
+他后来用报纸、壁纸和现成物做拼贴，把“画什么”换成“拿什么来画”。艺术不必从空白开始，也可以从现成世界剪下来。
+
+### 政治
+
+《格尔尼卡》没有直接画炸弹，只画尖叫的母亲、死马和灯泡。黑白灰让事件脱离具体新闻，变成可被所有战争引用的图像。
+
+{{figure:auto-27bcc7d5}}
+
+{{figure:auto-2df8ce6f}}
+
+{{figure:auto-580fb4aa}}
+
+{{figure:auto-58575fef}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
+
+## English
+
+Picasso moved from the Blue and Rose periods to Cubism, then back to classicism, Surrealism and a late freedom of paint. With Braque he broke objects into multiple viewpoints, turning the canvas from a window into a map of simultaneous views.
+
+The last 5 plates are period references, not works by the subject of this page.
+
+### Breaking
+
+Cubism paints a face front and profile at once, letting time enter a still picture. The viewer no longer looks from one fixed point but moves between viewpoints.
+
+### Assembly
+
+He later used newspaper, wallpaper and found objects in collage, replacing what to paint with what to paint with. Art need not start from a blank surface; it can be cut from the ready-made world.
+
+### Politics
+
+Guernica shows no bomb, only a screaming mother, a dead horse and a light bulb. Black, white and grey lift the event out of news and make it available to every war.
+
+{{figure:auto-27bcc7d5}}
+
+{{figure:auto-2df8ce6f}}
+
+{{figure:auto-580fb4aa}}
+
+{{figure:auto-58575fef}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

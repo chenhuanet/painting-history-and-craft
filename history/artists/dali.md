@@ -1,0 +1,144 @@
+---
+id: dali
+collection: artists
+site: paint
+tier: B
+title_zh: 萨尔瓦多·达利
+title_en: Salvador Dalí
+dek_zh: 他把梦境画得像商品目录：融化、变形，但每一道边都清楚。
+dek_en: 'He painted dreams like a catalogue: melting and distorted, yet every edge clear.'
+years_zh: 1904–1989
+years_en: 1904–1989
+difficulty: 入门
+hero: auto-c6739d13
+hero_caption_zh: John Hamilton Glass，“Kirkcaldy fishing boat in harbour”，1925，未著录。
+hero_caption_en: John Hamilton Glass, Kirkcaldy Fishing Boat in Harbour, 1925, Not recorded.
+hero_credit: 未著录 · Public domain
+image_pack: curation/image-packs/paint/dali.json
+figures:
+- id: auto-c6739d13
+  kind: record
+  record: auto-c6739d13
+  caption_zh: 同期图版（非作者作品）：John Hamilton Glass，“Kirkcaldy fishing boat in harbour”，1925，未著录。
+  caption_en: 'Period reference (not by the subject): John Hamilton Glass, Kirkcaldy Fishing Boat in Harbour, 1925, Not recorded.'
+  credit: 未著录 · Public domain
+- id: kandinsky-yellow-red-blue-1925
+  kind: record
+  record: kandinsky-yellow-red-blue-1925
+  caption_zh: 同期图版（非作者作品）：瓦西里·康定斯基，《黄·红·蓝》，1925，巴黎·蓬皮杜中心。
+  caption_en: 'Period reference (not by the subject): Vasily Kandinsky, Yellow-Red-Blue, 1925, Centre Pompidou, Paris.'
+  credit: 巴黎·蓬皮杜中心 · Public domain
+- id: mondrian-composition-red-yellow-blue-1927
+  kind: record
+  record: mondrian-composition-red-yellow-blue-1927
+  caption_zh: 同期图版（非作者作品）：皮特·蒙德里安，《红、黄、蓝构成》，1927，克利夫兰艺术博物馆。
+  caption_en: 'Period reference (not by the subject): Piet Mondrian, Composition with Red, Yellow, and Blue, 1927, The Cleveland
+    Museum of Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: mondrian-composition-ii-1930
+  kind: record
+  record: mondrian-composition-ii-1930
+  caption_zh: 同期图版（非作者作品）：皮特·蒙德里安，《红、蓝、黄构成 II》，1930，苏黎世·苏黎世美术馆。
+  caption_en: 'Period reference (not by the subject): Piet Mondrian, Composition II in Red, Blue, and Yellow, 1930, Kunsthaus
+    Zürich.'
+  credit: 苏黎世·苏黎世美术馆 · Public domain
+- id: mondrian-composition-red-blue-yellow-1930
+  kind: record
+  record: mondrian-composition-red-blue-yellow-1930
+  caption_zh: 同期图版（非作者作品）：皮特·蒙德里安，《红、蓝、黄构图》，1930，苏黎世·艺术馆。
+  caption_en: 'Period reference (not by the subject): 皮特·蒙德里安, 1930, Kunsthaus Zürich.'
+  credit: 苏黎世·艺术馆 · Public domain
+key_facts:
+- zh: 1904 年生于西班牙菲格拉斯
+  en: Born in Figueres, Spain, in 1904
+- zh: 超现实主义代表人物
+  en: A leading Surrealist
+- zh: 以双重图像与公众表演闻名
+  en: Known for double images and public performance
+sources:
+- title: 馆藏对象页：Kirkcaldy fishing boat in harbour
+  url: https://commons.wikimedia.org/wiki/File:Kirkcaldy_fishing_boat_in_harbour.jpg
+- title: 馆藏对象页：《黄·红·蓝》
+  url: https://www.centrepompidou.fr/en/ressources/oeuvre/cEpEKE
+- title: 馆藏对象页：《红、黄、蓝构成》
+  url: https://clevelandart.org/art/1967.215
+related:
+- type: artists
+  id: xu-beihong
+  title: 徐悲鸿
+- type: artists
+  id: wood
+  title: 格兰特·伍德
+- type: artists
+  id: schiele
+  title: 埃贡·席勒
+- type: chapters
+  id: 09-dismantle-and-rebuild
+  title: 拆解与重建：后印象主义
+- type: artists
+  id: gris
+  title: 胡安·格里斯
+- type: artists
+  id: beckmann
+  title: 马克斯·贝克曼
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+达利是超现实主义的公众面孔，用“偏执狂临界状态”制造双重图像：远看是风景，近看是一张脸。他也做电影、设计橱窗、上电视，把艺术家本人变成作品的一部分。
+
+页末另附 5 张同期图版（非本页作者作品），只作年代与风格参照。
+
+### 双重
+
+他让云的轮廓同时是一张脸，让观者在两种读法之间来回。图像因此不稳定，意义取决于你站得远近。
+
+### 软硬
+
+融化的钟表旁边总有坚硬的岩石和枯树。柔软与坚硬并置，时间不再是刻度，而是一种会塌下来的物质。
+
+### 自我
+
+他精心经营胡子、眼神和口音，让公众先认识“达利”这个人，再认识画。晚年过度表演也让作品被名声遮住。
+
+{{figure:kandinsky-yellow-red-blue-1925}}
+
+{{figure:mondrian-composition-red-yellow-blue-1927}}
+
+{{figure:mondrian-composition-ii-1930}}
+
+{{figure:mondrian-composition-red-blue-yellow-1930}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+照片的年代多由馆藏著录推定，同一作者前后期可能相差几十年；遇到风格突然变化的页面，先查图注年代，再判断这是不是同一个人、同一种用途。著录本身也会出错，图注只能当线索，不能当结论。
+
+## English
+
+Dalí was the public face of Surrealism, using the paranoid-critical method to make double images: a landscape at a distance, a face up close. He also made films, designed windows and appeared on television, turning the artist into part of the work.
+
+The last 5 plates are period references, not works by the subject of this page.
+
+### Double
+
+A cloud outline is also a face, and the viewer switches between readings. The image will not settle; meaning depends on how far you stand.
+
+### Soft and hard
+
+Melting clocks sit beside hard rock and dead trees. Soft and hard together turn time from a measure into a substance that can collapse.
+
+### Self
+
+He cultivated moustache, gaze and accent so the public met Dalí before the paintings. In late life the performance grew so loud that it obscured the work.
+
+{{figure:kandinsky-yellow-red-blue-1925}}
+
+{{figure:mondrian-composition-red-yellow-blue-1927}}
+
+{{figure:mondrian-composition-ii-1930}}
+
+{{figure:mondrian-composition-red-blue-yellow-1930}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.

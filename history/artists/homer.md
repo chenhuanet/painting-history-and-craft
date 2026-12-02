@@ -1,0 +1,145 @@
+---
+id: homer
+collection: artists
+site: paint
+tier: B
+title_zh: 温斯洛·霍默
+title_en: Winslow Homer
+dek_zh: 他画海、渔民和荒野，人物总在与天气打交道，而不是在摆姿势。
+dek_en: He painted sea, fishermen and wilderness, with people dealing with weather rather than posing.
+years_zh: 1836–1910
+years_en: 1836–1910
+difficulty: 入门
+hero: courbet-attributes-music-1863
+hero_caption_zh: 居斯塔夫·库尔贝，《音乐的属性》，1863，克利夫兰艺术博物馆。
+hero_caption_en: Gustave Courbet, Attributes of Music, 1863, The Cleveland Museum of Art.
+hero_credit: 克利夫兰艺术博物馆 · CC0 1.0
+image_pack: curation/image-packs/paint/homer.json
+figures:
+- id: courbet-attributes-music-1863
+  kind: record
+  record: courbet-attributes-music-1863
+  caption_zh: 同期图版（非作者作品）：居斯塔夫·库尔贝，《音乐的属性》，1863，克利夫兰艺术博物馆。
+  caption_en: 'Period reference (not by the subject): Gustave Courbet, Attributes of Music, 1863, The Cleveland Museum of
+    Art.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: manet-dejeuner-sur-herbe-1863
+  kind: record
+  record: manet-dejeuner-sur-herbe-1863
+  caption_zh: 同期图版（非作者作品）：爱德华·马奈，《草地上的午餐》，1863，巴黎·奥赛博物馆。
+  caption_en: 'Period reference (not by the subject): 爱德华·马奈, 1863, Musée d''Orsay, Paris.'
+  credit: 巴黎·奥赛博物馆 · Public domain
+- id: manet-olympia-1863
+  kind: record
+  record: manet-olympia-1863
+  caption_zh: 同期图版（非作者作品）：爱德华·马奈，《奥林匹亚》，1863，巴黎·奥赛博物馆。
+  caption_en: 'Period reference (not by the subject): 爱德华·马奈, 1863, Musée d''Orsay, Paris.'
+  credit: 巴黎·奥赛博物馆 · Public domain
+- id: daumier-third-class-carriage-1864
+  kind: record
+  record: daumier-third-class-carriage-1864
+  caption_zh: 同期图版（非作者作品）：奥诺雷·杜米埃，《三等车厢》，c. 1862–64，纽约·大都会艺术博物馆。
+  caption_en: 'Period reference (not by the subject): Honoré Daumier, The Third-Class Carriage, c. 1862–64, The Metropolitan
+    Museum of Art, New York.'
+  credit: 纽约·大都会艺术博物馆 · CC0 1.0
+- id: auto-9afb2e56
+  kind: record
+  record: auto-9afb2e56
+  caption_zh: 同期图版（非作者作品）：Wilhelm Leibl，“Portrait of an old woman LACMA 83.1.13”，1865，洛杉矶郡立美术馆。
+  caption_en: 'Period reference (not by the subject): Wilhelm Leibl, Portrait of an Old Woman, 1865, Los Angeles County Museum
+    of Art.'
+  credit: 洛杉矶郡立美术馆 · Public domain
+key_facts:
+- zh: 1836 年生于波士顿
+  en: Born in Boston in 1836
+- zh: 早年做商业插画
+  en: Worked as a commercial illustrator early on
+- zh: 晚年定居缅因州画海岸
+  en: Settled in Maine and painted the coast late in life
+sources:
+- title: 馆藏对象页：《音乐的属性》
+  url: https://clevelandart.org/art/150017
+- title: 馆藏对象页：《草地上的午餐》
+  url: https://commons.wikimedia.org/wiki/File%3A%C3%89douard_Manet_-_Le_D%C3%A9jeuner_sur_l%27herbe%2C_1863.jpg
+- title: 馆藏对象页：《奥林匹亚》
+  url: https://commons.wikimedia.org/wiki/File%3AEdouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg
+related:
+- type: artists
+  id: whistler
+  title: 詹姆斯·麦克尼尔·惠斯勒
+- type: artists
+  id: cezanne
+  title: 保罗·塞尚
+- type: artists
+  id: manet
+  title: 爱德华·马奈
+- type: chapters
+  id: 07-seeing-ordinary
+  title: 看见普通人：现实主义
+- type: artists
+  id: monet
+  title: 克劳德·莫奈
+- type: artists
+  id: pissarro
+  title: 卡米耶·毕沙罗
+review_status: ai_pre_review
+updated: '2026-12-01'
+---
+
+## 中文
+
+霍默先是商业插画师，后成为美国最重要的风景与海洋画家。他晚年定居缅因州海岸，画浪、礁石、救援和独木舟，颜色越来越简洁，人的位置越来越小。
+
+页末另附 5 张同期图版（非本页作者作品），只作年代与风格参照。
+
+### 天气
+
+他的海不是明信片，而是有风、有雾、有暗流的工作现场。人物背对观众，面对的是浪，不是我们。
+
+### 孤独
+
+《海边的男孩》让一个孩子坐在沙滩上，远处是空海。画里没有故事，只有等待和尺度。
+
+### 晚期
+
+晚年水彩几乎只剩几块颜色，形体被光吞掉。他不再解释海，只留下海给人的压力。
+
+{{figure:manet-dejeuner-sur-herbe-1863}}
+
+{{figure:manet-olympia-1863}}
+
+{{figure:daumier-third-class-carriage-1864}}
+
+{{figure:auto-9afb2e56}}
+
+本页图版取自站内记录，题名、年代、馆藏与许可均写在图注中；除标明“同期图版（非本页作者作品）”者外，图版均著录在本页所讨论的对象名下。全页共 5 幅图，来源机构与许可状态见各图注。点击图片可看大图，图注末尾的记录链接可回到世纪站核对原件。
+
+如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
+
+## English
+
+Homer began as a commercial illustrator and became America's leading painter of landscape and sea. Settling on the Maine coast late in life, he painted surf, rocks, rescues and canoes, with simpler colour and smaller human figures.
+
+The last 5 plates are period references, not works by the subject of this page.
+
+### Weather
+
+His sea is not a postcard but a workplace of wind, fog and undertow. Figures turn their backs to us and face the waves.
+
+### Solitude
+
+A boy sits on the sand in The Boy on the Beach, empty sea beyond. There is no story, only waiting and scale.
+
+### Late style
+
+In late watercolours a few colour masses remain and form is swallowed by light. He stops explaining the sea and leaves only its pressure.
+
+{{figure:manet-dejeuner-sur-herbe-1863}}
+
+{{figure:manet-olympia-1863}}
+
+{{figure:daumier-third-class-carriage-1864}}
+
+{{figure:auto-9afb2e56}}
+
+All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
