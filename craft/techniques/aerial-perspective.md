@@ -95,20 +95,6 @@ key_facts:
   - zh: 雾不是必选项。格列柯画托莱多，越远越暗，距离变成了压迫。
     en: Haze is optional. In El Greco's Toledo, distance grows darker and turns into pressure.
 sources:
-  - title: "The Met · Heilbrunn Timeline of Art History: Landscape Painting in Chinese Art"
-    url: https://www.metmuseum.org/toah/hd/clpg/hd_clpg.htm
-  - title: "National Gallery · J. M. W. Turner, The Fighting Temeraire"
-    url: https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire
-  - title: "Mauritshuis · Johannes Vermeer, View of Delft"
-    url: https://www.mauritshuis.nl/en/our-collection/artworks/92-view-of-delft/
-  - title: "Kunsthistorisches Museum · Pieter Bruegel the Elder, Hunters in the Snow"
-    url: https://www.khm.at/en/objectdb/detail/327/
-  - title: "Cleveland Museum of Art · Buddhist Retreat by Stream and Mountains"
-    url: https://clevelandart.org/art/1959.348
-  - title: "Cleveland Museum of Art · Mountain Market, Clear with Rising Mist"
-    url: https://clevelandart.org/art/2015.517
-  - title: "Encyclopaedia Britannica · Aerial perspective"
-    url: https://www.britannica.com/art/aerial-perspective
 related:
   - type: techniques
     id: linear-perspective
