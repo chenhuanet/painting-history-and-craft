@@ -31,6 +31,8 @@ movement: northern-renaissance
 
 它把物质细节变成法律与信仰的双重证据。
 
+镜子里两个人站在门口，把画外的空间拉进来；地板和窗光都朝镜子收。
+
 ---
 
 ## English
