@@ -19,28 +19,28 @@ title_en: The everyday
 
 **导言**
 
-日常画不靠神话、历史或奇观，它靠一双愿意停下来的眼睛。这条小径从厨房的鱼走到卧室、街道和餐桌。
+日常画不靠神话、历史或奇观，它靠一双愿意停下来的眼睛。这条小径从厨房的鱼走到卧室、街道和餐桌，提醒我们平凡之物也值得被郑重地观看。日常画拒绝宏大叙事，转而注视那些被忽略的瞬间与物件：一条鱼、一杯奶、一个回头、一张不笑的脸。看这条小径，要看画家如何把「平凡」提升为值得凝视的对象，以及日常如何承载身份、道德与时代。
 
 **结语**
 
-日常画不是“小事”，它是最难画的：因为我们都以为自己知道它长什么样。
+日常画不是「小事」，它是最难画的：因为我们都以为自己知道它长什么样。
 
 ---
 
 ## English
 
-**Stops**
+**Route**
 
-1. `chardin-the-ray-1728` — A gutted fish has its own dignity and smell.
-2. `vermeer-girl-pearl-earring-1665` — A moment of turning painted as eternity.
-3. `manet-dejeuner-sur-herbe-1863` — A picnic on the grass: ordinary leisure painted as a Salon scandal.
-4. `manet-bar-folies-bergere-1882` — A barmaid before a mirror; the everyday is performative.
-5. `wood-american-gothic-1930` — Farmhouse, pitchfork and two unsmiling faces: the everyday becomes national fable.
+1. Chardin, 'The Ray', 1728 — a cut-open fish has its own dignity and smell.
+2. Vermeer, 'Girl with a Pearl Earring', 1665 — a moment of turning back, painted as eternity.
+3. Manet, 'Le Déjeuner sur l'herbe', 1863 — a lunch on grass: everyday leisure painted as a scandal against the salon.
+4. Manet, 'A Bar at the Folies-Bergère', 1882 — the barmaid before the mirror; the everyday carries performativity.
+5. Wood, 'American Gothic', 1930 — farmhouse, pitchfork and two unsmiling faces; the everyday becomes a national allegory.
 
-**导言**
+**Introduction**
 
-Everyday painting relies on no myth, history or spectacle, only an eye willing to stop. This trail moves from a kitchen fish to bedroom, street and table.
+Everyday painting relies not on myth, history or spectacle but on eyes willing to stop. This trail walks from the kitchen fish to bedroom, street and table, reminding us that ordinary things also deserve to be seriously seen.
 
-**结语**
+**Conclusion**
 
-Everyday painting is not 'small'; it is the hardest, because we all think we know what it looks like.
+Everyday painting is not a 'small thing'; it is the hardest to paint, because we all think we know what it looks like.

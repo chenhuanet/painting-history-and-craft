@@ -19,6 +19,7 @@ title_en: Rogier van der Weyden
 
 - 魏登是15世纪布鲁塞尔的官方画家，作品以宗教祭坛画和肖像为主。他不像凡·艾克那样痴迷于物质的反光，而更关心身体的姿态和眼泪的方向：人物常常被压进一个很浅的空间，像舞台上的群像。
 - 《下十字架》把基督的身体、圣母的昏厥和围观者的哭声组织成一条向下的曲线；每个人的手都在做不同的动作，却没有一个动作是多余的。魏登的宗教画因此不是图解，而是一场被安排得很精确的悲痛。
+- 魏登与凡·艾克同代，常被并称为布鲁塞尔画派的代表，但其作者身份在学界有过讨论。他把祭坛画的人物排布成静默的群像，情感克制而庄重，对德国与尼德兰的宗教绘画影响深远，被视为「哀悼构图」的先驱之一。
 
 **说明**
 
@@ -28,11 +29,12 @@ title_en: Rogier van der Weyden
 
 ## English
 
-**小传**
+**Biography**
 
-- Weyden was the official painter of fifteenth-century Brussels, known for religious altarpieces and portraits. Unlike Van Eyck's obsession with material reflection, he cares about posture and the direction of tears: figures are pressed into a shallow space like a stage group.
-- *The Descent from the Cross* organises Christ's body, the Virgin's swoon and the crowd's grief into a downward curve; every hand does something different, and no gesture is redundant. Weyden's religious painting is not diagram but grief arranged with precision.
+- Rogier van der Weyden was the official painter of fifteenth-century Brussels, working mainly in religious altarpieces and portraits. Unlike Van Eyck he was less obsessed with the reflection of matter, more concerned with the direction of bodies' gestures and tears: figures are often pressed into a shallow space, like a group on a stage.
+- 'The Descent from the Cross' organises Christ's body, the Virgin's faint and the onlookers' grief into one downward curve; each hand does a different act, and none is superfluous. His religious painting is therefore not illustration but a precisely arranged grief.
+- A contemporary of Van Eyck, often paired with him as a representative of the Brussels school, his authorship has been debated by scholars. His silent, dignified groupings deeply influenced German and Netherlandish religious painting and mark a precursor of 'mourning composition'.
 
-**说明**
+**Note**
 
-Read the hands: which one receives, which one pushes?
+Read the hands: which hand receives, which pushes?

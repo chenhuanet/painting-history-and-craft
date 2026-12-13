@@ -18,7 +18,7 @@ title_en: War
 
 **导言**
 
-战争画很少真的在画战争，它更多在画战争之后：尸体、幸存者、审判、纪念。这条小径从枪口走到纪念碑。
+战争画很少真的在画战争，它更多在画战争之后：尸体、幸存者、审判、纪念与反思。这条小径从枪口走到纪念碑，看战争如何被再现、被消费、被审判与纪念。战争画的核心张力在于：它既要表现暴力，又不能美化暴力，更不能让暴力成为消费景观。看这条小径，要看画家如何在记录、纪念与控诉之间选择，以及战争如何从英雄叙事变成对暴力本身的质疑，让观看者无法安然欣赏或轻易遗忘。
 
 **结语**
 
@@ -28,17 +28,17 @@ title_en: War
 
 ## English
 
-**Stops**
+**Route**
 
-1. `goya-third-of-may-1814` — Rifles press against faces; a white shirt is the only lamp.
-2. `david-death-of-marat-1793` — Political murder arranged into a clean icon.
-3. `delacroix-liberty-1830` — Liberty raises the flag over the barricade; war becomes a mass movement pushing forward.
-4. `goya-saturn-1820` — Power painted as a god eating his child.
+1. Goya, 'The Third of May 1808', 1814 — a muzzle pressed to a face, the white shirt the only lamp.
+2. David, 'The Death of Marat', 1793 — a political murder tidied into a clean icon.
+3. Delacroix, 'Liberty Leading the People', 1830 — Liberty raising a flag over a barricade; war painted as a mass movement advancing.
+4. Goya, 'Saturn Devouring His Son', 1820 — power painted as a giant god eating his children.
 
-**导言**
+**Introduction**
 
-War painting rarely paints war itself; it paints what comes after: bodies, survivors, judgment, memorial. This trail moves from rifle muzzles to monuments.
+War painting rarely really paints war; it more often paints after war: the dead, survivors, judgement, commemoration. This trail walks from the muzzle to the monument, seeing how war is represented, consumed and judged.
 
-**结语**
+**Conclusion**
 
-The hardest thing in war painting is not to depict violence but to refuse to make it beautiful.
+The hardest thing in war painting is not painting violence, but refusing to make violence look beautiful.

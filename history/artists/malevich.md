@@ -17,8 +17,9 @@ title_en: Kazimir Malevich
 
 **小传**
 
-- 马列维奇是至上主义的创始人。他要从绘画里删掉一切“多余”的东西：对象、故事、透视、颜色。最后剩下一个黑方块，放在白底上，像关闭了旧世界，也像打开了一个新空间。
-- 《黑方块》不是“少画”，而是一次宣言：绘画可以只依靠形和空无。马列维奇把它挂在展厅的角落，像一幅圣像。观众被迫面对一个没有内容的画面，也就被迫面对自己的观看习惯。
+- 马列维奇是至上主义的创始人。他要从绘画里删掉一切「多余」的东西：对象、故事、透视、颜色。最后剩下一个黑方块，放在白底上，像关闭了旧世界，也像打开了一个新空间。
+- 《黑方块》不是「少画」，而是一次宣言：绘画可以只依靠形和空无。马列维奇把它挂在展厅的角落，像一幅圣像。观众被迫面对一个没有内容的画面，也就被迫面对自己的观看习惯。
+- 至上主义主张「纯感觉」高于客观世界，几何形与纯色本身即内容。马列维奇曾在舞台设计中先用色块，后转向纯抽象，把绘画减到最基本的决定。这种极简在几十年后启发了极少主义与观念艺术，也把「画什么」的问题变成「画怎么存在」。
 
 **说明**
 
@@ -28,11 +29,12 @@ title_en: Kazimir Malevich
 
 ## English
 
-**小传**
+**Biography**
 
-- Malevich founded Suprematism. He wanted to delete everything 'extra' from painting: object, story, perspective, colour. What remains is a black square on white, like a world switched off and a new space switched on.
-- *Black Square* is not 'painting less' but a manifesto: painting can rely only on form and emptiness. Malevich hung it in the corner of the exhibition like an icon. The viewer is forced to face a picture with no content, and therefore to face his own habits of looking.
+- Kazimir Malevich founded Suprematism. He sought to delete everything 'surplus' from painting: object, story, perspective, colour. What remained was a black square on a white ground, like closing an old world and opening a new space.
+- 'Black Square' is not 'painting less' but a declaration: painting can rely only on form and void. Malevich hung it in the corner of a room like an icon. The viewer is forced to face a picture without content, and thus to face one's own habits of seeing.
+- Suprematism held that pure feeling outranks the objective world, geometry and pure colour being the content themselves. His reduction to the most basic decisions later inspired Minimalism and conceptual art, turning 'what to paint' into 'how painting exists'.
 
-**说明**
+**Note**
 
-Read the edge: is the black square perfect? Read the corner: why does it behave like an icon?
+Read the edge: is the black square a perfect square? Read the corner: why does it look like an icon?

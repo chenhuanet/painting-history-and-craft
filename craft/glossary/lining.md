@@ -18,10 +18,31 @@ title_en: Lining
 
 托完先平放阴干，别立起来。
 
+**修复决策**
+
+托裱是最后的支撑手段：画布脆弱、裂口扩大时才考虑。它会改变原作背面，压平笔触，所以必须先评估画面承受能力。
+
+**操作提醒**
+
+托前拍背面、记录钉孔与布边；托后平放阴干，不要立起来。是否托由修复师判断，不是默认操作。
 ---
 
 ## English
 
-**Definition**
+**Definition
 
-Adding a new support behind the original.
+Adding a new layer of cloth or paper to the back of the original to support a fragile or damaged canvas. Traditional lining uses animal glue and heat pressure; modern practice mostly uses reversible synthetic adhesive and low-heat vacuum tables. Lining can flatten the canvas and fix tears, but it changes the back of the original and may flatten impasto. Not every tear needs lining: judge canvas strength and paint-layer stability first.
+
+Photograph the back and record original nail holes and fabric edges before lining; after lining this information is covered and hard to study later.
+
+Lining flattens the weave and may flatten thick strokes; whether to line depends on whether the picture can bear the pressure.
+
+Lay flat to dry in shade after lining; do not stand it up.
+
+**Restoration decision**
+
+Lining is the last support measure: consider it only when the canvas is fragile or tears expand. It changes the back of the original and flattens strokes, so assess the picture's bearing capacity first.
+
+**Operating reminders**
+
+Photograph the back and record nail holes and edges before lining; lay flat to dry after. Whether to line is the restorer's judgment, not a default operation.

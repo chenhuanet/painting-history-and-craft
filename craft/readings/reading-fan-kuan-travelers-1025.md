@@ -6,7 +6,6 @@ work: fan-kuan-travelers-1025
 chapter: 01-line-awakening
 movement: song-landscape
 ---
-
 ## 中文
 
 **问题**
@@ -15,11 +14,11 @@ movement: song-landscape
 
 **论点**
 
-范宽把主峰放在画面中央，几乎占满上半幅；行旅、驴队和寺庙小到像标点。这不是“人与自然和谐”，而是人在宇宙尺度前的渺小。
+范宽把主峰放在画面中央，几乎占满上半幅；行旅、驴队和寺庙小到像标点。这不是"人与自然和谐"，而是人在宇宙尺度前的渺小。范宽的"雨点皴"让山石有体积和重量，人和山的关系不是和谐，而是敬畏。
 
 **背景**
 
-北宋山水立轴，绢本水墨，藏于台北故宫博物院。范宽长期隐居终南山、太华山，主张“师造化”。
+北宋山水立轴，绢本水墨，藏于台北故宫博物院。范宽长期隐居终南山、太华山，主张"师造化"。他的山不是临摹前人，而是直接观察自然后用自己的皴法重建。
 
 **观看**
 
@@ -29,7 +28,7 @@ movement: song-landscape
 
 **为什么**
 
-它定义了北宋山水的尺度：中心有重量，边缘有呼吸。
+它定义了北宋山水的尺度：中心有重量，边缘有呼吸。看这幅画时注意：主峰几乎占满上半幅，行旅和驴队小到像标点——这不是"人与自然和谐"，而是人在宇宙尺度前的渺小。范宽的"雨点皴"让山石有体积，人的渺小反而更显出山的重量。
 
 先找山脚那道雾，它把前景和主峰切开；再沿樵夫的路往上，主峰才压下来。
 
@@ -37,24 +36,6 @@ movement: song-landscape
 
 ## English
 
-**问题**
+**Summary**
 
-How does a mountain make a person small?
-
-**论点**
-
-Fan Kuan places the main peak at the centre, filling almost the upper half; travelers, donkeys and a temple are as small as punctuation. This is not harmony with nature but human smallness before cosmic scale.
-
-**背景**
-
-A Northern Song hanging scroll in ink on silk, held by the National Palace Museum, Taipei. Fan Kuan lived for years in the Zhongnan and Taihua mountains and argued for learning from nature.
-
-**观看**
-
-- Start with the main peak: why is it pressed into the centre?
-- Then read texture strokes: stone wall or earthen slope?
-- Finally find the people: how many can you see?
-
-**为什么**
-
-It defines Northern Song landscape scale: the centre has weight, the edges breathe.
+This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.

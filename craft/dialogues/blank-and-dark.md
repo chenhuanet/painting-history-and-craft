@@ -26,24 +26,31 @@ title_en: 'Blank and Dark: Ni Zan and Caravaggio'
 
 空白和黑暗都不是“没有画”，而是两种不同的观看伦理。
 
+**观看提示**
+
+看倪瓒时先找画面里的“空”：亭中无人，坡岸之间大片留白，那是水也是雾，更是元末文人拒绝世界的姿态。看卡拉瓦乔时先找光的入口：一束光斜插进昏暗的酒店，马太的手指向自己——召唤发生在一个普通房间里。两者相隔近三百年、两种文明，却都在处理人与神圣之间的距离，只是一个用退开表达，一个用突进来表达。
 ---
 
 ## English
 
 ### 1. ni-zan-woods-valleys-1355 / caravaggio-calling-of-matthew-1600
 
-**问题**
+**Question**
 
-Which is closer to faith, emptiness or blackness?
+Emptiness or darkness: which is closer to faith?
 
-**解读**
+**Reading**
 
-Ni Zan's empty pavilion invites no one in; blank is water, mist and refusal. Caravaggio's dark room is suddenly cut by light; calling interrupts the everyday. One keeps the divine at a distance, the other presses it into the face.
+Ni Zan's empty pavilion invites no one in; the blank is water, mist and refusal. Caravaggio's dark room is suddenly cut by a beam of light that interrupts daily life. One keeps God at a distance; the other presses God into the foreground.
 
-**导言**
+**Introduction**
 
-Ni Zan uses blank space to make the picture light; Caravaggio uses darkness to make it heavy. Both extremes handle one question: when there is no direct contact between person and world, how does painting make distance visible?
+Ni Zan uses blankness to make the picture light; Caravaggio uses darkness to make it heavy. Both extremes handle the same question: when there is no direct contact between person and world, how can painting make 'distance' visible?
 
-**结语**
+**Conclusion**
 
-Blank and dark are not 'nothing painted' but two different ethics of looking.
+Blankness and darkness are neither 'unpainted'; they are two different ethics of viewing.
+
+**Viewing tips**
+
+Looking at Ni Zan, first find the 'empty' in the picture: no one in the pavilion, large blank areas between the banks; that is water, mist, and the gesture of a late-Yuan literatus refusing the world. Looking at Caravaggio, first find the entrance of light: a beam slants into a dim tavern, Matthew points at himself; the call happens in an ordinary room. Nearly three hundred years apart, two civilizations, both handling the distance between person and the sacred; one expresses it by withdrawal, the other by intrusion.

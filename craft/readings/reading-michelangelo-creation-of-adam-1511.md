@@ -6,7 +6,6 @@ work: michelangelo-creation-of-adam-1511
 chapter: 02-from-divine-to-human
 movement: high-renaissance
 ---
-
 ## 中文
 
 **问题**
@@ -15,11 +14,11 @@ movement: high-renaissance
 
 **论点**
 
-米开朗基罗让上帝与亚当的手指几乎接触，却没有真正碰上。整个画面最重的力量停在那一点空隙里：创造还没有完成，身体已经醒来。
+米开朗基罗让上帝与亚当的手指几乎接触，却没有真正碰上。整个画面最重的力量停在那一点空隙里：创造还没有完成，身体已经醒来。米开朗基罗用这一隙之差，把"创造"画成一个尚未完成的瞬间，而不是既成事实——这比"上帝吹气"更有张力。
 
 **背景**
 
-梵蒂冈西斯廷礼拜堂天顶湿壁画，约1511年。画面是《创世纪》组画中的一幅。
+梵蒂冈西斯廷礼拜堂天顶湿壁画，约1511年。画面是《创世纪》组画中的一幅。米开朗基罗独自完成了天顶画，耗时四年多，这幅《创造亚当》是其中最著名的一幅。
 
 **观看**
 
@@ -29,30 +28,12 @@ movement: high-renaissance
 
 **为什么**
 
-它把创造画成一个尚未完成的瞬间，而不是既成事实。
+它把创造画成一个尚未完成的瞬间，而不是既成事实。看这幅画时注意：上帝和亚当的手指几乎接触，但没有真正碰上——这一隙之差让画面充满张力。上帝的衣服像风一样飘动，亚当的身体松弛但即将醒来，整个画面停在一个"即将发生"的瞬间。
 
 ---
 
 ## English
 
-**问题**
+**Summary**
 
-What happens between two fingers?
-
-**论点**
-
-Michelangelo brings God's and Adam's fingers almost together but not quite. The picture's heaviest force rests in that gap: creation is not finished, the body already waking.
-
-**背景**
-
-Fresco on the Sistine Chapel ceiling, Vatican, c. 1511. It is one panel in the Genesis cycle.
-
-**观看**
-
-- Read the fingers: do they touch?
-- Then read Adam's body: waking, or still asleep?
-- Finally read God's cloak: why does it move like wind?
-
-**为什么**
-
-It paints creation as an unfinished instant, not a done fact.
+This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.

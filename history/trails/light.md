@@ -19,7 +19,7 @@ title_en: Light
 
 **导言**
 
-画家不画光本身，他们画光落在什么上面。这条小径从烛光、圣光走到日光、火光和电光，看光如何从神的属性变成画家的工具。
+画家不画光本身，他们画光落在什么上面。这条小径从烛光、圣光走到日光、火光和电光，看光如何从神的属性变成画家的工具。光在绘画里从来不只是物理现象：它既是神性的象征，也是叙事与情绪的工具。看这条小径，要看光如何被用来引导视线、制造戏剧、定义人物，以及画家如何从「描绘光」走向「组织光」，让光成为画面真正的结构。
 
 **结语**
 
@@ -29,18 +29,18 @@ title_en: Light
 
 ## English
 
-**Stops**
+**Route**
 
-1. `van-eyck-arnolfini-1434` — Window light and mirror reflection make the room like polished glass.
-2. `caravaggio-calling-of-matthew-1600` — A shaft of light cuts in from darkness, illuminating the tax collector and the call.
-3. `rembrandt-night-watch-1642` — Light is not even; it gives each figure a separate character.
-4. `turner-fighting-temeraire-1839` — Sunset burns the old warship into a silhouette; light becomes a metaphor of an era.
-5. `monet-impression-sunrise-1872` — The sun is an orange dot; warm-cold water relations lift it into view.
+1. Van Eyck, 'Arnolfini Portrait', 1434 — natural light by the window and reflections in the mirror make the room like polished glass.
+2. Caravaggio, 'The Calling of Saint Matthew', 1600 — a slanting light cuts in from the dark, lighting the tax collector and the call.
+3. Rembrandt, 'The Night Watch', 1642 — light is not even; it gives a crowd their separate characters.
+4. Turner, 'The Fighting Téméraire', 1839 — sunset burns the old warship into a silhouette; light becomes an era's metaphor.
+5. Monet, 'Impression, Sunrise', 1872 — the sun is only an orange dot, the water lifting it by warm-cool relation.
 
-**导言**
+**Introduction**
 
-Painters do not paint light itself; they paint what light falls on. This trail moves from candle, holy light and sunlight to fire and electric light, tracing how light becomes a painter's instrument.
+Painters do not paint light itself; they paint what light falls on. This trail walks from candlelight and holy light to daylight, firelight and electric light, seeing how light turned from a divine attribute into a painter's tool.
 
-**结语**
+**Conclusion**
 
-Next time, ask first: where does light come from, and why does it choose this person?
+Next time you look at a painting, first ask: where does the light come from? Why does it choose to shine on this person?

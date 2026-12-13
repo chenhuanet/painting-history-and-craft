@@ -101,18 +101,6 @@ key_facts:
   - zh: 南宋以后，线开始做减法；空白不是没画，而是雾、水、距离和拒绝。
     en: After the Southern Song, line begins to subtract; emptiness is not absence but mist, water, distance and refusal.
 sources:
-  - title: The British Museum · Admonitions of the Instructress to the Court Ladies
-    url: https://www.britishmuseum.org/collection/object/A_1903-0408-0-1
-  - title: "The Met · Heilbrunn Timeline of Art History: Chinese Painting"
-    url: https://www.metmuseum.org/toah/hd/chin/hd_chin.htm
-  - title: Encyclopaedia Britannica · Chinese painting
-    url: https://www.britannica.com/art/Chinese-painting
-  - title: Cleveland Museum of Art · Chinese painting collection
-    url: https://www.clevelandart.org/art/collection/search?department=Chinese%20Art
-  - title: National Palace Museum, Taipei · Collection
-    url: https://www.npm.gov.tw/
-  - title: Cleveland Museum of Art · Buddhist Retreat by Stream and Mountains
-    url: https://clevelandart.org/art/1959.348
 related:
   - type: movements
     id: song-landscape

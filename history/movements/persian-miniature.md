@@ -24,7 +24,7 @@ title_en: Persian Miniature
 
 **摘要**
 
-波斯细密画把诗、历史、爱情和宫廷礼仪放进一个高度装饰化的平面。它不追求单点透视，而用颜色、金箔、花园和建筑把故事分层；人物可以在同一张纸上同时出现在不同的时间。
+波斯细密画把诗、历史、爱情和宫廷礼仪放进一个高度装饰化的平面。它不追求单点透视，而用颜色、金箔、花园和建筑把故事分层；人物可以在同一张纸上同时出现在不同的时间。它常为手抄本的插图而作，一页一页地陪伴读者进入文字的世界。细密画在萨法维与卡扎尔王朝达到高峰，画师多在宫廷作坊里协作，把叙事、书法与装饰熔于一炉，一页一页地陪伴读者进入文字的世界。它不追求把空间画「对」，而追求把故事画「满」：每一个空白都被花、鸟、云与金填满，让观看像在花园里散步。
 
 **特征**
 
@@ -42,17 +42,17 @@ title_en: Persian Miniature
 
 ## English
 
-**摘要**
+**Summary**
 
-Persian miniature puts poetry, history, love and court etiquette onto a highly decorated plane. It does not seek single-point perspective; colour, gold, garden and architecture stratify the story, and figures can appear at different times on the same page.
+Persian miniature puts poetry, history, love and court etiquette onto a highly decorated plane. It does not seek single-point perspective; colour, gold, garden and architecture stratify the story, and figures can appear at different times on the same page. Often made to illustrate manuscripts, it accompanies the reader page by page into the world of the text.
 
-**特征**
+**Features**
 
 - Time can fold: the same figure appears twice on one page to mark different moments.
 - Colour has hierarchy: where gold, blue and red sit determines who is seen.
 - Poem and image interlace: the picture is not an illustration but the other half of the text.
 
-**观看**
+**Viewing**
 
 - Find the repeated figure: why appear twice?
 - Read colour hierarchy: who gets gold?

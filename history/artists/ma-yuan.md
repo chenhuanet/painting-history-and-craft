@@ -20,8 +20,9 @@ title_en: Ma Yuan
 
 **小传**
 
-- 马远是南宋画院的代表，出身绘画世家，与夏圭并称“马夏”。他擅长把景物推到画面一角，留下大片空白，让观者自己补上山、水、雾和风。这种“边角构图”不是省事，而是把观看变成一次选择：你看见的越少，越要判断空白里发生了什么。
+- 马远是南宋画院的代表，出身绘画世家，与夏圭并称「马夏」。他擅长把景物推到画面一角，留下大片空白，让观者自己补上山、水、雾和风。这种「边角构图」不是省事，而是把观看变成一次选择：你看见的越少，越要判断空白里发生了什么。
 - 《松下观鹿》里，松树从左上斜出，鹿在下方饮水，中间的水面几乎空着；《月光下小酌》把人物压到一角，月光用淡墨烘出。马远的空白不是没有，而是让时间、空气和距离一起进来。
+- 因常在一角取景，时人给他「马一角」的称号。他继承五代北宋的雄浑，转向更简、更虚的布局，把水墨山水从全景压缩成瞬间的一角，这种「以少总多」的手法深刻影响了后世，也与禅宗式的留白观相通。
 
 **说明**
 
@@ -31,11 +32,12 @@ title_en: Ma Yuan
 
 ## English
 
-**小传**
+**Biography**
 
-- Ma Yuan represents the Southern Song academy. From a painting family, he is paired with Xia Gui as 'Ma-Xia'. He pushes scenery into a corner and leaves large areas blank, asking viewers to complete the mountain, water, mist and wind themselves. This 'one-corner composition' is not economy but a choice: the less you see, the more you must judge what the blank contains.
-- In *Watching the Deer by a Pine-Shaded Stream*, the pine slants in from upper left, deer drink below, and the water between them is almost empty; in *Drinking in the Moonlight*, figures are pushed to a corner and moonlight is washed in pale ink. Ma's blank is not absence; it lets time, air and distance enter.
+- Ma Yuan was a representative of the Southern Song painting academy, from a family of painters, paired with Xia Gui as 'Ma-Xia'. He excelled at pushing scenery into one corner and leaving large blanks, letting the viewer supply mountains, water, mist and wind. This 'corner composition' is not economy but a choice: the less you see, the more you judge what happens in the blank.
+- 'Deer Beneath a Pine' lets a pine slant from the upper left with a deer drinking below, the water nearly empty between; 'Sipping Wine Under Moonlight' presses figures into a corner, moonlight washed in pale ink. Ma Yuan's blank is not absence but time, air and distance entering together.
+- Because he often framed a corner, contemporaries called him 'Ma One-Corner'. He turned from the grandeur of the Northern Song to a simpler, emptier layout, deeply influencing later painting and resonating with Zen ideas of emptiness.
 
-**说明**
+**Note**
 
-Read the blank first: what is it? Then read the corner: who has been pushed out?
+First read the blank: what is it? Then read the corner: who is pushed out of the frame?

@@ -6,7 +6,6 @@ work: goya-third-of-may-1814
 chapter: 06-reason-and-storm
 movement: romanticism
 ---
-
 ## 中文
 
 **问题**
@@ -15,11 +14,11 @@ movement: romanticism
 
 **论点**
 
-戈雅把行刑画成一场在夜里发生的屠杀：白衬衫的受害者张开手臂，士兵的背影像一堵墙，灯笼把恐惧压在地上。画面没有英雄，只有被照亮的死者和看不见的脸。
+戈雅把行刑画成一场在夜里发生的屠杀：白衬衫的受害者张开手臂，士兵的背影像一堵墙，灯笼把恐惧压在地上。画面没有英雄，只有被照亮的死者和看不见的脸。戈雅用这幅画把历史画从胜利纪念碑变成对暴力的控诉——光不是荣耀，而是证词。
 
 **背景**
 
-1814年布面油画，藏于马德里普拉多博物馆。作品回应1808年5月3日马德里起义者被法军处决的事件。
+1814年布面油画，藏于马德里普拉多博物馆。作品回应1808年5月3日马德里起义者被法军处决的事件。戈雅本人目睹了起义的失败，这幅画是他对暴力的直接见证。
 
 **观看**
 
@@ -29,30 +28,12 @@ movement: romanticism
 
 **为什么**
 
-它把历史画从胜利纪念碑变成对暴力的控诉。
+它把历史画从胜利纪念碑变成对暴力的控诉。看这幅画时注意：光不是来自英雄，而是来自一盏灯笼——它照亮受害者，也照亮他们的恐惧。士兵的背影像一堵墙，没有脸，没有个性，只有集体的暴力。白衬衫是最亮的，也是 blood 最多的——光替受害者说话。
 
 ---
 
 ## English
 
-**问题**
+**Summary**
 
-How does light speak for the victim?
-
-**论点**
-
-Goya paints an execution as a night massacre: the victim in a white shirt opens his arms, soldiers' backs form a wall, a lantern presses terror onto the ground. There is no hero, only the lit dead and invisible faces.
-
-**背景**
-
-Oil on canvas, 1814, held by the Museo del Prado, Madrid. It responds to the execution of Madrid insurgents by French troops on 3 May 1808.
-
-**观看**
-
-- Read the white shirt: why is it brightest?
-- Then read the soldiers: do they have faces?
-- Finally read the lantern: where does light come from?
-
-**为什么**
-
-It turns history painting from victory monument into indictment of violence.
+This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.

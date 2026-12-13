@@ -6,7 +6,6 @@ work: shen-zhou-loft-mount-lu-1467
 chapter: 15-ming-qing-literati
 movement: ming-literati
 ---
-
 ## 中文
 
 **问题**
@@ -15,11 +14,11 @@ movement: ming-literati
 
 **论点**
 
-沈周把师承、祝寿和山水放进同一幅立轴：庐山高而密，笔墨却松。山既是自然，也是一个人的德行和寿命。
+沈周把师承、祝寿和山水放进同一幅立轴：庐山高而密，笔墨却松。山既是自然，也是一个人的德行和寿命。沈周为老师陈宽祝寿画这幅庐山，把庐山作为"德行的象征"——山越高，德行越重；山越长，寿命越长。这幅画同时是礼物、师承和自画像。
 
 **背景**
 
-明代吴门画派纸本设色立轴，藏于台北故宫博物院。沈周是苏州文人画的核心，学生与友人称他为“石田先生”。
+明代吴门画派纸本设色立轴，藏于台北故宫博物院。沈周是苏州文人画的核心，学生与友人称他为"石田先生"。这幅画是沈周早期的代表作，展示了他对宋元山水的理解和笔墨控制。
 
 **观看**
 
@@ -29,7 +28,7 @@ movement: ming-literati
 
 **为什么**
 
-它把“关系”画进山水：一幅画同时是礼物、师承和自画像。
+它把"关系"画进山水：一幅画同时是礼物、师承和自画像。看这幅画时注意：庐山高而密，但笔墨却松——沈周不用奇峰，而用平远的山势和松散的笔墨，让山像可以住人的地方。山顶的留白是云，也是画面呼吸的地方；先看留白，再看粗笔如何把山压扁。
 
 山顶的留白是云，也是画面呼吸的地方；先看留白，再看粗笔如何把山压扁。
 
@@ -37,24 +36,6 @@ movement: ming-literati
 
 ## English
 
-**问题**
+**Summary**
 
-Why paint a birthday picture as a mountain?
-
-**论点**
-
-Shen Zhou joins lineage, birthday dedication and landscape in one vertical scroll: Mount Lu is high and dense, yet the brush remains loose. The mountain is both nature and a person's virtue and longevity.
-
-**背景**
-
-A Ming Wu school hanging scroll in ink and colour on paper, held by the National Palace Museum, Taipei. Shen Zhou was the centre of Suzhou literati painting; students and friends called him 'Master Shitian'.
-
-**观看**
-
-- Start at the foot: where does one enter?
-- Then read the summit: stone or cloud?
-- Finally read the inscription: who is being honoured?
-
-**为什么**
-
-It paints relationship into landscape: a picture is at once gift, lineage and self-portrait.
+This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.

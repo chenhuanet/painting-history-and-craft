@@ -18,10 +18,23 @@ title_en: Gold Leaf
 
 先关窗。
 
+**历史与工艺**
+
+金箔是中世纪与文艺复兴绘画的核心材料：圣像、祭坛画与手抄本装饰都用它。水金与油金的区别在于胶的介质，前者可抛光、后者耐久，选择取决于用途。
+
+**操作提醒**
+
+贴金前先关窗，气流会吹跑金箔；不能用手直接碰，用排笔与竹夹。博洛底色决定金的冷暖。
 ---
 
 ## English
 
 **Definition**
 
-Extremely thin gold for decoration and icons.
+Gold beaten into extremely thin leaf, less than a micron thick: a heavy breath blows it away. Gilding divides into water gilding and oil gilding: water gilding uses glue or garlic juice, and can be agate-polished after drying; oil gilding uses slow-drying oily glue, suiting outdoor and rough surfaces. The ground is usually bole first: its colour affects the warmth of the gold. Use a brush and bamboo tweezers when applying, never hands; once a crease is pressed down, it cannot be restored.
+
+Close all doors and windows before gilding: drafts blow the leaf away. Dust a little talc on your hands: sweat and oil make the leaf stick to fingers.
+
+**History and technique**
+
+Gold leaf is the core material of medieval and Renaissance painting: icons, altarpieces and manuscript decoration all use it. The difference between water and oil gilding lies in the glue medium: the former can be polished, the latter endures; choose by use.

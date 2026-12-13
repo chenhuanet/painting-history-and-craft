@@ -17,8 +17,9 @@ title_en: Juan Gris
 
 **小传**
 
-- 格里斯是立体主义三人组里最“建筑”的一位。他不像毕加索那样破坏，也不像布拉克那样松散；他把碎片重新搭成结构，让画面像一座有承重墙的房子。
-- 《毕加索肖像》把正脸、侧脸和俯视同时放在一张脸上，灰蓝、赭石和冷白压成单色和弦。背景的斜线与衣领的三角形互相咬合。格里斯让分析立体主义从“分解物体”走向“建构画面”。
+- 格里斯是立体主义三人组里最「建筑」的一位。他不像毕加索那样破坏，也不像布拉克那样松散；他把碎片重新搭成结构，让画面像一座有承重墙的房子。
+- 《毕加索肖像》把正脸、侧脸和俯视同时放在一张脸上，灰蓝、赭石和冷白压成单色和弦。背景的斜线与衣领的三角形互相咬合。格里斯让分析立体主义从「分解物体」走向「建构画面」。
+- 格里斯早年在马德里学建筑，后到巴黎以画插图和海报维生，第一次看到毕加索的绘画后转向立体主义。他长期受疾病困扰，英年早逝，却留下大量静物与肖像，把立体主义的理性一面推到极致，被视为法国立体主义的代表人物之一。
 
 **说明**
 
@@ -28,11 +29,12 @@ title_en: Juan Gris
 
 ## English
 
-**小传**
+**Biography**
 
-- Gris is the most 'architectural' of the Cubist trio. He does not destroy like Picasso or loosen like Braque; he rebuilds fragments into structure, making the picture like a house with load-bearing walls.
-- *Portrait of Picasso* puts front, profile and top view on one face; grey-blue, ochre and cool white form a monochrome chord. Background diagonals interlock with the collar's triangles. Gris moves Analytical Cubism from dismantling objects to constructing a picture.
+- Gris is the most 'architectural' of the Cubist trio. Unlike Picasso, who destroys, or Braque, who loosens, he rebuilds fragments into structure, making the picture like a house with load-bearing walls.
+- Portrait of Picasso places front, profile and top view on one face; grey-blue, ochre and cool white form a monochrome chord. Background diagonals interlock with the collar's triangles. Gris moves Analytical Cubism from dismantling objects to constructing a picture.
+- Trained as an architect in Madrid, he moved to Paris and turned to Cubism after first seeing Picasso's work. Though his life was short, his still lifes and portraits carried the rational side of Cubism to its limit.
 
-**说明**
+**Note**
 
 Read structure: where is the load-bearing wall? Read the face: how many angles coexist?

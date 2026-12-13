@@ -30,7 +30,7 @@ title_en: Romanticism
 
 **摘要**
 
-浪漫主义相信风暴、废墟、孤独和不可控制的自然。它把个体放到画面中心，也把个体放到自然的边缘。戈雅记录屠杀，弗里德里希让背影面对雾海，透纳把夕阳画成一场燃烧，德拉克洛瓦让自由举旗，艾瓦佐夫斯基让海浪高过船。
+浪漫主义相信风暴、废墟、孤独和不可控制的自然。它把个体放到画面中心，也把个体放到自然的边缘。戈雅记录屠杀，弗里德里希让背影面对雾海，透纳把夕阳画成一场燃烧，德拉克洛瓦让自由举旗，艾瓦佐夫斯基让海浪高过船。它兴起于十八世纪末，与启蒙理性相对，强调情感、想象与历史的剧烈变动。浪漫主义反对把艺术当作规则的演练，主张天才、自由与民族情感，它既画古代的崇高，也画当下的革命，让画面充满运动、光线与情绪。看浪漫主义，要看它如何让「感觉」先于「知识」，让观众的心跳先于头脑的理解。
 
 **特征**
 
@@ -48,18 +48,18 @@ title_en: Romanticism
 
 ## English
 
-**摘要**
+**Summary**
 
-Romanticism believes in storm, ruin, solitude and uncontrollable nature. It puts the individual at the center and at the edge of nature. Goya records massacre, Friedrich sets a back against the sea of fog, Turner paints sunset as combustion, Delacroix raises the flag of liberty, Aivazovsky makes the wave taller than the ship.
+Romanticism believed in storms, ruins, solitude and uncontrollable nature. It placed the individual at the centre of the picture and at the edge of nature. Goya recorded massacre, Friedrich turned a back to a sea of mist, Turner painted sunset as a burning, Delacroix let Liberty raise a flag, Aivazovsky let waves rise above ships. It rose in the late eighteenth century against Enlightenment reason, stressing emotion, imagination and violent historical change.
 
-**特征**
+**Features**
 
-- The sublime: nature is larger than man, and beauty is uncomfortable.
-- The individual: back figures, loners, heroes and victims occupy the center.
-- Motion: wind, wave, cloud and fire keep the picture moving.
+- The sublime: nature is greater than man, beauty is unsettling.
+- The individual: the back, the solitary, the hero and the victim are all central.
+- Motion: wind, wave, cloud and fire; the picture is always moving.
 
-**观看**
+**Viewing**
 
-- Read the sky: how much space does it take?
-- Read the figure: hero or a small dot in nature?
-- Read motion: which direction is the picture moving?
+- Read the sky: how much of the picture does it take?
+- Read the figure: is he a hero, or a small point in nature?
+- Read the motion: which way does the picture move?

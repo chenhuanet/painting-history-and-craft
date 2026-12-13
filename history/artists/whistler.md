@@ -18,8 +18,9 @@ title_en: James McNeill Whistler
 
 **小传**
 
-- 惠斯勒是美国人，长期在伦敦工作。他反对把画当成故事或道德课，主张“为艺术而艺术”，用音乐术语给画命名：协奏曲、夜曲、 arrangement。
-- 《灰与黑的协奏曲：画家母亲肖像》把母亲画成侧面，灰、黑、白被安排得像一首低音曲；《查令十字铁路桥》则用石版画的细线把桥、河和雾切成平面。惠斯勒的“抽象”不是去掉对象，而是让对象服从色调。
+- 惠斯勒是美国人，长期在伦敦工作。他反对把画当成故事或道德课，主张「为艺术而艺术」，用音乐术语给画命名：协奏曲、夜曲、编排。
+- 《灰与黑的协奏曲：画家母亲肖像》把母亲画成侧面，灰、黑、白被安排得像一首低音曲；《查令十字铁路桥》则用石版画的细线把桥、河和雾切成平面。惠斯勒的「抽象」不是去掉对象，而是让对象服从色调。
+- 惠斯勒因《画家母亲肖像》展出时房间挂满黑框而闻名，也与批评家罗斯金发生著名诉讼并胜诉。他把日本浮世绘的平面构图与东方装饰引入欧洲绘画，其色调优先的主张直接通向二十世纪抽象艺术，认为一幅画应像音乐一样先作用于感官，而非讲述故事。
 
 **说明**
 
@@ -29,11 +30,12 @@ title_en: James McNeill Whistler
 
 ## English
 
-**小传**
+**Biography**
 
-- Whistler was American but worked for decades in London. He rejected painting as story or moral lesson, arguing for 'art for art's sake' and naming works with musical terms: concerto, nocturne, arrangement.
-- *Arrangement in Grey and Black No. 1* paints his mother in profile, grey, black and white arranged like a bass line; *Charing Cross Railway Bridge* uses fine lithographic lines to cut bridge, river and mist into planes. Whistler's 'abstraction' does not remove the object; it makes the object obey tone.
+- Whistler was American who worked long in London. He opposed treating painting as story or moral lesson, arguing for 'art for art's sake' and naming pictures with musical terms: concertos, nocturnes, arrangements.
+- 'Arrangement in Grey and Black: The Painter's Mother' paints the mother in profile, grey, black and white arranged like a bass piece; 'Charing Cross Bridge' uses lithographic fine line to cut bridge, river and mist into planes. Whistler's abstraction is not removing the object but making the object obey tone.
+- He became famous when the 'Arrangement' was shown in rooms hung with black borders, and won a celebrated lawsuit against critic Ruskin. He brought Japanese print flatness and Oriental decoration into European painting; his tonal priority led directly to twentieth-century abstraction, holding that a picture should act on the senses like music.
 
-**说明**
+**Note**
 
-Read wall and curtain: why are they as important as the face?
+Read the wall and curtain: why are they as important as the face?

@@ -26,24 +26,31 @@ title_en: 'Line and Faith: Gu Kaizhi and Giotto'
 
 线从来不是中性工具；它总是替某种制度、信仰或身体经验工作。
 
+**观看提示**
+
+看顾恺之时注意线的均匀与连绵：铁线描一样细而韧，人物像被一种看不见的规矩托住。看乔托时注意身体如何下垂：圣母怀里的重量、门徒摊开的双臂，线跟着肌肉与重力走。前者画出“应该的姿态”，后者画出“真实的痛感”，线的性格就是观看世界的方式。
 ---
 
 ## English
 
 ### 1. gu-kaizhi-admonitions-scroll-400 / giotto-lamentation-1305
 
-**问题**
+**Question**
 
-Is line rule or gravity in these two pictures?
+In these two pictures, is line discipline or gravity?
 
-**解读**
+**Reading**
 
-Gu Kaizhi's line makes the body obey ritual: sleeve, turn and lowered head are regulated. Giotto's line makes the body obey weight: shoulders collapse, a face presses to the dead. The first paints ethics as posture, the second grief as gravity.
+Gu Kaizhi's line makes the body obey ritual: sleeves, glances and bowed heads are all regulated. Giotto's line makes the body obey weight: shoulders slump, faces lean toward the dead. The former draws ethics as posture; the latter draws sorrow as gravity.
 
-**导言**
+**Introduction**
 
-Two painters separated by nearly a millennium both pull figures out of the background with line; one serves maxims, the other the Gospel. Set *Admonitions* beside the *Lamentation* and the question is not 'who is more realistic' but for whom the line speaks.
+Two painters nearly a thousand years apart both use line to pull figures out of the background; but one serves maxims, the other serves the gospel. Placing the Admonitions Scroll and the Lamentation side by side, the question is not 'who is more realistic' but whose voice the line speaks for.
 
-**结语**
+**Conclusion**
 
-Line is never neutral; it always works for an institution, a faith or a bodily experience.
+Line is never a neutral tool; it always works for some institution, faith or bodily experience.
+
+**Viewing tips**
+
+Looking at Gu Kaizhi, note the evenness and continuity of the line: fine and tough like iron wire, figures held by an invisible rule. Looking at Giotto, note how bodies sag: the weight in the Virgin's arms, the disciples' open arms, the line follows muscle and gravity. The former draws 'the posture that ought to be', the latter the real pain; the character of the line is the way of seeing the world.

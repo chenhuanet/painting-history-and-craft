@@ -16,10 +16,25 @@ title_en: Local Colour
 
 固有色不是一成不变；同一块红布在阴影、反光和高光里是三块不同的颜色。
 
+**概念位置**
+
+固有色是记忆里的颜色标签；观察方式决定先画标签还是先画光。学院传统从固有色出发，印象派从光色出发，两条路各有代价。
+
+**练习**
+
+写生时先判断固有色，再问这块颜色此刻偏冷还是偏暖；同一物体在不同光域里的颜色不同，把差别画出来才算观察。
 ---
 
 ## English
 
-**Definition**
+**Definition
 
-An object's colour under neutral light.
+The 'local colour' of an object in memory — the apple is red, the sky is blue — without considering the light source or environmental reflection. Traditional academic training starts from local colour and then adds light and shade; Impressionism reverses this, first seeing what light has done to colour. Neither is right or wrong; they are different ways of observing. When painting from life, you may first judge the local colour, then ask: is this patch cooler or warmer now?
+
+When painting local colour, first ask: is this colour cooler or warmer in the shadow? Painting only 'the red apple' without looking at the environment makes the picture look like a sticker.
+
+Local colour is not fixed; the same red cloth in shadow, reflection and highlight is three different colours.
+
+**Concept position**
+
+Local colour is the colour label in memory; the way of observing decides whether to paint the label first or the light first. Academic tradition starts from local colour, Impressionism from light and colour.

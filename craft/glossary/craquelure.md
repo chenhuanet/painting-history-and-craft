@@ -16,10 +16,21 @@ title_en: Craquelure
 
 裂纹里发黑不一定是脏，可能是清漆渗进去；先别用针挑，挑开就会崩边。
 
+**判读要点**
+
+龟裂的形态是材料的指纹：裂纹形状提示支撑与颜料类型。稳定的细裂不需要处理，只有活动、起翘的裂口才需要加固。
+
+**检查方法**
+
+斜光手电贴墙照是判断裂纹深度的可靠办法；不要用胶水从正面灌，那会留下不可逆的亮痕。
 ---
 
 ## English
 
 **Definition**
 
-Age cracks in the paint layer.
+Fine cracks formed in the paint or varnish layer by ageing and drying shrinkage. Its form can hint at materials: oil paintings show common craquelure, egg tempera finer, varnish cracks often grid-like. Not all cracks are dangerous: stable, non-lifting fine cracks can be kept; if the two sides of a crack are uneven and paint is lifting, consolidation is needed. Do not pour glue from the front: it leaves bright marks and makes future restoration harder.
+
+Shine a raking-light torch flat against the wall: whether the crack stops in the varnish or has penetrated the paint is obvious at a glance; then touch the edges gently to check movement.
+
+Darkness in cracks is not necessarily dirt: varnish may have seeped in. Do not pick with a needle first: picking breaks the edges.

@@ -18,8 +18,9 @@ title_en: Suzuki Harunobu
 
 **小传**
 
-- 铃木春信是江户中期浮世绘的代表，推动了“锦绘”（多色木版画）的成熟。他画的多是年轻女子、主妇、侍女和日常室内，身姿细长，色彩清透，背景常被压成单纯的墙面或帘幕。
-- 《主妇与女仆》《名妓与沉睡侍女》把等级关系画得很轻：谁站、谁坐、谁替谁整理衣角，一眼就能读出，却不用夸张的表情。春信的魅力在于把浮世绘从“名所”和“演员”转向室内的一刻。
+- 铃木春信是江户中期浮世绘的代表，推动了「锦绘」（多色木版画）的成熟。他画的多是年轻女子、主妇、侍女和日常室内，身姿细长，色彩清透，背景常被压成单纯的墙面或帘幕。
+- 《主妇与女仆》《名妓与沉睡侍女》把等级关系画得很轻：谁站、谁坐、谁替谁整理衣角，一眼就能读出，却不用夸张的表情。春信的魅力在于把浮世绘从「名所」和「演员」转向室内的一刻。
+- 锦绘需要多块木版逐色套印，春信以约十色以上的精细套色著称，让一幅画同时呈现渐变与层次。他与画师、雕刻师、印刷师分工合作，这种工坊体制正是浮世绘作为城市商品的生产方式。他短暂的一生留下了大量美人绘，成为江户市民审美的重要代表。
 
 **说明**
 
@@ -29,11 +30,12 @@ title_en: Suzuki Harunobu
 
 ## English
 
-**小传**
+**Biography**
 
-- Suzuki Harunobu represents mid-Edo ukiyo-e and helped bring full-colour 'nishiki-e' to maturity. He mostly painted young women, housewives, attendants and interiors: slender figures, clear colour, backgrounds reduced to a wall or curtain.
-- *Woman and Maid Servant* and *Courtesan and Sleeping Attendant* make hierarchy light: who stands, who sits, who adjusts whose hem is legible at once without exaggerated expression. Harunobu's charm is to turn ukiyo-e from famous places and actors toward a moment inside a room.
+- Suzuki Harunobu is a representative figure of mid-Edo ukiyo-e and drove the maturation of nishiki-e (polychrome woodblock prints). He painted mostly young women, housewives and domestic interiors, with slender figures, clear colours and backgrounds flattened into simple walls or curtains.
+- Lady and Maid and Courtesan with Sleeping Attendant render hierarchy lightly: who stands, who sits, who adjusts a hem, all legible at a glance without exaggerated expression. Harunobu's charm lies in turning ukiyo-e from famous places and actors to a moment indoors.
+- Nishiki-e required many blocks printed colour by colour; Harunobu was famed for fine registration of over ten colours. He worked with carvers and printers, the workshop system that made prints an urban commodity.
 
-**说明**
+**Note**
 
-Read who stands and who sits: where is power in the body?
+Read who stands and who sits: on whose body does power rest?

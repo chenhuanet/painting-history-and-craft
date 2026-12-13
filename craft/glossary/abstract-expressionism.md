@@ -14,10 +14,21 @@ title_en: Abstract Expressionism
 
 把它和色域绘画对照，能看清“笔触记录动作”与“大片色制造沉浸”是两条不同的路，也能理解它为什么常被误读。
 
+**历史语境**
+
+战后纽约取代巴黎成为艺术中心，这批画家拒绝欧洲的现代主义传统，主张用尺幅与身体直接面对观众。波洛克把画布铺在地上，用全身运动作画；斯蒂尔、罗斯科则用大色块营造沉浸空间。两条路共同把绘画从“描绘”转向“事件”。
+
+**观看与练习**
+
+先退远看整体：画面有没有重心、有没有边缘的收束？再靠近看颜料：滴痕的走向、覆盖的层数。练习时选一块小画布，只试滴与泼两种动作，比较哪种留下更多身体痕迹，理解“行动”如何在画面上留下证据。
 ---
 
 ## English
 
 **Definition**
 
-Post-war American action and colour-field painting.
+Formed in America in the 1940s, it usually splits into two branches: action painting and colour-field painting. The former lays the canvas on the floor and records bodily motion with dripping, pouring and sweeping; the latter uses large colour fields to create immersion. It does not depict concrete objects, but it is not without structure: centre of gravity, speed and edges are all chosen. When looking at such paintings, step back first to see the overall tension, then approach to see how the paint fell. A common mistake is to treat it as 'random splashing', ignoring how the edges are contained and repeated covering.
+
+**Historical context**
+
+After the war New York replaced Paris as the centre of the art world. These painters rejected the European modernist tradition and argued that scale and body should face the viewer directly. Pollock laid canvas on the floor and painted with whole-body motion; Still and Rothko used large colour fields to create immersive space. Both roads turned painting from depiction into event.

@@ -18,10 +18,29 @@ title_en: Linen
 
 裁前锁边。
 
+**材料特性**
+
+亚麻是专业油画支撑的首选：纤维长、强度高、纹理清楚；竹节与粗细不匀是天然特征。粗纹适合厚涂，细纹适合肖像。
+
+**操作提醒**
+
+上底前缩水，绷紧后遇潮会缩、干后会松，内框要留调节键。裁布先锁边，防止脱线。
 ---
 
 ## English
 
-**Definition**
+**Definition
 
-Long-fibre cloth, the traditional canvas.
+Canvas woven from linen fibre: high strength, slow water absorption, obvious texture, the common support for professional oil painting. Its fibres are long and resistant to pulling, but pricier than cotton; poor-grade linen has coarse knots and gaps, to be checked before priming. Linen shrinks when damp and loosens when dry after stretching, so the stretcher needs adjustment keys. Looking at the back, the knots and unevenness of linen are normal features, not defects.
+
+Shrink linen before priming, or the first glue coat will tighten and deform it; coarse-weave linen suits impasto, fine weave suits portraits.
+
+Linen edges fray; lock the edges after cutting — otherwise the warp threads slip one by one when stretching.
+
+**Material properties**
+
+Linen is the first choice for professional oil supports: long fibres, high strength, clear texture; knots and unevenness are natural features. Coarse weave suits impasto, fine weave suits portraits.
+
+**Operating reminders**
+
+Shrink before priming; stretched linen shrinks when damp and loosens when dry, so leave adjustment keys in the stretcher. Lock edges after cutting to prevent fraying.

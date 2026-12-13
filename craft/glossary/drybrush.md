@@ -18,10 +18,21 @@ title_en: Drybrush
 
 纸越粗，飞白越明显。
 
+**技法要点**
+
+干擦的精髓在“少而干”：颜料只挂在纸纹凸起处，形成断续的飞白。它适合表现粗糙表面与光感，是中国画干笔与欧洲素描擦笔共用的原理。
+
+**常见误区**
+
+笔太湿变平涂，太干擦不上；先废纸试到“断断续续”再上画。水彩干擦必须等底层全干。
 ---
 
 ## English
 
 **Definition**
 
-A dry brush with little paint for texture.
+Sweeping with a small amount of fairly dry paint over a rough surface, so the paint only catches the raised texture. It suits dead wood, stone, hair and rough walls, leaving dry-brush white. A too-wet brush becomes flat painting; too dry cannot catch. First test on scrap paper until 'intermittent', then apply to the picture. Oil, acrylic and watercolour all work, but watercolour dry-brush must wait until the underlayer is completely dry, or it will lift the ground colour.
+
+When drawing dead branches, drag the brush sideways so paint hangs only on the paper tooth; sweeping vertically becomes solid lines and all the dry-brush white disappears.
+
+When the brush base is too dry, dip a fingertip in a little oil or water; do not dip paint directly, or the bristles will clump.

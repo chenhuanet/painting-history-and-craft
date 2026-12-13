@@ -19,8 +19,9 @@ title_en: Fachang Muqi
 
 **小传**
 
-- 牧溪是南宋末年的禅僧，法名法常，活动于杭州一带。他的画在中國文人系统里评价不高，却被日本室町时代视为水墨典范；这提醒我们，“重要性”从来不是单中心的历史。
+- 牧溪是南宋末年的禅僧，法名法常，活动于杭州一带。他的画在中国文人系统里评价不高，却被日本室町时代视为水墨典范；这提醒我们，「重要性」从来不是单中心的历史。
 - 《柳树与喜鹊》《燕子与莲花》用极少的墨、极快的笔，把鸟、枝、花、风留在纸上；《龙虎》则把一对猛兽画成两团会呼吸的墨。牧溪不追求形似，他追求的是对象在瞬间留下的气场。
+- 牧溪师法梁楷的简笔水墨，用枯淡、飞白的笔触捕捉瞬间印象，这种「减笔」风格与禅宗的当下体悟相通。他的真迹多传入日本，被茶道与禅寺奉为至宝，反过来在近代重新确立了他在世界水墨史上的地位，被誉为「日本水墨之父」精神源头之一。
 
 **说明**
 
@@ -30,11 +31,12 @@ title_en: Fachang Muqi
 
 ## English
 
-**小传**
+**Biography**
 
-- Muqi was a Chan monk at the end of the Southern Song, ordained as Fachang and active around Hangzhou. His painting was little valued in the Chinese literati system but became a model of ink painting in Muromachi Japan — a reminder that 'importance' is never a single-centre history.
-- *Willow and Magpie* and *Swallow and Lotus* use very little ink and very fast brushwork to keep bird, branch, flower and wind on paper; *Dragon and Tiger* turns a pair of predators into two breathing ink masses. Muqi does not seek likeness but the aura an object leaves in an instant.
+- Muqi was a Chan monk of the late Southern Song, Dharma name Fachang, active around Hangzhou. His paintings were little valued in the Chinese literati system yet taken as a model of ink painting in Japan's Muromachi period; this reminds us that importance has never been single-centred.
+- 'Willow and Magpie' and 'Swallow and Lotus' use very little ink and very fast brushwork to leave bird, branch, flower and wind on paper; 'Dragon and Tiger' renders two beasts as two breathing masses of ink. Muqi seeks not likeness but the aura an object leaves in a moment.
+- He followed Liang Kai's abbreviated ink, using dry, flying-white strokes to catch instant impressions, a mode resonant with Chan insight into the present. His surviving works mostly entered Japan, treasured in tea and Zen circles, restoring his place in world ink history.
 
-**说明**
+**Note**
 
-Read the ink: which stroke is the bird, and which is only wind?
+Read the ink's gradations: which stroke is the bird, and which is only wind?

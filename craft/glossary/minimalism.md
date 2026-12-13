@@ -16,10 +16,29 @@ title_en: Minimalism
 
 极简作品的表面处理很讲究，工业漆的喷涂顺序会影响反光；不要随便补漆。
 
+**历史语境**
+
+极简主义在六十年代美国兴起：贾德的直角钢铁、安德烈的地面几何、莫里斯的毛毡组合，把艺术从“图像”变成“物体”。它拒绝幻觉与叙事，强调物体与空间的直接关系。
+
+**观看要点**
+
+注意材料接缝、离墙距离与表面处理；工业漆的喷涂顺序影响反光，补漆会破坏原意。
 ---
 
 ## English
 
-**Definition**
+**Definition
 
-Reduced to essential form and material.
+Rising in America in the 1960s, using very few forms, industrial materials and repeated units, removing composition, gesture and narrative. Judd, Andre and Morris are representatives. It emphasizes the viewer's bodily experience standing before the work: scale, weight, floor and wall relations. It is not 'nothing at all' but shifts attention from inside the picture to object and space.
+
+Minimalist works are often remade from industrial drawings; the boundary between original and copy is blurred. When looking, note material seams and distance from the wall.
+
+The surface treatment of minimalist works is careful: the spraying order of industrial paint affects reflection; do not repaint casually.
+
+**Historical context**
+
+Minimalism rose in 1960s America: Judd's right-angle steel, Andre's floor geometry, Morris's felt combinations turned art from 'image' into 'object'. It rejected illusion and narrative, emphasizing the direct relation of object and space.
+
+**Viewing points**
+
+Note material seams, distance from wall and surface treatment; the spraying order of industrial paint affects reflection, and repainting destroys the original intent.

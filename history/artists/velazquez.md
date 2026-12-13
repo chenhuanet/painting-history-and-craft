@@ -20,6 +20,7 @@ title_en: Diego Velázquez
 
 - 委拉斯开兹是西班牙宫廷的首席画家，但他最好的画总在拆宫廷的台。《宫娥》把自己画在画布前，国王和王后出现在镜子里，小公主站在中心，女仆、侏儒和狗各自忙着自己的事。
 - 观者的位置被画中的镜子占据，权力被安排成一个正在被观看的场面。委拉斯开兹的笔触近看像色块，远看却变成丝绸、头发和空气。他让绘画承认自己是一幅画，却仍然让你相信眼前的空间。
+- 委拉斯开兹曾多次赴意大利学习提香与古典绘画，把西班牙的写实传统与威尼斯的色彩结合。他的《宫娥》因对空间、反射与观看的处理，被二十世纪学者视为现代绘画的起点之一，直接启发了马奈与立体主义。
 
 **说明**
 
@@ -29,11 +30,12 @@ title_en: Diego Velázquez
 
 ## English
 
-**小传**
+**Biography**
 
-- Velázquez was court painter to the Spanish king, but his best pictures undermine the court. *Las Meninas* paints himself at the easel, the king and queen in the mirror, the infanta at the center, maids, dwarf and dog each minding their own business.
-- The viewer's position is occupied by the mirror; power is arranged as a scene being watched. Up close, Velázquez's touch is colour patches; from a distance it becomes silk, hair and air. He admits that painting is a painting, yet still makes you believe the space.
+- Velázquez was the chief painter of the Spanish court, yet his best pictures always dismantle the court's stage. 'Las Meninas' paints himself before a canvas, the king and queen appearing in a mirror, the Infanta at the centre, maids, dwarfs and a dog each busy.
+- The viewer's position is occupied by the mirror in the picture, power arranged as a scene being watched. His brushstrokes look like patches up close yet become silk, hair and air from afar. He lets painting admit it is a painting while still making you believe the space.
+- He travelled repeatedly to Italy to study Titian and classical painting, joining Spanish realism to Venetian colour. 'Las Meninas', for its handling of space, reflection and viewing, has been seen as a starting point of modern painting, influencing Manet and Cubism.
 
-**说明**
+**Note**
 
-Find the mirror: who is inside? Find the painter: where is he looking?
+Find the mirror: who is in it? Find the painter: where is he looking?

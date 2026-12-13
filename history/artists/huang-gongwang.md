@@ -18,8 +18,9 @@ title_en: Huang Gongwang
 
 **小传**
 
-- 黄公望是“元四家”之首，年轻时做过小吏，中年入道，晚年隐居富春江。他把山水画成一种可以居住的时间：坡岸、树林、渔村、云雾在长卷里慢慢展开，笔墨的干湿浓淡记录的是画家在山里走了多久，而不是地图上的距离。
-- 《富春山居图》用披麻皴画土坡，线条松而厚，墨色层层积染。画面不追求奇峰，而追求“平远”：山不高，水不急，人在其中可以呼吸。它后来被烧成两段，一段在浙江省博物馆，一段在台北故宫，成为一件被历史切开的名作。
+- 黄公望是「元四家」之首，年轻时做过小吏，中年入道，晚年隐居富春江。他把山水画成一种可以居住的时间：坡岸、树林、渔村、云雾在长卷里慢慢展开，笔墨的干湿浓淡记录的是画家在山里走了多久，而不是地图上的距离。
+- 《富春山居图》用披麻皴画土坡，线条松而厚，墨色层层积染。画面不追求奇峰，而追求「平远」：山不高，水不急，人在其中可以呼吸。它后来被烧成两段，一段在浙江省博物馆，一段在台北故宫，成为一件被历史切开的名作。
+- 黄公望终其一生观察富春江一带的景物，相传携纸笔坐于岸边，见景则写。他把董源、巨然的南宗传统与自身感受结合，确立了文人山水「以笔墨论人品」的标准，对明清两代的山水画影响极大。
 
 **说明**
 
@@ -29,11 +30,12 @@ title_en: Huang Gongwang
 
 ## English
 
-**小传**
+**Biography**
 
-- Huang Gongwang leads the 'Four Masters of the Yuan'. He served as a minor official, entered Daoist orders in middle age, and spent his late years near the Fuchun River. He paints landscape as inhabitable time: banks, woods, fishing villages and mist unfold slowly in a handscroll; wet and dry, dark and light record how long the painter walked, not map distance.
-- *Dwelling in the Fuchun Mountains* uses hemp-fibre texture strokes for earthen slopes, loose but dense, with layered ink. It does not seek spectacular peaks but 'level distance': low mountains, slow water, room to breathe. Later burned into two sections, one in Zhejiang Museum and one in the National Palace Museum, it became a masterpiece cut by history.
+- Huang Gongwang is ranked first among the Four Masters of the Yuan. He served as a minor clerk in youth, joined the Daoist fold in middle age, and retired in old age to the Fuchun River. He painted landscape as a livable time: slopes, woods, fishing villages and mist unfold slowly in long scrolls, and the wetness, dryness and tonal gradations of the brush record how long the painter walked in the mountains, not distance on a map.
+- 'Dwelling in the Fuchun Mountains' uses hemp-fibre texture strokes for earthen slopes, loose and thick lines, layered ink. It seeks the 'level distance' rather than towering peaks. The scroll was later burned into two parts, one in the Zhejiang Provincial Museum and one in the National Palace Museum in Taipei.
+- He combined the Southern School tradition of Dong Yuan and Juran with his own feeling, fixing the literati standard that brushwork reveals character, and shaping landscape painting for the Ming and Qing.
 
-**说明**
+**Note**
 
-Read the scroll slowly: where does the mountain begin, and where does it rest?
+Watch the scroll slowly: where does the mountain begin, and where does it stop?

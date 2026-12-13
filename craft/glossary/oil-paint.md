@@ -18,10 +18,31 @@ title_en: Oil Paint
 
 结皮别扔，过滤后还能用。
 
+**材料特性**
+
+油画颜料是颜料粉与干性油的混合物：慢干带来修改的自由，也带来吸灰与等待的成本。不同油的黄变速度不同，浅色与白色尤其明显。
+
+**操作提醒**
+
+遵守肥盖瘦；结皮去掉再用，碎屑会留颗粒。用多少挤多少，避免干结浪费。
 ---
 
 ## English
 
-**Definition**
+**Definition
 
-Pigment dispersed in a drying oil.
+Pigment powder dispersed in drying oil (linseed, walnut, poppy). It dries slowly, can be mixed and revised repeatedly, and forms a glossy film when dry. Slow drying is both advantage and drawback: the picture collects dust easily, and layers must wait for drying. Oil painting must follow fat-over-lean: lean below, fat above, or it cracks. Different oils yellow at different speeds; whites and light colours especially.
+
+Oil paint skins over after opening; remove the skin before use — skin crumbs mixed into paint leave grains on the picture.
+
+Do not squeeze out the whole tube when mixing; dried paint is wasted. Squeeze only what you need.
+
+Do not throw away the skin; it can be used after filtering.
+
+**Material properties**
+
+Oil paint is a mixture of pigment powder and drying oil: slow drying brings the freedom to revise, and also the cost of dust and waiting. Different oils yellow at different speeds; light colours and whites especially.
+
+**Operating reminders**
+
+Follow fat-over-lean; remove skin before use, crumbs leave grains. Squeeze only what you need to avoid drying waste.

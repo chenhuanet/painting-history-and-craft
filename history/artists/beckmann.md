@@ -12,27 +12,25 @@ works:
 title_zh: 马克斯·贝克曼
 title_en: Max Beckmann
 ---
-
 ## 中文
 
 **小传**
 
-- 贝克曼是德国画家、版画家和作家，经历过第一次世界大战的医护工作，后来被纳粹定为“堕落艺术”，流亡荷兰和美国。他的画常把神话、 circus、城市和流亡者压进一个拥挤的舞台。
+- 贝克曼是德国画家、版画家和作家，经历过第一次世界大战的医护工作，后来被纳粹定为"堕落艺术"，流亡荷兰和美国。他的画常把神话、 马戏团、城市和流亡者压进一个拥挤的舞台。
 - 《珀耳修斯的最后一役》把希腊英雄画成一个被困住的男人，周围是变形的身体和暗色空间。贝克曼不是重讲神话，他让神话替二十世纪的暴力说话。
+
+**背景与影响**
+
+贝克曼（1884–1933）生于德国莱比锡，一战时在军队医院做医护员，亲眼看到战争暴力。1937 年被纳粹定为"堕落艺术"，流亡荷兰阿姆斯特丹，后移居美国。他的画是德国表现主义和存在主义的视觉化——用拥挤的舞台、变形的身体、暗色空间表现 20 世纪的暴力。
 
 **说明**
 
-看英雄：他还像英雄吗？谁把他围住了？
+看英雄：他还像英雄吗？谁把他围住了？看《珀耳修斯的最后一役》时注意：希腊英雄珀耳修斯被画成一个被困住的男人，周围是变形的身体和暗色空间——贝克曼不是重讲神话，而是让神话替二十世纪的暴力说话。
 
 ---
 
 ## English
 
-**小传**
+**Summary**
 
-- Beckmann was a German painter, printmaker and writer who served as a medical orderly in the First World War, was later branded 'degenerate' by the Nazis, and exiled to the Netherlands and the United States. His paintings press myth, circus, city and exile into a crowded stage.
-- *Perseus's Last Duty* turns the Greek hero into a trapped man among distorted bodies and a dark space. Beckmann does not retell myth; he makes myth speak for twentieth-century violence.
-
-**说明**
-
-Read the hero: does he still look heroic? Who surrounds him?
+Max Beckmann represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.

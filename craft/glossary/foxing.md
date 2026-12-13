@@ -16,10 +16,29 @@ title_en: Foxing
 
 把画从潮湿的墙边移开，比任何处理都重要；环境不改，斑点处理完还会长。
 
+**成因与控制**
+
+霉斑的本质是潮气加金属离子：纸里的铁、铜杂质在潮湿环境下氧化成斑。环境控制比任何处理都重要。
+
+**处理提醒**
+
+纸本可用还原或酶处理，布面先控湿；不要用漂白水，会伤纤维。记录斑点范围与变化，比追求“去掉”更实际。
 ---
 
 ## English
 
 **Definition**
 
-Brown spots on paper.
+Reddish-brown spots on paper or canvas, irregular in shape, often related to damp, metal ions and mould. It is not ordinary dust and cannot be wiped off; treatment depends on the support: paper can use reduction or enzymatic treatment, canvas must first control humidity. Foxing expands over time: once found, lower humidity, avoid stacking, and make photo records. Do not use bleach: it damages fibres and leaves more obvious marks.
+
+Treated paper foxing usually leaves a pale shadow; accept this beforehand. Repeated bleaching makes paper brittle and spots more obvious.
+
+Moving the work away from a damp wall matters more than any treatment; without changing the environment, spots grow back after treatment.
+
+**Cause and control**
+
+The essence of foxing is damp plus metal ions: iron and copper impurities in paper oxidize into spots in humid environments. Environmental control matters more than any treatment.
+
+**Treatment reminders**
+
+Paper can use reduction or enzymatic treatment; canvas must control humidity first. Do not use bleach: it damages fibres. Recording spot extent and change is more practical than pursuing removal.

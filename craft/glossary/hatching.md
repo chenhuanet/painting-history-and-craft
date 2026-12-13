@@ -18,10 +18,33 @@ title_en: Hatching
 
 线距保持均匀，中途不要换笔，否则密度会乱。
 
+**技法要点**
+
+排线是素描的骨架：线随形走、疏密造调。丢勒的版画与学院素描都把排线当作基本功。
+
+**操作提醒**
+
+用手臂带动而不是手指，线才直；留纸白透气，起笔收笔轻、中间实，线才有呼吸。
+
+排线练习可以从几何体开始：圆柱的线要随形弯曲，方体的线要直；练熟后再应用到复杂形体。
 ---
 
 ## English
 
 **Definition**
 
-Parallel lines building tone.
+Expressing tone and volume with a set of parallel lines: the denser and thicker the lines, the deeper the tone. It originated in printmaking and pen work and later became the basis of drawing. Lines must follow the form: straight on a plane, curved on a cylinder; leave a little paper white between lines so the picture breathes. Do not fill from the start: fix darkest and lightest first, then transition to the middle.
+
+When hatching, keep the wrist floating and let the arm drive: lines will be straight. Moving only fingers bends them and uneven density.
+
+Lines should not be equally heavy throughout: light at start and end, solid in the middle. That is how hatching breathes.
+
+Keep line spacing even; do not change brush midway, or density goes wrong.
+
+**Technical points**
+
+Hatching is the skeleton of drawing: lines follow the form, density creates tone. Durer's prints and academic drawing both treat hatching as fundamental skill.
+
+**Operating reminders**
+
+Drive with the arm, not fingers: lines stay straight. Leave paper white to breathe; light at start and end, solid in the middle.

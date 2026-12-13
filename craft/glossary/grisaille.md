@@ -16,10 +16,25 @@ title_en: Grisaille
 
 灰层干后颜色会变浅，画的时候要比目标深半档；完全按湿色画，最后会太白。
 
+**历史语境**
+
+grisaille 是欧洲油画传统的重要环节：中世纪与文艺复兴的画家先画单色层，再罩透明色，让明暗与色彩各自到位。它是“先素描后上色”体系的极端形式。
+
+**操作提醒**
+
+灰层不要画得太完成，要留透气；干后颜色会变浅，按湿色画最后会太白。
 ---
 
 ## English
 
 **Definition**
 
-A monochrome painting in grey.
+Painting complete light and shade in a single grey, brown or green, then glazing transparent colour over it. It separates 'drawing' and 'colour', suiting large religious paintings and portraits: get volume and light right first, and glazing will not go astray. The grey layer can be thick or thin: too thick covers the ground, too thin cannot hold the values. It is not a black-and-white painting: colour is still pulled back by glazing at the end.
+
+Do not paint the grey layer too finished: keep a little breath. If the grey is too thick, the transparent colour floats on the surface like a coat of lacquer.
+
+The grey layer lightens after drying: paint it half a step darker than the target. Painting exactly by wet colour leaves it too white at the end.
+
+**Historical context**
+
+Grisaille is an important link of the European oil tradition: medieval and Renaissance painters first painted a monochrome layer, then glazed transparent colour, letting light and colour each arrive correctly. It is the extreme form of the 'drawing first, colour second' system.

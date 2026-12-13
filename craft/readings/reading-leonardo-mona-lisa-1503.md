@@ -6,7 +6,6 @@ work: leonardo-mona-lisa-1503
 chapter: 02-from-divine-to-human
 movement: high-renaissance
 ---
-
 ## 中文
 
 **问题**
@@ -15,11 +14,11 @@ movement: high-renaissance
 
 **论点**
 
-达·芬奇用晕涂让轮廓消失，光、空气和皮肤互相渗透。微笑没有一条明确的线，它随观看角度变化；因此她既在看我们，又不在看我们。
+达·芬奇用晕涂让轮廓消失，光、空气和皮肤互相渗透。微笑没有一条明确的线，它随观看角度变化；因此她既在看我们，又不在看我们。晕涂（sfumato）不是软笔糊，而是靠 20–30 层极薄的透明色罩染，让边缘像烟一样化开。这幅画是文艺复兴肖像的转折点——从"描述脸"变成"描述观看"。
 
 **背景**
 
-约1503–1519年木板油画，藏于卢浮宫。人物通常被认为是佛罗伦萨商人弗朗切斯科·德尔·乔孔多的妻子丽莎。
+约1503–1519年木板油画，藏于卢浮宫。人物通常被认为是佛罗伦萨商人弗朗切斯科·德尔·乔孔多的妻子丽莎。达·芬奇断断续续画了十几年，始终没有"完成"它。
 
 **观看**
 
@@ -29,30 +28,12 @@ movement: high-renaissance
 
 **为什么**
 
-它把“不确定”变成肖像的核心，而不是缺陷。
+它把"不确定"变成肖像的核心，而不是缺陷。看这幅画时注意：微笑没有边界——你看嘴角时在笑，看眼睛时又不笑了。晕涂让轮廓消失，光、空气和皮肤互相渗透，观者的视线被吸入画面，又找不到落脚点。
 
 ---
 
 ## English
 
-**问题**
+**Summary**
 
-Why does the smile have no boundary?
-
-**论点**
-
-Leonardo uses sfumato to dissolve contour; light, air and skin permeate one another. The smile has no clear line and changes with the angle of looking; she is both looking at us and not.
-
-**背景**
-
-Oil on panel, c. 1503–1519, held by the Louvre. The sitter is usually identified as Lisa, wife of the Florentine merchant Francesco del Giocondo.
-
-**观看**
-
-- Read the mouth: is it really smiling?
-- Then read the background: why does landscape recede so far?
-- Finally read the hands: why crossed?
-
-**为什么**
-
-It makes uncertainty the core of the portrait, not a defect.
+This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.

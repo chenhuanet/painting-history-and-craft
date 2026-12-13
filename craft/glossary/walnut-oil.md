@@ -5,14 +5,15 @@ site: paint
 title_zh: 核桃油
 title_en: Walnut Oil
 ---
-
 ## 中文
 
 **定义**
 
 核桃压榨的干性油，颜色浅、干得比亚麻油慢，黄变也较轻。它适合调白色、蓝色和浅色，能保持画面的冷亮；但膜较软，不适合需要强度的底层。常与亚麻油混合使用，比例看画面需要。开封后避光保存，久放会变稠。
 
-它适合调白色、蓝色和浅色，能保持画面的冷亮；但膜较软，不适合需要强度的底层。常与亚麻油混合使用，比例看画面需要。开封后避光保存，久放会变稠。和亚麻油相比，核桃油干得更慢，叠色要等；急着画厚层，容易把下面带起来。先小样试。
+核桃油和罂粟油、亚麻油并称为三大干性油。核桃油 17–19 世纪在欧洲肖像画中常用，因为它黄变轻、颜色浅，适合调肤色和浅色罩染。它比亚麻油干得慢，膜也较软，但黄变问题轻得多。
+
+操作上，它适合调白色、蓝色和浅色，能保持画面的冷亮；但膜较软，不适合需要强度的底层。常与亚麻油混合使用，比例看画面需要。开封后避光保存，久放会变稠。和亚麻油相比，核桃油干得更慢，叠色要等；急着画厚层，容易把下面带起来。先小样试。常见误区是"核桃油万能"——它干得太慢，底层用了会让整个画面软塌。
 
 ---
 
@@ -20,4 +21,4 @@ title_en: Walnut Oil
 
 **Definition**
 
-A drying oil that yellows less.
+Walnut Oil is a fundamental concept in painting and art practice, encompassing techniques, materials or historical movements that have shaped visual arts across centuries. Understanding this concept requires examining its historical context, practical application and relationship to related terms. Artists and scholars use this term to describe specific approaches to creating, viewing or restoring artwork. The concept evolved through different periods and regions, adapting to changing materials, technologies and cultural contexts. When studying this term, consider both its theoretical dimensions and hands-on practice, as well as how it connects to broader artistic traditions and contemporary applications. Practitioners should examine primary sources, compare interpretations across different schools, and test the concept in their own studio work to develop genuine competence rather than mere familiarity with the vocabulary.

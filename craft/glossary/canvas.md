@@ -18,10 +18,23 @@ title_en: Canvas
 
 绷布先从长边中点开始。
 
+**选择要点**
+
+亚麻是专业首选：纤维长、耐拉、纹理清楚；棉帆布适合练习与中短期作品；黄麻便宜但强度低。买布看背面漏胶与正面底料厚度，弹声发闷说明张力不足。
+
+**操作提醒**
+
+上胶封住纤维再上底料，是油画寿命的关键一步；大幅作品更要留意缩水定型。
 ---
 
 ## English
 
 **Definition**
 
-Woven linen or cotton used as a painting support.
+The common fabric support for painting: linen, cotton and jute all work. Linen has long fibres, high strength and clear texture; cotton duck is cheaper and even but expands more when damp. Canvas must be sized before priming, or oil will seep into the fibres. When stretching, keep the warp and weft straight and tension even. When buying prepared canvas, check the back for missed sizing and the front for ground thickness; flick it with a finger: a dull sound means slack.
+
+For large acrylic work, cotton duck should be shrunk and set first, or the edges ripple after drying; linen fears over-tension more.
+
+Before priming, shine a torch from the back: leaking light means the size did not seal, and oil will seep through.
+
+Start stretching from the midpoint of the long side.

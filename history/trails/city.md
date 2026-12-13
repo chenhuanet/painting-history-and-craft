@@ -19,7 +19,7 @@ title_en: The city
 
 **导言**
 
-城市在画里先是背景，后来变成主角。这条小径从汴京的桥走到巴黎的酒吧，看画家如何把人群、建筑和速度组织成一张图。
+城市在画里先是背景，后来变成主角。这条小径从汴京的桥走到巴黎的酒吧，看画家如何把人群、建筑和速度组织成一张图。城市既是人群密集的容器，也是速度与记忆交织的舞台。现代城市带来密度、匿名与流动，也带来新的观看方式：从俯瞰的街道到闪烁的酒吧镜像，城市成为自我认识的一面镜子。看这条小径，要看画家如何把拥挤、速度与偶然组织成可观看的秩序。
 
 **结语**
 
@@ -29,18 +29,18 @@ title_en: The city
 
 ## English
 
-**Stops**
+**Route**
 
-1. `zhang-zeduan-qingming-scroll-1100` — The bridge is the city's joint: boats, people, goods and spectators exchange directions.
-2. `bruegel-tower-of-babel-1563` — The city becomes a tower that can never be finished.
-3. `monet-impression-sunrise-1872` — Harbour, factories and masts merge in morning mist; the city rises from the water.
-4. `manet-bar-folies-bergere-1882` — The bar mirror turns the crowd into a flickering performance.
-5. `wood-american-gothic-1930` — Outside the city, farmhouse and pitchfork are also national images.
+1. Zhang Zeduan, 'Along the River During the Qingming Festival', 1100 — the bridge is the city's joint: boat, people, goods and onlookers exchange directions here.
+2. Bruegel, 'Tower of Babel', 1563 — the city becomes a tower that can never be finished.
+3. Monet, 'Impression, Sunrise', 1872 — harbour, factory and ship shadows mix in morning mist; the city rises from the water.
+4. Manet, 'A Bar at the Folies-Bergère', 1882 — the bar mirror turns the crowd into a flickering performance.
+5. Wood, 'American Gothic', 1930 — outside the city, farmhouse and pitchfork are also a national image.
 
-**导言**
+**Introduction**
 
-The city begins as background and becomes protagonist. This trail moves from the Bianjing bridge to a Paris bar, tracing how painters organise crowd, architecture and speed.
+The city was first background in painting, later became the protagonist. This trail walks from the bridge of Bianjing to a Paris bar, seeing how painters organise crowd, architecture and speed into one picture. The city is both a dense container of people and a stage where speed and memory intertwine.
 
-**结语**
+**Conclusion**
 
-A city painting is not a map; it is a way people see one another.
+City painting is not a map; it is the way crowds see one another.

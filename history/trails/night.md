@@ -19,7 +19,7 @@ title_en: Night
 
 **导言**
 
-夜不是没有光，而是光被重新分配。这条小径从民兵的暗巷走到梵高的星空，看画家怎样用少量光源重建整个空间。
+夜不是没有光，而是光被重新分配。这条小径从民兵的暗巷走到梵高的星空，看画家怎样用少量光源重建整个空间。夜画的核心是「选择性照明」：光落在哪里，哪里就成为焦点，其余沉入黑暗。看这条小径，要看画家如何用灯火、月光或星空重新组织空间，以及夜如何成为权力、记忆与内心运动的容器。
 
 **结语**
 
@@ -31,16 +31,16 @@ title_en: Night
 
 **Route**
 
-1. `rembrandt-night-watch-1642`
-2. `van-gogh-starry-night-1889`
-3. `van-gogh-starry-night-over-rhone-1888`
-4. `pissarro-boulevard-montmartre-night-1897`
-5. `cbl-per-119-3-1427`
+1. Rembrandt, 'The Night Watch', 1642 — day painted as night: a company of militia gathers in the dark, light falling on only a few.
+2. Van Gogh, 'The Starry Night', 1889 — the night sky is not background but a whirlpool-like field of force.
+3. Van Gogh, 'Starry Night Over the Rhône', 1888 — gas lamps and stars compete for brightness on the same river.
+4. Pissarro, 'Boulevard Montmartre, Night Effect', 1897 — looking down the boulevard from an hotel window, electric light turns the city into a shining river.
+5. CBL PER 119-3-1427 — an orchard night feast: poets and friends sit in the dark, the fire barely lighting one face.
 
 **Introduction**
 
-Night is not the absence of light but its redistribution. This trail moves from a militia's dark street to Van Gogh's sky, asking how painters rebuild a whole space from a few sources.
+Night is not the absence of light but the redistribution of light. This trail walks from the militia's dark alley to Van Gogh's starry sky, seeing how painters rebuild a whole space with a few light sources.
 
 **Conclusion**
 
-A painting of night must answer one question: who is allowed to be seen. Where the light falls, power falls with it.
+Night pictures must answer one question: who is allowed to be seen. Where the light falls, there is power.

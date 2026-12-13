@@ -34,14 +34,43 @@ title_en: Light
 
 用照度计测家里画作位置的白天和夜晚读数，找出超过 150 lux 的时段。
 
+**背景与原则**
+
+光损伤是累积量：勒克斯乘以小时才是总曝光，博物馆用“轮换展出、暗处休养”的方式给作品回血。判断环境时先看窗外与灯具，再看墙面反射，最容易被忽略的是午后斜射光。
+
+**练习延伸**
+
+把照度计放在画面高度而非地面测量；同一房间不同墙面的读数可能差好几倍，先找最亮的那个位置。
 ---
 
 ## English
 
 **Summary**
 
-UV drives fading; keep display illuminance at 50–150 lux.
+Ultraviolet light is the main cause of fading; keep display illuminance at 50-150 lux.
 
 **Key points**
 
-- Use UV glazing and low-UV LED, and avoid direct sun.
+- Use UV-filtering glazing and low-UV LED, and avoid long-term direct exposure.
+
+**Why it matters**
+
+Light both lets us see the work and continuously changes pigments and paper. Ultraviolet light has high energy and directly breaks molecular chains; visible light also slowly fades certain dyes and paper fibres.
+
+**Operating boundaries**
+
+Keep display illuminance at 50-150 lux and ultraviolet output below 75 uW/lm where possible. Avoid direct sunlight and long-term fixed exposure.
+
+**Common mistakes**
+
+- Using a spotlight at close range on the same area for a long time.
+- Blocking the window but not filtering the fixture's ultraviolet.
+- Assuming LED is completely safe and never controlling high illuminance over time.
+
+**Practice**
+
+Measure the illuminance at your artwork's location by day and by night with a light meter, and find the periods above 150 lux.
+
+**Background and principle**
+
+Light damage is cumulative: lux multiplied by hours is total exposure; museums let works recover by rotating exhibits into dark storage. When judging an environment, look first at the window and fixtures, then at wall reflection; the most easily overlooked is afternoon slant light.

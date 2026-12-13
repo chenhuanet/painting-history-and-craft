@@ -18,10 +18,31 @@ title_en: Optical Mixture
 
 点的大小要统一，别越点越大。
 
+**原理与应用**
+
+光学混合是视觉系统的特性：纯色并置比调和更亮。点彩、印刷网点与屏幕像素都依赖它，观看距离是设计的一部分。
+
+**操作提醒**
+
+控制点的密度与明度，否则变灰；点的大小要统一。拍作品时注意摩尔纹，那是网点与传感器打架。
 ---
 
 ## English
 
-**Definition**
+**Definition
 
-Colours mixing in the eye, not the palette.
+Not mixing colours on the palette, but letting different dots, lines or stripes mix in the viewer's eye. Pointillism, Divisionism, printing halftone and screen pixels all use this principle. The result is brighter, more vibrating colour, but requires viewing distance: too close shows only dots, too far mixes into one mass. Control dot density and value when working, or it turns grey.
+
+Screens and prints both rely on optical mixing, but printing has halftone angles and screens have pixel arrays; moiré appears easily when photographing works.
+
+The distance of pointillism is part of the design; in a gallery that is too small, viewers cannot step back and the colour will not mix.
+
+Dot size must be uniform; do not let dots grow larger.
+
+**Principle and application**
+
+Optical mixing is a property of the visual system: pure colours juxtaposed are brighter than mixed. Pointillism, printing halftone and screen pixels all depend on it; viewing distance is part of the design.
+
+**Operating reminders**
+
+Control dot density and value, or it turns grey; dot size must be uniform. Note moiré when photographing works — that is halftone fighting the sensor.

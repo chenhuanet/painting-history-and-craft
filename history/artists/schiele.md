@@ -18,7 +18,8 @@ title_en: Egon Schiele
 **小传**
 
 - 席勒是维也纳表现主义画家，古斯塔夫·克里姆特的门生。他画自画像、裸体和肖像，身体被拉长、扭曲，线条像被刮过纸面；他的画常被道德警察起诉，也因为太直接而显得脆弱。
-- 《与中国灯笼花自画像》把脸、手和植物放在一个很窄的画面里，眼睛直视观者，肩膀却缩着。席勒不是在展示“自我”，他是在暴露一个正在发抖的身体。
+- 《与中国灯笼花自画像》把脸、手和植物放在一个很窄的画面里，眼睛直视观者，肩膀却缩着。席勒不是在展示「自我」，他是在暴露一个正在发抖的身体。
+- 席勒在维也纳美术学院学习，早期受克里姆特与新艺术运动影响，后转向更神经质、更直接的表现。他一生短暂，二十九岁便因西班牙流感去世，生前多次因「伤风败俗」受审。他把情欲、疾病与焦虑直接画入裸体，成为二十世纪心理肖像的代表，其线条的紧张感至今仍是表现主义的标志。
 
 **说明**
 
@@ -28,11 +29,12 @@ title_en: Egon Schiele
 
 ## English
 
-**小传**
+**Biography**
 
-- Schiele was a Vienna Expressionist and a protégé of Gustav Klimt. He painted self-portraits, nudes and portraits; bodies are stretched and twisted, lines scrape the paper, and his work was often prosecuted by morality police yet remains vulnerable for being so direct.
-- *Self-Portrait with Chinese Lantern Plant* puts face, hands and plant into a narrow frame; the eyes look straight at us while the shoulders shrink. Schiele does not display a 'self'; he exposes a body that is trembling.
+- Egon Schiele was a Viennese Expressionist painter and a pupil of Gustav Klimt. He painted self-portraits, nudes and portraits, bodies elongated and twisted, lines as if scraped across the paper; his pictures were often prosecuted for morality, and seem fragile for being so direct.
+- 'Self-Portrait with Chinese Lantern Plants' sets face, hands and plants in a very narrow frame, eyes staring at the viewer while the shoulders shrink. Schiele is not showing the 'self'; he is exposing a body that is trembling.
+- He studied at the Vienna Academy, early under Klimt and Art Nouveau before turning more neurotic and direct. His life was short; he died of the Spanish flu at twenty-nine, and was repeatedly tried for obscenity. He painted lust, illness and anxiety directly into the nude.
 
-**说明**
+**Note**
 
-Read hands and shoulders: is the body defending, or approaching?
+Read the hands and shoulders: is the body defending, or approaching?

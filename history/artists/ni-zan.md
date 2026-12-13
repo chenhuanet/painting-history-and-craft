@@ -18,8 +18,9 @@ title_en: Ni Zan
 
 **小传**
 
-- 倪瓒是元代最“冷”的画家。他家境富裕，晚年散尽家财，泛舟太湖，画于是变得极简：几棵树、一个空亭、一片水、一段远山。他不画人，也不画云，留白就是水与天。
-- 《渔庄秋霁图》用侧锋干笔，线条轻而松，几乎不染。倪瓒的“逸笔草草”不是草率，而是拒绝：拒绝繁复、拒绝讨好、拒绝把山水画成地图。他的空亭像一个邀请，也像一个拒绝——你可以进入，但那里没有人。
+- 倪瓒是元代最「冷」的画家。他家境富裕，晚年散尽家财，泛舟太湖，画于是变得极简：几棵树、一个空亭、一片水、一段远山。他不画人，也不画云，留白就是水与天。
+- 《渔庄秋霁图》用侧锋干笔，线条轻而松，几乎不染。倪瓒的「逸笔草草」不是草率，而是拒绝：拒绝繁复、拒绝讨好、拒绝把山水画成地图。他的空亭像一个邀请，也像一个拒绝——你可以进入，但那里没有人。
+- 倪瓒与黄公望、王蒙、吴镇并称元四家。他发展出独特的折带皴，以侧锋干笔横抹，几乎不用湿墨渲染。他的画面往往是一河两岸、近处树石、远处江山，构图反复而稳定，把文人画的「简」推到近乎抽象的地步，后世董其昌等人奉为逸品。
 
 **说明**
 
@@ -29,11 +30,12 @@ title_en: Ni Zan
 
 ## English
 
-**小传**
+**Biography**
 
-- Ni Zan is the coldest of the Yuan painters. Born into wealth, he dispersed his estate in later life and lived on a boat on Lake Tai; his paintings become extremely spare: a few trees, an empty pavilion, a stretch of water, a distant ridge. He paints no people and no clouds; blank silk is water and sky.
-- *Woods and Valleys* uses dry side-brush strokes, light and loose, with almost no wash. Ni Zan's 'careless brush' is not carelessness but refusal: refusal of complexity, flattery, and landscape-as-map. His empty pavilion is an invitation and a refusal — you may enter, but no one is there.
+- Ni Zan is the coldest painter of the Yuan. From a wealthy family, he later gave away his fortune and drifted by boat on Lake Taihui, so his painting became minimal: a few trees, an empty pavilion, a stretch of water, a range of distant hills. He painted no people and no clouds; the blank is water and sky.
+- 'Fish Village in Clearing after Rain' uses side-brush dry strokes, light and loose, almost without washing. Ni Zan's 'casual brush' is not carelessness but refusal: of complexity, of flattery, of turning landscape into a map. His empty pavilion is both an invitation and a refusal—you may enter, but no one is there.
+- Ranked with Huang Gongwang, Wang Meng and Wu Zhen among the Four Masters, he developed the 'sash-band' texture stroke, sweeping dry side-brush across. His repeated, stable composition of one river, two banks and distant hills pushed literati simplicity toward abstraction.
 
-**说明**
+**Note**
 
-Read the empty pavilion: whom is it waiting for? Read the blank: water, or refusal?
+Read the empty pavilion: whom does it wait for? Read the blank: water, or refusal?

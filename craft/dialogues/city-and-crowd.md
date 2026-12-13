@@ -26,24 +26,33 @@ title_en: 'City and Crowd: Zhang Zeduan and Bruegel'
 
 城市画不是“人多”，而是看人群如何被组织、被观看、被失败。
 
+**观看提示**
+
+看《清明上河图》时沿长卷慢慢移动视线，注意虹桥上下船夫如何协作、城门内外人流如何汇合——人群是有秩序的。看《巴别塔》时注意工人的姿态与材料的错乱：语言混乱让合作变成消耗，塔越建越歪。两幅画都在问：人群聚在一起，究竟为了什么。
+
+观看时不妨把两幅画并置：一个记录成功的组织，一个记录失败的协作，人群的主题因此有了正反两面。
 ---
 
 ## English
 
 ### 1. zhang-zeduan-qingming-scroll-1100 / bruegel-tower-of-babel-1563
 
-**问题**
+**Question**
 
 Is the crowd cooperation or loss of control?
 
-**解读**
+**Reading**
 
-The crowd in *Qingming* has roles: boatman, merchant, bearer, guard, each in place. The workers at Babel also have roles, but the top can never be finished; cooperation itself becomes punishment.
+The crowd in the Qingming scroll has roles: boatmen, merchants, bearers, guards, each in place. The workers at Babel also have roles, but the top can never be finished; cooperation itself becomes punishment.
 
-**导言**
+**Introduction**
 
 One paints the bridge and boats of Bianjing, the other the building site of Babel. Both make the crowd the protagonist, but one records how a city works, the other how humanity fails.
 
-**结语**
+**Conclusion**
 
-A city picture is not 'many people' but how a crowd is organised, watched and failed.
+A city picture is not 'many people' but how a crowd is organised, watched, and fails.
+
+**Viewing tips**
+
+Looking at the Qingming scroll, move your gaze slowly along the long handscroll; notice how boatmen cooperate above and below the rainbow bridge and how flows merge inside and outside the gate; the crowd has order. Looking at Babel, note the workers' postures and the disorder of materials: confused language turns cooperation into waste, and the tower leans more and more. Both pictures ask: what is a crowd gathered for?

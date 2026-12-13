@@ -16,10 +16,29 @@ title_en: Gouache
 
 水粉干后不能用湿布擦，会整块掉；装框前喷一层固定液，也要先试会不会变暗。
 
+**材料定位**
+
+水粉介于水彩与油画之间：加白粉后获得覆盖力，适合设计与插画。它干后哑光、可再次湿水，但干湿色差明显。
+
+**操作提醒**
+
+从深到浅、先大后小；平涂一次性刷完，来回补刷会带起底色。干后不可湿擦，装框前先试固定液。
 ---
 
 ## English
 
 **Definition**
 
-Opaque water-based paint with white added.
+Watercolour with white powder or other opaque filler added, giving a matte, coverable paint after drying. It suits illustration, posters and design drafts: colour is flat, edges clear, and it does not reflect in photographs. Its drawback is obvious colour shift after drying: darks go lighter, lights go greyer; it re-dissolves when wet again. Painting usually goes dark to light: lay large blocks first, then lift with opaque colour; do not drag light colours repeatedly.
+
+For large flat areas, mix the paint slightly thinner than yoghurt and brush it all in one fast pass; back-and-forth touching lifts the colour below.
+
+Gouache cannot be wiped with a damp cloth after drying: whole patches come off. Before framing, spray a fixative layer, but test first whether it darkens.
+
+**Material position**
+
+Gouache sits between watercolour and oil: adding white powder gives covering power, suiting design and illustration. It dries matte and can be re-wetted, but the wet-dry colour shift is obvious.
+
+**Operating reminders**
+
+Dark to light, large before small; flat areas in one fast pass. Do not wipe with a damp cloth after drying; test fixative before framing.

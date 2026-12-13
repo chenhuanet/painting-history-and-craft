@@ -18,10 +18,31 @@ title_en: Cross-Hatching
 
 最暗处再补第三层。
 
+**技法要点**
+
+交叉排线是素描加深调子的核心：线随形走，角度错开，疏密制造层次。版画传统里的交叉排线尤其讲究方向与形体的配合。
+
+**常见误区**
+
+角度太规则会织成网，用力过猛会让纸面反光。留一点纸白，比涂满更透气。
 ---
 
 ## English
 
 **Definition**
 
-Crossed lines deepening shadow.
+Two or more sets of lines in different directions crossing each other, used to deepen tone and model volume. The crossing angle should not be too regular, or a regular diamond net appears; the density of lines matters more than pressure. When drawing, first lay one set of diagonal lines, then add a set in the opposite direction; the third layer only at the darkest. Too much crossing reflects light and smears; leaving a little paper white is more breathable.
+
+Line direction should follow the form: lines curve on a cylinder, stay straight on a plane; all lines in one direction and volume will not rise.
+
+Turn about thirty degrees for each added layer; ninety degrees makes a grid, too little smears.
+
+Add the third layer only at the darkest.
+
+**Technical notes**
+
+Cross-hatching is the core of deepening tone in drawing: lines follow the form, angles offset, density creates layers. The cross-hatching tradition in printmaking is especially careful about direction and form.
+
+**Common mistakes**
+
+Angles too regular weave a net; pressing too hard makes the surface reflect. Leaving a little paper white breathes better than filling in.

@@ -16,10 +16,29 @@ title_en: Installation
 
 装置的电线、投影机和声源也是作品的一部分；布展图丢了，作品就残了一半。
 
+**历史语境**
+
+装置艺术在二十世纪六十年代成熟：从怀廷的“房间”到后来各种场域特定作品，艺术走出画框，把整个空间变成材料。观众的身体与动线成为作品的一部分。
+
+**保存要点**
+
+收藏装置要保存布置图、灯光参数、声音文件与安装说明；离开原场地后需要重新布展，只搬物件等于保存了一半。
 ---
 
 ## English
 
-**Definition**
+**Definition
 
-The space itself becomes the work.
+Taking space, objects, light and the viewer's body together as the work, rather than a picture hung on the wall. Installation can be a room, passage, projection, smell, even an action lasting days. It is usually made for a specific site and loses part of its meaning when leaving that space. Collecting installations means preserving not only objects but also layout plans, lighting parameters, sound files and the artist's installation instructions.
+
+After leaving the original site, installation works often need re-installation; lighting, sound and visitor flow are all part of the work — moving only objects is half the job.
+
+The cables, projectors and sound sources of an installation are also part of the work; if the layout plan is lost, half the work is gone.
+
+**Historical context**
+
+Installation art matured in the 1960s: from Whittington's 'Rooms' to later site-specific works, art left the frame and made the whole space a material. The viewer's body and movement became part of the work.
+
+**Preservation points**
+
+Collecting installations means preserving layout plans, lighting parameters, sound files and installation instructions; leaving the original site requires re-installation, and moving only objects is half the job.

@@ -19,7 +19,7 @@ title_en: Rivers
 
 **导言**
 
-河是天然的构图线：它把画面分成两岸，也把时间分成上游与下游。
+河是天然的构图线：它把画面分成两岸，也把时间分成上游与下游。河既是交通与生计的动脉，也是记忆与时间的象征。河流在画里从来不只是水：它承载劳动、旅行、倒影与离别，也提供一条引导视线的天然斜线。看这条小径，要看河如何组织画面空间，以及沿岸的人如何让水成为生活与时间的见证。
 
 **结语**
 
@@ -31,16 +31,16 @@ title_en: Rivers
 
 **Route**
 
-1. `zhang-zeduan-qingming-scroll-1100`
-2. `river-village-fisherman-s-joy-1298`
-3. `repin-barge-haulers-1873`
-4. `van-gogh-starry-night-over-rhone-1888`
-5. `river-village-in-a-rainstorm-1475`
+1. Zhang Zeduan, 'Along the River During the Qingming Festival', 1100 — the Bian River runs through the whole city; bridge, boat, shop and crowd line up along the water.
+2. 'Fisherman's Joy in a River Village', 1298 — the river is livelihood: nets, boat sheds and riverside trees form a self-sufficient small world.
+3. Repin, 'Barge Haulers on the Volga', 1873 — the Volga pulls the haulers' bodies into a horizontal line; the river is both background and resistance to labour.
+4. Van Gogh, 'Starry Night Over the Rhône', 1888 — the Rhône copies the starry sky; reality and reflection show off to each other.
+5. 'River Village in a Rainstorm', 1475 — a river village in downpour; water, wind, tree and roof all lean one way.
 
 **Introduction**
 
-A river is a ready-made compositional line: it divides the picture into two banks and time into upstream and downstream.
+The river is a natural compositional line: it divides the picture into two banks and time into upstream and downstream. It is both the artery of transport and livelihood and a symbol of memory and time.
 
 **Conclusion**
 
-To paint a river is never only to paint water, but to paint who lives along it and who is leaving.
+Painting a river is never only painting water, but painting who lives along its banks and who leaves.

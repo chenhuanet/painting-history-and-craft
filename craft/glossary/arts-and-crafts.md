@@ -14,10 +14,27 @@ title_en: Arts and Crafts
 
 它反对的是批量生产里的粗劣，不是机器本身；莫里斯公司也用过机器辅助印花，理想和生意始终有张力。
 
+**历史语境**
+
+工业革命让装饰变得廉价而粗劣，拉斯金率先批判，莫里斯把理念变成产品：壁纸、红屋、中世纪字体与手抄本复兴。运动从英国蔓延到欧洲与美国，直接喂养了新艺术运动。
+
+**观看检查点**
+
+看图案时注意重复的单元是否完全一致——手工印花会有细微偏差，机器印花则绝对一致。看家具时注意榫卯与边角处理，那是“人的温度”留下的痕迹。
 ---
 
 ## English
 
 **Definition**
 
-A handmade revival against industrialisation.
+Risen in Britain in the second half of the nineteenth century against the coarse decoration of industrial mass production. Morris, Ruskin and others argued for a return to handwork, valuing material, structure and craftsman, designing furniture, wallpapers, books, textiles and architecture as a whole. It influenced later Art Nouveau and the Bauhaus, but hand production also meant high prices and difficulty reaching the public. When looking at this tradition, first check seams, joinery and pattern repetition: that is where the boundary between 'hand' and 'machine' shows most.
+
+It opposed coarseness in mass production, not the machine itself; Morris's company also used machine-assisted printing, and ideals and business were always in tension.
+
+**Historical context**
+
+The Industrial Revolution made decoration cheap and coarse; Ruskin criticized it first, and Morris turned the idea into products: wallpapers, the Red House, medieval type and manuscript revival. The movement spread from Britain to Europe and America, directly feeding Art Nouveau.
+
+**Viewing checkpoints**
+
+Look at patterns and check whether repeated units are exactly identical: hand printing has slight deviations, machine printing is absolutely consistent. Look at furniture and note joinery and corner treatment: those are traces of human warmth.

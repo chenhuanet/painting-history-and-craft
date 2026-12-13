@@ -19,7 +19,7 @@ title_en: Faith
 
 **导言**
 
-从圣像到祭坛画，从敦煌到西斯廷，信仰给了绘画最稳定的题目，也给了它最严格的规则。这条小径看画家如何在规则里加入人的温度。
+从圣像到祭坛画，从敦煌到西斯廷，信仰给了绘画最稳定的题目，也给了它最严格的规则。这条小径看画家如何在规则里加入人的温度。信仰画长期受教义与赞助的约束：金底、正面性、象征符号都是规定动作，但伟大的画家总能在规则里加入一瞬间的人性——一次伸手、一滴泪、一道侧光。看这条小径，要看神性如何被人性「弄脏」而变得动人，以及规则与温度之间永恒的张力。
 
 **结语**
 
@@ -29,18 +29,18 @@ title_en: Faith
 
 ## English
 
-**Stops**
+**Route**
 
-1. `duccio-maesta-1308` — Gold ground and frontality: still an icon, but the face begins to warm.
-2. `giotto-lamentation-1305` — Mourning becomes the weight of bodies, not a performance of gestures.
-3. `van-eyck-arnolfini-1434` — Every object in the wedding serves as witness to faith.
-4. `caravaggio-calling-of-matthew-1600` — The divine call happens at a tax collector's table.
-5. `michelangelo-creation-of-adam-1511` — Creation is painted as a contact about to happen.
+1. Duccio, 'Maestà', 1308 — gold ground and frontality: the icon remains an icon, but the face begins to have warmth.
+2. Giotto, 'Lamentation', 1305 — mourning becomes the weight of bodies, not a performance of gestures.
+3. Van Eyck, 'Arnolfini Portrait', 1434 — every object in the wedding bears witness for faith.
+4. Caravaggio, 'The Calling of Saint Matthew', 1600 — the divine call happens at the tax collector's table.
+5. Michelangelo, 'Creation of Adam', 1511 — creation painted as a contact about to happen.
 
-**导言**
+**Introduction**
 
-From icon to altarpiece, from Dunhuang to the Sistine, faith gave painting its most stable subject and its strictest rules. This trail looks at how painters add human warmth inside those rules.
+From icon to altarpiece, from Dunhuang to the Sistine, faith gave painting its most stable subject and its strictest rules. This trail sees how painters add human warmth within the rules.
 
-**结语**
+**Conclusion**
 
-The most moving moment in religious painting is often when divinity is slightly dirtied by humanity.
+The most moving moment of faith painting is often when divinity is slightly soiled by humanity.

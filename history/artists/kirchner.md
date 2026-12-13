@@ -17,8 +17,9 @@ title_en: Ernst Ludwig Kirchner
 
 **小传**
 
-- 基尔希纳是德国表现主义团体“桥社”（Die Brücke）的核心成员。他画柏林街头的行人、橱窗、妓女和西装男人，线条尖、颜色生，空间被压成斜切的平面。
-- 《柏林街景》把城市画成一种神经质的节奏：人物的脸像面具，衣服像刀片，街道从两边向中间挤。基尔希纳不是记录柏林，他画的是柏林给人的压迫感。
+- 基尔希纳是德国表现主义团体「桥社」（Die Brücke）的核心成员。他画柏林街头的行人、橱窗、妓女和西装男人，线条尖、颜色生，空间被压成斜切的平面。
+- 《柏林街景》把城市画成一种神经质的节奏：人物的脸像面具，衣服像刀片，街道从两边向中间挤压过来。基尔希纳不是记录柏林，他画的是柏林给人的压迫感、疏离与都市的紧张。
+- 桥社 1905 年前后在德累斯顿成立，主张打破学院传统、回到粗直的表现方式，成员多在街上速写。基尔希纳早年在德国学习建筑，后转向绘画，其锐利的棱角与强烈的补色，成为表现主义最具辨识度的语言之一，也预示了后来的都市焦虑与现代生活的神经质。他一生受精神疾病困扰，最终在二战初期自杀，作品却成为时代神经的档案，被后世反复引用与研究。
 
 **说明**
 
@@ -28,11 +29,12 @@ title_en: Ernst Ludwig Kirchner
 
 ## English
 
-**小传**
+**Biography**
 
-- Kirchner was a core member of the German Expressionist group Die Brücke. He painted Berlin pedestrians, shop windows, prostitutes and men in suits; lines are sharp, colour raw, and space is pressed into slanted planes.
-- *Street, Berlin* turns the city into a nervous rhythm: faces like masks, clothes like blades, the street squeezing in from both sides. Kirchner does not record Berlin; he paints the pressure Berlin exerts.
+- Ernst Ludwig Kirchner was a core member of the German Expressionist group Die Brücke. He painted pedestrians, shop windows, prostitutes and men in suits on Berlin streets, with sharp lines, raw colour and space pressed into slanting planes.
+- 'Berlin Street Scene' renders the city as a neurotic rhythm: faces like masks, clothes like blades, the street pressing in from both sides. Kirchner does not record Berlin; he paints the pressure the city exerts.
+- Die Brücke was founded around 1905 in Dresden, calling to break academic tradition and return to raw, direct expression, with members sketching on the streets. Kirchner trained in architecture before turning to painting; his angular edges and strong complementary colours became one of Expressionism's most recognisable languages.
 
-**说明**
+**Note**
 
 Read the street's diagonals: where do they push the figures?

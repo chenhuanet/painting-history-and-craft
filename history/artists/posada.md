@@ -19,8 +19,9 @@ title_en: José Guadalupe Posada
 
 **小传**
 
-- 波萨达是墨西哥近代最重要的版画家和插画师，为廉价的印刷品、报纸、 broadsides 和儿童读物工作。他画骷髅、政客、罪犯、灾难和日常新闻，线条粗、黑白强，图像可以在街头被一眼读懂。
-- 《卡特里娜骷髅头》把死亡变成一位戴帽、披羽毛的时髦女性；《赫苏斯·内格雷特》把真实犯罪画成连环画式的轰动故事；《轻浮的青蛙》则用动物讽刺人类。波萨达的现代性不在于“先锋”，而在于图像如何被复制、传播和消费。
+- 波萨达是墨西哥近代最重要的版画家和插画师，为廉价的印刷品、报纸、单页告示和儿童读物工作。他画骷髅、政客、罪犯、灾难和日常新闻，线条粗、黑白强，图像可以在街头被一眼读懂。
+- 《卡特里娜骷髅头》把死亡变成一位戴帽、披羽毛的时髦女性；《赫苏斯·内格雷特》把真实犯罪画成连环画式的轰动故事；《轻浮的青蛙》则用动物讽刺人类。波萨达的现代性不在于「先锋」，而在于图像如何被复制、传播和消费。
+- 波萨达事业的高峰在 1910 年代墨西哥革命前后，当时印刷术让廉价图像大量进入市场。他把欧洲版的讽刺传统与本土的骷髅崇拜结合，塑造了「卡特里娜骷髅」这一国民形象。他的图像是早期大众媒体时代的视觉语言。
 
 **说明**
 
@@ -30,11 +31,12 @@ title_en: José Guadalupe Posada
 
 ## English
 
-**小传**
+**Biography**
 
-- Posada was Mexico's most important modern printmaker and illustrator, working for cheap prints, newspapers, broadsides and children's books. He drew skulls, politicians, criminals, disasters and daily news; lines are coarse, black and white are strong, and an image can be read at a glance in the street.
-- *Calavera de la Catrina* turns death into a fashionable woman with a hat and feathers; *Jesús Negrete* turns a real crime into a broadsheet sensation; *The Frivolous Frog* uses animals to satirise humans. Posada's modernity is not 'avant-garde' but how images are copied, circulated and consumed.
+- José Guadalupe Posada was Mexico's most important modern printmaker and illustrator, working for cheap prints, newspapers, broadsides and children's books. He painted skeletons, politicians, criminals, disasters and daily news, with rough line and strong black-and-white, images legible at a glance on the street.
+- 'Calavera Catrina' turns death into a fashionable woman in a hat and feathers; 'Jesús Negrete' renders real crime as a sensation serial; 'The Frivolous Frogs' uses animals to satirise humans. Posada's modernity lies not in avant-gardism but in how images are reproduced, spread and consumed.
+- His career peaked around the Mexican Revolution of the 1910s, when printing let cheap images flood the market. He joined European satirical tradition with local skull cults, shaping the national figure of La Catrina.
 
-**说明**
+**Note**
 
-Read black and white: which mass is darkest, and what does it make you see first?
+Read the blacks: which block is blackest? What does it want you to see first?

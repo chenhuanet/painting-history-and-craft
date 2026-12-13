@@ -18,10 +18,23 @@ title_en: Impressionism
 
 退后看。
 
+**历史语境**
+
+印象派得名于一八七四年莫奈《印象·日出》展后的嘲讽；画家们反对学院沙龙的棕色调，主张在外光下直接作画。莫奈捕捉瞬间，德加画运动员与舞女，毕沙罗画巴黎与乡村，莫里索画室内与女性视角。
+
+**观看要点**
+
+退后看，让笔触在眼睛里混合；先找暗部里的颜色，再看亮部厚涂与暗部薄涂的对比。
 ---
 
 ## English
 
-**Definition**
+**Definition
 
-Outdoor painting catching transient light.
+Formed in France in the 1870s, its painters left the studio to paint streets, rivers, railway stations and daily life under sunlight directly. They used short strokes, bright colours and unmixed juxtaposed colour to catch the light of a moment; shadows carry colour too, and no black is used. Impressionism was not a unified group: Monet, Degas, Pissarro and Morisort each had very different concerns. When looking, step back and let the strokes mix in the eye.
+
+The shadows of Impressionism avoid black, using blue-purple and green-grey instead; first look for colour in the darks, then at the direction of the strokes. Bright areas are thick and darks thin so the light jumps; impasto everywhere makes the picture dull.
+
+**Historical context**
+
+Impressionism got its name from the mockery after Monet's 'Impression, Sunrise' was shown in 1874; the painters rejected the brown tones of the academic salon and argued for painting directly under outdoor light. Monet caught moments, Degas painted athletes and dancers, Pissarro painted Paris and the countryside, Morisort painted interiors and the female perspective.

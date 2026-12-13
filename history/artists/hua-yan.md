@@ -20,8 +20,9 @@ title_en: Hua Yan
 
 **小传**
 
-- 华喦是清代扬州画派的重要画家，福建上杭人，常年卖画为生。他的册页把“诗意”拆成很小的生活动作：树下坐一会儿、倚杖看菊、临溪听水、园中刺绣。人物不再是被崇拜的高士，而是可以走近的普通人。
-- 这套《仿古诗意册页》用色清而薄，人物只占画面很小一部分，山水、树石和空白却承担了大部分情绪。华喦的厉害之处，是把文人画的“雅”与职业画家的“熟”接在一起：画面好卖，但不甜。
+- 华喦是清代扬州画派的重要画家，福建上杭人，常年卖画为生。他的册页把「诗意」拆成很小的生活动作：树下坐一会儿、倚杖看菊、临溪听水、园中刺绣。人物不再是被崇拜的高士，而是可以走近的普通人。
+- 这套《仿古诗意册页》用色清而薄，人物只占画面很小一部分，山水、树石和空白却承担了大部分情绪。华喦的厉害之处，是把文人画的「雅」与职业画家的「熟」接在一起：画面好卖，但不甜。
+- 扬州在清代是盐商与文人汇聚的商业城市，卖画需要兼顾市场趣味与个人风格。华喦的花鸟与人物兼取宋元与明代诸家，笔触松秀，被称为扬州画派里「雅俗共赏」的一例，对后来海派绘画也有影响。
 
 **说明**
 
@@ -31,11 +32,12 @@ title_en: Hua Yan
 
 ## English
 
-**小传**
+**Biography**
 
-- Hua Yan was a key painter of the Qing Yangzhou school, from Shanghang in Fujian, who made his living by selling pictures. His album leaves break 'poetic feeling' into small everyday actions: sitting under trees, leaning on a staff to look at chrysanthemums, listening to a stream, doing needlework in a garden. Figures are no longer remote sages but people one could approach.
-- The album uses thin, clear colour; figures occupy only a small part of the leaf, while trees, rocks and blank paper carry most of the mood. Hua's achievement is to join literati 'elegance' with professional fluency: the pictures are marketable without becoming sweet.
+- Hua Yan was an important painter of the Qing Yangzhou school, from Shanghang in Fujian, who painted for a living. His albums break 'poetic feeling' into small everyday actions: sitting under a tree, leaning on a staff at chrysanthemums, listening to a stream, embroidering in a garden. Figures are no longer worshipped recluses but ordinary people one can approach.
+- This set of 'Poetic Subjects after the Ancients' uses thin, clear colour; figures occupy only a small part while landscape, trees and blank space carry most of the mood. Hua Yan joined the elegance of literati painting to the skill of a professional: sellable, yet not sweet.
+- Yangzhou was a commercial city of salt merchants and literati, so selling paintings required balancing market taste and personal style, making him a model of work pleasing to both refined and common viewers.
 
-**说明**
+**Note**
 
-Find the figure's action: what are they looking at, or waiting for?
+Find the figures' actions: are they watching something, or waiting?

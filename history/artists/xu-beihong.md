@@ -19,6 +19,7 @@ title_en: Xu Beihong
 
 - 徐悲鸿是中国现代美术教育的重要人物，早年留学法国，学习解剖、透视和油画，回国后推动写实主义教学。他既画油画，也画水墨马、狮、鸡，主张用西方的造型能力改造中国画。
 - 《田横五百士》把历史故事画成一群有体积、有表情的人，英雄站在中间，群众向两边退开。徐悲鸿的野心不是把中国画变成西画，而是让中国历史在写实画面里获得一种公共纪念碑式的重量。
+- 徐悲鸿曾留学法国巴黎，回国后长期主持中央美术学院等机构，建立了一套融合西方写实与中国笔墨的美术教育体系。他的马以水墨与西法结合，笔简而神足，成为二十世纪中国最具代表性的图像之一，影响了几代中国画家的教学与观看方式。
 
 **说明**
 
@@ -28,11 +29,12 @@ title_en: Xu Beihong
 
 ## English
 
-**小传**
+**Biography**
 
-- Xu Beihong was a central figure in modern Chinese art education. He studied in France, learned anatomy, perspective and oil painting, and after returning promoted realist teaching. He painted oil as well as ink horses, lions and chickens, arguing that Western modelling could reform Chinese painting.
-- *Tianheng and His Five Hundred Followers* turns a historical story into a group of volumetric, expressive bodies; the hero stands at the centre, the crowd withdraws to the sides. Xu's ambition was not to make Chinese painting Western but to give Chinese history the public, monumental weight of realist picture-making.
+- Xu Beihong was an important figure in modern Chinese art education. He studied early in France— anatomy, perspective and oil painting—and after returning promoted realist teaching. He painted oil works and ink horses, lions and chickens, arguing that Western modelling ability should reform Chinese painting.
+- 'Five Hundred Retainers of Tian Heng' paints a historical story as a group of voluminous, expressive people, the hero at the centre, the crowd falling back on both sides. Xu Beihong's ambition was not to turn Chinese painting into Western painting, but to give Chinese history a public, monumental weight within a realistic picture.
+- He studied in Paris and later led institutions such as the Central Academy of Fine Arts, building an education system joining Western realism to Chinese brushwork. His ink horses, simple yet spirited, became one of the most recognisable images of twentieth-century China.
 
-**说明**
+**Note**
 
-Read the crowd's withdrawal: who is left, who is pushed away?
+Read the crowd's yielding: who is left, who is pushed away?

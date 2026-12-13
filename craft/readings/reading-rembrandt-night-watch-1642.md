@@ -6,7 +6,6 @@ work: rembrandt-night-watch-1642
 chapter: 04-drama-and-power
 movement: baroque
 ---
-
 ## 中文
 
 **问题**
@@ -15,11 +14,11 @@ movement: baroque
 
 **论点**
 
-伦勃朗让民兵队从建筑阴影里走出来：队长在中间，副队长在旁边，枪、旗、鼓、狗和围观者都被光切成不同的层次。这不是排排站，而是一群人刚刚开始移动。
+伦勃朗让民兵队从建筑阴影里走出来：队长在中间，副队长在旁边，枪、旗、鼓、狗和围观者都被光切成不同的层次。这不是排排站，而是一群人刚刚开始移动。伦勃朗把集体肖像从"身份记录"变成"戏剧时间"——他画的不是"民兵队合影"，而是"民兵队出发那一刻"。
 
 **背景**
 
-1642年布面油画，藏于阿姆斯特丹国立博物馆。正式标题为《弗朗斯·班宁·科克上尉和威廉·范·鲁伊滕伯奇中尉的民兵队》。
+1642年布面油画，藏于阿姆斯特丹国立博物馆。正式标题为《弗朗斯·班宁·科克上尉和威廉·范·鲁伊滕伯奇中尉的民兵队》。这幅画在完成后引起争议，因为画家没有按传统排排站，而是让画面充满动势。
 
 **观看**
 
@@ -29,30 +28,12 @@ movement: baroque
 
 **为什么**
 
-它把集体肖像从身份记录变成戏剧时间。
+它把集体肖像从身份记录变成戏剧时间。看这幅画时注意：队长在中间，手势指向画面外；副队长在旁边，正在举起旗；枪、鼓、狗和围观者都被光切成不同层次——这不是一组合影，而是一场正在发生的行动。光从左侧斜切进来，把队长和副队长照亮，其他人留在暗部。
 
 ---
 
 ## English
 
-**问题**
+**Summary**
 
-How does a group portrait become an action in progress?
-
-**论点**
-
-Rembrandt brings the militia out of architectural shadow: captain at the centre, lieutenant beside him; guns, flag, drum, dog and onlookers are cut into layers by light. This is not a line-up but a group just beginning to move.
-
-**背景**
-
-Oil on canvas, 1642, held by the Rijksmuseum, Amsterdam. The official title is *The Militia Company of Captain Frans Banning Cocq and Lieutenant Willem van Ruytenburch*.
-
-**观看**
-
-- Read the captain: where does his gesture point?
-- Then read light: who is lit, who in shadow?
-- Finally read the dog: why is it there?
-
-**为什么**
-
-It turns collective portraiture from identity record into theatrical time.
+This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.

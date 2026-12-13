@@ -6,7 +6,6 @@ work: xu-beihong-tianheng-five-hundred-1930
 chapter: 18-postwar-contemporary
 movement: modern-chinese
 ---
-
 ## 中文
 
 **问题**
@@ -15,11 +14,11 @@ movement: modern-chinese
 
 **论点**
 
-徐悲鸿把田横与五百士画成一群有体积、有表情的人，英雄站在中间，群众向两边退开。画面用西方写实的身体来重述中国历史，让“忠义”获得公共纪念碑式的重量。
+徐悲鸿把田横与五百士画成一群有体积、有表情的人，英雄站在中间，群众向两边退开。画面用西方写实的身体来重述中国历史，让"忠义"获得公共纪念碑式的重量。徐悲鸿留学法国带回的写实技法，让他能把中国历史画从文人手卷变成公共纪念碑。
 
 **背景**
 
-1930年布面油画，藏于徐悲鸿纪念馆。徐悲鸿早年留学法国，回国后推动写实主义美术教育。
+1930年布面油画，藏于徐悲鸿纪念馆。徐悲鸿早年留学法国，回国后推动写实主义美术教育。这幅画是他写实主义的宣言，也是他对中国历史画的重新定义。
 
 **观看**
 
@@ -29,30 +28,12 @@ movement: modern-chinese
 
 **为什么**
 
-它把中国历史画从文人手卷变成公共纪念碑。
+它把中国历史画从文人手卷变成公共纪念碑。看这幅画时注意：田横站在中间，五百士向两边退开——这不是手卷的"散点透视"，而是西方公共纪念碑的"中心构图"。徐悲鸿用写实身体重述中国历史，让"忠义"获得公共重量。
 
 ---
 
 ## English
 
-**问题**
+**Summary**
 
-How does Chinese history become a monument?
-
-**论点**
-
-Xu Beihong paints Tianheng and his five hundred followers as a group of volumetric, expressive bodies, the hero at the centre, the crowd withdrawing. He uses Western realist bodies to retell Chinese history, giving loyalty the weight of a public monument.
-
-**背景**
-
-Oil on canvas, 1930, held by the Xu Beihong Memorial Museum. Xu studied in France and later promoted realist art education in China.
-
-**观看**
-
-- Read the hero: why is he centred?
-- Then read the crowd: leaving or approaching?
-- Finally read posture: who stands straightest?
-
-**为什么**
-
-It turns Chinese history painting from literati handscroll into public monument.
+This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.

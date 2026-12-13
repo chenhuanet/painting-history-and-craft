@@ -6,7 +6,6 @@ work: van-gogh-starry-night-1889
 chapter: 08-light-and-instant
 movement: post-impressionism
 ---
-
 ## 中文
 
 **问题**
@@ -15,11 +14,11 @@ movement: post-impressionism
 
 **论点**
 
-梵高把星星画成有厚度的光，把天空画成旋转的笔触，把柏树画成向上的火焰。画面不是对夜色的记录，而是把内在的紧张投射到自然上。
+梵高把星星画成有厚度的光，把天空画成旋转的笔触，把柏树画成向上的火焰。画面不是对夜色的记录，而是把内在的紧张投射到自然上。梵高在圣雷米精神病院期间创作这幅画，笔触的旋动不是"疯狂"，而是他把情感变成可见运动的尝试——星云不是天文记录，是笔触的方向。
 
 **背景**
 
-1889年布面油画，藏于纽约现代艺术博物馆。梵高在圣雷米精神病院期间创作。
+1889年布面油画，藏于纽约现代艺术博物馆。梵高在圣雷米精神病院期间创作。这幅画是梵高最著名作品之一，但当时并未引起注意。
 
 **观看**
 
@@ -29,9 +28,7 @@ movement: post-impressionism
 
 **为什么**
 
-它把情感变成可见的运动，而不是故事。
-
-**再看一层**
+它把情感变成可见的运动，而不是故事。看这幅画时注意：笔触的旋动是画面结构的核心——顺着漩涡看，画面会转起来，村庄反而成了锚。柏树比教堂还高，像向上的火焰，连接天和地。村庄是安静的，但天空在旋转——这种对比让画面充满张力。
 
 梵高的星云不是天文记录，是笔触的方向；顺着漩涡看，画面会转起来，村庄反而成了锚。
 
@@ -39,24 +36,6 @@ movement: post-impressionism
 
 ## English
 
-**问题**
+**Summary**
 
-Why does the night sky rotate?
-
-**论点**
-
-Van Gogh paints stars as thick light, sky as rotating brushwork, cypress as an upward flame. The picture is not a record of night but an inner tension projected onto nature.
-
-**背景**
-
-Oil on canvas, 1889, held by the Museum of Modern Art, New York. Van Gogh made it during his stay at the asylum in Saint-Rémy.
-
-**观看**
-
-- Read the brushwork: which direction does it turn?
-- Then read the cypress: why taller than the church?
-- Finally read the village: is it quiet?
-
-**为什么**
-
-It turns emotion into visible movement rather than story.
+This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.

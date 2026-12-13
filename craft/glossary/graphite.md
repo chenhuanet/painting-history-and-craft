@@ -18,10 +18,23 @@ title_en: Graphite
 
 别用嘴吹铅屑，会弄到脸上。
 
+**材料与历史**
+
+石墨铅笔芯由石墨与黏土按比例烧制：H 系硬而淡，B 系软而黑。十八世纪石墨矿发现后，素描工具才真正普及。
+
+**操作提醒**
+
+暗部先用硬铅排线再压深，全部软铅会反光发灰。修改先可塑橡皮提亮，猛擦会压死纸纹。
 ---
 
 ## English
 
 **Definition**
 
-Pencil material for fine line.
+Pencil leads made of graphite mixed with clay: more H, harder and lighter; more B, softer and blacker. Hard leads suit fine lines and underdrawing; soft leads suit large dark areas but reflect easily. Graphite adheres better than charcoal but is still rubbed by hands; spray a thin fixative layer after finishing. For corrections, lift with a kneaded eraser first, then clean edges with a hard eraser; scrubbing hard presses the paper tooth dead.
+
+For darks, do not rub only with soft leads: lay hard-lead lines first, then deepen with soft. All soft leads make the picture reflect and go grey.
+
+**Materials and history**
+
+Graphite pencil leads are fired from graphite and clay in proportion: H grades are hard and light, B grades soft and black. Only after the graphite mine was discovered in the eighteenth century did drawing tools truly spread.

@@ -18,8 +18,9 @@ title_en: Katsushika Hokusai
 
 **小传**
 
-- 葛饰北斋是浮世绘最著名的画家，也是最长寿、最多产的一位。他画富士山、海浪、桥、瀑布、幽灵和漫画，晚年自称“画狂老人”。他说自己到七十岁才略懂画理，九十岁才敢说真正会画。
+- 葛饰北斋是浮世绘最著名的画家，也是最长寿、最多产的一位。他画富士山、海浪、桥、瀑布、幽灵和漫画，晚年自称「画狂老人」。他说自己到七十岁才略懂画理，九十岁才敢说真正会画。
 - 《神奈川冲浪里》把浪画成一只伸爪的巨兽，三艘船在浪谷里，富士山小得像一个背景注脚。北斋用西方透视和荷兰版画的深蓝，却把画面组织成日本式的装饰：浪的弧线、船的斜线、山的三角形互相咬合。
+- 这组浪出自版画集《富岳三十六景》，把富士山放在各种场景里反复描绘，成为他晚年最著名的系列。普鲁士蓝（贝罗蓝）的进口让深蓝得以大量使用。他的《北斋漫画》记录了无数速写，被视作现代漫画的先声之一，影响远及欧洲。
 
 **说明**
 
@@ -29,11 +30,12 @@ title_en: Katsushika Hokusai
 
 ## English
 
-**小传**
+**Biography**
 
-- Hokusai is the most famous ukiyo-e artist, and the longest-lived and most prolific. He painted Fuji, waves, bridges, waterfalls, ghosts and manga; in old age he called himself 'the old man mad about painting'. He said he began to understand painting at seventy and only dared claim mastery at ninety.
-- *The Great Wave off Kanagawa* turns the wave into a clawed beast, three boats in the trough, Fuji a footnote. Hokusai uses Western perspective and the deep blue of Dutch prints, yet organises the picture as Japanese decoration: wave curve, boat diagonals and mountain triangle interlock.
+- Katsushika Hokusai is the most famous ukiyo-e painter, and the longest-lived and most prolific. He painted Mount Fuji, waves, bridges, waterfalls and ghosts, and in old age called himself the 'old man mad about painting'. He said he only understood the principles of art at seventy, and could truly paint at ninety.
+- The Great Wave off Kanagawa renders the wave as a clawed beast, three boats in the trough, Mount Fuji tiny like a footnote. Hokusai used Western perspective and Dutch-print Prussian blue, yet organised the picture in Japanese decorative fashion.
+- The wave belongs to the series Thirty-Six Views of Mount Fuji, which repeated Fuji in many scenes. Imported Prussian blue allowed deep blue in large quantities, and his manga sketches are seen as a precursor of modern comics.
 
-**说明**
+**Note**
 
-Read the wave: water or claw? Read Fuji: why is it so small?
+Read the wave: is it water or claws? Read Fuji: why is it so small?

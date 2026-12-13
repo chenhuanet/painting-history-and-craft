@@ -18,8 +18,9 @@ title_en: Piet Mondrian
 
 **小传**
 
-- 蒙德里安从荷兰风景画出发，一步步删掉曲线、透视、阴影和混合色，最后只剩横线、竖线和三原色。他把这种关系称为“新造型主义”：水平与垂直代表宇宙的两种基本力量，颜色代表纯粹能量。
+- 蒙德里安从荷兰风景画出发，一步步删掉曲线、透视、阴影和混合色，最后只剩横线、竖线和三原色。他把这种关系称为「新造型主义」：水平与垂直代表宇宙的两种基本力量，颜色代表纯粹能量。
 - 《红、蓝、黄构图》里，红块最大，蓝块在左下，黄块很小；黑线粗一处细一处，像在寻找平衡而不是执行网格。画面没有故事，却要求你长时间观看：每一次视线移动，色块的重力都会改变。
+- 蒙德里安早期受神智学与荷兰风格派影响，认为艺术应指向一种普遍的和谐。他移居巴黎后风格渐趋理性，二战期间迁居纽约，被爵士乐与都市节奏感染，晚年的《百老汇爵士乐》用细碎色点画出城市的律动，把静态平衡变成节奏。
 
 **说明**
 
@@ -29,11 +30,12 @@ title_en: Piet Mondrian
 
 ## English
 
-**小传**
+**Biography**
 
-- Mondrian began with Dutch landscape and gradually deleted curve, perspective, shadow and mixed colour until only horizontals, verticals and three primaries remained. He called this relationship Neo-Plasticism: horizontal and vertical stand for the two basic forces of the universe, colour for pure energy.
-- In *Composition with Red, Blue and Yellow*, red is largest, blue at lower left, yellow very small; black lines are thicker and thinner, seeking balance rather than executing a grid. There is no story, yet the painting asks for prolonged looking: with every shift of attention, the weight of colour changes.
+- Piet Mondrian began from Dutch landscape and step by step removed curves, perspective, shadow and mixed colour, until only horizontals, verticals and primary colours remained. He called this relation Neoplasticism: horizontal and vertical representing two basic cosmic forces, colour representing pure energy.
+- In 'Composition with Red, Blue and Yellow' the red block is largest, blue at lower left, yellow small; black lines vary thick and thin, seeking balance rather than executing a grid. The picture has no story but asks for long looking: each shift of gaze changes the gravity of the blocks.
+- Influenced by theosophy and the De Stijl group, he believed art should point to universal harmony. After moving to New York during the war, he took in jazz and urban rhythm, and late 'Broadway Boogie Woogie' used fine coloured dots to paint the city's pulse.
 
-**说明**
+**Note**
 
-Read balance: which colour weighs most? Which line supports it?
+Read the balance: which colour is heaviest? Which line supports it?

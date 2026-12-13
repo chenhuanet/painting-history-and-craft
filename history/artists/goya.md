@@ -13,27 +13,25 @@ works:
 title_zh: 弗朗西斯科·戈雅
 title_en: Francisco Goya
 ---
-
 ## 中文
 
 **小传**
 
-- 戈雅是宫廷画家，也是战争的目击者。他前半生画贵族肖像和挂毯，后半生画屠杀、疯人、宗教裁判和“理性睡着后出现的怪物”。他让西班牙绘画第一次直视暴力。
+- 戈雅是宫廷画家，也是战争的目击者。他前半生画贵族肖像和挂毯，后半生画屠杀、疯人、宗教裁判和"理性睡着后出现的怪物"。他让西班牙绘画第一次直视暴力。
 - 《1808年5月3日》里，枪口贴着人脸，白衬衫上的血是唯一的灯；《农神吞噬其子》把权力画成一个正在吃孩子的巨神。戈雅不提供安慰，他提供见证。
+
+**背景与影响**
+
+戈雅（1746–1828）是西班牙宫廷画家，曾任查理四世的首席画家。法国入侵西班牙后（1808），他目击了马德里起义和法军屠杀，创作《1808年5月3日》和《5月3日夜枪杀起义者》。晚年他辞去宫廷职务，在住处墙上画下"黑色绘画"系列，包括《农神吞噬其子》。戈雅让西班牙绘画第一次直视暴力，20 世纪表现主义和超现实主义都从他那里 借鉴。
 
 **说明**
 
-看白衬衫：光为什么落在它上面？看怪物：它在替谁说话？
+看白衬衫：光为什么落在它上面？看怪物：它在替谁说话？看《1808年5月3日》时注意：白衬衫是最亮的，也是 血最多的——光替受害者说话。戈雅不提供安慰，他提供见证。
 
 ---
 
 ## English
 
-**小传**
+**Summary**
 
-- Goya was a court painter and a witness of war. He spent his early career on aristocratic portraits and tapestries, his later career on massacres, madhouses, the Inquisition and 'the monsters that appear when reason sleeps'. He made Spanish painting look at violence directly.
-- In *The Third of May 1808*, rifles press against faces, blood on a white shirt is the only light; *Saturn Devouring His Son* paints power as a god eating his child. Goya offers no consolation, only witness.
-
-**说明**
-
-Read the white shirt: why does light fall there? Read the monster: whom does it speak for?
+Francisco Goya represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.

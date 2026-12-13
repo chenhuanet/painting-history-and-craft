@@ -18,10 +18,21 @@ title_en: Egg Tempera
 
 板面越平，薄涂层越匀。
 
+**历史语境**
+
+蛋彩是中世纪与文艺复兴早期的主流画种：扬·凡·爱克等人改良技法，木板底料与细密笔触是其标志。它干后防水、颜色哑光，适合精细刻画，但层与层之间要等干。
+
+**操作提醒**
+
+蛋黄比例影响流动性与膜强度，先用小样测试；手上有油会让下一笔缩边，画前洗净擦干。
 ---
 
 ## English
 
 **Definition**
 
-Pigment bound with egg yolk.
+Pigment with egg yolk (sometimes whole egg) as binder, usually painted on primed panels. It dries fast, is water-insoluble after drying, and has matte colour and clear edges, suiting fine strokes and layered glazing. The yolk must be diluted with water or vinegar: the ratio affects flow and film strength. It cannot be applied thick like oil; thick cracks. Errors can be wiped with a damp cloth while wet; once dry, removal is hard.
+
+The yolk film fears oil: a trace of oil on the hand makes the next stroke lift at the edge. Wash with soap and dry before painting; do not touch your face with painted hands.
+
+Mixed egg tempera should be used the same day; if it smells, discard it; do not save it.

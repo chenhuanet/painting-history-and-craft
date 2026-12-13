@@ -17,8 +17,9 @@ title_en: Shitao
 
 **小传**
 
-- 石涛是清初“四僧”之一，明宗室后裔，国破后出家，晚年定居扬州，以卖画为生。他主张“搜尽奇峰打草稿”，反对只临摹古人；他的山水常常湿、乱、满，却有自己的呼吸。
-- 《黄山三十六峰图》把黄山的峰、云、松压成一团运动的墨，峰与峰之间没有清楚的边界，只有墨色的呼吸。石涛的“个体”不是孤傲，而是不肯把自然写成别人的模板。
+- 石涛是清初「四僧」之一，明宗室后裔，国破后出家，晚年定居扬州，以卖画为生。他主张「搜尽奇峰打草稿」，反对只临摹古人；他的山水常常湿、乱、满，却有自己的呼吸。
+- 《黄山三十六峰图》把黄山的峰、云、松压成一团运动的墨，峰与峰之间没有清楚的边界，只有墨色的呼吸。石涛的「个体」不是孤傲，而是不肯把自然写成别人的模板。
+- 石涛留下画学著作《苦瓜和尚画语录》，提出「一画」之法与「我用我法」的主张，强调画家应自成一法而非摹古。他与弘仁、髡残、朱耷并称四僧，把明遗民的孤愤与个性解放注入山水，对扬州画派与近代绘画都有深远影响，被视为中国绘画史上最具现代感、最接近表现主义的画家之一。
 
 **说明**
 
@@ -28,11 +29,12 @@ title_en: Shitao
 
 ## English
 
-**小传**
+**Biography**
 
-- Shitao was one of the 'Four Monks' of the early Qing, a Ming royal descendant who became a monk after the dynasty fell and later lived in Yangzhou selling paintings. He argued for 'searching all strange peaks to make a draft' and opposed mere copying of ancients; his landscapes are wet, crowded and full, yet breathe.
-- *Thirty-six Peaks of Mount Huang* presses Huangshan's peaks, clouds and pines into a moving mass of ink; there are no clear borders between peaks, only the breathing of ink. Shitao's 'individuality' is not aloofness but a refusal to turn nature into someone else's template.
+- Shitao was one of the four early Qing monks, a descendant of the Ming imperial house who became a monk after the dynastic fall, settling in Yangzhou in old age and painting for a living. He argued for 'searching all the strange peaks for drafts' and against mere copying of the ancients; his landscapes are often wet, dense and full, yet breathe.
+- 'The Thirty-Six Peaks of Huangshan' compresses peaks, clouds and pines into one moving mass of ink, with no clear boundary between peaks, only the breathing of ink tone. Shitao's individuality is not pride but refusal to write nature as someone else's template.
+- He left the treatise 'Comments on Painting', proposing the 'One Stroke' method and 'using my own method', insisting painters should found their own law rather than copy the ancients. His Ming-loyalist pathos and drive toward selfhood deeply influenced later painting.
 
-**说明**
+**Note**
 
-Read peaks and clouds: where do the boundaries disappear?
+Read the peaks and clouds: where does the boundary dissolve?

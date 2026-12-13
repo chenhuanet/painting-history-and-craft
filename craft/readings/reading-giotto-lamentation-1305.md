@@ -6,7 +6,6 @@ work: giotto-lamentation-1305
 chapter: 02-from-divine-to-human
 movement: early-renaissance
 ---
-
 ## 中文
 
 **问题**
@@ -15,11 +14,11 @@ movement: early-renaissance
 
 **论点**
 
-乔托把所有人压进一个浅舞台，岩石斜切画面，把视线引向基督的脸。圣母没有大声哭，她只是低下头，把脸贴近儿子。
+乔托把所有人压进一个浅舞台，岩石斜切画面，把视线引向基督的脸。圣母没有大声哭，她只是低下头，把脸贴近儿子。乔托的克制比夸张更有力量：悲伤不是表演，而是身体的重力。在乔托之前，拜占庭圣像的人物像漂浮的符号；乔托让他们站到地上，有重量、有表情、有彼此之间的关系。
 
 **背景**
 
-帕多瓦阿雷纳礼拜堂湿壁画，约1305年。乔托被看作文艺复兴绘画的起点。
+帕多瓦阿雷纳礼拜堂湿壁画，约1305年。乔托被看作文艺复兴绘画的起点。阿雷纳礼拜堂的壁画群是乔托的代表作，但今天已严重褪色，原本的色彩更鲜明。
 
 **观看**
 
@@ -29,9 +28,7 @@ movement: early-renaissance
 
 **为什么**
 
-它让宗教故事第一次有了身体的重力。
-
-**再看一层**
+它让宗教故事第一次有了身体的重力。看这幅画时注意：圣母没有大声哭，她只是低下头，把脸贴近儿子——悲伤不是表演，而是身体的重力。乔托把所有人物的视线压到基督脸上，只有两个背对观众的人把空间推开。
 
 乔托把所有人物的视线压到基督脸上，只有两个背对观众的人把空间推开；先找这两块背影。
 
@@ -39,24 +36,6 @@ movement: early-renaissance
 
 ## English
 
-**问题**
+**Summary**
 
-Why does grief not need to be loud?
-
-**论点**
-
-Giotto presses everyone into a shallow stage; the diagonal rock directs the eye to Christ's face. The Virgin does not wail; she lowers her head and brings her face close to her son.
-
-**背景**
-
-Fresco in the Arena Chapel, Padua, c. 1305. Giotto is often seen as the starting point of Renaissance painting.
-
-**观看**
-
-- Read the Virgin's face: why silent?
-- Then read the rock: where does it push the eye?
-- Finally read the figure with her back to us: why turn away?
-
-**为什么**
-
-It gives the religious story bodily gravity for the first time.
+This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.

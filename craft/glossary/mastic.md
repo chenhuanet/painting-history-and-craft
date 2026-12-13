@@ -18,10 +18,25 @@ title_en: Mastic
 
 瓶子避光放，别放窗台。
 
+**历史与特性**
+
+乳香树脂自古地中海地区即被使用，是历史光油研究的重要对象。它比达玛更脆、更易黄变，现代新画极少使用，主要出现在老画修复与光油分析中。
+
+**操作提醒**
+
+老画去光油前先做溶解测试，确定层序；乳香溶解行为与达玛不同，溶剂选择要谨慎。瓶子避光存放。
 ---
 
 ## English
 
-**Definition**
+**Definition
 
-Another natural resin for varnish.
+A natural resin collected from the mastic tree, dissolved in turpentine as varnish. It is more brittle and yellows more easily than dammar, but gives special gloss to certain old pictures. Museums rarely use it for new paintings; it is met more often when studying historic varnishes. Removing mastic varnish requires great care: its dissolution behaviour differs from dammar, and too strong a solvent damages the paint layer.
+
+Do not use mastic varnish for new paintings: it is more brittle than dammar. If an old picture has multiple varnish layers, do a solubility test first to decide which layer to remove first.
+
+Mastic varnish is hard to remove evenly once yellowed; before varnishing an old painting, first ask whether there was varnish originally and which resin it was.
+
+**History and properties**
+
+Mastic resin has been used since ancient Mediterranean times and is an important object of historic varnish research. It is more brittle and yellows more easily than dammar; modern new paintings rarely use it, appearing mainly in old-picture restoration and varnish analysis. Before removing varnish from an old painting, do a solubility test to determine layer order; keep the bottle away from light.

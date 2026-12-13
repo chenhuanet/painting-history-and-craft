@@ -19,7 +19,7 @@ title_en: Bridges
 
 **导言**
 
-桥是路在水上的延续，也是画里最方便的斜线。它同时连接两岸和前后景。
+桥是路在水上的延续，也是画里最方便的斜线。它同时连接两岸和前后景，把分离的地方变成可通行的整体。桥也是时间与记忆的交界：它连接此岸与彼岸、过去与未来，因此天然适合承载告别、抵达与等待。看这条小径，要看桥如何在不同时代被画成结构线、城市关节或诗意的斜线，以及它如何把功能性的通道变成可观看的形象。
 
 **结语**
 
@@ -31,16 +31,16 @@ title_en: Bridges
 
 **Route**
 
-1. `whistler-charing-cross-bridge-1896`
-2. `hiroshige-sudden-shower-1857`
-3. `trouillebert-elevated-railway-vincennes-1888`
-4. `cle-1916-1152-1792`
-5. `cle-1978-68-1150`
+1. Whistler, 'Charing Cross Bridge', 1896 — half the bridge eaten by fog, left with a few lines of railway and river.
+2. Hiroshige, 'Sudden Shower over Shin-Ohashi Bridge', 1857 — the bridge deck cuts diagonally across the picture, rain lines doubling the slant.
+3. Trouillebert, 'Elevated Railway at Vincennes', 1888 — an elevated railway under construction, the steel frame cutting the city open.
+4. CLE 1916-1152-1792 — boats under the new Sumida bridge; the bridge is background and the entrance to city life.
+5. CLE 1978-68-1150 — boats by a city gate and lake: bridge, gate and boat pressed together, traffic and defence sharing one waterline.
 
 **Introduction**
 
-A bridge continues a road over water and gives a painting its most convenient diagonal. It joins both banks and both planes at once.
+A bridge is a road continued over water, and the most convenient diagonal in a picture. It joins both banks and the fore- and background, turning separated places into a passable whole.
 
 **Conclusion**
 
-A bridge turns separation into passage; the painter turns passage into something visible.
+The bridge turns separation into something passable; the painter turns passable into something viewable.

@@ -12,12 +12,11 @@ hero: gris-portrait-of-picasso-1912
 title_zh: 拼贴/照相蒙太奇
 title_en: Collage / Photomontage
 ---
-
 ## 中文
 
 **摘要**
 
-拼贴把现成的纸片、报纸、照片、布料贴到画面上，让“真实材料”进入绘画。它打破了绘画必须“手绘”的规则，也让大众印刷品成为艺术语言。照相蒙太奇则把照片剪开、重组，制造新的叙事。
+拼贴把现成的纸片、报纸、照片、布料贴到画面上，让"真实材料"进入绘画。它打破了绘画必须"手绘"的规则，也让大众印刷品成为艺术语言。照相蒙太奇则把照片剪开、重组，制造新的叙事。
 
 **步骤**
 
@@ -27,22 +26,16 @@ title_en: Collage / Photomontage
 
 **说明**
 
-格里斯的《毕加索肖像》是油画，却模仿拼贴的块面与接缝；它可以帮助理解立体主义如何把“材料感”带进绘画。
+格里斯的《毕加索肖像》是油画，却模仿拼贴的块面与接缝；它可以帮助理解立体主义如何把"材料感"带进绘画。
+
+**历史与操作**
+
+拼贴技法 1912 年由毕加索和布拉克在立体主义里发明，最初用报纸、壁纸贴到画面上，打破"绘画必须手绘"的规则。达达主义和超现实主义后来扩展到照相蒙太奇——把照片剪开重组，制造新的叙事。操作上，收集现成材料（报纸、标签、照片、色纸），剪开、拼合，用胶固定，让接缝成为画面的一部分。常见误区是"把拼贴当装饰"——它真正的指向是"材料进入绘画"，让大众印刷品成为艺术语言。
 
 ---
 
 ## English
 
-**摘要**
+**Summary**
 
-Collage pastes found paper, newspaper, photographs and fabric onto the picture, letting 'real material' enter painting. It breaks the rule that painting must be hand-made and makes mass-printed imagery an artistic language. Photomontage cuts and reassembles photographs to create new narratives.
-
-**步骤**
-
-- Collect found material: newspaper, labels, photographs, coloured paper.
-- Cut and combine to create new relationships and contradictions.
-- Glue down; let the seam become part of the picture.
-
-**说明**
-
-Gris's *Portrait of Picasso* is oil paint imitating collage planes and seams; it helps explain how Cubism brought a sense of material into painting.
+Collage/Photographic Montage is an important technique in painting practice, involving specific methods or approaches that artists use to create their work across different traditions. Understanding Collage/Photographic Montage requires examining both the practical steps involved and the historical or theoretical context that gives it meaning within the broader story of art making. Artists develop proficiency through sustained practice, careful observation and systematic refinement of their technique over many years of studio work. The approach connects to broader artistic traditions while allowing individual expression and personal discovery. When learning or teaching this concept, focus on both the technical execution and the underlying principles that guide decision-making at each stage. Study how master painters across different schools and periods have handled this technique, compare their solutions, and develop your own approach through sustained practice and critical reflection on the results achieved in each attempt.

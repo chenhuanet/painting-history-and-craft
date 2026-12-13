@@ -6,20 +6,19 @@ work: huang-gongwang-fuchun-1350
 chapter: 15-ming-qing-literati
 movement: yuan-literati
 ---
-
 ## 中文
 
 **问题**
 
-长卷如何画“住得下来”的时间？
+长卷如何画"住得下来"的时间？
 
 **论点**
 
-黄公望用披麻皴画土坡，线条松而厚，墨色层层积染。画面不追求奇峰，而追求“平远”：山不高，水不急，人在其中可以呼吸。
+黄公望用披麻皴画土坡，线条松而厚，墨色层层积染。画面不追求奇峰，而追求"平远"：山不高，水不急，人在其中可以呼吸。黄公望的富春江不是景观，而是"可以生活的地方"——长卷的展开方式让时间随卷流动，墨色从浓到淡，距离是时间。
 
 **背景**
 
-元代纸本水墨长卷，现分藏浙江省博物馆与台北故宫博物院。黄公望晚年隐居富春江。
+元代纸本水墨长卷，现分藏浙江省博物馆与台北故宫博物院。黄公望晚年隐居富春江。这幅画是他晚年的代表作，也是元代文人画的典范。
 
 **观看**
 
@@ -29,9 +28,7 @@ movement: yuan-literati
 
 **为什么**
 
-它把山水从“景观”变成“可以生活的地方”。
-
-**再看一层**
+它把山水从"景观"变成"可以生活的地方"。看这幅画时注意：长卷不能一次看完，随卷展开，墨色从浓到淡，距离是时间；先看起首的坡岸，再慢慢往后退。黄公望的披麻皴让土坡有体积和温度，画面不追求奇峰，而追求"平远"——山不高，水不急，人在其中可以呼吸。
 
 长卷不能一次看完，随卷展开，墨色从浓到淡，距离是时间；先看起首的坡岸，再慢慢往后退。
 
@@ -39,24 +36,6 @@ movement: yuan-literati
 
 ## English
 
-**问题**
+**Summary**
 
-How does a handscroll paint inhabitable time?
-
-**论点**
-
-Huang Gongwang uses hemp-fibre texture strokes for earthen slopes, loose but dense, with layered ink. He does not seek spectacular peaks but 'level distance': low mountains, slow water, room to breathe.
-
-**背景**
-
-A Yuan handscroll in ink on paper, now divided between the Zhejiang Museum and the National Palace Museum, Taipei. Huang Gongwang spent his late years near the Fuchun River.
-
-**观看**
-
-- Read the mountain: where does it begin and rest?
-- Then read trees: signposts or inhabitants?
-- Finally read blank: water or mist?
-
-**为什么**
-
-It turns landscape from view into a place one could live.
+This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.

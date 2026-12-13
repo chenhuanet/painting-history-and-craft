@@ -18,10 +18,31 @@ title_en: Mould
 
 戴好口罩。
 
+**成因与处理**
+
+霉是环境问题的信号：潮湿、温暖、通风不良是三个必要条件。发现霉先隔离降湿，孢子比菌斑本身更危险。
+
+**操作提醒**
+
+不要干刷、不要用吹风机吹，气流会扩散孢子；也不要放进密封箱。戴手套口罩，交给修复师处理。
 ---
 
 ## English
 
-**Definition**
+**Definition
 
-Fungal growth in damp conditions.
+Mould grows in damp, warm, poorly ventilated environments, common on canvas backs, paper, wooden frames and murals. It first appears as black, green or white spots; in severe cases it rots fibres. If mould is found, do not dry-brush — spores will scatter. Isolate the work, lower humidity, wear gloves and mask, then let a restorer handle it. Alcohol only kills the surface; it does not solve internal damp.
+
+Mould spots fade when dry, but spores remain; do not use a hair dryer — airflow carries spores to other works.
+
+Do not put a mouldy painting into a sealed box; first isolate, lower humidity, wear gloves, then call a restorer.
+
+Wear a mask properly.
+
+**Causes and treatment**
+
+Mould is a signal of environmental problems: damp, warmth and poor ventilation are the three necessary conditions. On finding mould, isolate and lower humidity first; spores are more dangerous than the spots themselves.
+
+**Operating reminders**
+
+Do not dry-brush or blow with a dryer — airflow spreads spores; do not put in a sealed box. Wear gloves and mask, and hand to a restorer.

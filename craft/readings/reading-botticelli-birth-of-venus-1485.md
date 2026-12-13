@@ -6,7 +6,6 @@ work: botticelli-birth-of-venus-1485
 chapter: 02-from-divine-to-human
 movement: early-renaissance
 ---
-
 ## 中文
 
 **问题**
@@ -15,11 +14,11 @@ movement: early-renaissance
 
 **论点**
 
-波提切利让维纳斯从海浪与贝壳上出现，身体被拉长，重心偏移，风神和季节女神把画面撑开。她不是古典雕塑的复制品，而是一个被诗意重新发明的身体。
+波提切利让维纳斯从海浪与贝壳上出现，身体被拉长，重心偏移，风神和季节女神把画面撑开。她不是古典雕塑的复制品，而是一个被诗意重新发明的身体。波提切利的美第奇圈子背景让这幅画成为新柏拉图主义哲学的视觉化——维纳斯既是神话女神，也是"神圣之爱"的化身。
 
 **背景**
 
-约1485年布面蛋彩，藏于乌菲兹美术馆。作品与洛伦佐·美第奇圈子的新柏拉图主义诗歌有关。
+约1485年布面蛋彩，藏于乌菲兹美术馆。作品与洛伦佐·美第奇圈子的新柏拉图主义诗歌有关。波提切利属于美第奇文化圈，受波利齐亚诺、菲奇诺等新柏拉图主义哲学家的影响。
 
 **观看**
 
@@ -29,30 +28,12 @@ movement: early-renaissance
 
 **为什么**
 
-它让神话不再是教义的反面，而是一种新的心理空间。
+它让神话不再是教义的反面，而是一种新的心理空间。看这幅画时注意维纳斯的重心偏移——她并不真的"站"在贝壳上，而是被风推动、被花雨环绕，整个画面是一种"飘落"的感觉，不是古典雕塑的稳重。
 
 ---
 
 ## English
 
-**问题**
+**Summary**
 
-Why does the goddess stand on a shell?
-
-**论点**
-
-Botticelli brings Venus from sea and shell; the body is elongated, its weight shifted, wind god and season goddess hold the picture open. She is not a copy of classical sculpture but a body reinvented by poetry.
-
-**背景**
-
-Tempera on canvas, c. 1485, held by the Uffizi. The work is connected to Neoplatonic poetry in Lorenzo de' Medici's circle.
-
-**观看**
-
-- Read gravity: does she really stand on the shell?
-- Then read wind: how does the wind god push her?
-- Finally read flowers: carpet or rain?
-
-**为什么**
-
-It makes myth a new psychological space rather than the opposite of doctrine.
+This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.

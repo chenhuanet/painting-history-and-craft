@@ -19,7 +19,8 @@ title_en: Vincent van Gogh
 **小传**
 
 - 梵高只画了十年，却改变了绘画的方向。他用厚涂、旋转的笔触和纯色，把情绪直接画进画面：麦田会燃烧，夜空会流动，向日葵的黄色厚到可以投下阴影。
-- 《星月夜》的星星有燃烧的晕圈，柏树像黑色的火苗，村庄在下面安静地睡。梵高不是画“夜空”，而是画“看见夜空时的我”。他的书信和画一样重要：它们让我们知道，每一笔都是思考过的。
+- 《星月夜》的星星有燃烧的晕圈，柏树像黑色的火苗，村庄在下面安静地睡。梵高不是画「夜空」，而是画「看见夜空时的我」。他的书信和画一样重要：它们让我们知道，每一笔都是思考过的。
+- 梵高先在荷兰画农民，后到巴黎接触印象派与点彩，最终在法国南部阿尔勒形成自己的风格。他一生只卖出一两张画，靠弟弟提奥的经济支持。他与高更在阿尔勒的共处以冲突告终，最终在瓦兹河畔自尽，三十多岁便去世，却在死后深刻影响了表现主义。
 
 **说明**
 
@@ -29,11 +30,12 @@ title_en: Vincent van Gogh
 
 ## English
 
-**小传**
+**Biography**
 
-- Van Gogh painted for only ten years, yet changed the direction of painting. He uses impasto, swirling strokes and pure colour to put emotion directly on canvas: wheat fields burn, night skies flow, sunflower yellow is thick enough to cast a shadow.
-- In *The Starry Night*, stars have burning halos, the cypress is a black flame, the village sleeps below. Van Gogh does not paint 'the night sky' but 'me seeing the night sky'. His letters matter as much as his paintings: they show that every mark was thought.
+- Van Gogh painted for only ten years yet changed the direction of painting. He used impasto, swirling strokes and pure colour to paint emotion directly into the picture: wheat fields burn, night skies flow, and the yellow of sunflowers is thick enough to cast shadow.
+- In 'The Starry Night' the stars have burning haloes, the cypress like black flame, the village sleeping quietly below. Van Gogh does not paint the night sky but 'the me who sees the night sky'. His letters matter as much as his paintings: they show every stroke was thought through.
+- He first painted peasants in the Netherlands, then Impressionism and pointillism in Paris, finally finding his style in Arles in the south of France. He sold little in life, supported by his brother Theo, and after conflict with Gauguin took his own life in his thirties, yet profoundly influenced Expressionism after death.
 
-**说明**
+**Note**
 
-Read the stroke: is it rotating? Read the yellow: why does it seem to glow?
+Read the strokes: are they swirling? Read the yellow: why does it seem to glow?

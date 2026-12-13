@@ -23,7 +23,7 @@ title_en: Yuan Literati Landscape
 
 **摘要**
 
-元代文人山水是汉族士人在异族统治下建立的精神领地。黄公望、倪瓒、吴镇、王蒙把画当作日记、书信和哲学：山是避难所，水是距离，空白是拒绝。笔墨不再描摹地形，而是留下一个人的性格、师承和疲惫。
+元代文人山水是汉族士人在异族统治下建立的精神领地。黄公望、倪瓒、吴镇、王蒙把画当作日记、书信和哲学：山是避难所，水是距离，空白是拒绝。笔墨不再描摹地形，而是留下一个人的性格、师承和疲惫。元朝取消科举一段时间，许多士人转以书画自遣，山水画于是从「再现自然」转向「表达自我」。文人画家在画上题诗、钤印、互赠，绘画成为文人社交与自我确认的媒介；一幅画的价值不在「像不像」，而在「有没有士气」。这种观念深刻塑造了此后六百年的中国绘画评价标准，也传到日本、朝鲜，形成东亚文人画的共同传统。
 
 **特征**
 
@@ -41,18 +41,18 @@ title_en: Yuan Literati Landscape
 
 ## English
 
-**摘要**
+**Summary**
 
-Yuan literati landscape is a spiritual territory built by Han scholars under foreign rule. Huang Gongwang, Ni Zan, Wu Zhen and Wang Meng use painting as diary, letter and philosophy: mountain as refuge, water as distance, blank silk as refusal. Brush and ink no longer map terrain; they record personality, lineage and fatigue.
+Yuan literati landscape was a spiritual territory built by Han scholars under foreign rule. Huang Gongwang, Ni Zan, Wu Zhen and Wang Meng treated painting as diary, letter and philosophy: mountain as refuge, water as distance, blank as refusal. Brushwork no longer described terrain but left a person's character, lineage and weariness. As the exams lapsed, many turned to painting to occupy the mind, so landscape shifted from 'representing nature' to 'expressing the self'.
 
-**特征**
+**Features**
 
-- Brushwork independent: texture strokes, wet and dry, dark and light matter more than terrain.
-- Emptiness as place: no water, no cloud — blank silk is water and cloud.
-- Personality as style: Ni Zan's coldness, Huang Gongwang's density, Wang Meng's intricacy are personalities.
+- Brushwork stands alone: texture strokes, wetness, dryness and gradation matter more than terrain.
+- Emptiness as realm: no water, no clouds painted; the blank is water and cloud.
+- Personality as style: Ni Zan's cold, Huang's thickness, Wang's density are all character.
 
-**观看**
+**Viewing**
 
-- Read the brush: dry, wet, dark, light — which mark is most like the painter?
-- Read emptiness: water, cloud or refusal?
-- Read inscriptions: who writes on the painting, and what is their relation to the painter?
+- Read the brush: dry, wet, thick or pale—which stroke is most like the painter?
+- Read the blank: water, cloud, or refusal?
+- Read the colophons: who wrote on the painting, and how are they related to the painter?

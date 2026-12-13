@@ -14,10 +14,27 @@ title_en: Futurism
 
 未来主义内部并不统一：博乔尼关心雕塑和空间，巴拉研究光与运动，塞韦里尼更接近立体主义；宣言的政治狂热和画面的形式实验要分开看。
 
+**历史语境**
+
+未来主义宣言一九〇九年发表在巴黎报纸上，画家们很快跟进：博乔尼、巴拉、塞韦里尼用分解与重叠表现运动。它把现代都市的速度感变成视觉语言，也留下了与政治狂热纠缠的争议。
+
+**观看要点**
+
+先看斜线与视点的组织，再谈宣言；未来主义的形式实验比口号更持久。
 ---
 
 ## English
 
 **Definition**
 
-Celebrating speed, machines and motion.
+Launched by Marinetti in Italy in 1909, taken up by painters the next year. It praised speed, machines, the city and war, painting simultaneous actions into one picture: a running animal has dozens of legs, cars and houses broken into radiating fragments. Technically it often borrowed Divisionist small strokes, but the purpose was not light but motion. When looking at Futurism, distinguish the frenzy of manifestos from the structure of the picture: the latter is actually very careful about diagonals and viewpoints.
+
+Futurism was not internally unified: Boccioni cared about sculpture and space, Balla studied light and motion, Severini approached Cubism. The political frenzy of the manifestos and the formal experiments of the pictures must be read separately.
+
+**Historical context**
+
+The Futurist manifesto was published in a Paris newspaper in 1909, and painters followed quickly: Boccioni, Balla and Severini used decomposition and overlap to express motion. It turned the speed feel of the modern city into visual language, leaving the controversy of entanglement with political frenzy.
+
+**Viewing points**
+
+Look at the organization of diagonals and viewpoints first, then the manifesto: the formal experiments of Futurism last longer than its slogans.

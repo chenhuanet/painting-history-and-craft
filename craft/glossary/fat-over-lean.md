@@ -16,10 +16,23 @@ title_en: Fat over Lean
 
 如果已经画厚，等完全干透再打磨表面，不要用刀刮到颜料层；刮伤的地方更吸油。
 
+**原理**
+
+肥盖瘦是油画寿命的底线：油多则膜软而韧，油少则膜脆而硬。层序倒置，上层收缩会撕裂下层，几十年后表现为裂纹与起皮。
+
+**操作提醒**
+
+逐层增加油量，每层只加一点；用配方记录而不是凭手感。厚层上不要催干剂，膜会变脆。
 ---
 
 ## English
 
 **Definition**
 
-Oilier layers over leaner ones.
+The basic principle of oil layering: each later layer must contain oil no less than the layer before. Lean paint has little oil and dries fast; fat paint has more oil and dries slowly. If a fat layer is covered by a lean one, the upper layer dries and contracts first, causing cracking and peeling. In practice, the bottom layer is diluted with turpentine, oil or medium is added layer by layer, and the final glaze is the fattest. Do not add large amounts of dryer to a thick layer for speed: the film becomes brittle.
+
+Touch testing is unreliable; record oil amounts by recipe. Increase oil only slightly per layer: do not jump from turpentine straight to thick oil.
+
+**Principle**
+
+Fat-over-lean is the bottom line of oil painting longevity: more oil gives a soft, tough film; less oil gives a brittle, hard one. If the layer order is reversed, upper contraction tears the lower, showing as cracks and peeling decades later.

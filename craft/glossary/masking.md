@@ -18,10 +18,31 @@ title_en: Masking
 
 遮挡液用完马上洗笔，干在笔毛里会结块，笔就废了。
 
+**使用要点**
+
+遮挡是干净边缘的工具：胶带、遮挡液与纸片各有用途。水彩遮挡液伤纸，停留时间越短越好。
+
+**操作提醒**
+
+胶带先在手上去黏性；撕时角度贴近纸面、慢撕。颜料全干再撕，半干最容易带起纸皮。
 ---
 
 ## English
 
-**Definition**
+**Definition
 
-Tape or film protecting an area.
+Blocking areas you do not want coloured with tape, masking fluid or paper, then peeling off after painting to get clean edges. Watercolour masking fluid damages paper: the shorter the stay, the better; choose low-tack tape and remove some stickiness on your hand first. Peel slowly, with the angle close to the paper surface, never pull sharply upward. Peel only when the paint is fully dry; semi-dry paint is most likely to lift paper skin.
+
+Apply masking fluid thin: it forms a continuous film after drying that peels easily; too thick flows into the paper tooth and lifts paper fibres when peeled.
+
+Before peeling tape, warm it briefly with a low-heat dryer to reduce adhesion; but do not overheat, or the paper will curl.
+
+Wash the brush immediately after using masking fluid; dried in the bristles it clumps and ruins the brush.
+
+**Usage points**
+
+Masking is the tool for clean edges: tape, masking fluid and paper each have uses. Watercolour masking fluid damages paper: the shorter the stay, the better.
+
+**Operating reminders**
+
+Remove tape stickiness on the hand first; peel at an angle close to the paper surface, slowly. Peel only when fully dry; semi-dry lifts paper skin.

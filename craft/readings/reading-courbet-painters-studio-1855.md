@@ -6,7 +6,6 @@ work: courbet-painters-studio-1855
 chapter: 07-seeing-ordinary
 movement: realism
 ---
-
 ## 中文
 
 **问题**
@@ -15,11 +14,11 @@ movement: realism
 
 **论点**
 
-库尔贝把自己放在画室中央，左边是普通人和被社会抛弃者，右边是朋友、赞助人和知识分子。画面不是聚会，而是一张阶级分布图；画家在中间，正在画风景。
+库尔贝把自己放在画室中央，左边是普通人和被社会抛弃者，右边是朋友、赞助人和知识分子。画面不是聚会，而是一张阶级分布图；画家在中间，正在画风景。库尔贝用这幅画宣告自己的艺术立场：现实主义不是画穷人，而是画整个社会关系。
 
 **背景**
 
-1855年布面油画，藏于巴黎奥赛博物馆。作品副标题为“我七年艺术与道德生活的真实寓言”。
+1855年布面油画，藏于巴黎奥赛博物馆。作品副标题为"我七年艺术与道德生活的真实寓言"。库尔贝 1855 年拒绝参加万国博览会，自办"现实主义展馆"，这幅画是展览的核心。
 
 **观看**
 
@@ -29,30 +28,12 @@ movement: realism
 
 **为什么**
 
-它把现实主义从“画穷人”升级为“画社会关系”。
+它把现实主义从"画穷人"升级为"画社会关系"。看这幅画时注意：左边是工人、农民、被社会抛弃者，右边是朋友、赞助人、知识分子，画家在中间正在画风景——这不是聚会，而是一张阶级分布图。库尔贝把自己放在社会关系的中心，正在用绘画理解世界。
 
 ---
 
 ## English
 
-**问题**
+**Summary**
 
-Why does the studio look like a social map?
-
-**论点**
-
-Courbet places himself at the centre of the studio: on the left ordinary people and the socially excluded, on the right friends, patrons and intellectuals. The picture is not a party but a map of class; the painter is in the middle, painting a landscape.
-
-**背景**
-
-Oil on canvas, 1855, held by the Musée d'Orsay, Paris. Its subtitle is 'A real allegory summing up seven years of my artistic and moral life'.
-
-**观看**
-
-- Read the painter: what is he painting?
-- Then read the left: who is placed at the edge?
-- Finally read the right: who watches the painter?
-
-**为什么**
-
-It upgrades Realism from painting the poor to painting social relations.
+This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.

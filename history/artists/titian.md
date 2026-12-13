@@ -18,8 +18,9 @@ title_en: Titian (Tiziano Vecellio)
 
 **小传**
 
-- 提香是威尼斯画派的中心人物，也是16世纪欧洲最抢手的肖像画家。他不相信佛罗伦萨的“素描优先”，他相信颜色：皮肤、丝绸和盔甲都由半透明的色层叠出来，边缘融进阴影，人物因此有温度和重量。
+- 提香是威尼斯画派的中心人物，也是16世纪欧洲最抢手的肖像画家。他不相信佛罗伦萨的「素描优先」，他相信颜色：皮肤、丝绸和盔甲都由半透明的色层叠出来，边缘融进阴影，人物因此有温度和重量。
 - 他画宗教题材像在搭剧场：光从云层落下，人物在暗处等待；他也画肖像，让赞助人的权力、疲倦和欲望都留在颜色里。
+- 提香长寿，工作到八十多岁，学生与模仿者众多，几乎垄断了当时欧洲宫廷的肖像订单。他的晚年笔触变得松散、近乎印象主义，用大块色彩与刮抹直接作画，深刻影响了从鲁本斯到二十世纪绘画的整个色彩传统，被后世称为「色彩的大师」，与佛罗伦萨的素描传统分庭抗礼。
 
 **说明**
 
@@ -29,11 +30,12 @@ title_en: Titian (Tiziano Vecellio)
 
 ## English
 
-**小传**
+**Biography**
 
-- Titian is the central figure of the Venetian school and the most sought-after portraitist in sixteenth-century Europe. He did not believe in Florentine 'drawing first'; he believed in colour: skin, silk and armour are built from translucent layers, edges dissolve into shadow, and figures gain temperature and weight.
-- He staged religious subjects like theatre: light falls from clouds, figures wait in shadow; he also painted portraits, leaving patrons' power, fatigue and appetite in colour.
+- Titian was the central figure of the Venetian school and the most in-demand portraitist of sixteenth-century Europe. He did not trust the Florentine priority of drawing; he trusted colour: skin, silk and armour built from translucent layers, edges melting into shadow, so figures gain warmth and weight.
+- He painted religious subjects like building a stage: light falls from clouds while figures wait in the dark; he also painted portraits, leaving the patron's power, fatigue and desire in the colour.
+- He lived long, working past eighty, with many pupils and imitators, and almost monopolised court portrait commissions across Europe. His late brushwork became loose, almost Impressionist, painting directly in large colours and scrapings, shaping the colour tradition from Rubens to the twentieth century.
 
-**说明**
+**Note**
 
-Read colour: does it describe an object, or create warmth?
+Read the colour: does it describe objects, or make warmth?
