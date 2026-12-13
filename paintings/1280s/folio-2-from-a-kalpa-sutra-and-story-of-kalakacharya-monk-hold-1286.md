@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: gum tempera and ink on palm leaf
 medium_detail: gum tempera and ink on palm leaf
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 印度细密画
 movement_en: Indian miniature painting
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 该文本描述了摩诃毗罗从天上降临到婆罗门女子提婆南陀的子宫中。
 description_en: The text describes the descent of Mahavira from heaven into the womb of the Brahman woman Devananda.
-note: '该文本描述了摩诃毗罗从天上降临到婆罗门女子提婆南陀的子宫中。
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  一叶作于1287年的棕榈叶手稿：《劫经》与《迦拉迦查的故事》第2页——正面为手持鲜花的僧侣，背面为文字。整体5.3×17.1厘米，贝叶形制的细长条幅。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
+  
+  源著录给出文本内容：该文本描述了摩诃毗罗（大雄）从天上降临到婆罗门女子提婆南陀的子宫中——这是耆那教主降托的标准情节，「入胎」图像在耆那教写本里常以白象或天子下降为记号；此页与同馆数件《劫经》合抄本同属一个文本系统，正面图像、背面经文，图与文互为索引，是十二至十三世纪印度西部耆那教写本的传统配置。CC0 使这页贝叶可自由高清使用。
+  
+  看这页画，先找「降托」的记号——入胎情节的图像标志（白象、天子、光）是身份密码；再看手捧鲜花的僧侣，花在此既是供养也是「无常」的提示。
 note_en: 'The text describes the descent of Mahavira from heaven into the womb of the Brahman woman Devananda.
 
 
@@ -110,6 +112,8 @@ audit:
 
 ![第2页，选自劫经和迦拉迦查的故事：手持鲜花的僧侣（正面）；文字（背面），蛋彩，1287](https://pre19century.chenhua.net/paintings/1280s/folio-2-from-a-kalpa-sutra-and-story-of-kalakacharya-monk-hold-1286-d03ba399.jpg)
 
-该文本描述了摩诃毗罗从天上降临到婆罗门女子提婆南陀的子宫中。
+一叶作于1287年的棕榈叶手稿：《劫经》与《迦拉迦查的故事》第2页——正面为手持鲜花的僧侣，背面为文字。整体5.3×17.1厘米，贝叶形制的细长条幅。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+源著录给出文本内容：该文本描述了摩诃毗罗（大雄）从天上降临到婆罗门女子提婆南陀的子宫中——这是耆那教主降托的标准情节，「入胎」图像在耆那教写本里常以白象或天子下降为记号；此页与同馆数件《劫经》合抄本同属一个文本系统，正面图像、背面经文，图与文互为索引，是十二至十三世纪印度西部耆那教写本的传统配置。CC0 使这页贝叶可自由高清使用。
+
+看这页画，先找「降托」的记号——入胎情节的图像标志（白象、天子、光）是身份密码；再看手捧鲜花的僧侣，花在此既是供养也是「无常」的提示。

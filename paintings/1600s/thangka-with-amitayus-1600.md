@@ -29,8 +29,8 @@ china: false
 medium: 绘画
 medium_en: painting on fabric
 medium_detail: painting on fabric
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 喜马拉雅唐卡
 movement_en: Himalayan thangka
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅唐卡包含一系列来自拉贾斯坦邦的印度教俗家信徒的捐赠者肖像，他们为一座佛教寺庙赞助了这幅画。
 description_en: This thangka includes a series of donor portraits of Hindu laypeople from Rajasthan, who sponsored this painting for a Buddhist temple.
-note: '这幅唐卡包含一系列来自拉贾斯坦邦的印度教俗家信徒的捐赠者肖像，他们为一座佛教寺庙赞助了这幅画。
-
-
-  这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。'
+note: |-
+  一幅十七世纪的唐卡：无量寿佛与一系列捐赠者肖像同绘一布，画心六八.六×六七.六厘米，装框后九九.一×八七.六厘米。作者未著录，现藏克利夫兰艺术博物馆，为 Walter H. Drew 捐赠，以 CC0 开放。
+  
+  源著录给出一条不常见的信息：这幅唐卡包含一批来自拉贾斯坦邦的印度教俗家信徒的捐赠者肖像，他们赞助了一座佛教寺庙绘制此画。跨宗教的捐资在喜马拉雅地区并不孤立——商路与朝圣路线把印度教的施主与佛教的画坊连在一起，画面上因此会出现非佛教的服饰与面容。无量寿佛是长寿与净土的佛，唐卡的中心永远按量度经排列：主尊居中、眷属分列、供养人与画工题名置于下方边缘，越靠边越接近人间。
+  
+  看这幅唐卡先别停在佛身上：把视线移到下缘与两侧，找那些穿俗家衣服的人。中心是教义，边上是出资者的名字——同一幅布上，两种时间。
 note_en: 'This thangka includes a series of donor portraits of Hindu laypeople from Rajasthan, who sponsored this painting for a Buddhist temple.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![无量寿佛唐卡，绘画，1600s](https://pre19century.chenhua.net/paintings/1600s/thangka-with-amitayus-1600-af587e70.jpg)
 
-这幅唐卡包含一系列来自拉贾斯坦邦的印度教俗家信徒的捐赠者肖像，他们为一座佛教寺庙赞助了这幅画。
+一幅十七世纪的唐卡：无量寿佛与一系列捐赠者肖像同绘一布，画心六八.六×六七.六厘米，装框后九九.一×八七.六厘米。作者未著录，现藏克利夫兰艺术博物馆，为 Walter H. Drew 捐赠，以 CC0 开放。
 
-这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。
+源著录给出一条不常见的信息：这幅唐卡包含一批来自拉贾斯坦邦的印度教俗家信徒的捐赠者肖像，他们赞助了一座佛教寺庙绘制此画。跨宗教的捐资在喜马拉雅地区并不孤立——商路与朝圣路线把印度教的施主与佛教的画坊连在一起，画面上因此会出现非佛教的服饰与面容。无量寿佛是长寿与净土的佛，唐卡的中心永远按量度经排列：主尊居中、眷属分列、供养人与画工题名置于下方边缘，越靠边越接近人间。
+
+看这幅唐卡先别停在佛身上：把视线移到下缘与两侧，找那些穿俗家衣服的人。中心是教义，边上是出资者的名字——同一幅布上，两种时间。

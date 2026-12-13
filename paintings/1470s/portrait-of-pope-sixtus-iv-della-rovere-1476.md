@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 西班牙艺术家佩德罗·贝鲁盖特（Pedro Berruguete）在1470年代和1480年代在意大利度过了十年，其中有一段时间是在罗马度过的，他在这段时间里为教宗西斯笃四世·德拉·罗韦雷（Sixtus IV della Rovere）画了肖像。
 description_en: Spanish artist Pedro Berruguete spent a decade in Italy in the 1470s and 1480s, including a period in Rome during which he painted Pope Sixtus IV della Rovere from life.
-note: '西班牙艺术家佩德罗·贝鲁盖特（Pedro Berruguete）在1470年代和1480年代在意大利度过了十年，其中有一段时间是在罗马度过的，他在这段时间里为教宗西斯笃四世·德拉·罗韦雷（Sixtus IV della Rovere）画了肖像。
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一幅约 1476–1482 年的木板油画：《教宗西斯笃四世·德拉·罗韦雷肖像》。连同框 95.5×76 厘米，画心 70.2×51.4 厘米，记录署名佩德罗·贝鲁盖特，现藏克利夫兰艺术博物馆，经 Holden Collection 入藏，以 CC0 开放。
+  
+  源注点出画家的行旅：贝鲁盖特是西班牙艺术家，1470–1480 年代在意大利度过十年，其中在罗马为教宗西斯笃四世绘制肖像。西斯笃四世（1471–1484 在位）是罗韦雷家族出身的教宗，以兴建西斯廷礼拜堂与赞助艺术著称；西班牙画家在罗马为教宗画像，本身就是文艺复兴欧洲「人才流动」的例证——意大利是当时所有画家的「罗马」。
+  
+  看这幅肖像先找教宗的权柄符号：三重冠、权杖与手的位置——肖像的「权力语法」全在手的姿态。再看西班牙笔法与意大利目标的差异：贝鲁盖特的线条更硬，这是北欧与伊比利亚绘画给罗马的一点不同。
 note_en: 'Spanish artist Pedro Berruguete spent a decade in Italy in the 1470s and 1480s, including a period in Rome during which he painted Pope Sixtus IV della Rovere from life.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![教宗西斯笃四世·德拉·罗韦雷肖像，木板油画，c. 1476–82](https://pre19century.chenhua.net/paintings/1470s/portrait-of-pope-sixtus-iv-della-rovere-1476-4b910989.jpg)
 
-西班牙艺术家佩德罗·贝鲁盖特（Pedro Berruguete）在1470年代和1480年代在意大利度过了十年，其中有一段时间是在罗马度过的，他在这段时间里为教宗西斯笃四世·德拉·罗韦雷（Sixtus IV della Rovere）画了肖像。
+一幅约 1476–1482 年的木板油画：《教宗西斯笃四世·德拉·罗韦雷肖像》。连同框 95.5×76 厘米，画心 70.2×51.4 厘米，记录署名佩德罗·贝鲁盖特，现藏克利夫兰艺术博物馆，经 Holden Collection 入藏，以 CC0 开放。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+源注点出画家的行旅：贝鲁盖特是西班牙艺术家，1470–1480 年代在意大利度过十年，其中在罗马为教宗西斯笃四世绘制肖像。西斯笃四世（1471–1484 在位）是罗韦雷家族出身的教宗，以兴建西斯廷礼拜堂与赞助艺术著称；西班牙画家在罗马为教宗画像，本身就是文艺复兴欧洲「人才流动」的例证——意大利是当时所有画家的「罗马」。
+
+看这幅肖像先找教宗的权柄符号：三重冠、权杖与手的位置——肖像的「权力语法」全在手的姿态。再看西班牙笔法与意大利目标的差异：贝鲁盖特的线条更硬，这是北欧与伊比利亚绘画给罗马的一点不同。

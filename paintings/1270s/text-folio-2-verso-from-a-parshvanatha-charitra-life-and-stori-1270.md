@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: Gum tempera and ink on palm leaf
 medium_detail: Gum tempera and ink on palm leaf
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 印度细密画
 movement_en: Indian miniature painting
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 本页上的九行文字以天成文书写。这些文字从左至右阅读，每行文字贯穿整页。
 description_en: The nine lines of text on this page are written in Devanagari script. They are read from left to right, with each line of text spanning the entire length of the page.
-note: '本页上的九行文字以天成文书写。这些文字从左至右阅读，每行文字贯穿整页。
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  一叶约作于十三世纪后期至十四世纪初（约1275–1300年）的棕榈叶手稿：《帕什瓦那塔·查里特拉》第2页（背面）——九行天成文（Devanagari 前身之「Siddham」体），文字从左至右阅读，每行贯穿整页。整体6.7×32.4厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
+  
+  源著录给出文字学的关键信息：本页上的九行文字以天成文书写，从左至右阅读——「天成书」（Siddham）是八至十二世纪印度广泛使用的书体，后在印度本土渐退、却在东亚（日本真言宗）保留为「悉昙」；此页与同题材手稿的正面图像页配对，「正面图、背面文」是棕榈叶手稿的标准结构。CC0 使这页贝叶可自由高清使用。
+  
+  看这页字，先找天成书的「横画」——每行顶上的横线是书体骨架，九行如九条平行线；再想它从左至右的阅读方向，与正面图像的观看顺序如何配合。
 note_en: 'The nine lines of text on this page are written in Devanagari script. They are read from left to right, with each line of text spanning the entire length of the page.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![巴瓦德瓦-苏里的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的文本，第2页（背面），蛋彩，c. 1275–1300](https://pre19century.chenhua.net/paintings/1270s/text-folio-2-verso-from-a-parshvanatha-charitra-life-and-stori-1270-6161f6eb.jpg)
 
-本页上的九行文字以天成文书写。这些文字从左至右阅读，每行文字贯穿整页。
+一叶约作于十三世纪后期至十四世纪初（约1275–1300年）的棕榈叶手稿：《帕什瓦那塔·查里特拉》第2页（背面）——九行天成文（Devanagari 前身之「Siddham」体），文字从左至右阅读，每行贯穿整页。整体6.7×32.4厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+源著录给出文字学的关键信息：本页上的九行文字以天成文书写，从左至右阅读——「天成书」（Siddham）是八至十二世纪印度广泛使用的书体，后在印度本土渐退、却在东亚（日本真言宗）保留为「悉昙」；此页与同题材手稿的正面图像页配对，「正面图、背面文」是棕榈叶手稿的标准结构。CC0 使这页贝叶可自由高清使用。
+
+看这页字，先找天成书的「横画」——每行顶上的横线是书体骨架，九行如九条平行线；再想它从左至右的阅读方向，与正面图像的观看顺序如何配合。

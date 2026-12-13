@@ -81,10 +81,14 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 安布罗修斯·博斯哈特是首批专门从事花卉绘画的艺术家之一，他可能受到了家乡植物园和科学收藏品的启发。
 description_en: One of the first artists to specialize in flower painting, Ambrosius Bosschaert may have been inspired by the botanical gardens and scientific collections in his hometown of Middel
-note: '安布罗修斯·博斯哈特是首批专门从事花卉绘画的艺术家之一，他可能受到了家乡植物园和科学收藏品的启发。
-
-
-  它不把自然当作背景，而是让山、水、树、雾成为画面的骨架。视线沿路径移动，近景与远峰之间留出呼吸，风景因此有了可以进入的空间。'
+note: |-
+  一幅 1606 年的油画：《玻璃瓶中的鲜花》，画心 35.6×29.3 厘米，连框 60.3×52.8×6.4 厘米。记录署名 Ambrosius Bosschaert——荷兰花卉画先驱；现藏克利夫兰艺术博物馆，经 Carrie Moss Halle 为纪念 Salmon Portland Halle 捐赠入藏，以 CC0 开放。
+  
+  源注著录：安布罗修斯·博斯哈特是首批专门从事花卉绘画的艺术家之一，他可能受到了家乡植物园和科学收藏品的启发。玻璃瓶中的花是荷兰黄金时代花卉画的经典形制：花枝在瓶中有序展开，昆虫与露珠作为细节；此类作品既是装饰也是科学的观看。
+  
+  看这幅画先找瓶：玻璃的透明与花的层叠是画面的看点。再看细节——昆虫与露珠的精确是这类画作的标志。
+  
+  读这幅画先找瓶中的水位线：花卉画的精确常藏在这些细节里；再看花瓣的朝向——每朵花的光照方向是否一致。读这幅画先找瓶中的茎干：花卉画的精确常藏在茎干的交叠里；再看玻璃的反光——瓶壁的透明度与花的层叠，是这幅画的两条线索。
 note_en: 'One of the first artists to specialize in flower painting, Ambrosius Bosschaert may have been inspired by the botanical gardens and scientific collections in his hometown of Middel
 
 
@@ -110,6 +114,10 @@ audit:
 
 ![玻璃瓶中的鲜花，绘画，1606](https://pre19century.chenhua.net/paintings/1600s/flowers-in-a-glass-1606-4e7333c1.jpg)
 
-安布罗修斯·博斯哈特是首批专门从事花卉绘画的艺术家之一，他可能受到了家乡植物园和科学收藏品的启发。
+一幅 1606 年的油画：《玻璃瓶中的鲜花》，画心 35.6×29.3 厘米，连框 60.3×52.8×6.4 厘米。记录署名 Ambrosius Bosschaert——荷兰花卉画先驱；现藏克利夫兰艺术博物馆，经 Carrie Moss Halle 为纪念 Salmon Portland Halle 捐赠入藏，以 CC0 开放。
 
-它不把自然当作背景，而是让山、水、树、雾成为画面的骨架。视线沿路径移动，近景与远峰之间留出呼吸，风景因此有了可以进入的空间。
+源注著录：安布罗修斯·博斯哈特是首批专门从事花卉绘画的艺术家之一，他可能受到了家乡植物园和科学收藏品的启发。玻璃瓶中的花是荷兰黄金时代花卉画的经典形制：花枝在瓶中有序展开，昆虫与露珠作为细节；此类作品既是装饰也是科学的观看。
+
+看这幅画先找瓶：玻璃的透明与花的层叠是画面的看点。再看细节——昆虫与露珠的精确是这类画作的标志。
+
+读这幅画先找瓶中的水位线：花卉画的精确常藏在这些细节里；再看花瓣的朝向——每朵花的光照方向是否一致。读这幅画先找瓶中的茎干：花卉画的精确常藏在茎干的交叠里；再看玻璃的反光——瓶壁的透明度与花的层叠，是这幅画的两条线索。

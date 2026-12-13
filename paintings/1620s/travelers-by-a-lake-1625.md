@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 在17世纪初之前，荷兰艺术家通常将风景画成理想化或人为的背景，以装饰更重要的宗教或神话叙事。
 description_en: Prior to the early 1600s, Dutch artists typically painted landscapes as idealized or artificial backdrops to decorate the more important religious or mythological narratives they i
-note: '在17世纪初之前，荷兰艺术家通常将风景画成理想化或人为的背景，以装饰更重要的宗教或神话叙事。
-
-
-  它不把自然当作背景，而是让山、水、树、雾成为画面的骨架。视线沿路径移动，近景与远峰之间留出呼吸，风景因此有了可以进入的空间。'
+note: |-
+  一幅巴洛克早期的小型圆形木板油画：《湖畔的旅人》，直径一七.七厘米，装框后三三点.五厘米见方。记录署名 Esaias van de Velde（以赛亚·范·德·维尔德），年代标为 1625 年，现藏克利夫兰艺术博物馆，经 John L. Severance 基金购置，以 CC0 开放。
+  
+  源著录给出一条风景史的分界：在十七世纪初之前，荷兰艺术家通常把风景画成理想化或人为的背景，用来装饰更重要的宗教或神话叙事。这幅小圆画正处在那条线的末端——旅人与湖是主体，风景不再是别人的布景。范·德·维尔德是荷兰风景画的奠基者之一，笔法松动、色调整体偏灰绿，几笔就立起树与云。直径十七厘米的圆木板在十七世纪多是私人观玩的物件，放在书桌上近看，而不是挂在墙上远观。
+  
+  看这幅小圆画先估比例：旅人在整个圆里占多大？荷兰早期风景的胆量就在这里——人缩小了，天与地占据了画面，这是风景第一次成为主角。
 note_en: 'Prior to the early 1600s, Dutch artists typically painted landscapes as idealized or artificial backdrops to decorate the more important religious or mythological narratives they i
 
 
@@ -120,6 +122,8 @@ images:
 
 ![湖畔的旅人，木板油画，1625](https://pre19century.chenhua.net/paintings/1620s/travelers-by-a-lake-1625-04701e19.jpg)
 
-在17世纪初之前，荷兰艺术家通常将风景画成理想化或人为的背景，以装饰更重要的宗教或神话叙事。
+一幅巴洛克早期的小型圆形木板油画：《湖畔的旅人》，直径一七.七厘米，装框后三三点.五厘米见方。记录署名 Esaias van de Velde（以赛亚·范·德·维尔德），年代标为 1625 年，现藏克利夫兰艺术博物馆，经 John L. Severance 基金购置，以 CC0 开放。
 
-它不把自然当作背景，而是让山、水、树、雾成为画面的骨架。视线沿路径移动，近景与远峰之间留出呼吸，风景因此有了可以进入的空间。
+源著录给出一条风景史的分界：在十七世纪初之前，荷兰艺术家通常把风景画成理想化或人为的背景，用来装饰更重要的宗教或神话叙事。这幅小圆画正处在那条线的末端——旅人与湖是主体，风景不再是别人的布景。范·德·维尔德是荷兰风景画的奠基者之一，笔法松动、色调整体偏灰绿，几笔就立起树与云。直径十七厘米的圆木板在十七世纪多是私人观玩的物件，放在书桌上近看，而不是挂在墙上远观。
+
+看这幅小圆画先估比例：旅人在整个圆里占多大？荷兰早期风景的胆量就在这里——人缩小了，天与地占据了画面，这是风景第一次成为主角。

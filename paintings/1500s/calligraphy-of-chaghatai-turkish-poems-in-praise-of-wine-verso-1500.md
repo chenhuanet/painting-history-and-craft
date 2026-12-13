@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: Gum tempera, ink, and gold on paper
 medium_detail: Gum tempera, ink, and gold on paper
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 印度细密画
 movement_en: Indian miniature painting
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这页来自莫卧儿帝国之前的精美彩绘书法被装裱进了一本莫卧儿帝国时期的画册中。
 description_en: This page of delicately illuminated calligraphy from the pre-Mughal period was mounted into a Mughal album.
-note: '这页来自莫卧儿帝国之前的精美彩绘书法被装裱进了一本莫卧儿帝国时期的画册中。
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  一页约 1500–1520 年的彩绘书法：以察合台突厥语诗歌赞美酒。整页 36.2×24.3 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经多项捐赠与基金联合入藏，CC0 开放。
+  
+  源注著录：这页莫卧儿帝国之前的精美彩绘书法，后来被装裱进一本莫卧儿帝国时期的画册中。察合台突厥语是十五至十六世纪中亚与蒙元利亚宫廷诗歌的语言，赞美酒的诗在波斯—突厥诗歌传统里自成一脉：酒是忘忧与狂喜的隐喻，诗行被书成图案，字与花蔓互文。彩绘书法的难点在于让文字本身成为画面主体——每个字母的弧线与粗细都是设计。
+  
+  这页的经历也值得一提：它先是一张独立的书法页，后被收入更晚的画册装裱——一页之上叠着两个时代的趣味。看这页先找字母的骨线如何弯成图案，再看金色与颜料在字里行间的分布：读它先当画看，再当诗读。
 note_en: 'This page of delicately illuminated calligraphy from the pre-Mughal period was mounted into a Mughal album.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![赞美酒的察合台突厥语诗歌书法（背面），蛋彩，c. 1500–1520](https://pre19century.chenhua.net/paintings/1500s/calligraphy-of-chaghatai-turkish-poems-in-praise-of-wine-verso-1500-e5d8a6ab.jpg)
 
-这页来自莫卧儿帝国之前的精美彩绘书法被装裱进了一本莫卧儿帝国时期的画册中。
+一页约 1500–1520 年的彩绘书法：以察合台突厥语诗歌赞美酒。整页 36.2×24.3 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经多项捐赠与基金联合入藏，CC0 开放。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+源注著录：这页莫卧儿帝国之前的精美彩绘书法，后来被装裱进一本莫卧儿帝国时期的画册中。察合台突厥语是十五至十六世纪中亚与蒙元利亚宫廷诗歌的语言，赞美酒的诗在波斯—突厥诗歌传统里自成一脉：酒是忘忧与狂喜的隐喻，诗行被书成图案，字与花蔓互文。彩绘书法的难点在于让文字本身成为画面主体——每个字母的弧线与粗细都是设计。
+
+这页的经历也值得一提：它先是一张独立的书法页，后被收入更晚的画册装裱——一页之上叠着两个时代的趣味。看这页先找字母的骨线如何弯成图案，再看金色与颜料在字里行间的分布：读它先当画看，再当诗读。

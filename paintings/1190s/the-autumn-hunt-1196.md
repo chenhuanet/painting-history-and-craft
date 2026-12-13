@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 骑马和狩猎在中国东北边境生活的契丹族和女真族中尤为盛行。
 description_en: Equestrian pursuits and hunting were particularly popular among the Khitan (also spelled “Qidan”) and Jurchen, ethnic groups who lived along China’s northeastern border.
-note: '骑马和狩猎在中国东北边境生活的契丹族和女真族中尤为盛行。
-
-
-  日常场景把城市、室内或劳作变成画面。器物、动作与衣饰这些细节，比情节更能说明当时的生活秩序。'
+note: |-
+  一幅约作于十三世纪初（约1201–4年）的绢本设色册页：《秋季狩猎》——骑猎之景，人物与马匹行进于秋冬之交的野外。画心24.4×27.3厘米，连同卡纸整体33.3×40.5厘米。记录署名陳居中——南宋画院画家，人物、番马、山水兼能。现藏克利夫兰艺术博物馆，经 Charles W. Harkness Endowment Fund 购藏，以 CC0 开放。
+  
+  源著录给出了题材的背景：骑马和狩猎在中国东北边境生活的契丹族与女真族中尤为盛行——女真建立金朝后与宋通使、榷场，骑猎既是生计也是武备，宋人画「骑猎」因而带有观察北方民族的纪实意味。陈居中传称的这幅册页以小幅写大景，人物、马匹的动势与秋冬旷野的空旷形成对照。CC0 使小页可自由高清使用。
+  
+  看这幅画，先找马的动线——骑猎图的灵魂是「动」，马的四蹄与人的缰绳构成节奏；再看远景的留白，秋冬之交的天空与旷野，是南宋小品惯用的「空」。
 note_en: 'Equestrian pursuits and hunting were particularly popular among the Khitan (also spelled “Qidan”) and Jurchen, ethnic groups who lived along China’s northeastern border.
 
 
@@ -110,6 +112,8 @@ audit:
 
 ![秋季狩猎，绢本设色，c. 1201–4](https://pre19century.chenhua.net/paintings/1190s/the-autumn-hunt-1196-2378b45c.jpg)
 
-骑马和狩猎在中国东北边境生活的契丹族和女真族中尤为盛行。
+一幅约作于十三世纪初（约1201–4年）的绢本设色册页：《秋季狩猎》——骑猎之景，人物与马匹行进于秋冬之交的野外。画心24.4×27.3厘米，连同卡纸整体33.3×40.5厘米。记录署名陳居中——南宋画院画家，人物、番马、山水兼能。现藏克利夫兰艺术博物馆，经 Charles W. Harkness Endowment Fund 购藏，以 CC0 开放。
 
-日常场景把城市、室内或劳作变成画面。器物、动作与衣饰这些细节，比情节更能说明当时的生活秩序。
+源著录给出了题材的背景：骑马和狩猎在中国东北边境生活的契丹族与女真族中尤为盛行——女真建立金朝后与宋通使、榷场，骑猎既是生计也是武备，宋人画「骑猎」因而带有观察北方民族的纪实意味。陈居中传称的这幅册页以小幅写大景，人物、马匹的动势与秋冬旷野的空旷形成对照。CC0 使小页可自由高清使用。
+
+看这幅画，先找马的动线——骑猎图的灵魂是「动」，马的四蹄与人的缰绳构成节奏；再看远景的留白，秋冬之交的天空与旷野，是南宋小品惯用的「空」。

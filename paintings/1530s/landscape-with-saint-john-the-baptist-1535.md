@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画是所谓“世界风景画”的一个范例，这个术语由艺术史学家创造，用于描述一种具有广阔全景的北方风景画。
 description_en: This picture is an example of the so-called world landscape, a term coined by art historians to characterize a type of Northern landscape painting with a vast panorama and a narrat
-note: '这幅画是所谓“世界风景画”的一个范例，这个术语由艺术史学家创造，用于描述一种具有广阔全景的北方风景画。
-
-
-  这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。'
+note: |-
+  一幅约 1540 年的木板油画：《风景与施洗约翰》。画心 30.5×42.3 厘米（含框 43.2×54.9 厘米），记录署名弗拉芒画家赫里·梅特·德·布雷斯（Herri met de Bles），现藏克利夫兰艺术博物馆，经 Andrew R. and Martha Holden Jennings 基金入藏，CC0 开放。
+  
+  源注著录：这幅画是所谓「世界风景画」的一个范例——这个术语由艺术史学家提出，用于描述具有广阔全景的北方风景画。十六世纪的弗拉芒画坛把风景从背景里解放出来：布雷斯是这类全景山水的代表，画面层层退远，人物极小，天空占去大半。施洗约翰在此不是主角：他持杖立于荒野或水边，是风景中的记号，人物与风景的比例说明画家真正的主题是大地的纵深。
+  
+  看这幅画先数景深：从近景到远山共几层——「世界风景」的层次就是一步一步退出去的；再找约翰的小小身影，他是你确认空间尺度的锚点。
 note_en: 'This picture is an example of the so-called world landscape, a term coined by art historians to characterize a type of Northern landscape painting with a vast panorama and a narrat
 
 
@@ -120,6 +122,8 @@ images:
 
 ![风景与施洗约翰，木板油画，c. 1540](https://pre19century.chenhua.net/paintings/1530s/landscape-with-saint-john-the-baptist-1535-747a748e.jpg)
 
-这幅画是所谓“世界风景画”的一个范例，这个术语由艺术史学家创造，用于描述一种具有广阔全景的北方风景画。
+一幅约 1540 年的木板油画：《风景与施洗约翰》。画心 30.5×42.3 厘米（含框 43.2×54.9 厘米），记录署名弗拉芒画家赫里·梅特·德·布雷斯（Herri met de Bles），现藏克利夫兰艺术博物馆，经 Andrew R. and Martha Holden Jennings 基金入藏，CC0 开放。
 
-这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。
+源注著录：这幅画是所谓「世界风景画」的一个范例——这个术语由艺术史学家提出，用于描述具有广阔全景的北方风景画。十六世纪的弗拉芒画坛把风景从背景里解放出来：布雷斯是这类全景山水的代表，画面层层退远，人物极小，天空占去大半。施洗约翰在此不是主角：他持杖立于荒野或水边，是风景中的记号，人物与风景的比例说明画家真正的主题是大地的纵深。
+
+看这幅画先数景深：从近景到远山共几层——「世界风景」的层次就是一步一步退出去的；再找约翰的小小身影，他是你确认空间尺度的锚点。

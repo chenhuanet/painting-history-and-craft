@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 弗朗索瓦一世对意大利文艺复兴文化的浓厚兴趣不仅体现在收藏重要艺术作品上，还体现在他将知名建筑师、
 description_en: King Francis I’s deep interest in Italian Renaissance culture manifested itself not only through acquiring important works of art but also by bringing leading architects, scholars,
-note: '弗朗索瓦一世对意大利文艺复兴文化的浓厚兴趣不仅体现在收藏重要艺术作品上，还体现在他将知名建筑师、
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一幅约 1518 年的木板油画：《妇女肖像》。画心 82.5×62.2 厘米（含框 108×86.5 厘米），记录署名安德烈亚·德尔·萨尔托（Andrea del Sarto），现藏克利夫兰艺术博物馆，经 Elisabeth Severance Prentiss 收藏入藏，CC0 开放。源注仅存残句，提及弗朗索瓦一世对意大利文艺复兴文化的兴趣——法国国王延聘意大利艺术家成风，此当为画中人与意法文化交流的语境提示。
+  
+  萨尔托是佛罗伦萨盛期画家，以素描的流畅与调子的柔和著称，人称「无瑕疵的画家」。此件的年代字段标 1513 而 date_label 为约 1518，两处存在小出入，此处以源注为准。文艺复兴盛期的妇女肖像常取四分之三侧面或半正面，背景简洁，服饰与发型承担身份说明——发式的精心、衣料的厚重与手势的克制，是此时肖像的三件套。
+  
+  看这幅画先看手与衣领的接缝处：萨尔托的柔和不是平涂，是层层罩染堆出来的；再退一步看整体调子——佛罗伦萨画派的「哑光」审美在这类画上最明显。
 note_en: 'King Francis I’s deep interest in Italian Renaissance culture manifested itself not only through acquiring important works of art but also by bringing leading architects, scholars,
 
 
@@ -120,6 +122,8 @@ images:
 
 ![妇女肖像，木板油画，c. 1518](https://pre19century.chenhua.net/paintings/1510s/portrait-of-a-woman-1513-eb012679.jpg)
 
-弗朗索瓦一世对意大利文艺复兴文化的浓厚兴趣不仅体现在收藏重要艺术作品上，还体现在他将知名建筑师、
+一幅约 1518 年的木板油画：《妇女肖像》。画心 82.5×62.2 厘米（含框 108×86.5 厘米），记录署名安德烈亚·德尔·萨尔托（Andrea del Sarto），现藏克利夫兰艺术博物馆，经 Elisabeth Severance Prentiss 收藏入藏，CC0 开放。源注仅存残句，提及弗朗索瓦一世对意大利文艺复兴文化的兴趣——法国国王延聘意大利艺术家成风，此当为画中人与意法文化交流的语境提示。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+萨尔托是佛罗伦萨盛期画家，以素描的流畅与调子的柔和著称，人称「无瑕疵的画家」。此件的年代字段标 1513 而 date_label 为约 1518，两处存在小出入，此处以源注为准。文艺复兴盛期的妇女肖像常取四分之三侧面或半正面，背景简洁，服饰与发型承担身份说明——发式的精心、衣料的厚重与手势的克制，是此时肖像的三件套。
+
+看这幅画先看手与衣领的接缝处：萨尔托的柔和不是平涂，是层层罩染堆出来的；再退一步看整体调子——佛罗伦萨画派的「哑光」审美在这类画上最明显。

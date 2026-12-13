@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: Gum tempera and gold on cotton
 medium_detail: Gum tempera and gold on cotton
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 喜马拉雅唐卡
 movement_en: Himalayan thangka
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画中描绘了西藏佛教萨迦派的创始人和著名大师，他们是传承其知识的传承上师的一部分。
 description_en: Founders and prominent masters of the Sakya order of Buddhism in Tibet are featured in this painting as part of the lineage of teachers who transmitted knowledge of their fundament
-note: '这幅画中描绘了西藏佛教萨迦派的创始人和著名大师，他们是传承其知识的传承上师的一部分。
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅约 1450 年的蛋彩唐卡：四位大师就座——源注著录，画中描绘西藏佛教萨迦派的创始人与著名大师，他们是传承其知识的传承上师的一部分。整体 57.7×52 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
+  
+  萨迦派是西藏佛教的重要传承，其「道果」教法与上师相应法构成了唐卡图像的核心功能：上师像是弟子观想与祈请的对象，画面里每一位大师的姿态、手印与座具都是可识别的「身份代码」。这类「传承上师」组合画在修行传统里不是纪念像，而是活着的法脉图谱。
+  
+  看这幅画先看每位上师的手印与持物：萨迦上师的图像识别度全在这些细节——不同手印对应不同教法。再看座具与背景：四位大师的并列方式说明他们同属一条传承线。
 note_en: 'Founders and prominent masters of the Sakya order of Buddhism in Tibet are featured in this painting as part of the lineage of teachers who transmitted knowledge of their fundament
 
 
@@ -120,6 +122,8 @@ images:
 
 ![四位大师就座，蛋彩，c. 1450](https://pre19century.chenhua.net/paintings/1440s/four-seated-masters-1445-d6a135ee.jpg)
 
-这幅画中描绘了西藏佛教萨迦派的创始人和著名大师，他们是传承其知识的传承上师的一部分。
+一幅约 1450 年的蛋彩唐卡：四位大师就座——源注著录，画中描绘西藏佛教萨迦派的创始人与著名大师，他们是传承其知识的传承上师的一部分。整体 57.7×52 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+萨迦派是西藏佛教的重要传承，其「道果」教法与上师相应法构成了唐卡图像的核心功能：上师像是弟子观想与祈请的对象，画面里每一位大师的姿态、手印与座具都是可识别的「身份代码」。这类「传承上师」组合画在修行传统里不是纪念像，而是活着的法脉图谱。
+
+看这幅画先看每位上师的手印与持物：萨迦上师的图像识别度全在这些细节——不同手印对应不同教法。再看座具与背景：四位大师的并列方式说明他们同属一条传承线。

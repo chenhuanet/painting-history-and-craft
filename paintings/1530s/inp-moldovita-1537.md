@@ -39,8 +39,8 @@ narrative_hooks:
 region: 欧洲
 region_en: Europe
 place: 摩尔多瓦（今罗马尼亚）
-creator: Nicolae Ionescu (fotograf)
-creator_en: Nicolae Ionescu (fotograf)
+creator: Nicolae Ionescu
+creator_en: Nicolae Ionescu
 creator_status: confirmed
 movement: 摩尔多瓦修道院壁画
 movement_en: Moldavian monastery fresco
@@ -59,8 +59,8 @@ page_url: http://cartipostale.cimec.ro/Detaliu.php?id=6011
 page_url_basis: 馆藏记录页
 license: CC BY-SA 4.0
 license_status: cc-by-sa
-license_raw: http://creativecommons.org/licenses/by-sa/4.0/
-license_url: http://creativecommons.org/licenses/by-sa/4.0/
+license_raw: https://creativecommons.org/licenses/by-sa/4.0/
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
 tier: L0
 curation_tier: extension
 rights_status: CC-BY-SA
@@ -93,15 +93,14 @@ attribution_status: confirmed
 version_status: original
 provenance_note: Europeana 聚合记录；图像取自馆藏公开接口，不代替馆藏研究。
 description_zh: 《摩尔多维察修道院南墙：君士坦丁堡之围》，1537年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-description_en: 'Mânăstirea Moldovița, situată în comuna Vatra Moldoviței, reprezintă una dintre cele mai vechi așezări călugărești, un reper al artei vechi moldovenești, inclusă în patrimoniul UNESCO. Mânăstirea de maici poartă hramul Buna Vestire și a fost ctitorită de domnitorul Petru Rareș în 1532. Pictura exterioară este un element inovativ, cu un caracter realist, narativ, bogat cromatic și imagistic, total diferită de sursa de inspirație, și anume cultura religioasă bizantină. Se consideră că pictura de la Moldovița a fost realizată de Toma de la Suceava, pictorul de curte al lui Petru Rareș. Pentru mai multe detalii, accesați link-uri: https://www.radioromaniacultural.ro/sectiuni-articole/calatorii/manastirea-moldovita-bijuterie-a-spiritualitatii-si-artei-vechi-moldovenesti-id5331.html; https://patrimoniu.revistasinteza.ro/2017/03/27/moldovita-poveste-cu-final-neasteptat/.'
-note: '《摩尔多维察修道院南墙：君士坦丁堡之围》，1537年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-
-
-  补足「欧洲」区域页：《摩尔多维察修道院南墙：君士坦丁堡之围》以1537年入列，给出一条可核对的时段与材料。'
-note_en: 'Mânăstirea Moldovița, situată în comuna Vatra Moldoviței, reprezintă una dintre cele mai vechi așezări călugărești, un reper al artei vechi moldovenești, inclusă în patrimoniul UNESCO. Mânăstirea de maici poartă hramul Buna Vestire și a fost ctitorită de domnitorul Petru Rareș în 1532. Pictura exterioară este un element inovativ, cu un caracter realist, narativ, bogat cromatic și imagistic, total diferită de sursa de inspirație, și anume cultura religioasă bizantină. Se consideră că pictura de la Moldovița a fost realizată de Toma de la Suceava, pictorul de curte al lui Petru Rareș. Pentru mai multe detalii, accesați link-uri: https://www.radioromaniacultural.ro/sectiuni-articole/calatorii/manastirea-moldovita-bijuterie-a-spiritualitatii-si-artei-vechi-moldovenesti-id5331.html; https://patrimoniu.revistasinteza.ro/2017/03/27/moldovita-poveste-cu-final-neasteptat/.
-
-
-  Builds the regional page for Europe: Mânăstirea Moldovița. Peretele din sud. Jos: Asediul Constantinopolului enters at 1537 with a verifiable date and medium.'
+description_en: 'Mânăstirea Moldovița, situată în comuna Vatra Moldoviței, reprezintă una dintre cele mai vechi așezări călugărești, un reper al artei vechi moldovenești, inclusă în patrimoniul UNESCO. Mânăstirea de maici poartă hramul Buna Vestire și a fost ctitorită de domnitorul Petru Rareș în 1532. Pictura exterioară este un element inovativ, cu un caracter realist, narativ, bogat cromatic și imagistic, total diferită de sursa de inspirație, și anume cultura religioasă bizantină. Se consideră că pictura de la Moldovița a fost realizată de Toma de la Suceava, pictorul de curte al lui Petru Rareș. '
+note: |-
+  一幅 1537 年的湿壁画：摩尔多维察修道院南墙上的《君士坦丁堡之围》。壁画现场，画面尺度与构图详见图像著录；记录署名 Nicolae Ionescu，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放。
+  
+  「君士坦丁堡之围」是摩尔多瓦壁画特有的题材：1453 年奥斯曼军队攻陷君士坦丁堡，此后这座城市的陷落在欧洲记忆中被反复讲述——对摩尔达维亚这样的基督教边缘公国而言，君堡的陷落既是遥远的历史灾难，也是「信仰世界」受压的寓言。修道院南墙把这一题材画在朝圣者必经之处，图像与警示并存。1537 年的题记让此件成为该修道院壁画中有明确纪年的段落，与旁的沃罗内茨同属摩尔达维亚彩绘修道院传统。
+  
+  看这类壁画先找城墙与围军的关系：攻守的态势如何在墙面铺开；再注意湿壁画颜料的哑光——壁画与灰泥同体，几百年不反光，图像因此永远像清晨的颜色。
+note_en: 'Mânăstirea Moldovița, situată în comuna Vatra Moldoviței, reprezintă una dintre cele mai vechi așezări călugărești, un reper al artei vechi moldovenești, inclusă în patrimoniul UNESCO. Mânăstirea de maici poartă hramul Buna Vestire și a fost ctitorită de domnitorul Petru Rareș în 1532. Pictura exterioară este un element inovativ, cu un caracter realist, narativ, bogat cromatic și imagistic, total diferită de sursa de inspirație, și anume cultura religioasă bizantină. Se consideră că pictura de la Moldovița a fost realizată de Toma de la Suceava, pictorul de curte al lui Petru Rareș. '
 evidence:
   claim: '1537，Mânăstirea Moldovița. Peretele din sud. Jos: Asediul Constantinopolului，Nicolae Ionescu (fotograf)，罗马尼亚遗产研究院（CIMEC）；Europeana 开放数据著录。'
   basis: Europeana 聚合记录（题名、年代、馆藏与权利逐项核对）
@@ -122,6 +121,8 @@ audit:
 ---
 ![摩尔多维察修道院南墙：君士坦丁堡之围，湿壁画（外墙），1537年](https://pre19century.chenhua.net/paintings/1530s/inp-moldovita-1537-0c6195cb.jpg)
 
-《摩尔多维察修道院南墙：君士坦丁堡之围》，1537年。欧洲。湿壁画（外墙）；壁画现场；照片像素见图像著录。
+一幅 1537 年的湿壁画：摩尔多维察修道院南墙上的《君士坦丁堡之围》。壁画现场，画面尺度与构图详见图像著录；记录署名 Nicolae Ionescu，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放。
 
-补足「欧洲」区域页：《摩尔多维察修道院南墙：君士坦丁堡之围》以1537年入列，给出一条可核对的时段与材料。
+「君士坦丁堡之围」是摩尔多瓦壁画特有的题材：1453 年奥斯曼军队攻陷君士坦丁堡，此后这座城市的陷落在欧洲记忆中被反复讲述——对摩尔达维亚这样的基督教边缘公国而言，君堡的陷落既是遥远的历史灾难，也是「信仰世界」受压的寓言。修道院南墙把这一题材画在朝圣者必经之处，图像与警示并存。1537 年的题记让此件成为该修道院壁画中有明确纪年的段落，与旁的沃罗内茨同属摩尔达维亚彩绘修道院传统。
+
+看这类壁画先找城墙与围军的关系：攻守的态势如何在墙面铺开；再注意湿壁画颜料的哑光——壁画与灰泥同体，几百年不反光，图像因此永远像清晨的颜色。

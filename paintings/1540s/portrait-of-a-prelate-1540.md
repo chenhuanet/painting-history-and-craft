@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 来自费拉拉的宫廷艺术家吉罗拉莫·达·卡尔皮（Girolamo da Carpi）受到了意大利风格主义艺术中优雅和理性人为性的影响，这体现在
 description_en: Girolamo da Carpi, a court artist from Ferrara, was influenced by the grace and intellectual artificiality found in Italian Mannerist art, seen in the flowing S-curve of the sitter
-note: '来自费拉拉的宫廷艺术家吉罗拉莫·达·卡尔皮（Girolamo da Carpi）受到了意大利风格主义艺术中优雅和理性人为性的影响，这体现在
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一幅十五世纪中叶的油画：《主教肖像》。画心 140.4×108 厘米（含框 171×138.5 厘米），记录署名费拉拉宫廷艺术家吉罗拉莫·达·卡尔皮（Girolamo da Carpi），现藏克利夫兰艺术博物馆，经 William H. Marlatt 夫妇基金入藏，CC0 开放。记录年代字段标 mid-1500s，与 year 著录 1540 并存，此处以源注为准。
+  
+  源注仅存残句，提及达·卡尔皮受到意大利风格主义艺术中优雅与理性人为性的影响。主教（高级教士）肖像是文艺复兴肖像的重要品类：法衣、帽子与手印各有规制，肖像的任务是同时画出「人」与「职分」——个人的面容要真实，教士的符号要齐全。风格主义的「优雅」在此体现为姿态的精心与调子的冷峻：人物不像被拍下来，更像被设计出来。
+  
+  看这幅画先找职分的符号：冠、戒指与权杖在哪里；再看脸与手的对比——脸是观察，手是设计，两者分工明确，这大概就是风格主义的肖像法。
 note_en: 'Girolamo da Carpi, a court artist from Ferrara, was influenced by the grace and intellectual artificiality found in Italian Mannerist art, seen in the flowing S-curve of the sitter
 
 
@@ -120,6 +122,8 @@ images:
 
 ![主教肖像，油画，mid-1500s](https://pre19century.chenhua.net/paintings/1540s/portrait-of-a-prelate-1540-aa01c6a6.jpg)
 
-来自费拉拉的宫廷艺术家吉罗拉莫·达·卡尔皮（Girolamo da Carpi）受到了意大利风格主义艺术中优雅和理性人为性的影响，这体现在
+一幅十五世纪中叶的油画：《主教肖像》。画心 140.4×108 厘米（含框 171×138.5 厘米），记录署名费拉拉宫廷艺术家吉罗拉莫·达·卡尔皮（Girolamo da Carpi），现藏克利夫兰艺术博物馆，经 William H. Marlatt 夫妇基金入藏，CC0 开放。记录年代字段标 mid-1500s，与 year 著录 1540 并存，此处以源注为准。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+源注仅存残句，提及达·卡尔皮受到意大利风格主义艺术中优雅与理性人为性的影响。主教（高级教士）肖像是文艺复兴肖像的重要品类：法衣、帽子与手印各有规制，肖像的任务是同时画出「人」与「职分」——个人的面容要真实，教士的符号要齐全。风格主义的「优雅」在此体现为姿态的精心与调子的冷峻：人物不像被拍下来，更像被设计出来。
+
+看这幅画先找职分的符号：冠、戒指与权杖在哪里；再看脸与手的对比——脸是观察，手是设计，两者分工明确，这大概就是风格主义的肖像法。

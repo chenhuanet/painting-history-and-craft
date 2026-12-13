@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这张册页的正面描绘了《优素福与祖莱卡的故事》中的两个情节。在第一幕中，祖莱卡在她为他们建造的房子里等待着约瑟。
 description_en: The recto of this album leaf illustrates two episodes from the story of Joseph and Zulaykha. In the first, Zulaykha awaits Joseph in the house she has built for them.
-note: '这张册页的正面描绘了《优素福与祖莱卡的故事》中的两个情节。在第一幕中，祖莱卡在她为他们建造的房子里等待着约瑟。
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  一页南亚细密画，同出《潘吉·甘吉》：祖莱卡在宫殿中的形象与她年老时与约瑟夫在一起的场景，蛋彩绘于纸页，整页三一.六×二〇.四厘米。记录署名 Mushfiq，年代标为 1603 年；记录年代字段另著录文本由 Sultan-Ali Mashhadi（1453–1520）为 Badi al-Zaman Mirza 抄写，现藏克利夫兰艺术博物馆，经藏家捐赠、遗赠与多项基金入藏，以 CC0 开放。
+  
+  源著录说明这页正面画了两个情节：第一幕里，祖莱卡在她为他们建造的房子里等待约瑟。同页并置两幕，是细密画处理连续叙事的老办法——不设分隔线，靠建筑、树石与人物朝向切换场景，读者从人物的目光里读出先后。记录同时保留了抄写者与受赠者的信息，这意味着图像的载体本身也有一条来源：文本先被抄成册，画坊再为它配图，两个工序隔着近百年。
+  
+  看这一页先做一件反常识的事：别找分界线。试着只用目光在两个场景之间来回跳一次，看建筑边缘如何替你完成切换——找不到线，恰恰是这类画的画法。
 note_en: 'The recto of this album leaf illustrates two episodes from the story of Joseph and Zulaykha. In the first, Zulaykha awaits Joseph in the house she has built for them.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![潘吉·甘吉（五宝）中的祖莱卡，描绘了她在宫殿中的形象以及与约瑟夫在一起时的老妇形象，作者为阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）；潘吉·甘吉，蛋彩，Text copied by Sultan-Ali Mashhadi (Persian, 1453–1520) for Badi al-Zaman Mirza](https://pre19century.chenhua.net/paintings/1600s/zulaykha-in-her-palace-and-as-an-old-woman-with-joseph-from-a--1603-9d7b4d52.jpg)
 
-这张册页的正面描绘了《优素福与祖莱卡的故事》中的两个情节。在第一幕中，祖莱卡在她为他们建造的房子里等待着约瑟。
+一页南亚细密画，同出《潘吉·甘吉》：祖莱卡在宫殿中的形象与她年老时与约瑟夫在一起的场景，蛋彩绘于纸页，整页三一.六×二〇.四厘米。记录署名 Mushfiq，年代标为 1603 年；记录年代字段另著录文本由 Sultan-Ali Mashhadi（1453–1520）为 Badi al-Zaman Mirza 抄写，现藏克利夫兰艺术博物馆，经藏家捐赠、遗赠与多项基金入藏，以 CC0 开放。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+源著录说明这页正面画了两个情节：第一幕里，祖莱卡在她为他们建造的房子里等待约瑟。同页并置两幕，是细密画处理连续叙事的老办法——不设分隔线，靠建筑、树石与人物朝向切换场景，读者从人物的目光里读出先后。记录同时保留了抄写者与受赠者的信息，这意味着图像的载体本身也有一条来源：文本先被抄成册，画坊再为它配图，两个工序隔着近百年。
+
+看这一页先做一件反常识的事：别找分界线。试着只用目光在两个场景之间来回跳一次，看建筑边缘如何替你完成切换——找不到线，恰恰是这类画的画法。

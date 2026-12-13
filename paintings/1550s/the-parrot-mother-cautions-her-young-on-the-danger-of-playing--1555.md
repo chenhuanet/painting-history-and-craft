@@ -81,10 +81,14 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 有一天晚上，鹦鹉图提告诉胡贾斯塔，他希望她与新情人的关系不会像国王的医疗一样，最终不了了之。
 description_en: One night the parrot Tuti tells Khujasta that he hopes her relationship with her new lover does not wind up being only half-baked, like the medical treatment of the king of Kamarup
-note: '有一天晚上，鹦鹉图提告诉胡贾斯塔，他希望她与新情人的关系不会像国王的医疗一样，最终不了了之。
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10×10.5 厘米，整页 20.3×14 厘米。记录署名 Dasavanta——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
+  
+  源注著录（截断）：有一天晚上，鹦鹉图提告诉胡贾斯塔，他希望她与新情人的关系不会像国王的医疗一样，最终不了了之。此页画鹦鹉妈妈告诫幼鸟不要与狐狸玩耍——跨物种友谊的危险是这则寓言的核心，母鸟与幼鸟的位置关系承担全部叙事。
+  
+  看这页先找狐狸：它在哪里、做什么；再看母鸟与幼鸟的距离——告诫与听从的张力，就藏在这对关系的远近里。
+  
+  母鸟告诫幼鸟的寓言把「危险」画成距离：母鸟与幼鸟的位置关系就是告诫的张力。跨物种友谊的危险在画面里由狐狸的在场暗示——它在哪里、做什么，决定了这则寓言的吉凶。
 note_en: 'One night the parrot Tuti tells Khujasta that he hopes her relationship with her new lover does not wind up being only half-baked, like the medical treatment of the king of Kamarup
 
 
@@ -120,6 +124,10 @@ images:
 
 ![鹦鹉妈妈告诫幼鸟不要与狐狸玩耍，来自鹦鹉记（鹦鹉的故事）：第五夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-parrot-mother-cautions-her-young-on-the-danger-of-playing--1555-6e624920.jpg)
 
-有一天晚上，鹦鹉图提告诉胡贾斯塔，他希望她与新情人的关系不会像国王的医疗一样，最终不了了之。
+一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10×10.5 厘米，整页 20.3×14 厘米。记录署名 Dasavanta——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+源注著录（截断）：有一天晚上，鹦鹉图提告诉胡贾斯塔，他希望她与新情人的关系不会像国王的医疗一样，最终不了了之。此页画鹦鹉妈妈告诫幼鸟不要与狐狸玩耍——跨物种友谊的危险是这则寓言的核心，母鸟与幼鸟的位置关系承担全部叙事。
+
+看这页先找狐狸：它在哪里、做什么；再看母鸟与幼鸟的距离——告诫与听从的张力，就藏在这对关系的远近里。
+
+母鸟告诫幼鸟的寓言把「危险」画成距离：母鸟与幼鸟的位置关系就是告诫的张力。跨物种友谊的危险在画面里由狐狸的在场暗示——它在哪里、做什么，决定了这则寓言的吉凶。

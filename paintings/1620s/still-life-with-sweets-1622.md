@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这个大胆的陈设摆放在一个简单的石台上，包括一个木盒、一个深色玻璃瓶、一些核桃、一个精美的威尼斯玻璃杯和几块名为“tur”的糖果。
 description_en: Placed on a simple stone ledge, this bold arrangement includes a wooden box, a dark glass bottle, some walnuts, an elaborate Venetian glass, and several sweets called turrones.
-note: '这个大胆的陈设摆放在一个简单的石台上，包括一个木盒、一个深色玻璃瓶、一些核桃、一个精美的威尼斯玻璃杯和几块名为“tur”的糖果。
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅巴洛克早期的油画静物：《静物与糖果》，画心五八×九七厘米，装框后八三×一二二厘米。记录署名 Juan van der Hamen y Léon（胡安·德·哈门），年代标为 1622 年，现藏克利夫兰艺术博物馆，经 John L. Severance 基金购置，以 CC0 开放。
+  
+  源著录把陈设逐项报出：一个木盒、一个深色玻璃瓶、一些核桃、一只精美的威尼斯玻璃杯，以及几块名为「tur」的糖果，全部摆在一个朴素的石台上。哈门是西班牙哈布斯堡宫廷的静物画家，马德里的早餐静物（desayuno）传统由他推向成熟：物件少而精、横向排开、背景压暗，让每种材质各自发光。玻璃与糖果最考验画法——透明的瓶子要画出折射，半融的糖要画出黏度，这两样在十七世纪都属于炫技项目。
+  
+  看这幅画先找那只威尼斯玻璃杯：数一数它能同时透出几层背景。透明物的画法没有捷径，全靠对底色的一次画准——这也是西班牙静物最值得近看的地方。
 note_en: 'Placed on a simple stone ledge, this bold arrangement includes a wooden box, a dark glass bottle, some walnuts, an elaborate Venetian glass, and several sweets called turrones.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![静物与糖果，油画，1622](https://pre19century.chenhua.net/paintings/1620s/still-life-with-sweets-1622-af5d4eea.jpg)
 
-这个大胆的陈设摆放在一个简单的石台上，包括一个木盒、一个深色玻璃瓶、一些核桃、一个精美的威尼斯玻璃杯和几块名为“tur”的糖果。
+一幅巴洛克早期的油画静物：《静物与糖果》，画心五八×九七厘米，装框后八三×一二二厘米。记录署名 Juan van der Hamen y Léon（胡安·德·哈门），年代标为 1622 年，现藏克利夫兰艺术博物馆，经 John L. Severance 基金购置，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+源著录把陈设逐项报出：一个木盒、一个深色玻璃瓶、一些核桃、一只精美的威尼斯玻璃杯，以及几块名为「tur」的糖果，全部摆在一个朴素的石台上。哈门是西班牙哈布斯堡宫廷的静物画家，马德里的早餐静物（desayuno）传统由他推向成熟：物件少而精、横向排开、背景压暗，让每种材质各自发光。玻璃与糖果最考验画法——透明的瓶子要画出折射，半融的糖要画出黏度，这两样在十七世纪都属于炫技项目。
+
+看这幅画先找那只威尼斯玻璃杯：数一数它能同时透出几层背景。透明物的画法没有捷径，全靠对底色的一次画准——这也是西班牙静物最值得近看的地方。

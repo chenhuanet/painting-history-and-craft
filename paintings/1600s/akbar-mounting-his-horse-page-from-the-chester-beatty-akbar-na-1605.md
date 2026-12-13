@@ -81,10 +81,14 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 在“nim qalam”绘画中（波斯语的字面意思是“半支笔”），构图的大部分采用单色晕染，只有少数区域采用鲜艳的色彩或点缀以
 description_en: In nim qalam drawings, literally "half pen" in Persian, most of the composition is done with monochrome washes, with only a few areas brightly colored or embellished with gold.
-note: '在“nim qalam”绘画中（波斯语的字面意思是“半支笔”），构图的大部分采用单色晕染，只有少数区域采用鲜艳的色彩或点缀以
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一页莫卧儿细密画，出自《阿克巴纪事》切斯特·比提藏本：《阿克巴骑上马背》，整页 43.2×28.2 厘米，画心 23×12.4 厘米。记录署名 Sur Das Gujarati——《阿克巴纪事》的插图画家之一；现藏克利夫兰艺术博物馆，经 Dudley P. Allen 基金购藏，以 CC0 开放；成书于 1605–07 年。
+  
+  源注著录：在「nim qalam」绘画中（波斯语的字面意思是「半支笔」），构图的大部分采用单色晕染，只有少数区域采用鲜艳的色彩或点缀以金。这种「半笔」技法让画面在素雅中见重点——阿克巴上马的瞬间由马的动势与皇帝的姿态共同承担。
+  
+  看这页先找上马的动势：马抬蹄、人俯身，瞬间被定格。再看色与金的分布——nim qalam 的「半笔」就是让少数颜色说话，素雅与重点的配比是这门技法的分寸。
+  
+  读这页先找马的肌肉线条：细密画里的马靠线条的弹性成立；再看阿克巴的手势——扶鞍与挥鞭的姿态，就是皇权的日常。
 note_en: 'In nim qalam drawings, literally "half pen" in Persian, most of the composition is done with monochrome washes, with only a few areas brightly colored or embellished with gold.
 
 
@@ -120,6 +124,10 @@ images:
 
 ![阿克巴骑上马背；阿克巴纪（阿克巴的历史）切斯特·比提藏本中的一页，蛋彩，1605–07](https://pre19century.chenhua.net/paintings/1600s/akbar-mounting-his-horse-page-from-the-chester-beatty-akbar-na-1605-3ef6b8b4.jpg)
 
-在“nim qalam”绘画中（波斯语的字面意思是“半支笔”），构图的大部分采用单色晕染，只有少数区域采用鲜艳的色彩或点缀以
+一页莫卧儿细密画，出自《阿克巴纪事》切斯特·比提藏本：《阿克巴骑上马背》，整页 43.2×28.2 厘米，画心 23×12.4 厘米。记录署名 Sur Das Gujarati——《阿克巴纪事》的插图画家之一；现藏克利夫兰艺术博物馆，经 Dudley P. Allen 基金购藏，以 CC0 开放；成书于 1605–07 年。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+源注著录：在「nim qalam」绘画中（波斯语的字面意思是「半支笔」），构图的大部分采用单色晕染，只有少数区域采用鲜艳的色彩或点缀以金。这种「半笔」技法让画面在素雅中见重点——阿克巴上马的瞬间由马的动势与皇帝的姿态共同承担。
+
+看这页先找上马的动势：马抬蹄、人俯身，瞬间被定格。再看色与金的分布——nim qalam 的「半笔」就是让少数颜色说话，素雅与重点的配比是这门技法的分寸。
+
+读这页先找马的肌肉线条：细密画里的马靠线条的弹性成立；再看阿克巴的手势——扶鞍与挥鞭的姿态，就是皇权的日常。

@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 科尔内耶·德·里昂（Corneille de Lyon）曾为法国宫廷和富商创作肖像。
 description_en: Corneille de Lyon worked both for the French court and wealthy merchants.
-note: '科尔内耶·德·里昂（Corneille de Lyon）曾为法国宫廷和富商创作肖像。
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一幅约 1540 年的木板油画：《妇女肖像》。画心 16.5×14.8 厘米——不足掌心大小（含框 39×26 厘米），记录署名科尔内耶·德·里昂（Corneille de Lyon），现藏克利夫兰艺术博物馆，经 Grace Rainey Rogers 纪念其父 William J. Rainey 的捐赠入藏，CC0 开放。
+  
+  源注著录：科尔内耶·德·里昂曾为法国宫廷和富商创作肖像。他的微型肖像（miniature portrait）是十六世纪法国的独特品类：木板底上以极细的笔触刻画面部，尺寸常不足十厘米，可随身佩戴或置于案头——「可以拿在手里的肖像」先要解决颜料与底板的细度，再以灰绿的底色统一调子。为宫廷与富商画小像，等于为权力与财富做「随身纪念物」。
+  
+  看这幅画先凑近找眼睛：十厘米里的目光全靠三五笔摆好，多看一遍就多一分像；再看底色——里昂的灰绿调子是他的签名，脸再小也罩着同一层空气。
 note_en: 'Corneille de Lyon worked both for the French court and wealthy merchants.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![妇女肖像，木板油画，c. 1540](https://pre19century.chenhua.net/paintings/1540s/portrait-of-a-woman-1540-f038381c.jpg)
 
-科尔内耶·德·里昂（Corneille de Lyon）曾为法国宫廷和富商创作肖像。
+一幅约 1540 年的木板油画：《妇女肖像》。画心 16.5×14.8 厘米——不足掌心大小（含框 39×26 厘米），记录署名科尔内耶·德·里昂（Corneille de Lyon），现藏克利夫兰艺术博物馆，经 Grace Rainey Rogers 纪念其父 William J. Rainey 的捐赠入藏，CC0 开放。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+源注著录：科尔内耶·德·里昂曾为法国宫廷和富商创作肖像。他的微型肖像（miniature portrait）是十六世纪法国的独特品类：木板底上以极细的笔触刻画面部，尺寸常不足十厘米，可随身佩戴或置于案头——「可以拿在手里的肖像」先要解决颜料与底板的细度，再以灰绿的底色统一调子。为宫廷与富商画小像，等于为权力与财富做「随身纪念物」。
+
+看这幅画先凑近找眼睛：十厘米里的目光全靠三五笔摆好，多看一遍就多一分像；再看底色——里昂的灰绿调子是他的签名，脸再小也罩着同一层空气。

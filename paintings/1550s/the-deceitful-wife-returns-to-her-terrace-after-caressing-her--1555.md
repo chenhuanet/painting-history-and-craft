@@ -81,10 +81,14 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 为了说服国王不要仅仅因为女仆的指控就处死王子，国王的七位大臣各自讲述了一个故事。
 description_en: In order to convince the king that he should not have the prince executed solely on the basis of the handmaiden's accusation, the king's seven viziers each tell a story about the a
-note: '为了说服国王不要仅仅因为女仆的指控就处死王子，国王的七位大臣各自讲述了一个故事。
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 8.9×10 厘米，整页 20.3×14 厘米。记录署名 Shrivana（施拉瓦纳）；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
+  
+  源注著录：为了说服国王不要仅仅因为女仆的指控就处死王子，国王的七位大臣各自讲述了一个故事。此页属第八夜——背信弃义的妻子在抚摸情人后回到露台，露台与人物构成画面的主体。七大臣的故事框架是《鹦鹉故事》的骨架，情节的推进靠「讲述」本身。
+  
+  看这页先找露台：它是人物与画面边缘的界线，也是叙事的舞台；再看人物朝向——离开或归来，视线方向就是情节。
+  
+  露台是这页的舞台：它划分了内外、明暗与安全与危险。妻子抚摸情人后回到露台，画面里的界线就是道德的界线——细密画的构图从不只是空间安排，也是情节安排；七大臣的故事框架则让每一页都成了「讲述」的插图。
 note_en: 'In order to convince the king that he should not have the prince executed solely on the basis of the handmaiden''s accusation, the king''s seven viziers each tell a story about the a
 
 
@@ -110,6 +114,10 @@ audit:
 
 ![鹦鹉记（鹦鹉的故事）：第八夜，背信弃义的妻子在抚摸情人后回到露台上，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-deceitful-wife-returns-to-her-terrace-after-caressing-her--1555-086ae188.jpg)
 
-为了说服国王不要仅仅因为女仆的指控就处死王子，国王的七位大臣各自讲述了一个故事。
+一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 8.9×10 厘米，整页 20.3×14 厘米。记录署名 Shrivana（施拉瓦纳）；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+源注著录：为了说服国王不要仅仅因为女仆的指控就处死王子，国王的七位大臣各自讲述了一个故事。此页属第八夜——背信弃义的妻子在抚摸情人后回到露台，露台与人物构成画面的主体。七大臣的故事框架是《鹦鹉故事》的骨架，情节的推进靠「讲述」本身。
+
+看这页先找露台：它是人物与画面边缘的界线，也是叙事的舞台；再看人物朝向——离开或归来，视线方向就是情节。
+
+露台是这页的舞台：它划分了内外、明暗与安全与危险。妻子抚摸情人后回到露台，画面里的界线就是道德的界线——细密画的构图从不只是空间安排，也是情节安排；七大臣的故事框架则让每一页都成了「讲述」的插图。

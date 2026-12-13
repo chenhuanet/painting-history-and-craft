@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: Gum tempera and ink on palm leaf
 medium_detail: Gum tempera and ink on palm leaf
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 印度细密画
 movement_en: Indian miniature painting
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画出自后来的一篇关于瑜伽和冥想的梵文文献，描绘了教义的传承。
 description_en: This painting, from later in a Sanskrit text on yoga and meditation, shows the transmission of the teaching.
-note: '这幅画出自后来的一篇关于瑜伽和冥想的梵文文献，描绘了教义的传承。
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  一叶约作于十三世纪后期（约1275年）的棕榈叶手稿：《Hemachandra 瑜伽经》第22页——正面绘耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒，背面为文字。整体7.5×31.1厘米。出自印度西部，记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
+  
+  源著录点明其内容：这幅画出自后来的一篇关于瑜伽和冥想的梵文文献，描绘了教义的传承——Hemachandra 是十三世纪耆那教论师，此页把僧团七众（比丘、比丘尼、沙弥、沙弥尼、优婆塞、优婆夷等在家出家众）画在一起，等于用图像呈现「教团」的完整结构。棕榈叶手稿的图常与背面文字互为索引，读一页须两面合看。CC0 使这页贝叶可自由高清使用。
+  
+  看这页画，先数人物——僧侣、弟子、在家信徒、尼姑各多少？七众的排列就是一张教团结构图；再看人物间的视线与手势，谁在讲、谁在听，传承的秩序在互动里。
 note_en: 'This painting, from later in a Sanskrit text on yoga and meditation, shows the transmission of the teaching.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![Hemachandra的瑜伽经第22页：耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒（正面）；文字（背面），蛋彩，c. 1275](https://pre19century.chenhua.net/paintings/1250s/folio-22-from-a-yoga-shastra-of-hemachandra-jain-monk-with-dis-1250-5437af79.jpg)
 
-这幅画出自后来的一篇关于瑜伽和冥想的梵文文献，描绘了教义的传承。
+一叶约作于十三世纪后期（约1275年）的棕榈叶手稿：《Hemachandra 瑜伽经》第22页——正面绘耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒，背面为文字。整体7.5×31.1厘米。出自印度西部，记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+源著录点明其内容：这幅画出自后来的一篇关于瑜伽和冥想的梵文文献，描绘了教义的传承——Hemachandra 是十三世纪耆那教论师，此页把僧团七众（比丘、比丘尼、沙弥、沙弥尼、优婆塞、优婆夷等在家出家众）画在一起，等于用图像呈现「教团」的完整结构。棕榈叶手稿的图常与背面文字互为索引，读一页须两面合看。CC0 使这页贝叶可自由高清使用。
+
+看这页画，先数人物——僧侣、弟子、在家信徒、尼姑各多少？七众的排列就是一张教团结构图；再看人物间的视线与手势，谁在讲、谁在听，传承的秩序在互动里。

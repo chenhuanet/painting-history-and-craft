@@ -29,8 +29,8 @@ china: false
 medium: 壁画
 medium_en: fresco on wall fragment
 medium_detail: fresco on wall fragment
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 特奥蒂瓦坎壁画
 movement_en: Teotihuacan mural
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这位衣着华丽的精英男性属于一排相同的形象，他们沿着特奥蒂瓦坎一处富人公寓院落的庭院墙壁列队行进。
 description_en: This richly dressed elite male belonged to a row of identical figures who processed along the walls of a patio in one of Teotihuacán’s wealthy apartment compounds.
-note: '这位衣着华丽的精英男性属于一排相同的形象，他们沿着特奥蒂瓦坎一处富人公寓院落的庭院墙壁列队行进。
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅约作于五至六世纪的壁画残片：一位衣着华丽的精英男性与龙舌兰属仙人掌的叶，整体83.2×116.2厘米。出自墨西哥特奥蒂瓦坎一处富人公寓院落的庭院墙壁——画中人与一排相同形象一起，沿院墙列队行进。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
+  
+  特奥蒂瓦坎是公元元年前后兴起的中型城市，其壁画以羽蛇神、仪式队列与植物纹样著称；此类「列队贵族」图像反复出现于住宅院落，说明画面不是孤立肖像，而是仪典序列中的一环。龙舌兰叶在墨西哥中部仪式生活里是常见母题，与朝圣、采集和祭祀活动相关。CC0 意味着这帧残片可自由用于出版与再创作。
+  
+  看这块残片，先找人物衣饰的重复纹样——列队形象彼此相同，个人被织进集体仪式；再看龙舌兰叶的硬边与壁画底面的关系，那是六世纪墨西哥中部的墙面语言。
 note_en: 'This richly dressed elite male belonged to a row of identical figures who processed along the walls of a patio in one of Teotihuacán’s wealthy apartment compounds.
 
 
@@ -126,6 +128,8 @@ why_included_en: 'Fills the “Material and Technique / Mural” thread: Mural F
 
 ![描绘贵族男子和龙舌兰叶的壁画残片，壁画，500–550](https://pre19century.chenhua.net/paintings/500s/mural-fragment-with-elite-male-and-maguey-cactus-leaves-500-d7f10ab5.jpg)
 
-这位衣着华丽的精英男性属于一排相同的形象，他们沿着特奥蒂瓦坎一处富人公寓院落的庭院墙壁列队行进。
+一幅约作于五至六世纪的壁画残片：一位衣着华丽的精英男性与龙舌兰属仙人掌的叶，整体83.2×116.2厘米。出自墨西哥特奥蒂瓦坎一处富人公寓院落的庭院墙壁——画中人与一排相同形象一起，沿院墙列队行进。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+特奥蒂瓦坎是公元元年前后兴起的中型城市，其壁画以羽蛇神、仪式队列与植物纹样著称；此类「列队贵族」图像反复出现于住宅院落，说明画面不是孤立肖像，而是仪典序列中的一环。龙舌兰叶在墨西哥中部仪式生活里是常见母题，与朝圣、采集和祭祀活动相关。CC0 意味着这帧残片可自由用于出版与再创作。
+
+看这块残片，先找人物衣饰的重复纹样——列队形象彼此相同，个人被织进集体仪式；再看龙舌兰叶的硬边与壁画底面的关系，那是六世纪墨西哥中部的墙面语言。

@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: Gum tempera, ink, and gold on cloth
 medium_detail: Gum tempera, ink, and gold on cloth
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 喜马拉雅唐卡
 movement_en: Himalayan thangka
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 曼荼罗是觉悟众生世界的图示。这幅曼荼罗描绘的是无我（Nairatma）的宫殿，无我在中央起舞。
 description_en: A mandala is a diagram of a realm of enlightened beings. This mandala depicts the palace of Nairatma, who dances in the center.
-note: '曼荼罗是觉悟众生世界的图示。这幅曼荼罗描绘的是无我（Nairatma）的宫殿，无我在中央起舞。
-
-
-  这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。'
+note: |-
+  一幅约 1375 年的曼荼罗：二十三尊本性空曼荼罗——觉悟众生世界的图示，无我在中央起舞，环绕其宫殿。整体 82.5×72.4 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
+  
+  曼荼罗是密教修行的空间地图：中央本尊、四方四门、七重圆轮，每一格都是一层觉悟。无我（本性空）在中央起舞，等于把「空」画成了有情节的场景——这是图像对教义最直接的翻译。这类曼荼罗在灌顶仪式中被展开、观看、再收起，图像本身即是仪轨。
+  
+  看这幅曼荼罗先看中心：无我的舞姿是全图唯一「动」的元素，其余诸尊都在各自的格子里静止——动与静的分配就是教义的分配。
 note_en: 'A mandala is a diagram of a realm of enlightened beings. This mandala depicts the palace of Nairatma, who dances in the center.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![二十三尊本性空曼荼罗，蛋彩，c. 1375](https://pre19century.chenhua.net/paintings/1370s/twenty-three-deity-nairatma-mandala-1370-b0787cd2.jpg)
 
-曼荼罗是觉悟众生世界的图示。这幅曼荼罗描绘的是无我（Nairatma）的宫殿，无我在中央起舞。
+一幅约 1375 年的曼荼罗：二十三尊本性空曼荼罗——觉悟众生世界的图示，无我在中央起舞，环绕其宫殿。整体 82.5×72.4 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
 
-这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。
+曼荼罗是密教修行的空间地图：中央本尊、四方四门、七重圆轮，每一格都是一层觉悟。无我（本性空）在中央起舞，等于把「空」画成了有情节的场景——这是图像对教义最直接的翻译。这类曼荼罗在灌顶仪式中被展开、观看、再收起，图像本身即是仪轨。
+
+看这幅曼荼罗先看中心：无我的舞姿是全图唯一「动」的元素，其余诸尊都在各自的格子里静止——动与静的分配就是教义的分配。

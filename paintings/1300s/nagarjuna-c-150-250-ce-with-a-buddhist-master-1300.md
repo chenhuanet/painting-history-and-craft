@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: gum tempera on sized cotton
 medium_detail: gum tempera on sized cotton
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 喜马拉雅唐卡
 movement_en: Himalayan thangka
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 来自印度南部的佛教哲学家龙树（Nagarjuna）坐在与他同名的红黑双蛇（即那伽）之上。与他交谈的人可能是他的弟子龙树。
 description_en: Nagarjuna, the Buddhist philosopher from southern India, sits on his eponymous red and black serpents, or naga . His interlocutor may be his disciple Aryadeva.
-note: '来自印度南部的佛教哲学家龙树（Nagarjuna）坐在与他同名的红黑双蛇（即那伽）之上。与他交谈的人可能是他的弟子龙树。
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅约十三世纪的佛教图像：印度南部哲学家龙树坐于红黑双蛇之上，与他对谈者可能是与他同名的弟子。画面 57.8×45.1 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 George P. Bickford 捐赠入藏，以 CC0 开放。
+  
+  龙树约活动于公元二至三世纪，被大乘佛教奉为中观学派的奠基者；源注著录他坐在「红黑双蛇（即那伽）」之上——那伽既是与佛同名的蛇族，也是佛教传说里守护经典的族类。这一图像传统把教义转成身体语言：坐具即身份，双蛇即护法，对谈即传法。
+  
+  佛教绢画与唐卡的读法相通：先看中心人物的手印与坐姿，再看环绕的标识物，最后读边饰——图像本身就是教义的载体。看这幅画先盯住龙树身下的双蛇——红与黑两色在那里不是装饰，而是整幅画的身份说明书。
 note_en: 'Nagarjuna, the Buddhist philosopher from southern India, sits on his eponymous red and black serpents, or naga . His interlocutor may be his disciple Aryadeva.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![龙树（约公元150–250年）与一位佛教大师，蛋彩，c. 1300s](https://pre19century.chenhua.net/paintings/1300s/nagarjuna-c-150-250-ce-with-a-buddhist-master-1300-6bf85694.jpg)
 
-来自印度南部的佛教哲学家龙树（Nagarjuna）坐在与他同名的红黑双蛇（即那伽）之上。与他交谈的人可能是他的弟子龙树。
+一幅约十三世纪的佛教图像：印度南部哲学家龙树坐于红黑双蛇之上，与他对谈者可能是与他同名的弟子。画面 57.8×45.1 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 George P. Bickford 捐赠入藏，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+龙树约活动于公元二至三世纪，被大乘佛教奉为中观学派的奠基者；源注著录他坐在「红黑双蛇（即那伽）」之上——那伽既是与佛同名的蛇族，也是佛教传说里守护经典的族类。这一图像传统把教义转成身体语言：坐具即身份，双蛇即护法，对谈即传法。
+
+佛教绢画与唐卡的读法相通：先看中心人物的手印与坐姿，再看环绕的标识物，最后读边饰——图像本身就是教义的载体。看这幅画先盯住龙树身下的双蛇——红与黑两色在那里不是装饰，而是整幅画的身份说明书。

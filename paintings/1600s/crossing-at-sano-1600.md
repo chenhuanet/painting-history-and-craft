@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 与俵屋工坊（一家位于京都的画室，经营着俵屋画廊）的许多画作一样，这幅画也是用墨、矿物颜料和金箔绘制而成，在形式上让人回想起
 description_en: Like many paintings from the Sōtatsu studio, a Kyoto-based atelier that ran the shop Tawaraya, this one is done in ink, mineral colors, and gold, and is formally reminiscent of 12t
-note: '与俵屋工坊（一家位于京都的画室，经营着俵屋画廊）的许多画作一样，这幅画也是用墨、矿物颜料和金箔绘制而成，在形式上让人回想起
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅约 1600–40 年的纸本设色作品：《小山站的铁路道口》，单幅装裱屏风，画心 125.9×121.4 厘米，连同底座通幅 161.7×139.2×46.3 厘米。记录署名俵屋宗達（Tawaraya Sōtatsu）——京都俵屋工坊的创始人；现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
+  
+  源注著录：与俵屋工坊（一家位于京都的画室，经营着俵屋画廊）的许多画作一样，这幅画也是用墨、矿物颜料和金箔绘制而成，在形式上让人回想起十二世纪的大和绘传统。俵屋宗達以金箔云与洗练构图著称，此件的铁路道口题材是近世日本与「道口」地名传统结合的产物——日常场景被金箔托起，就获得了仪式感。
+  
+  看这幅画先找金箔：云与地的金底处理是俵屋派的标志。再看道口：得了仪式感——画心与底座的比例提示了屏风的陈设方式。
 note_en: 'Like many paintings from the Sōtatsu studio, a Kyoto-based atelier that ran the shop Tawaraya, this one is done in ink, mineral colors, and gold, and is formally reminiscent of 12t
 
 
@@ -120,6 +122,8 @@ images:
 
 ![小山站的铁路道口，纸本设色，c. 1600–1640](https://pre19century.chenhua.net/paintings/1600s/crossing-at-sano-1600-4c2b0641.jpg)
 
-与俵屋工坊（一家位于京都的画室，经营着俵屋画廊）的许多画作一样，这幅画也是用墨、矿物颜料和金箔绘制而成，在形式上让人回想起
+一幅约 1600–40 年的纸本设色作品：《小山站的铁路道口》，单幅装裱屏风，画心 125.9×121.4 厘米，连同底座通幅 161.7×139.2×46.3 厘米。记录署名俵屋宗達（Tawaraya Sōtatsu）——京都俵屋工坊的创始人；现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+源注著录：与俵屋工坊（一家位于京都的画室，经营着俵屋画廊）的许多画作一样，这幅画也是用墨、矿物颜料和金箔绘制而成，在形式上让人回想起十二世纪的大和绘传统。俵屋宗達以金箔云与洗练构图著称，此件的铁路道口题材是近世日本与「道口」地名传统结合的产物——日常场景被金箔托起，就获得了仪式感。
+
+看这幅画先找金箔：云与地的金底处理是俵屋派的标志。再看道口：得了仪式感——画心与底座的比例提示了屏风的陈设方式。

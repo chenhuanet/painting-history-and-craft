@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: Tempera, wood, textile
 medium_detail: Tempera, wood, textile
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 埃塞俄比亚基督教绘画
 movement_en: Ethiopian Christian painting
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅双联画（两幅画板组成的绘画）描绘了13位圣人，其尺寸适合埃塞俄比亚东正教教堂或精英人士的住宅。
 description_en: Depicting 13 holy men, this diptych (two-panel painting) is sized for an Ethiopian Orthodox Christian church or elite home.
-note: '这幅双联画（两幅画板组成的绘画）描绘了13位圣人，其尺寸适合埃塞俄比亚东正教教堂或精英人士的住宅。
-
-
-  这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。'
+note: |-
+  一幅埃塞俄比亚基督教绘画双联画：《十二使徒与圣保罗》，三十九×五十一厘米，蛋彩绘于两幅画板。作者未著录，年代标为约 1700 年（记录另标 1675），现藏克利夫兰艺术博物馆，由 Severance 与 Greta Millikin 购藏基金购置，以 CC0 开放。
+  
+  源著录说明了它的功能与尺度：这幅双联画描绘十三位圣人——十二使徒加圣保罗——尺寸适合埃塞俄比亚东正教教堂或精英人士的住宅。埃塞俄比亚基督教绘画自成传统：人物常以正面律排列，平面化的背景与象征性的色彩优先于写实，金与红是仪式场合的常用色。双联的形制让它既可以在教堂里展开，也可以在私人礼拜空间里合拢携带——画板因此同时是礼拜物与可移动的物件。
+  
+  看这幅双联先数人物：十三位圣人各占一个位置，先找他们的区别在哪——头巾、书卷、胡须与手势。非洲基督教图像的读法是符号优先：先认标志，再认脸。
 note_en: 'Depicting 13 holy men, this diptych (two-panel painting) is sized for an Ethiopian Orthodox Christian church or elite home.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![十二使徒与圣保罗双联画，蛋彩，c. 1700](https://pre19century.chenhua.net/paintings/1670s/diptych-with-twelve-apostles-st-paul-1675-953ab467.jpg)
 
-这幅双联画（两幅画板组成的绘画）描绘了13位圣人，其尺寸适合埃塞俄比亚东正教教堂或精英人士的住宅。
+一幅埃塞俄比亚基督教绘画双联画：《十二使徒与圣保罗》，三十九×五十一厘米，蛋彩绘于两幅画板。作者未著录，年代标为约 1700 年（记录另标 1675），现藏克利夫兰艺术博物馆，由 Severance 与 Greta Millikin 购藏基金购置，以 CC0 开放。
 
-这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。
+源著录说明了它的功能与尺度：这幅双联画描绘十三位圣人——十二使徒加圣保罗——尺寸适合埃塞俄比亚东正教教堂或精英人士的住宅。埃塞俄比亚基督教绘画自成传统：人物常以正面律排列，平面化的背景与象征性的色彩优先于写实，金与红是仪式场合的常用色。双联的形制让它既可以在教堂里展开，也可以在私人礼拜空间里合拢携带——画板因此同时是礼拜物与可移动的物件。
+
+看这幅双联先数人物：十三位圣人各占一个位置，先找他们的区别在哪——头巾、书卷、胡须与手势。非洲基督教图像的读法是符号优先：先认标志，再认脸。

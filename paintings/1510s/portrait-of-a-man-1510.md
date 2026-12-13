@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这位年轻人可能是斯福尔扎家族的一员，该家族是文艺复兴时期米兰的统治家族。他的帽子上佩戴着一块小饰牌，表明了他的贵族身份。
 description_en: This young man is possibly a member of the Sforza household, the ruling family of Milan during the Renaissance. He wears a plaquette on his hat indicating his nobility and status.
-note: '这位年轻人可能是斯福尔扎家族的一员，该家族是文艺复兴时期米兰的统治家族。他的帽子上佩戴着一块小饰牌，表明了他的贵族身份。
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一幅约 1510 年代的木板油画：男子肖像。画心 39.4×29.2 厘米（含框 74.9×57.8 厘米），记录署名威尼斯画家 Bartolomeo Veneto，现藏克利夫兰艺术博物馆，经 James Parmelee 遗赠入藏，CC0 开放。
+  
+  源注著录：画中的年轻人可能是斯福尔扎家族的一员——该家族是文艺复兴时期米兰的统治家族；他帽子上佩戴的小饰牌，表明了他的贵族身份。斯福尔扎治下的米兰是十五世纪末意大利的艺术中心之一，贵族肖像常以帽饰、链饰与手部姿态标定身份。Bartolomeo Veneto 是威尼斯肖像画家，笔下的服饰以织物质感与细部装饰见长——衣料画的功夫，就是身份画的功夫。
+  
+  看这幅画先找帽上那块小饰牌：它是全画的身份密码；再看手与袖口——威尼斯画家最会在「多余的细节」里藏讲究：织纹、缝线、毛边，都是钱与品味的证据。
 note_en: 'This young man is possibly a member of the Sforza household, the ruling family of Milan during the Renaissance. He wears a plaquette on his hat indicating his nobility and status.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![男子肖像，木板油画，c. 1510s](https://pre19century.chenhua.net/paintings/1510s/portrait-of-a-man-1510-b43c0724.jpg)
 
-这位年轻人可能是斯福尔扎家族的一员，该家族是文艺复兴时期米兰的统治家族。他的帽子上佩戴着一块小饰牌，表明了他的贵族身份。
+一幅约 1510 年代的木板油画：男子肖像。画心 39.4×29.2 厘米（含框 74.9×57.8 厘米），记录署名威尼斯画家 Bartolomeo Veneto，现藏克利夫兰艺术博物馆，经 James Parmelee 遗赠入藏，CC0 开放。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+源注著录：画中的年轻人可能是斯福尔扎家族的一员——该家族是文艺复兴时期米兰的统治家族；他帽子上佩戴的小饰牌，表明了他的贵族身份。斯福尔扎治下的米兰是十五世纪末意大利的艺术中心之一，贵族肖像常以帽饰、链饰与手部姿态标定身份。Bartolomeo Veneto 是威尼斯肖像画家，笔下的服饰以织物质感与细部装饰见长——衣料画的功夫，就是身份画的功夫。
+
+看这幅画先找帽上那块小饰牌：它是全画的身份密码；再看手与袖口——威尼斯画家最会在「多余的细节」里藏讲究：织纹、缝线、毛边，都是钱与品味的证据。

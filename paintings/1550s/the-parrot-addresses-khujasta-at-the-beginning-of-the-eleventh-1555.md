@@ -81,10 +81,14 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 当海洋的爱人——太阳——进入其在西方的归宿，而星辰的爱人——月亮——从新娘在东方的居所走出时，胡吉
 description_en: When the lover of the ocean—the sun—entered his place of retirement in the west and the beloved of the stars— the moon—came out of the bride’s apartment in the east, Khujasta with
-note: '当海洋的爱人——太阳——进入其在西方的归宿，而星辰的爱人——月亮——从新娘在东方的居所走出时，胡吉
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 7.7×10.1 厘米，整页 20.1×13.6 厘米。记录署名 Banavari 2——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
+  
+  源注著录（截断）：当海洋的爱人——太阳——进入其在西方的归宿，而星辰的爱人——月亮——从新娘在东方的居所走出时，胡贾斯塔……第十一夜的开场以昼夜交替起兴——公鹦鹉以日月为喻向王后讲述故事。约 1560 年，此类抄本插图在莫卧儿宫廷趋于精细。
+  
+  看这页先找太阳与月亮的意象——它们通常出现在画面边缘或边框装饰里；再看人物与昼夜的对应：开场的时间感就是画面的时间感。
+  
+  把注意力放在时间的暗示上：太阳与月亮在画面里如何出现、出现在哪个方位，就是第十一夜开场的节拍——昼与夜的转换被画成一种仪式。开场的时间不在画面中心，而在它的四周，这是细密画里「时刻」的常见安排。
 note_en: 'When the lover of the ocean—the sun—entered his place of retirement in the west and the beloved of the stars— the moon—came out of the bride’s apartment in the east, Khujasta with
 
 
@@ -120,6 +124,10 @@ images:
 
 ![鹦鹉记（鹦鹉的故事）中鹦鹉在第十一夜开始时对胡贾斯塔（Khujasta）说的话，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-parrot-addresses-khujasta-at-the-beginning-of-the-eleventh-1555-4a832179.jpg)
 
-当海洋的爱人——太阳——进入其在西方的归宿，而星辰的爱人——月亮——从新娘在东方的居所走出时，胡吉
+一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 7.7×10.1 厘米，整页 20.1×13.6 厘米。记录署名 Banavari 2——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+源注著录（截断）：当海洋的爱人——太阳——进入其在西方的归宿，而星辰的爱人——月亮——从新娘在东方的居所走出时，胡贾斯塔……第十一夜的开场以昼夜交替起兴——公鹦鹉以日月为喻向王后讲述故事。约 1560 年，此类抄本插图在莫卧儿宫廷趋于精细。
+
+看这页先找太阳与月亮的意象——它们通常出现在画面边缘或边框装饰里；再看人物与昼夜的对应：开场的时间感就是画面的时间感。
+
+把注意力放在时间的暗示上：太阳与月亮在画面里如何出现、出现在哪个方位，就是第十一夜开场的节拍——昼与夜的转换被画成一种仪式。开场的时间不在画面中心，而在它的四周，这是细密画里「时刻」的常见安排。

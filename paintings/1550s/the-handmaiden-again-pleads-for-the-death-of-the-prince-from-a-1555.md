@@ -81,10 +81,14 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅描绘莫卧儿王朝早期宫廷场景的画作是该系列的最后一幅，画中侍女撒谎说王子强奸了她，并威胁说如果王子不娶她，她就自焚而亡。
 description_en: This early Mughal court scene is the last of the series in which the handmaiden lies about how the prince raped her, and she threatens to burn herself to death if he is not execute
-note: '这幅描绘莫卧儿王朝早期宫廷场景的画作是该系列的最后一幅，画中侍女撒谎说王子强奸了她，并威胁说如果王子不娶她，她就自焚而亡。
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.1×10.3 厘米，整页 20.3×14 厘米。记录署名 Lalu——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
+  
+  源注著录：这幅描绘莫卧儿王朝早期宫廷场景的画作是该系列的最后一幅，画中侍女撒谎说王子强奸了她，并威胁说如果王子不娶她，她就自焚而亡。宫廷场景与人物姿态是莫卧儿细密画的基本功——第八夜的谎言与威胁在画面里由手势与视线承担。
+  
+  看这页先找人物之间的距离与朝向：告状者的手势指向谁，听者的身体偏向谁——宫廷戏的张力全在位置关系里。
+  
+  侍女以自焚相逼的指控是第八夜最险恶的转折：谎言与威胁同场，画面里的宫廷等级感由此成立——跪告者、听审者与旁观者各就其位。莫卧儿早期宫廷场景的细节，让这则寓言有了可核对的制度背景。
 note_en: 'This early Mughal court scene is the last of the series in which the handmaiden lies about how the prince raped her, and she threatens to burn herself to death if he is not execute
 
 
@@ -110,6 +114,10 @@ audit:
 
 ![女仆再次恳求处死王子，选自鹦鹉记（Tuti-nama）：第八夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-handmaiden-again-pleads-for-the-death-of-the-prince-from-a-1555-82d18645.jpg)
 
-这幅描绘莫卧儿王朝早期宫廷场景的画作是该系列的最后一幅，画中侍女撒谎说王子强奸了她，并威胁说如果王子不娶她，她就自焚而亡。
+一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.1×10.3 厘米，整页 20.3×14 厘米。记录署名 Lalu——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+源注著录：这幅描绘莫卧儿王朝早期宫廷场景的画作是该系列的最后一幅，画中侍女撒谎说王子强奸了她，并威胁说如果王子不娶她，她就自焚而亡。宫廷场景与人物姿态是莫卧儿细密画的基本功——第八夜的谎言与威胁在画面里由手势与视线承担。
+
+看这页先找人物之间的距离与朝向：告状者的手势指向谁，听者的身体偏向谁——宫廷戏的张力全在位置关系里。
+
+侍女以自焚相逼的指控是第八夜最险恶的转折：谎言与威胁同场，画面里的宫廷等级感由此成立——跪告者、听审者与旁观者各就其位。莫卧儿早期宫廷场景的细节，让这则寓言有了可核对的制度背景。

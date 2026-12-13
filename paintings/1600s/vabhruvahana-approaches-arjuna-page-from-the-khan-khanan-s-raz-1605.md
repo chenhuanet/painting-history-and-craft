@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 文本块的左侧是一棵树，树干呈奇特的薄荷绿色，上面栖息着鸟儿和筑有鸟蛋的鸟巢。文本块中以佩尔语描述了下方的动作。
 description_en: A tree with a whimsically mint-green trunk populated with birds and nests with eggs appears to the left of the block of text, in which the action below is described in Persian.
-note: '文本块的左侧是一棵树，树干呈奇特的薄荷绿色，上面栖息着鸟儿和筑有鸟蛋的鸟巢。文本块中以佩尔语描述了下方的动作。
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  一页南亚细密画，选自汗·哈南的《拉兹姆·纳玛》（战争之书）：瓦布鲁瓦哈纳接近阿诸那的场景，蛋彩绘于纸页，通幅三五×二四厘米。记录署名 Sur Das Gujarati，年代标为约 1610 至 17 世纪，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
+  
+  源著录留了两处可核对的细节：文本块左侧是一棵树，树干呈奇特的薄荷绿色，上面栖息着鸟儿、筑有鸟巢；文本块中以佩尔语描述下方的动作。一棵树同时承担三件事——分隔画面、提供生态细节、标记文本与图像的交界；而《拉兹姆·纳玛》这类为波斯语读者编纂的战争故事集，正文用波斯文、画面却带着印度画坊的设色习惯，一页之上叠着语言与地域的两层来源。
+  
+  看这一页先找那棵树：把视线沿着薄荷绿的树干走一遍，再看它右边的树与鸟。细密画的边料往往比中心更见画坊的趣味，树色在这里就是它不肯守规矩的证据。
 note_en: 'A tree with a whimsically mint-green trunk populated with birds and nests with eggs appears to the left of the block of text, in which the action below is described in Persian.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![瓦布鲁瓦哈纳接近阿诸那，选自汗·哈南的拉兹姆·纳玛，蛋彩，c. 1610?–17](https://pre19century.chenhua.net/paintings/1600s/vabhruvahana-approaches-arjuna-page-from-the-khan-khanan-s-raz-1605-b4892390.jpg)
 
-文本块的左侧是一棵树，树干呈奇特的薄荷绿色，上面栖息着鸟儿和筑有鸟蛋的鸟巢。文本块中以佩尔语描述了下方的动作。
+一页南亚细密画，选自汗·哈南的《拉兹姆·纳玛》（战争之书）：瓦布鲁瓦哈纳接近阿诸那的场景，蛋彩绘于纸页，通幅三五×二四厘米。记录署名 Sur Das Gujarati，年代标为约 1610 至 17 世纪，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+源著录留了两处可核对的细节：文本块左侧是一棵树，树干呈奇特的薄荷绿色，上面栖息着鸟儿、筑有鸟巢；文本块中以佩尔语描述下方的动作。一棵树同时承担三件事——分隔画面、提供生态细节、标记文本与图像的交界；而《拉兹姆·纳玛》这类为波斯语读者编纂的战争故事集，正文用波斯文、画面却带着印度画坊的设色习惯，一页之上叠着语言与地域的两层来源。
+
+看这一页先找那棵树：把视线沿着薄荷绿的树干走一遍，再看它右边的树与鸟。细密画的边料往往比中心更见画坊的趣味，树色在这里就是它不肯守规矩的证据。

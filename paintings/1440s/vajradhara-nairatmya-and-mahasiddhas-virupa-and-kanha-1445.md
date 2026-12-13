@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: Gum tempera and gold on cotton
 medium_detail: Gum tempera and gold on cotton
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 喜马拉雅唐卡
 movement_en: Himalayan thangka
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画是描绘传承成佛之道教义的大师系列画作中的第一幅，从左上角的深蓝色金刚手开始，
 description_en: The first in a series depicting the masters who transmitted the teachings on how to reach enlightenment, this painting begins at the upper left with the dark blue Vajradhara, who r
-note: '这幅画是描绘传承成佛之道教义的大师系列画作中的第一幅，从左上角的深蓝色金刚手开始，
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅约 1450 年的蛋彩唐卡：金刚手、那洛巴和两位大成就者毗卢巴与康巴。源注著录：这幅画是描绘传承成佛之道教义的大师系列画作中的第一幅，从左上角的深蓝色金刚手开始……画心 57.5×50.2 厘米，连同框 74.8×59.8 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
+  
+  「大师系列」唐卡的功能是呈现一条完整的法脉：从根本持有者（金刚手）到印度大成就者（毗卢巴、康巴）再到西藏译师与上师（那洛巴），每一尊都是链条上的一环。这类组合画在灌顶与传承仪式里被展开，弟子通过观看确认自己接入了哪一条传承。
+  
+  看这幅画先找深蓝色的金刚手：他在左上角，是整幅画的「起点标记」。大师系列唐卡的读法是从起点顺着排列走——图像的空间顺序就是传承的时间顺序。
 note_en: 'The first in a series depicting the masters who transmitted the teachings on how to reach enlightenment, this painting begins at the upper left with the dark blue Vajradhara, who r
 
 
@@ -120,6 +122,8 @@ images:
 
 ![金刚手、那洛巴和两位大成就者毗卢巴和康巴，蛋彩，c. 1450](https://pre19century.chenhua.net/paintings/1440s/vajradhara-nairatmya-and-mahasiddhas-virupa-and-kanha-1445-a19cf25c.jpg)
 
-这幅画是描绘传承成佛之道教义的大师系列画作中的第一幅，从左上角的深蓝色金刚手开始，
+一幅约 1450 年的蛋彩唐卡：金刚手、那洛巴和两位大成就者毗卢巴与康巴。源注著录：这幅画是描绘传承成佛之道教义的大师系列画作中的第一幅，从左上角的深蓝色金刚手开始……画心 57.5×50.2 厘米，连同框 74.8×59.8 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+「大师系列」唐卡的功能是呈现一条完整的法脉：从根本持有者（金刚手）到印度大成就者（毗卢巴、康巴）再到西藏译师与上师（那洛巴），每一尊都是链条上的一环。这类组合画在灌顶与传承仪式里被展开，弟子通过观看确认自己接入了哪一条传承。
+
+看这幅画先找深蓝色的金刚手：他在左上角，是整幅画的「起点标记」。大师系列唐卡的读法是从起点顺着排列走——图像的空间顺序就是传承的时间顺序。

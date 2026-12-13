@@ -29,8 +29,8 @@ china: false
 medium: 纸本水墨
 medium_en: hanging scroll; ink on paper
 medium_detail: hanging scroll; ink on paper
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 室町时代绘画
 movement_en: Muromachi painting
@@ -79,12 +79,14 @@ object_year: null
 attribution_status: confirmed
 version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
-description_zh: 禅僧宗难悦哲被记载为京都东山�ō福寺的第183任住持，该寺是日本最早、最有影响力的禅宗寺院之一。
+description_zh: 禅僧宗难悦哲被记载为京都东山的禅宗寺院的第183任住持，该寺是日本最早、最有影响力的禅宗寺院之一。
 description_en: The Zen monk Jonan Etetsu is recorded as the 183rd abbot of Tō fuku-ji temple in the eastern hills of Kyoto, one of the earliest and most influential Zen institutions in medieval J
-note: '禅僧宗难悦哲被记载为京都东山�ō福寺的第183任住持，该寺是日本最早、最有影响力的禅宗寺院之一。
-
-
-  这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。'
+note: |-
+  一幅十五世纪晚期的纸本水墨：布袋和尚。源注著录：禅僧宗难悦哲被记载为京都东山禅宗寺院的第 183 任住持，该寺是日本最早、最有影响力的禅宗寺院之一。画心 51×24.8 厘米，连同轴头通高 132.1×41.7 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 William H. Marlatt 夫妇基金入藏，以 CC0 开放。
+  
+  布袋和尚是半传奇的禅者形象：相传为五代时期的契此和尚，常携布袋乞食、大笑而坐，被奉为弥勒化身。禅宗绘画里的布袋像承担「开心地」的功能——形象本身即是法脉的幽默宣言。这件作品被系于东山禅寺的法脉语境里，说明它在日本禅林里的使用场景：寺院、方丈与茶室。
+  
+  看这幅画先找布袋和尚的笑与肚：那是全部图像记忆的入口。再看墨的浓淡——禅画以少胜多，一两笔之间，人物的性格已经站定。
 note_en: 'The Zen monk Jonan Etetsu is recorded as the 183rd abbot of Tō fuku-ji temple in the eastern hills of Kyoto, one of the earliest and most influential Zen institutions in medieval J
 
 
@@ -110,6 +112,8 @@ audit:
 
 ![布袋和尚，纸本水墨，late 1400s](https://pre19century.chenhua.net/paintings/1460s/budai-1460-09c1f0b8.jpg)
 
-禅僧宗难悦哲被记载为京都东山�ō福寺的第183任住持，该寺是日本最早、最有影响力的禅宗寺院之一。
+一幅十五世纪晚期的纸本水墨：布袋和尚。源注著录：禅僧宗难悦哲被记载为京都东山禅宗寺院的第 183 任住持，该寺是日本最早、最有影响力的禅宗寺院之一。画心 51×24.8 厘米，连同轴头通高 132.1×41.7 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 William H. Marlatt 夫妇基金入藏，以 CC0 开放。
 
-这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。
+布袋和尚是半传奇的禅者形象：相传为五代时期的契此和尚，常携布袋乞食、大笑而坐，被奉为弥勒化身。禅宗绘画里的布袋像承担「开心地」的功能——形象本身即是法脉的幽默宣言。这件作品被系于东山禅寺的法脉语境里，说明它在日本禅林里的使用场景：寺院、方丈与茶室。
+
+看这幅画先找布袋和尚的笑与肚：那是全部图像记忆的入口。再看墨的浓淡——禅画以少胜多，一两笔之间，人物的性格已经站定。

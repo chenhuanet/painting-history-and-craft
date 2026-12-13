@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这里的花鸟题材以工笔手法描绘，呼应了学院派的传统，但将惯常的彩色图像转化为纯粹的单色。
 description_en: The flower-and-bird subjects here are depicted in a meticulous manner, echoing the academic tradition but translating the customarily colored images to plain monochrome.
-note: '这里的花鸟题材以工笔手法描绘，呼应了学院派的传统，但将惯常的彩色图像转化为纯粹的单色。
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅 1347 年的纸本水墨：秋景中的鹌鹑与麻雀。源注著录其画法：花鸟题材以工笔手法描绘，呼应学院派传统，却把惯常的彩色转化为纯粹的单色。画心 114.3×56 厘米，连同轴头通高 267.5×85 厘米，记录署名王淵，现藏克利夫兰艺术博物馆，经 A. Dean Perry 夫人遗赠入藏，以 CC0 开放。
+  
+  水墨花鸟是宋代院体与文人审美合流的结果：以墨代色，把「随类赋彩」换成「墨分五色」，要求画家把对结构、羽毛质感与季节气氛的全部判断都压进浓淡干湿里。鹌鹑与麻雀都是秋田野鸟，体小、羽纹繁密，正是水墨的试验场。
+  
+  看这幅画先找墨色最浓的位置——通常在鸟眼与背羽；再看淡墨的留白，那是秋气的来处。单色不是少色，而是把颜色全部换算成了层次。
 note_en: 'The flower-and-bird subjects here are depicted in a meticulous manner, echoing the academic tradition but translating the customarily colored images to plain monochrome.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![秋景中的鹌鹑和麻雀，纸本水墨，1347](https://pre19century.chenhua.net/paintings/1340s/quails-and-sparrows-in-an-autumn-scene-1347-73b93182.jpg)
 
-这里的花鸟题材以工笔手法描绘，呼应了学院派的传统，但将惯常的彩色图像转化为纯粹的单色。
+一幅 1347 年的纸本水墨：秋景中的鹌鹑与麻雀。源注著录其画法：花鸟题材以工笔手法描绘，呼应学院派传统，却把惯常的彩色转化为纯粹的单色。画心 114.3×56 厘米，连同轴头通高 267.5×85 厘米，记录署名王淵，现藏克利夫兰艺术博物馆，经 A. Dean Perry 夫人遗赠入藏，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+水墨花鸟是宋代院体与文人审美合流的结果：以墨代色，把「随类赋彩」换成「墨分五色」，要求画家把对结构、羽毛质感与季节气氛的全部判断都压进浓淡干湿里。鹌鹑与麻雀都是秋田野鸟，体小、羽纹繁密，正是水墨的试验场。
+
+看这幅画先找墨色最浓的位置——通常在鸟眼与背羽；再看淡墨的留白，那是秋气的来处。单色不是少色，而是把颜色全部换算成了层次。

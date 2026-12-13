@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅作品以细腻的墨线和层次分明的晕染，栩栩如生地描绘了游动迅捷的鲤鱼，体现了明代宫廷画家刘珏作品的高超品质。
 description_en: With a fine ink line and graded wash, the life-like depiction of these swiftly moving carp is representative of the high quality of works by Liu Jie, a Ming dynasty court painter k
-note: '这幅作品以细腻的墨线和层次分明的晕染，栩栩如生地描绘了游动迅捷的鲤鱼，体现了明代宫廷画家刘珏作品的高超品质。
-
-
-  日常场景把城市、室内或劳作变成画面。器物、动作与衣饰这些细节，比情节更能说明当时的生活秩序。'
+note: |-
+  一幅明代（1368–1644）绢本设色：跃鲤图。源注著录：以细腻的墨线与层次分明的晕染，描绘游动迅捷的鲤鱼，体现明代宫廷画家的超高水准。记录署名劉節，画心 140.5×83.7 厘米，连同轴头通高 226×109.5 厘米，现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，以 CC0 开放。
+  
+  鲤在中华文化里是「跃龙门」的主角：传说黄河鲤鱼登龙门则化为龙，鲤因此成为科举登第、士人进取的符号。以鲤入画自宋代已有，明代宫廷绘画更把这一题材做成规整的吉意图像——墨线勾鳞、层层晕染，水纹与鱼身互相生发。
+  
+  看这幅画先找鱼鳞的墨线：细腻到每一片鳞都是一个独立的椭圆，这是宫廷画的功夫；再看晕染的层次——水在鱼身周围不是背景，而是被画出来的「场」。
 note_en: 'With a fine ink line and graded wash, the life-like depiction of these swiftly moving carp is representative of the high quality of works by Liu Jie, a Ming dynasty court painter k
 
 
@@ -120,6 +122,8 @@ images:
 
 ![跃鲤，绢本设色，1368–1644](https://pre19century.chenhua.net/paintings/1360s/leaping-carp-1368-d4fb611a.jpg)
 
-这幅作品以细腻的墨线和层次分明的晕染，栩栩如生地描绘了游动迅捷的鲤鱼，体现了明代宫廷画家刘珏作品的高超品质。
+一幅明代（1368–1644）绢本设色：跃鲤图。源注著录：以细腻的墨线与层次分明的晕染，描绘游动迅捷的鲤鱼，体现明代宫廷画家的超高水准。记录署名劉節，画心 140.5×83.7 厘米，连同轴头通高 226×109.5 厘米，现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，以 CC0 开放。
 
-日常场景把城市、室内或劳作变成画面。器物、动作与衣饰这些细节，比情节更能说明当时的生活秩序。
+鲤在中华文化里是「跃龙门」的主角：传说黄河鲤鱼登龙门则化为龙，鲤因此成为科举登第、士人进取的符号。以鲤入画自宋代已有，明代宫廷绘画更把这一题材做成规整的吉意图像——墨线勾鳞、层层晕染，水纹与鱼身互相生发。
+
+看这幅画先找鱼鳞的墨线：细腻到每一片鳞都是一个独立的椭圆，这是宫廷画的功夫；再看晕染的层次——水在鱼身周围不是背景，而是被画出来的「场」。

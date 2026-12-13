@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: Gum tempera, ink, and gold on cloth
 medium_detail: Gum tempera, ink, and gold on cloth
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 喜马拉雅唐卡
 movement_en: Himalayan thangka
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 尼泊尔的布面宗教绘画在新瓦尔语中被称为“帕乌巴”（paubha）。
 description_en: Nepalese devotional paintings on cloth are called "paubha" in the Newari language.
-note: '尼泊尔的布面宗教绘画在新瓦尔语中被称为“帕乌巴”（paubha）。
-
-
-  这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。'
+note: |-
+  一幅十七世纪中期的布面宗教绘画：《宝石佛陀说法像》，通幅一〇九.五×八二.五厘米，蛋彩绘于布面。作者未著录，年代标为 1648 年，现藏克利夫兰艺术博物馆，由 J. H. Wade 基金购置，以 CC0 开放。
+  
+  源著录给了产地与名称：尼泊尔的布面宗教绘画在新瓦尔语中被称为「帕乌巴」（paubha）。尼泊尔的画工与西藏的画坊长期往来，帕乌巴以浓艳的设色、金线与细密的装饰著称，说法图的构图有固定法度：佛陀居中结跏趺坐，两侧胁侍与眷属分列，上方天部、下方供养与护法层层排开，每一层都按量度经的位置摆放。「宝石」之名指向画面里的装饰处理——冠饰、光环与台座上的金与宝石被逐一画出，说法的场景因此同时是一场装饰的展示。
+  
+  看这幅帕乌巴先分层：从上往下数一遍——天部、主尊、胁侍、台座、供养人。尼泊尔唐卡的每一层都是一套独立的小构图，先看清层，再看佛。
 note_en: 'Nepalese devotional paintings on cloth are called "paubha" in the Newari language.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![宝石佛陀说法像，蛋彩，1648](https://pre19century.chenhua.net/paintings/1640s/bejeweled-buddha-preaching-1648-39ff885b.jpg)
 
-尼泊尔的布面宗教绘画在新瓦尔语中被称为“帕乌巴”（paubha）。
+一幅十七世纪中期的布面宗教绘画：《宝石佛陀说法像》，通幅一〇九.五×八二.五厘米，蛋彩绘于布面。作者未著录，年代标为 1648 年，现藏克利夫兰艺术博物馆，由 J. H. Wade 基金购置，以 CC0 开放。
 
-这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。
+源著录给了产地与名称：尼泊尔的布面宗教绘画在新瓦尔语中被称为「帕乌巴」（paubha）。尼泊尔的画工与西藏的画坊长期往来，帕乌巴以浓艳的设色、金线与细密的装饰著称，说法图的构图有固定法度：佛陀居中结跏趺坐，两侧胁侍与眷属分列，上方天部、下方供养与护法层层排开，每一层都按量度经的位置摆放。「宝石」之名指向画面里的装饰处理——冠饰、光环与台座上的金与宝石被逐一画出，说法的场景因此同时是一场装饰的展示。
+
+看这幅帕乌巴先分层：从上往下数一遍——天部、主尊、胁侍、台座、供养人。尼泊尔唐卡的每一层都是一套独立的小构图，先看清层，再看佛。

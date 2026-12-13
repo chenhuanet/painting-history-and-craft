@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 克拉纳赫的这幅宏伟画作以细腻的笔触描绘，其中包含了16世纪德国艺术中典型的风景元素：郁郁葱葱的森林、山顶上的城市和远处的山脉。
 description_en: 'Painted in minute detail, Cranach’s majestic scene includes elements characteristic of landscapes in 16th-century German art: verdant forest, hilltop city, and distant mountains.'
-note: '克拉纳赫的这幅宏伟画作以细腻的笔触描绘，其中包含了16世纪德国艺术中典型的风景元素：郁郁葱葱的森林、山顶上的城市和远处的山脉。
-
-
-  这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。'
+note: |-
+  一幅十六世纪三十年代的木板油画：《基督受洗》。画心 15×20.5 厘米（含框 24.4×29.2 厘米），记录署名老卢卡斯·克拉纳赫（Lucas Cranach the Elder），现藏克利夫兰艺术博物馆，经 Charles E. Roseman 纪念捐赠入藏，CC0 开放。
+  
+  源注著录：这幅画作以细腻的笔触描绘，包含了十六世纪德国艺术中典型的风景元素——郁郁葱葱的森林、山顶上的城市和远处的山脉。受洗题材取《马太福音》：约翰在约旦河为耶稣施洗，圣灵如鸽降下。克拉纳赫是维滕贝格的宫廷画家、宗教改革的支持者，其画室大量生产小幅油画与版画，是十六世纪德意志图像市场的主力；风景从背景升格为画面主角，正是德国画派的转向。小幅与细笔是画室的看家：笔笔如刻，色层薄而透明。
+  
+  看这幅小画先找那只鸽子：受洗画面里它是唯一的天上信号；再看背景的山——二十厘米的画里有整片大陆，这就是克拉纳赫风景的密度。
 note_en: 'Painted in minute detail, Cranach’s majestic scene includes elements characteristic of landscapes in 16th-century German art: verdant forest, hilltop city, and distant mountains.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![基督受洗，木板油画，1530s](https://pre19century.chenhua.net/paintings/1530s/the-baptism-of-christ-1530-de4a3911.jpg)
 
-克拉纳赫的这幅宏伟画作以细腻的笔触描绘，其中包含了16世纪德国艺术中典型的风景元素：郁郁葱葱的森林、山顶上的城市和远处的山脉。
+一幅十六世纪三十年代的木板油画：《基督受洗》。画心 15×20.5 厘米（含框 24.4×29.2 厘米），记录署名老卢卡斯·克拉纳赫（Lucas Cranach the Elder），现藏克利夫兰艺术博物馆，经 Charles E. Roseman 纪念捐赠入藏，CC0 开放。
 
-这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。
+源注著录：这幅画作以细腻的笔触描绘，包含了十六世纪德国艺术中典型的风景元素——郁郁葱葱的森林、山顶上的城市和远处的山脉。受洗题材取《马太福音》：约翰在约旦河为耶稣施洗，圣灵如鸽降下。克拉纳赫是维滕贝格的宫廷画家、宗教改革的支持者，其画室大量生产小幅油画与版画，是十六世纪德意志图像市场的主力；风景从背景升格为画面主角，正是德国画派的转向。小幅与细笔是画室的看家：笔笔如刻，色层薄而透明。
+
+看这幅小画先找那只鸽子：受洗画面里它是唯一的天上信号；再看背景的山——二十厘米的画里有整片大陆，这就是克拉纳赫风景的密度。

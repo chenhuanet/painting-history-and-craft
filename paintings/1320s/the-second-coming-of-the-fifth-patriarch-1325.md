@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 一个小男孩在母亲的陪同下，双手合十向一位老僧人行礼，老僧人身后站着一位年轻的侍者。
 description_en: A small boy, accompanied by his mother, is closing his hands in greeting to an old monk who has a young attendant standing behind him.
-note: '一个小男孩在母亲的陪同下，双手合十向一位老僧人行礼，老僧人身后站着一位年轻的侍者。
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅约十四世纪中叶的纸本水墨：一位老僧与侍者，接见一个由母亲陪同、双手合十行礼的小男孩。记录署名因陀羅，整体 117.3×56.6 厘米，画心 32.7×44.6 厘米，现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
+  
+  源注著录的画面关系很清楚：礼拜、陪同与侍立，三种身体姿态构成一场「参见」。禅宗史上「祖师再来」的叙事传统，让这类高僧图像承担了法脉见证的功能。因陀羅是画史上少见的、带着异域音译的名字，这件作品因此在禅宗人物画之外多了一层身份悬念。
+  
+  看这幅画先读手势：小男孩合十的双手、老僧的坐姿、侍者的站位——三个人的身体语言构成一场无声的仪式，读图先读姿态。
 note_en: 'A small boy, accompanied by his mother, is closing his hands in greeting to an old monk who has a young attendant standing behind him.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![第五代祖师的第二次降临，纸本水墨，c. mid-1300s](https://pre19century.chenhua.net/paintings/1320s/the-second-coming-of-the-fifth-patriarch-1325-ec3dfc64.jpg)
 
-一个小男孩在母亲的陪同下，双手合十向一位老僧人行礼，老僧人身后站着一位年轻的侍者。
+一幅约十四世纪中叶的纸本水墨：一位老僧与侍者，接见一个由母亲陪同、双手合十行礼的小男孩。记录署名因陀羅，整体 117.3×56.6 厘米，画心 32.7×44.6 厘米，现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+源注著录的画面关系很清楚：礼拜、陪同与侍立，三种身体姿态构成一场「参见」。禅宗史上「祖师再来」的叙事传统，让这类高僧图像承担了法脉见证的功能。因陀羅是画史上少见的、带着异域音译的名字，这件作品因此在禅宗人物画之外多了一层身份悬念。
+
+看这幅画先读手势：小男孩合十的双手、老僧的坐姿、侍者的站位——三个人的身体语言构成一场无声的仪式，读图先读姿态。

@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: 'thangka; gum tempera, ink, and gold on sized cotton; mount: silk'
 medium_detail: 'thangka; gum tempera, ink, and gold on sized cotton; mount: silk'
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 喜马拉雅唐卡
 movement_en: Himalayan thangka
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 对于藏族人来说，绿度母是他们佛教信仰中最杰出的形象之一，是一位光芒四射的救世主，体现了完美、开明心灵的女性形象。
 description_en: For Tibetans, Green Tara is one of the preeminent figures of their Buddhist faith, a radiant savioress who embodies the female form of the perfect, enlightened mind.
-note: '对于藏族人来说，绿度母是他们佛教信仰中最杰出的形象之一，是一位光芒四射的救世主，体现了完美、开明心灵的女性形象。
-
-
-  这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。'
+note: |-
+  一幅约作于十三世纪六十年代、并于2020年重装裱的蛋彩唐卡：《绿度母》——绿色身相的女度母，慈悲与行动的化现。画心52.4×43.2厘米，连同装裱整体107×65厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金以交换方式购藏，以 CC0 开放。
+  
+  源著录给出题材分量：对于藏族人来说，绿度母是其佛教信仰中最杰出的形象之一，是一位光芒四射的救世主，体现了完美、开明心灵的女性形象——度母信仰（Tara）在十一世纪后由印度传入西藏，绿度母与白度母为最主要的双尊。此幅「c. 1260s」属西藏早期唐卡，1260年代正值萨迦时代初期，画风承尼泊尔—西藏传统；2020年重装裱说明博物馆对这幅早期唐卡的持续保护。CC0 使全图可自由高清使用。
+  
+  看这幅唐卡，先找度母的绿色身相——绿色在藏传图像里表「行动」与「事业」；再看她的坐姿（一腿盘、一腿垂）与手持的莲花，绿度母的标准像法全在这几个记号里。
 note_en: 'For Tibetans, Green Tara is one of the preeminent figures of their Buddhist faith, a radiant savioress who embodies the female form of the perfect, enlightened mind.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![绿度母，蛋彩，c. 1260s, mounted 2020](https://pre19century.chenhua.net/paintings/1250s/green-tara-1250-0a226f28.jpg)
 
-对于藏族人来说，绿度母是他们佛教信仰中最杰出的形象之一，是一位光芒四射的救世主，体现了完美、开明心灵的女性形象。
+一幅约作于十三世纪六十年代、并于2020年重装裱的蛋彩唐卡：《绿度母》——绿色身相的女度母，慈悲与行动的化现。画心52.4×43.2厘米，连同装裱整体107×65厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金以交换方式购藏，以 CC0 开放。
 
-这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。
+源著录给出题材分量：对于藏族人来说，绿度母是其佛教信仰中最杰出的形象之一，是一位光芒四射的救世主，体现了完美、开明心灵的女性形象——度母信仰（Tara）在十一世纪后由印度传入西藏，绿度母与白度母为最主要的双尊。此幅「c. 1260s」属西藏早期唐卡，1260年代正值萨迦时代初期，画风承尼泊尔—西藏传统；2020年重装裱说明博物馆对这幅早期唐卡的持续保护。CC0 使全图可自由高清使用。
+
+看这幅唐卡，先找度母的绿色身相——绿色在藏传图像里表「行动」与「事业」；再看她的坐姿（一腿盘、一腿垂）与手持的莲花，绿度母的标准像法全在这几个记号里。

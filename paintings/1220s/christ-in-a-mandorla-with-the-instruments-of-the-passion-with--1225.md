@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅小型祭坛画专为家居内饰或私人小教堂而作，由三块画板组成，可折叠并便于携带。
 description_en: This small altarpiece, intended for a domestic interior or private chapel, consists of three panels, allowing it to be folded and easily transported.
-note: '这幅小型祭坛画专为家居内饰或私人小教堂而作，由三块画板组成，可折叠并便于携带。
-
-
-  这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。'
+note: |-
+  一幅约作于十三世纪二十至四十年代的蛋彩画：《杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐》。无框尺寸42.4×12厘米——窄而高的板画。记录署名 Berlinghiero（贝林圭耶罗）——源站记为托斯卡纳画派先驱、比萨与卢卡地区的「曼涅拉」传统代表。现藏克利夫兰艺术博物馆，经 John Huntington Art and Polytechnic Trust 捐赠，以 CC0 开放。
+  
+  源著录点出这类作品的性质：这是一幅小型祭坛画，专为家居内饰或私人小教堂而作，由三块画板组成，可折叠、便于携带——十三世纪的「便携式祭坛画」是信徒家庭祈祷的实物。基督居于杏仁形光轮（mandorla）中，手持受难刑具（柱子、钉子、荆棘冠等），下方两位圣徒——圣斯德望（初代殉道者）与圣老楞佐（执盘烤肉的殉道者）——是罗马教会的重要见证者。CC0 使全图可自由下载与引用。
+  
+  看这幅板画，先找基督手中的刑具——受难物是「预告」，不是「重现」；再看两侧圣徒的尺寸与姿态，圣徒略小于基督，等级以尺度呈现，这是中世纪板画的语法规则。
 note_en: 'This small altarpiece, intended for a domestic interior or private chapel, consists of three panels, allowing it to be folded and easily transported.
 
 
@@ -110,6 +112,8 @@ audit:
 
 ![杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐，蛋彩，c. 1230s](https://pre19century.chenhua.net/paintings/1220s/christ-in-a-mandorla-with-the-instruments-of-the-passion-with--1225-bdbb0a03.jpg)
 
-这幅小型祭坛画专为家居内饰或私人小教堂而作，由三块画板组成，可折叠并便于携带。
+一幅约作于十三世纪二十至四十年代的蛋彩画：《杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐》。无框尺寸42.4×12厘米——窄而高的板画。记录署名 Berlinghiero（贝林圭耶罗）——源站记为托斯卡纳画派先驱、比萨与卢卡地区的「曼涅拉」传统代表。现藏克利夫兰艺术博物馆，经 John Huntington Art and Polytechnic Trust 捐赠，以 CC0 开放。
 
-这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。
+源著录点出这类作品的性质：这是一幅小型祭坛画，专为家居内饰或私人小教堂而作，由三块画板组成，可折叠、便于携带——十三世纪的「便携式祭坛画」是信徒家庭祈祷的实物。基督居于杏仁形光轮（mandorla）中，手持受难刑具（柱子、钉子、荆棘冠等），下方两位圣徒——圣斯德望（初代殉道者）与圣老楞佐（执盘烤肉的殉道者）——是罗马教会的重要见证者。CC0 使全图可自由下载与引用。
+
+看这幅板画，先找基督手中的刑具——受难物是「预告」，不是「重现」；再看两侧圣徒的尺寸与姿态，圣徒略小于基督，等级以尺度呈现，这是中世纪板画的语法规则。

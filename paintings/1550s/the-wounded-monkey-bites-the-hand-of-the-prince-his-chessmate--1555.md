@@ -81,10 +81,14 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅画描绘了鹦鹉妈妈向幼崽讲述的一个寓言故事的场景，她告诫幼崽，像它们与狐狸幼崽这样的跨物种友谊是
 description_en: This painting depicts a scene from the cautionary tale the mother parrot tells her young to warn them that interspecies friendships, like theirs with the fox cubs, are a bad idea.
-note: '这幅画描绘了鹦鹉妈妈向幼崽讲述的一个寓言故事的场景，她告诫幼崽，像它们与狐狸幼崽这样的跨物种友谊是
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.2×10.6 厘米，整页 20×14.2 厘米。记录署名 Dasavanta——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
+  
+  源注著录（截断）：这幅画描绘了鹦鹉妈妈向幼崽讲述的一个寓言故事的场景，她告诫幼崽，像它们与狐狸幼崽这样的跨物种友谊是……此页属第五夜——受伤的猴子在众宾客面前咬了王子（他的棋友）的手，咬人事件与棋局同场。
+  
+  读这开先找猴子与王子的距离：咬人的动作发生在哪两方之间；再看棋盘的暗示——棋友关系是这场意外的背景，也是「对局」的隐喻。
+  
+  棋子与咬人是这页的并置：棋局是文雅的对局，咬人是暴烈的意外，两者同场就有了讽刺。细密画里这类「意外」靠猴子与王子的距离成立——咬人动作发生在哪两方之间，叙事的重心就在哪里。
 note_en: 'This painting depicts a scene from the cautionary tale the mother parrot tells her young to warn them that interspecies friendships, like theirs with the fox cubs, are a bad idea.
 
 
@@ -120,6 +124,10 @@ images:
 
 ![受伤的猴子在众宾客面前咬了王子（他的棋友）的手，出自鹦鹉记（Tuti-nama）：第五夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-wounded-monkey-bites-the-hand-of-the-prince-his-chessmate--1555-c29c2cc5.jpg)
 
-这幅画描绘了鹦鹉妈妈向幼崽讲述的一个寓言故事的场景，她告诫幼崽，像它们与狐狸幼崽这样的跨物种友谊是
+一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.2×10.6 厘米，整页 20×14.2 厘米。记录署名 Dasavanta——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+源注著录（截断）：这幅画描绘了鹦鹉妈妈向幼崽讲述的一个寓言故事的场景，她告诫幼崽，像它们与狐狸幼崽这样的跨物种友谊是……此页属第五夜——受伤的猴子在众宾客面前咬了王子（他的棋友）的手，咬人事件与棋局同场。
+
+读这开先找猴子与王子的距离：咬人的动作发生在哪两方之间；再看棋盘的暗示——棋友关系是这场意外的背景，也是「对局」的隐喻。
+
+棋子与咬人是这页的并置：棋局是文雅的对局，咬人是暴烈的意外，两者同场就有了讽刺。细密画里这类「意外」靠猴子与王子的距离成立——咬人动作发生在哪两方之间，叙事的重心就在哪里。

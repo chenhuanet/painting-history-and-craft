@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 乔瓦尼·弗朗切斯科·巴尔比耶里（人称“瓜尔奇诺”）创作了《逃往埃及途中的歇息》，这是一幅圆形画，在十六、十七世纪很少使用这种圆形画布。
 description_en: Giovanni Francesco Barbieri (called il Guercino) created Rest on the Flight to Egypt as a tondo, a circular canvas rarely used in the sixteenth and seventeenth centuries except in
-note: '乔瓦尼·弗朗切斯科·巴尔比耶里（人称“瓜尔奇诺”）创作了《逃往埃及途中的歇息》，这是一幅圆形画，在十六、十七世纪很少使用这种圆形画布。
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅巴洛克早期的圆形油画：《逃往埃及途中歇息》，直径六八点.五厘米，装框后九五点.九×九六点.六厘米。记录署名 Guercino（乔瓦尼·弗朗切斯科·巴尔比耶里），年代标为 1624 年，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
+  
+  源著录点出了载体的稀有：这是一幅圆形画，而十六、十七世纪很少使用这种圆形画布。题材是福音书外的一则传统场景——圣家族逃往埃及途中在途中休息，画面因此天然适合圆形：没有起点与终点，一家人围坐着，视线在圆内循环。瓜尔多（Guercino 意为「斜视眼」）是艾米利亚的画家，画面带着强烈的光与粗豪的笔触，人物常被安排在靠近观者的高度上。
+  
+  看这幅圆画先沿着圆周走一圈：找出画面里最亮的那一块，再看它把视线引回圆心没有。圆形构图的秘密是——没有边角可以躲，所有重量都得压在内圈。
 note_en: 'Giovanni Francesco Barbieri (called il Guercino) created Rest on the Flight to Egypt as a tondo, a circular canvas rarely used in the sixteenth and seventeenth centuries except in
 
 
@@ -110,6 +112,8 @@ audit:
 
 ![逃往埃及途中歇息，油画，1624](https://pre19century.chenhua.net/paintings/1620s/rest-on-the-flight-into-egypt-1624-722b6fd9.jpg)
 
-乔瓦尼·弗朗切斯科·巴尔比耶里（人称“瓜尔奇诺”）创作了《逃往埃及途中的歇息》，这是一幅圆形画，在十六、十七世纪很少使用这种圆形画布。
+一幅巴洛克早期的圆形油画：《逃往埃及途中歇息》，直径六八点.五厘米，装框后九五点.九×九六点.六厘米。记录署名 Guercino（乔瓦尼·弗朗切斯科·巴尔比耶里），年代标为 1624 年，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+源著录点出了载体的稀有：这是一幅圆形画，而十六、十七世纪很少使用这种圆形画布。题材是福音书外的一则传统场景——圣家族逃往埃及途中在途中休息，画面因此天然适合圆形：没有起点与终点，一家人围坐着，视线在圆内循环。瓜尔多（Guercino 意为「斜视眼」）是艾米利亚的画家，画面带着强烈的光与粗豪的笔触，人物常被安排在靠近观者的高度上。
+
+看这幅圆画先沿着圆周走一圈：找出画面里最亮的那一块，再看它把视线引回圆心没有。圆形构图的秘密是——没有边角可以躲，所有重量都得压在内圈。

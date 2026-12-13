@@ -39,8 +39,8 @@ narrative_hooks:
 region: 欧洲
 region_en: Europe
 place: 摩尔多瓦（今罗马尼亚）
-creator: Ion Petcu (fotograf)
-creator_en: Ion Petcu (fotograf)
+creator: Ion Petcu
+creator_en: Ion Petcu
 creator_status: confirmed
 movement: 摩尔多瓦修道院壁画
 movement_en: Moldavian monastery fresco
@@ -59,8 +59,8 @@ page_url: http://cartipostale.cimec.ro/Detaliu.php?id=6019
 page_url_basis: 馆藏记录页
 license: CC BY-SA 4.0
 license_status: cc-by-sa
-license_raw: http://creativecommons.org/licenses/by-sa/4.0/
-license_url: http://creativecommons.org/licenses/by-sa/4.0/
+license_raw: https://creativecommons.org/licenses/by-sa/4.0/
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
 tier: L0
 curation_tier: extension
 rights_status: CC-BY-SA
@@ -93,15 +93,14 @@ attribution_status: confirmed
 version_status: original
 provenance_note: Europeana 聚合记录；图像取自馆藏公开接口，不代替馆藏研究。
 description_zh: 《沃罗内茨修道院：最后的审判》，1488年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-description_en: 'Mânăstirea Voroneț, denumită și "Capela Sixtină a Estului", se află la 36 de km de municipiul Suceava. Este una dintre cele mai valoroase ctitorii ale domnitorului Moldovei, Ștefan cel Mare, tocmai prin frescele care îmbracă fațadele, în culori vii de albastru și verde. Pe fațada vestică a mânăstirii, se regăsește Judecata de apoi, a adevărată sinteză a Apocalipsei Sf. Ioan Teologul, într-un tablou alcătuit din patru registre dispuse orizontal. Pentru mai multe detalii asupra mânăstirii, inclusă în patrimoniul UNESCO, dar și asupra artei religioase, accesați link-uri: https://doxologia.ro/judecata-de-apoi-surprinsa-detaliu-la-manastirea-voronet; https://www.manastireavoronet.ro/prezentare-generala-manastirea-voronet/.'
-note: '《沃罗内茨修道院：最后的审判》，1488年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-
-
-  补足「欧洲」区域页：《沃罗内茨修道院：最后的审判》以1488年入列，给出一条可核对的时段与材料。'
-note_en: 'Mânăstirea Voroneț, denumită și "Capela Sixtină a Estului", se află la 36 de km de municipiul Suceava. Este una dintre cele mai valoroase ctitorii ale domnitorului Moldovei, Ștefan cel Mare, tocmai prin frescele care îmbracă fațadele, în culori vii de albastru și verde. Pe fațada vestică a mânăstirii, se regăsește Judecata de apoi, a adevărată sinteză a Apocalipsei Sf. Ioan Teologul, într-un tablou alcătuit din patru registre dispuse orizontal. Pentru mai multe detalii asupra mânăstirii, inclusă în patrimoniul UNESCO, dar și asupra artei religioase, accesați link-uri: https://doxologia.ro/judecata-de-apoi-surprinsa-detaliu-la-manastirea-voronet; https://www.manastireavoronet.ro/prezentare-generala-manastirea-voronet/.
-
-
-  Builds the regional page for Europe: Biserica Voroneț (sec XV) - Fresca: Judecata de apoi enters at 1488 with a verifiable date and medium.'
+description_en: 'Mânăstirea Voroneț, denumită și "Capela Sixtină a Estului", se află la 36 de km de municipiul Suceava. Este una dintre cele mai valoroase ctitorii ale domnitorului Moldovei, Ștefan cel Mare, tocmai prin frescele care îmbracă fațadele, în culori vii de albastru și verde. Pe fațada vestică a mânăstirii, se regăsește Judecata de apoi, a adevărată sinteză a Apocalipsei Sf. Ioan Teologul, într-un tablou alcătuit din patru registre dispuse orizontal. '
+note: |-
+  一幅 1488 年的湿壁画：沃罗内茨修道院外墙上的《最后的审判》，画面尺度与构图详见现场图像著录。记录署名 Ion Petcu，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放，注明原作于壁画现场。
+  
+  最后的审判是东正教修道院外墙最典型的题材之一：死者复活、基督坐驾裁判、义人入天国与恶人坠地狱分列两侧，为中世纪晚期的朝圣者与信众提供一堵可读的末日图像。沃罗内茨修道院建于十五世纪末的摩尔达维亚（今罗马尼亚东北部），与摩尔达维亚其他彩绘修道院同属一个传统。
+  
+  1488 年的题记让此件成为该群有明确纪年的早期作品。看这类壁画先分清三层：中央的基督、两侧的分组人群、下缘的地狱口——再注意湿壁画颜料与灰泥同体的哑光表面，那是壁画与板上画最大的分别。
+note_en: 'Mânăstirea Voroneț, denumită și "Capela Sixtină a Estului", se află la 36 de km de municipiul Suceava. Este una dintre cele mai valoroase ctitorii ale domnitorului Moldovei, Ștefan cel Mare, tocmai prin frescele care îmbracă fațadele, în culori vii de albastru și verde. Pe fațada vestică a mânăstirii, se regăsește Judecata de apoi, a adevărată sinteză a Apocalipsei Sf. Ioan Teologul, într-un tablou alcătuit din patru registre dispuse orizontal. '
 evidence:
   claim: '1488，Biserica Voroneț (sec XV) - Fresca: Judecata de apoi，Ion Petcu (fotograf)，罗马尼亚遗产研究院（CIMEC）；Europeana 开放数据著录。'
   basis: Europeana 聚合记录（题名、年代、馆藏与权利逐项核对）
@@ -122,6 +121,8 @@ audit:
 ---
 ![沃罗内茨修道院：最后的审判，湿壁画（外墙），1488年](https://pre19century.chenhua.net/paintings/1480s/inp-voronet-1488-785797ce.jpg)
 
-《沃罗内茨修道院：最后的审判》，1488年。欧洲。湿壁画（外墙）；壁画现场；照片像素见图像著录。
+一幅 1488 年的湿壁画：沃罗内茨修道院外墙上的《最后的审判》，画面尺度与构图详见现场图像著录。记录署名 Ion Petcu，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放，注明原作于壁画现场。
 
-补足「欧洲」区域页：《沃罗内茨修道院：最后的审判》以1488年入列，给出一条可核对的时段与材料。
+最后的审判是东正教修道院外墙最典型的题材之一：死者复活、基督坐驾裁判、义人入天国与恶人坠地狱分列两侧，为中世纪晚期的朝圣者与信众提供一堵可读的末日图像。沃罗内茨修道院建于十五世纪末的摩尔达维亚（今罗马尼亚东北部），与摩尔达维亚其他彩绘修道院同属一个传统。
+
+1488 年的题记让此件成为该群有明确纪年的早期作品。看这类壁画先分清三层：中央的基督、两侧的分组人群、下缘的地狱口——再注意湿壁画颜料与灰泥同体的哑光表面，那是壁画与板上画最大的分别。

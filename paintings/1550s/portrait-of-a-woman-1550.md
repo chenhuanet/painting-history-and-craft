@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 勃龙齐诺是佛罗伦萨公爵科西莫一世·德·美第奇的宫廷画家。虽然无法确切辨认出这位女性的身份，但她很可能与美第奇宫廷有关系。
 description_en: Bronzino was court painter to Cosimo I de’Medici, the Duke of Florence. Though the woman cannot be definitively identified, she was likely affiliated with the Medici court.
-note: '勃龙齐诺是佛罗伦萨公爵科西莫一世·德·美第奇的宫廷画家。虽然无法确切辨认出这位女性的身份，但她很可能与美第奇宫廷有关系。
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一幅约 1550 年的木板油画：《妇女肖像》，画心 60×48.8 厘米。记录署名阿尼奥洛·布龙齐诺——佛罗伦萨公爵科西莫一世·德·美第奇的宫廷画家，以冷冽精确的肖像著称；现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金入藏，以 CC0 开放。
+  
+  源注著录：虽然无法确切辨认出这位女性的身份，但她很可能与美第奇宫廷有关系。十六世纪中叶的佛罗伦萨，宫廷肖像承担记录与宣示的双重功能：服饰、首饰与姿态共同说明身份。布龙齐诺的肖像以大理石般的肤质与冷静眼神闻名——画像不只是记录长相，也在安排一个人如何被看见。
+  
+  看这幅肖像先读服饰：衣料、颜色与饰件是身份的清单；再看眼神——布龙齐诺笔下的人物总是直视观者，那种冷静本身就是一种宫廷语言。
 note_en: 'Bronzino was court painter to Cosimo I de’Medici, the Duke of Florence. Though the woman cannot be definitively identified, she was likely affiliated with the Medici court.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![妇女肖像，木板油画，c. 1550](https://pre19century.chenhua.net/paintings/1550s/portrait-of-a-woman-1550-8efd16ba.jpg)
 
-勃龙齐诺是佛罗伦萨公爵科西莫一世·德·美第奇的宫廷画家。虽然无法确切辨认出这位女性的身份，但她很可能与美第奇宫廷有关系。
+一幅约 1550 年的木板油画：《妇女肖像》，画心 60×48.8 厘米。记录署名阿尼奥洛·布龙齐诺——佛罗伦萨公爵科西莫一世·德·美第奇的宫廷画家，以冷冽精确的肖像著称；现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. 基金入藏，以 CC0 开放。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+源注著录：虽然无法确切辨认出这位女性的身份，但她很可能与美第奇宫廷有关系。十六世纪中叶的佛罗伦萨，宫廷肖像承担记录与宣示的双重功能：服饰、首饰与姿态共同说明身份。布龙齐诺的肖像以大理石般的肤质与冷静眼神闻名——画像不只是记录长相，也在安排一个人如何被看见。
+
+看这幅肖像先读服饰：衣料、颜色与饰件是身份的清单；再看眼神——布龙齐诺笔下的人物总是直视观者，那种冷静本身就是一种宫廷语言。

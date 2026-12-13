@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: tempera with gold on panel
 medium_detail: tempera with gold on panel
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 中世纪绘画
 movement_en: Medieval painting
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这些大型彩绘十字架的历史可追溯至12世纪和13世纪，是现存最早的意大利板画之一。
 description_en: Large painted crucifixes dating from the 1100s and 1200s are among the earliest surviving Italian panel paintings.
-note: '这些大型彩绘十字架的历史可追溯至12世纪和13世纪，是现存最早的意大利板画之一。
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅约作于十三世纪三十至四十年代的蛋彩板画：《带受难场景的十字架》。带框186.6×160.7×12.7厘米——近两米的大幅彩绘十字架。记录未著录作者，现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
+  
+  源著录给出关键定位：这类大型彩绘十字架可追溯至十二、十三世纪，是现存最早的意大利板画之一——「最早的板画」意味着它处于从拜占庭（maniera greca）平面金色传统向哥特式自然主义过渡的节点。十字架以基督受难为核心，横竖臂之间常配圣徒与受难场景（跪祷的抹大拉、圣约翰等），金色背景在侧光下仍有微光，是意大利「tondo」与「croce」传统的一部分。CC0 使全图可自由高清使用。
+  
+  看这架十字，先找金色背景——它是拜占庭传统的遗产，与后来乔托式的空间感相比，这里是「平面上的庄严」；再看受难场景的小画面如何围绕基督排列，叙事像珠子一样串在十字架上。
 note_en: 'Large painted crucifixes dating from the 1100s and 1200s are among the earliest surviving Italian panel paintings.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![带受难场景的十字架，蛋彩，c. 1230–40](https://pre19century.chenhua.net/paintings/1220s/crucifix-with-scenes-of-the-passion-1225-9f22cfda.jpg)
 
-这些大型彩绘十字架的历史可追溯至12世纪和13世纪，是现存最早的意大利板画之一。
+一幅约作于十三世纪三十至四十年代的蛋彩板画：《带受难场景的十字架》。带框186.6×160.7×12.7厘米——近两米的大幅彩绘十字架。记录未著录作者，现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+源著录给出关键定位：这类大型彩绘十字架可追溯至十二、十三世纪，是现存最早的意大利板画之一——「最早的板画」意味着它处于从拜占庭（maniera greca）平面金色传统向哥特式自然主义过渡的节点。十字架以基督受难为核心，横竖臂之间常配圣徒与受难场景（跪祷的抹大拉、圣约翰等），金色背景在侧光下仍有微光，是意大利「tondo」与「croce」传统的一部分。CC0 使全图可自由高清使用。
+
+看这架十字，先找金色背景——它是拜占庭传统的遗产，与后来乔托式的空间感相比，这里是「平面上的庄严」；再看受难场景的小画面如何围绕基督排列，叙事像珠子一样串在十字架上。

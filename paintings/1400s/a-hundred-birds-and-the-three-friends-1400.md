@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 在这幅挂轴中，鸟儿在松、竹、梅花（“岁寒三友”）之间栖息嬉戏。由于它们在冬季的耐寒性，它们象征着
 description_en: In this hanging scroll birds rest and frolic among pines, bamboo, and flowering plum, plants known as “the three friends.” Due to their endurance in winter, they symbolize persever
-note: '在这幅挂轴中，鸟儿在松、竹、梅花（“岁寒三友”）之间栖息嬉戏。由于它们在冬季的耐寒性，它们象征着
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅十五世纪初的绢本设色挂轴：松、竹、梅「岁寒三友」占据画面骨架，上百只禽鸟栖息、飞鸣、理羽其间。记录署名邊文進——十五世纪前期以花鸟题材见长的画家——作品约作于 1400 至 1425 年间，现藏克利夫兰艺术博物馆，经 Severance 与 Greta Millikin 购藏基金入藏，画心 153.5×95.4 厘米，以 CC0 开放。
+  
+  三友皆耐寒，经冬不凋——「岁寒，然后知松柏之后凋也」语出《论语》，松柏之节自孔子而显；梅报春之信，竹虚而有节。把群鸟安置在三友之间，等于把「德不孤，必有邻」画成了图像：鸟越多，越衬出岁寒时节生意不乱。
+  
+  看这类作品先看材质——绢本设色的绢底数百年微微氧化发暗，鸟羽上的石青、赭石与白粉在暗底上反而更显层次；材料决定表面的光，这是绢与纸最大的分别。
 note_en: 'In this hanging scroll birds rest and frolic among pines, bamboo, and flowering plum, plants known as “the three friends.” Due to their endurance in winter, they symbolize persever
 
 
@@ -120,6 +122,8 @@ images:
 
 ![百鸟与三友，绢本设色，1400–1425](https://pre19century.chenhua.net/paintings/1400s/a-hundred-birds-and-the-three-friends-1400-f9a7883c.jpg)
 
-在这幅挂轴中，鸟儿在松、竹、梅花（“岁寒三友”）之间栖息嬉戏。由于它们在冬季的耐寒性，它们象征着
+一幅十五世纪初的绢本设色挂轴：松、竹、梅「岁寒三友」占据画面骨架，上百只禽鸟栖息、飞鸣、理羽其间。记录署名邊文進——十五世纪前期以花鸟题材见长的画家——作品约作于 1400 至 1425 年间，现藏克利夫兰艺术博物馆，经 Severance 与 Greta Millikin 购藏基金入藏，画心 153.5×95.4 厘米，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+三友皆耐寒，经冬不凋——「岁寒，然后知松柏之后凋也」语出《论语》，松柏之节自孔子而显；梅报春之信，竹虚而有节。把群鸟安置在三友之间，等于把「德不孤，必有邻」画成了图像：鸟越多，越衬出岁寒时节生意不乱。
+
+看这类作品先看材质——绢本设色的绢底数百年微微氧化发暗，鸟羽上的石青、赭石与白粉在暗底上反而更显层次；材料决定表面的光，这是绢与纸最大的分别。

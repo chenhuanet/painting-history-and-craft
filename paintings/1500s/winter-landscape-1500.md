@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅冬景图是理想主义巨幅绘画的生动范例：水墨晕染与勾勒轮廓的笔触形成鲜明对比；岩石轮廓的大胆勾勒
 description_en: 'This wintry vista is a vivid example of idealistic monumental painting: the strong contrasts of ink washes and contouring brush lines; the bold outlining of rock shapes and tree tr'
-note: '这幅冬景图是理想主义巨幅绘画的生动范例：水墨晕染与勾勒轮廓的笔触形成鲜明对比；岩石轮廓的大胆勾勒
-
-
-  它不把自然当作背景，而是让山、水、树、雾成为画面的骨架。视线沿路径移动，近景与远峰之间留出呼吸，风景因此有了可以进入的空间。'
+note: |-
+  一幅十六世纪的绢本设色立轴：《雪中猎人》——冬景山水。画心 92.4×52.7 厘米，装裱后通幅 195.6×74.9 厘米，记录署名 Yeoseol（源注未展开其名），现藏克利夫兰艺术博物馆，经 John L. Severance 基金入藏，CC0 开放。源注在「岩石轮廓的大胆勾勒」处截断，此处按可见著录概述。
+  
+  源注著录：这幅冬景图是理想主义巨幅绘画的生动范例——水墨晕染与勾勒轮廓的笔触形成鲜明对比，岩石轮廓的勾勒大胆。雪景山水在东亚绘画传统里是「寒林」「雪山」一路的变体：留白即雪，墨的浓淡决定天与地的远近；晕染画出雾气弥漫的空间，勾勒立出石骨的硬边——一柔一刚，正是此画的技法对位。巨幅立轴的形式提示它悬挂于厅堂，雪景的「冷」在室内反而更醒。
+  
+  看这幅画先找留白：雪在哪里，山在哪里断开；再看岩石的勾勒线——与晕染的柔对比，硬边立在哪几块石头上，那就是「大胆勾勒」的落点。
 note_en: 'This wintry vista is a vivid example of idealistic monumental painting: the strong contrasts of ink washes and contouring brush lines; the bold outlining of rock shapes and tree tr
 
 
@@ -120,6 +122,8 @@ images:
 
 ![雪中猎人，绢本设色，1500s](https://pre19century.chenhua.net/paintings/1500s/winter-landscape-1500-f22791e1.jpg)
 
-这幅冬景图是理想主义巨幅绘画的生动范例：水墨晕染与勾勒轮廓的笔触形成鲜明对比；岩石轮廓的大胆勾勒
+一幅十六世纪的绢本设色立轴：《雪中猎人》——冬景山水。画心 92.4×52.7 厘米，装裱后通幅 195.6×74.9 厘米，记录署名 Yeoseol（源注未展开其名），现藏克利夫兰艺术博物馆，经 John L. Severance 基金入藏，CC0 开放。源注在「岩石轮廓的大胆勾勒」处截断，此处按可见著录概述。
 
-它不把自然当作背景，而是让山、水、树、雾成为画面的骨架。视线沿路径移动，近景与远峰之间留出呼吸，风景因此有了可以进入的空间。
+源注著录：这幅冬景图是理想主义巨幅绘画的生动范例——水墨晕染与勾勒轮廓的笔触形成鲜明对比，岩石轮廓的勾勒大胆。雪景山水在东亚绘画传统里是「寒林」「雪山」一路的变体：留白即雪，墨的浓淡决定天与地的远近；晕染画出雾气弥漫的空间，勾勒立出石骨的硬边——一柔一刚，正是此画的技法对位。巨幅立轴的形式提示它悬挂于厅堂，雪景的「冷」在室内反而更醒。
+
+看这幅画先找留白：雪在哪里，山在哪里断开；再看岩石的勾勒线——与晕染的柔对比，硬边立在哪几块石头上，那就是「大胆勾勒」的落点。

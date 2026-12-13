@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅小品画的灵感源自《桃花源记》，描绘了隐士诗人陶渊明（公元365–427年）所著的著名故事，故事中一位渔夫
 description_en: A miniature inspired by the “Peach Blossom Spring,” this painting illustrates the well-known tale written by the poet-recluse Tao Yuanming (365–427 CE), in which a fisherman accide
-note: '这幅小品画的灵感源自《桃花源记》，描绘了隐士诗人陶渊明（公元365–427年）所著的著名故事，故事中一位渔夫
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅十五世纪中叶的绢本设色小品：《桃花源》。源注著录：这幅小品画的灵感源自《桃花源记》，描绘隐士诗人陶渊明（公元 365–427）所著的著名故事，故事中一位渔夫……画心 24.7×22.2 厘米，连同裱件 66.7×40.4 厘米，记录署名石銳——明代宫廷画家——现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，以 CC0 开放。
+  
+  《桃花源记》是陶渊明为避秦时乱虚构的理想国：渔人缘溪行，忽逢桃花林，绝境之后是「黄发垂髫并怡然自乐」的村落——桃花源因此成为中国文化里「乌托邦」的代名词。以桃花源入画自宋以来不断，石銳把这一文学理想画成了可游的青绿山水。
+  
+  看这幅画先找桃花与溪流：那是进入桃花源的入口标记。小品的观看方式是「入」——顺着溪水的方向走，画家的导航就在你自己的视线里。
 note_en: 'A miniature inspired by the “Peach Blossom Spring,” this painting illustrates the well-known tale written by the poet-recluse Tao Yuanming (365–427 CE), in which a fisherman accide
 
 
@@ -120,6 +122,8 @@ images:
 
 ![桃花源，绢本设色，mid-1400s](https://pre19century.chenhua.net/paintings/1440s/the-haven-of-the-peach-blossom-spring-1445-ecd945bd.jpg)
 
-这幅小品画的灵感源自《桃花源记》，描绘了隐士诗人陶渊明（公元365–427年）所著的著名故事，故事中一位渔夫
+一幅十五世纪中叶的绢本设色小品：《桃花源》。源注著录：这幅小品画的灵感源自《桃花源记》，描绘隐士诗人陶渊明（公元 365–427）所著的著名故事，故事中一位渔夫……画心 24.7×22.2 厘米，连同裱件 66.7×40.4 厘米，记录署名石銳——明代宫廷画家——现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+《桃花源记》是陶渊明为避秦时乱虚构的理想国：渔人缘溪行，忽逢桃花林，绝境之后是「黄发垂髫并怡然自乐」的村落——桃花源因此成为中国文化里「乌托邦」的代名词。以桃花源入画自宋以来不断，石銳把这一文学理想画成了可游的青绿山水。
+
+看这幅画先找桃花与溪流：那是进入桃花源的入口标记。小品的观看方式是「入」——顺着溪水的方向走，画家的导航就在你自己的视线里。

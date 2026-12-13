@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: gum tempera and ink on palm leaf
 medium_detail: gum tempera and ink on palm leaf
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 印度细密画
 movement_en: Indian miniature painting
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 第2页，选自《劫世经》和《德瓦钱德拉的卡拉卡查雅故事》：坐于宝座上的僧侣乔达摩（正面）；文字（背面），1279年。
 description_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama (recto); Text (verso), 1279.'
-note: '第2页，选自《劫世经》和《德瓦钱德拉的卡拉卡查雅故事》：坐于宝座上的僧侣乔达摩（正面）；文字（背面），1279年。
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  一叶作于1279年的棕榈叶手稿：《劫经》与《提婆旃陀的迦拉迦查雅故事》第2页——正面为坐于宝座上的僧侣乔达摩，背面为文字。整体4.4×35.2厘米，细长一条，是贝叶手稿的标准形制。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
+  
+  源著录给出文本背景：《劫经》与《迦拉迦查雅故事》成对出现，讲述提婆旃陀（Deva Chandana）的皈依与传法故事，属耆那教叙事文献；「乔达摩」即耆那教主大雄（Mahavira）的另一名号——大雄出身乔达摩家族，故称乔达摩。手稿以棕榈叶为载体，正面图像、背面经文，图与文各占一面，是十二至十三世纪印度西部写本系统的常见形态。CC0 使这页贝叶可自由高清使用。
+  
+  看这页画，先找宝座的纹样与华盖——宝座是高-seat，是「说法者」的等级符号；再看僧侣的手印与坐姿，传法图像的身份全在姿势的细节里。
 note_en: 'Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama (recto); Text (verso), 1279.
 
 
@@ -110,6 +112,8 @@ audit:
 
 ![第2页，选自劫经和提婆旃陀的迦拉迦查雅故事：坐于宝座上的僧侣乔达摩（正面）；文字（背面），蛋彩，1279](https://pre19century.chenhua.net/paintings/1270s/folio-2-from-a-kalpa-sutra-and-story-of-kalakacharya-of-devach-1279-2aac20c7.jpg)
 
-第2页，选自《劫世经》和《德瓦钱德拉的卡拉卡查雅故事》：坐于宝座上的僧侣乔达摩（正面）；文字（背面），1279年。
+一叶作于1279年的棕榈叶手稿：《劫经》与《提婆旃陀的迦拉迦查雅故事》第2页——正面为坐于宝座上的僧侣乔达摩，背面为文字。整体4.4×35.2厘米，细长一条，是贝叶手稿的标准形制。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+源著录给出文本背景：《劫经》与《迦拉迦查雅故事》成对出现，讲述提婆旃陀（Deva Chandana）的皈依与传法故事，属耆那教叙事文献；「乔达摩」即耆那教主大雄（Mahavira）的另一名号——大雄出身乔达摩家族，故称乔达摩。手稿以棕榈叶为载体，正面图像、背面经文，图与文各占一面，是十二至十三世纪印度西部写本系统的常见形态。CC0 使这页贝叶可自由高清使用。
+
+看这页画，先找宝座的纹样与华盖——宝座是高-seat，是「说法者」的等级符号；再看僧侣的手印与坐姿，传法图像的身份全在姿势的细节里。

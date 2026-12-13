@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《柳荫下喜鹊》的创作灵感源于一种思维方式，它将对鸟类（尤其是喜鹊）的细致观察与使用
 description_en: The Willow and Magpie is the product of a mindset that combines knowledgeable observation of birds in general and magpies in particular with an image-making process using a sophist
-note: '《柳荫下喜鹊》的创作灵感源于一种思维方式，它将对鸟类（尤其是喜鹊）的细致观察与使用
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅约作于十三世纪中叶的纸本水墨挂轴：《柳树与喜鹊》（《柳荫下喜鹊》）——柳条低垂，喜鹊栖于枝上。画心60.4×30.9厘米，装裱后137.2×48.3厘米。记录署名法常（牧谿）——南宋末禅僧画家，水墨花鸟名世。现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
+  
+  源著录点出此幅的方法：创作灵感源于一种思维方式，它将对鸟类（尤其是喜鹊）的细致观察与「……」相结合——宋人画喜鹊以「报喜」为民俗内涵，柳与鹊的组合更添春景：柳条柔而鹊羽劲，一柔一刚。牧谿的纸本水墨以「湿」见长，柳条以淡墨一笔扫下，鹊以浓墨点眼，纸的渗化让墨色有「空气感」。CC0 使挂轴可自由下载与引用。
+  
+  看这幅画，先找喜鹊的眼——牧谿点雀以浓墨点睛，一点即活；再看柳条的笔速，一笔到底的流畅里藏着观察：柳条下垂的角度是风的方向。
 note_en: 'The Willow and Magpie is the product of a mindset that combines knowledgeable observation of birds in general and magpies in particular with an image-making process using a sophist
 
 
@@ -110,6 +112,8 @@ audit:
 
 ![柳树与喜鹊，纸本水墨，mid-1200s](https://pre19century.chenhua.net/paintings/1220s/willow-and-magpie-1225-c718b578.jpg)
 
-《柳荫下喜鹊》的创作灵感源于一种思维方式，它将对鸟类（尤其是喜鹊）的细致观察与使用
+一幅约作于十三世纪中叶的纸本水墨挂轴：《柳树与喜鹊》（《柳荫下喜鹊》）——柳条低垂，喜鹊栖于枝上。画心60.4×30.9厘米，装裱后137.2×48.3厘米。记录署名法常（牧谿）——南宋末禅僧画家，水墨花鸟名世。现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+源著录点出此幅的方法：创作灵感源于一种思维方式，它将对鸟类（尤其是喜鹊）的细致观察与「……」相结合——宋人画喜鹊以「报喜」为民俗内涵，柳与鹊的组合更添春景：柳条柔而鹊羽劲，一柔一刚。牧谿的纸本水墨以「湿」见长，柳条以淡墨一笔扫下，鹊以浓墨点眼，纸的渗化让墨色有「空气感」。CC0 使挂轴可自由下载与引用。
+
+看这幅画，先找喜鹊的眼——牧谿点雀以浓墨点睛，一点即活；再看柳条的笔速，一笔到底的流畅里藏着观察：柳条下垂的角度是风的方向。

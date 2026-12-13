@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 为了报复参孙单枪匹马歼灭他们的军队，非利士人贿赂了他的情人大利拉，让她探出参孙力量的源泉：他的头发，自他出生以来从未剪过。
 description_en: 'In retaliation for Samson’s single-handed decimation of their army, the Philistines bribed his lover Delilah to discover the source of his strength: his hair, uncut since birth.'
-note: '为了报复参孙单枪匹马歼灭他们的军队，非利士人贿赂了他的情人大利拉，让她探出参孙力量的源泉：他的头发，自他出生以来从未剪过。
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅巴洛克早期的油画：《参孙与大莉拉》，画心一二九×九十四厘米，装框后高一五八.四厘米、宽一二二.五厘米。记录署名 Gerrit van Honthorst（亨德里克·霍恩斯特），年代标为约 1616 年，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
+  
+  源著录把情节压缩成一句因果：为报复参孙单枪匹马歼灭他们的军队，非利士人贿赂他的情人大利拉，让她探出力量的源泉——他自出生从未剪过的头发。霍恩斯特在意大利得「夜晚格劳鲁斯」之名，因为他专画烛火与夜光下的人物：一支蜡烛或一小片月光就是全部光源，画面因此有强烈的舞台感。这个题材在十七世纪属于「夜间场景」的天然素材——背叛发生在室内，光可以合理地只落在两个人身上。
+  
+  看这幅画先找光源：数一数画面里有几个发光体，再顺着光落下的方向找人物的脸。夜间场景的读法是反的——先读暗部形状，再被亮部指认。
 note_en: 'In retaliation for Samson’s single-handed decimation of their army, the Philistines bribed his lover Delilah to discover the source of his strength: his hair, uncut since birth.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![参孙与大莉拉，油画，c. 1616](https://pre19century.chenhua.net/paintings/1610s/samson-and-delilah-1615-98382ada.jpg)
 
-为了报复参孙单枪匹马歼灭他们的军队，非利士人贿赂了他的情人大利拉，让她探出参孙力量的源泉：他的头发，自他出生以来从未剪过。
+一幅巴洛克早期的油画：《参孙与大莉拉》，画心一二九×九十四厘米，装框后高一五八.四厘米、宽一二二.五厘米。记录署名 Gerrit van Honthorst（亨德里克·霍恩斯特），年代标为约 1616 年，现藏克利夫兰艺术博物馆，经 Mr. and Mrs. William H. Marlatt 基金购置，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+源著录把情节压缩成一句因果：为报复参孙单枪匹马歼灭他们的军队，非利士人贿赂他的情人大利拉，让她探出力量的源泉——他自出生从未剪过的头发。霍恩斯特在意大利得「夜晚格劳鲁斯」之名，因为他专画烛火与夜光下的人物：一支蜡烛或一小片月光就是全部光源，画面因此有强烈的舞台感。这个题材在十七世纪属于「夜间场景」的天然素材——背叛发生在室内，光可以合理地只落在两个人身上。
+
+看这幅画先找光源：数一数画面里有几个发光体，再顺着光落下的方向找人物的脸。夜间场景的读法是反的——先读暗部形状，再被亮部指认。

@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: Gum tempera and ink on palm leaf
 medium_detail: Gum tempera and ink on palm leaf
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 印度细密画
 movement_en: Indian miniature painting
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这张叶片来自一份手稿的开头，手稿讲述的是倒数第二位耆那（耆那教中的解脱者）帕什瓦（Parshva）的一生和九世前生。
 description_en: This leaf comes from the beginning of a manuscript about the life and nine past lives of the penultimate Jina (liberated being in the Jain religion), known as Parshva.
-note: '这张叶片来自一份手稿的开头，手稿讲述的是倒数第二位耆那（耆那教中的解脱者）帕什瓦（Parshva）的一生和九世前生。
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  一叶约作于十三世纪后期至十四世纪初（约1275–1300年）的棕榈叶手稿：《帕什瓦那塔·查里特拉》第2页——正面为僧侣向弟子和俗众宣讲，背面为文字。整体6.7×32.4厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
+  
+  源著录给出题材背景：这张叶片来自一份手稿的开头，手稿讲述的是倒数第二位耆那（解脱者）帕什瓦（Parshva）的一生和九世前生——帕什瓦尊者在耆那教传统里是第二十四祖，其传记（Charitra）是印度西部写本系统的常见题材；此页「僧侣宣讲」的图像正是传记的开篇：讲法者居中，弟子与俗众分坐两侧。CC0 使这页贝叶可自由高清使用。
+  
+  看这页画，先数听众——弟子与俗众的数目和座次，是「教团」的图像化；再看讲者的手势，说法的手印是整幅画的动词。
 note_en: 'This leaf comes from the beginning of a manuscript about the life and nine past lives of the penultimate Jina (liberated being in the Jain religion), known as Parshva.
 
 
@@ -110,6 +112,8 @@ audit:
 
 ![巴瓦德瓦-苏里帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的第2页：僧侣向弟子和俗众宣讲（正面）；文字（背面），蛋彩，c. 1275–1300](https://pre19century.chenhua.net/paintings/1270s/folio-2-from-a-parshvanatha-charitra-life-and-stories-of-lord--1270-dbfcfff4.jpg)
 
-这张叶片来自一份手稿的开头，手稿讲述的是倒数第二位耆那（耆那教中的解脱者）帕什瓦（Parshva）的一生和九世前生。
+一叶约作于十三世纪后期至十四世纪初（约1275–1300年）的棕榈叶手稿：《帕什瓦那塔·查里特拉》第2页——正面为僧侣向弟子和俗众宣讲，背面为文字。整体6.7×32.4厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+源著录给出题材背景：这张叶片来自一份手稿的开头，手稿讲述的是倒数第二位耆那（解脱者）帕什瓦（Parshva）的一生和九世前生——帕什瓦尊者在耆那教传统里是第二十四祖，其传记（Charitra）是印度西部写本系统的常见题材；此页「僧侣宣讲」的图像正是传记的开篇：讲法者居中，弟子与俗众分坐两侧。CC0 使这页贝叶可自由高清使用。
+
+看这页画，先数听众——弟子与俗众的数目和座次，是「教团」的图像化；再看讲者的手势，说法的手印是整幅画的动词。

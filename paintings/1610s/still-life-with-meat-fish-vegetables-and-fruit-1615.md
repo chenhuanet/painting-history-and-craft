@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 雅各布·范·胡尔斯东克（Jacob van Hulsdonck）描绘了一系列色彩缤纷的食物和餐具，从陶制餐盘到精致的中国瓷器应有尽有，后者是一种昂贵的奢侈品，
 description_en: Jacob van Hulsdonck depicted a colorful array of foods, and tablewares ranging from an earthenware trencher to delicate Chinese porcelain—an expensive luxury made possible by inter
-note: '雅各布·范·胡尔斯东克（Jacob van Hulsdonck）描绘了一系列色彩缤纷的食物和餐具，从陶制餐盘到精致的中国瓷器应有尽有，后者是一种昂贵的奢侈品，
-
-
-  材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。'
+note: |-
+  一幅巴洛克早期的木板油画静物：《肉类、鱼类、蔬菜和水果》，七一点.五×一〇四厘米。记录署名 Jacob van Hulsdonck（雅各布·范·胡尔斯东克），年代标为约 1615 至 1620 年，现藏克利夫兰艺术博物馆，由 Janice Hammond 与 Edward Hemmelgarn 捐赠，以 CC0 开放。
+  
+  源著录点出了画面里的一处阶层线索：桌上色彩缤纷的食物与餐具从陶制餐盘一直排到精致的中国瓷器，后者在当时是昂贵的奢侈品。十七世纪初的荷兰静物刚刚从壁画与挂毯的角落独立成科，画肉、画鱼、画果不是写生练习，而是对富庶与供给的展示——餐桌上的品类越杂，越说明这张桌子背后有一条从海到岸的贸易线。胡尔斯东克是安特卫普的静物画家，这类横向铺开的构图正是荷兰与佛兰德斯早期静物的标准句法。
+  
+  看这幅画先做一件事：把餐具从左到右扫一遍，找那只中国瓷。它与旁边的陶盘不是同一等级的物件——静物里的贵重器，从来都是画给看得懂的人的。
 note_en: 'Jacob van Hulsdonck depicted a colorful array of foods, and tablewares ranging from an earthenware trencher to delicate Chinese porcelain—an expensive luxury made possible by inter
 
 
@@ -120,6 +122,8 @@ images:
 
 ![静物：肉类、鱼类、蔬菜和水果，木板油画，c. 1615–20](https://pre19century.chenhua.net/paintings/1610s/still-life-with-meat-fish-vegetables-and-fruit-1615-f7960f95.jpg)
 
-雅各布·范·胡尔斯东克（Jacob van Hulsdonck）描绘了一系列色彩缤纷的食物和餐具，从陶制餐盘到精致的中国瓷器应有尽有，后者是一种昂贵的奢侈品，
+一幅巴洛克早期的木板油画静物：《肉类、鱼类、蔬菜和水果》，七一点.五×一〇四厘米。记录署名 Jacob van Hulsdonck（雅各布·范·胡尔斯东克），年代标为约 1615 至 1620 年，现藏克利夫兰艺术博物馆，由 Janice Hammond 与 Edward Hemmelgarn 捐赠，以 CC0 开放。
 
-材料决定画面的表面：金、墨、颜料与纸、绢、板的关系，直接改变光线和颜色的走法。先看材质，再看笔触。
+源著录点出了画面里的一处阶层线索：桌上色彩缤纷的食物与餐具从陶制餐盘一直排到精致的中国瓷器，后者在当时是昂贵的奢侈品。十七世纪初的荷兰静物刚刚从壁画与挂毯的角落独立成科，画肉、画鱼、画果不是写生练习，而是对富庶与供给的展示——餐桌上的品类越杂，越说明这张桌子背后有一条从海到岸的贸易线。胡尔斯东克是安特卫普的静物画家，这类横向铺开的构图正是荷兰与佛兰德斯早期静物的标准句法。
+
+看这幅画先做一件事：把餐具从左到右扫一遍，找那只中国瓷。它与旁边的陶盘不是同一等级的物件——静物里的贵重器，从来都是画给看得懂的人的。

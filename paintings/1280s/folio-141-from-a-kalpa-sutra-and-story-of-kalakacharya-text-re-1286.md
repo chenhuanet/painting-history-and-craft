@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: Gum tempera and ink on palm leaf
 medium_detail: Gum tempera and ink on palm leaf
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 印度细密画
 movement_en: Indian miniature painting
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 在15世纪之前，棕榈叶是印度神圣经文的首选材料。这里的文本通常附在耆那教最神圣的经典《劫经》（Kalpa-sutra）之后。
 description_en: Palm leaf was the preferred material for sacred texts before the 1400s in India. The text here was often appended to the Kalpa-sutra, the most sacred book of Jainism.
-note: '在15世纪之前，棕榈叶是印度神圣经文的首选材料。这里的文本通常附在耆那教最神圣的经典《劫经》（Kalpa-sutra）之后。
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  一叶作于1287年的棕榈叶手稿：《劫经》与《迦罗迦传》第141页——正面为文字，背面为僧人手持鲜花、受在家弟子礼拜之图。整体5.6×33厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
+  
+  源著录给出材料与文本背景：在十五世纪之前，棕榈叶是印度神圣经文的首选材料；这里的文本通常附在耆那教最神圣的经典《劫经》（Kalpa-sutra）之后——「正文+附传」的合抄结构，使教义与圣徒故事同存一页。「手持鲜花、受在家弟子礼拜」的图像是耆那教供养场景的常见图式：僧人持花（象征无常与供养），在家众合十礼拜，图与文各占一面。CC0 使这页贝叶可自由高清使用。
+  
+  看这页贝叶，先翻背面找僧人与礼拜者——花是供养的「物」，礼拜是供养的「礼」；再看正面文字的九行与背面的图像边饰，一页两面的节奏是否统一。
 note_en: 'Palm leaf was the preferred material for sacred texts before the 1400s in India. The text here was often appended to the Kalpa-sutra, the most sacred book of Jainism.
 
 
@@ -110,6 +112,8 @@ audit:
 
 ![第141页，选自劫经和迦罗迦传：文字（正面）；僧人手持鲜花，受在家弟子礼拜（背面），蛋彩，1287](https://pre19century.chenhua.net/paintings/1280s/folio-141-from-a-kalpa-sutra-and-story-of-kalakacharya-text-re-1286-32c8e4f8.jpg)
 
-在15世纪之前，棕榈叶是印度神圣经文的首选材料。这里的文本通常附在耆那教最神圣的经典《劫经》（Kalpa-sutra）之后。
+一叶作于1287年的棕榈叶手稿：《劫经》与《迦罗迦传》第141页——正面为文字，背面为僧人手持鲜花、受在家弟子礼拜之图。整体5.6×33厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+源著录给出材料与文本背景：在十五世纪之前，棕榈叶是印度神圣经文的首选材料；这里的文本通常附在耆那教最神圣的经典《劫经》（Kalpa-sutra）之后——「正文+附传」的合抄结构，使教义与圣徒故事同存一页。「手持鲜花、受在家弟子礼拜」的图像是耆那教供养场景的常见图式：僧人持花（象征无常与供养），在家众合十礼拜，图与文各占一面。CC0 使这页贝叶可自由高清使用。
+
+看这页贝叶，先翻背面找僧人与礼拜者——花是供养的「物」，礼拜是供养的「礼」；再看正面文字的九行与背面的图像边饰，一页两面的节奏是否统一。

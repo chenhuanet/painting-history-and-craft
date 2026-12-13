@@ -18,7 +18,7 @@ medium: 水彩
 period: 1900s
 place: 撒哈拉以南非洲
 china: false
-creator: Heinrich Hermann (1842 - 1916)
+creator: Heinrich Hermann
 creator_status: named
 creator_zh: 海因里希·赫尔曼
 creator_en: Heinrich Hermann
@@ -87,8 +87,22 @@ image_original_sha256: 847e524a728c3b674216c15b25fb3ee19ef4a54fce82e1b95bfc986eb
 image_processing: long-edge-1600-q82
 title_original: Heinrich Hermann - Cape Town from the…
 title_note: 按源站文件名/题名补全
+note: |-
+  海因里希·赫尔曼约 1900 年的水彩，原题 Cape Town from the Top of Kloof Street（从克洛夫街高处看开普敦），归入殖民地地形水彩传统，现藏信息未著录，图像属公有领域。
+  
+  地形水彩是 18 至 19 世纪欧洲记录殖民地城市的通行方式：画家站在城市高点，把街道、港湾与远山按方位画成一幅俯瞰图。开普敦桌山下的城市正是这类题材的经典场地，克洛夫街是通向高处的坡道。
+  
+  看这类俯瞰图先找方位：海面通常在前景或一侧，城市的屋脊排成网格，远处的桌山是压住地平线的背景；再看水彩的透明：天空与海面一层层染上去，屋舍用细线勾出。
+  
+  此件未著录馆藏与尺寸，观看以画面为准。在殖民地地形水彩的传统里，这类画既是艺术也是测绘：它替当时的读者记住一座城市从高处看下去的样子。
 ---
 
 ![Heinrich Hermann - Cape Town from the Top of Kloof Street](https://20century.chenhua.net/paintings/1900s/auto-62ae36e0-847e524a.jpg)
 
-《从克洛夫街高处看开普敦》是海因里希·赫尔曼约1900年的殖民地地形水彩作品，现藏信息待考。画面以“从克洛夫街高处看开普敦”为题，属于开普敦的水彩传统，可作为同时代绘画的参照。
+海因里希·赫尔曼约 1900 年的水彩，原题 Cape Town from the Top of Kloof Street（从克洛夫街高处看开普敦），归入殖民地地形水彩传统，现藏信息未著录，图像属公有领域。
+
+地形水彩是 18 至 19 世纪欧洲记录殖民地城市的通行方式：画家站在城市高点，把街道、港湾与远山按方位画成一幅俯瞰图。开普敦桌山下的城市正是这类题材的经典场地，克洛夫街是通向高处的坡道。
+
+看这类俯瞰图先找方位：海面通常在前景或一侧，城市的屋脊排成网格，远处的桌山是压住地平线的背景；再看水彩的透明：天空与海面一层层染上去，屋舍用细线勾出。
+
+此件未著录馆藏与尺寸，观看以画面为准。在殖民地地形水彩的传统里，这类画既是艺术也是测绘：它替当时的读者记住一座城市从高处看下去的样子。

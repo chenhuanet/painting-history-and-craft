@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: Gum tempera and ink on palm leaves
 medium_detail: Gum tempera and ink on palm leaves
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 喜马拉雅唐卡
 movement_en: Himalayan thangka
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这些书页来自一本长长的横向书籍，共包含355片棕榈叶，现已分散在许多收藏中。
 description_en: These pages come from a long horizontal book of 355 palm leaves, now dispersed among many collections.
-note: '这些书页来自一本长长的横向书籍，共包含355片棕榈叶，现已分散在许多收藏中。
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  七页十一至十二世纪的贝叶手稿：《入法界品》（华严经）的散页，以蛋彩绘于棕榈叶。整体4.2×52.4厘米——细长一条，正是贝叶经的典型形制。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
+  
+  源著录给出了关键背景：这些书页原属一部横向长书，全经共355片棕榈叶，如今分散于多处收藏。贝叶经是印度与东南亚写本的传统形态：铁笔刻字于贝叶，再以胶彩与墨填色，防潮防蛀，可保存千年。《入法界品》是华严经的核心品，画普贤、文殊与善财童子参访的故事，在印度、尼泊尔与西藏写本系统中都占有重要位置。CC0 使这些流散书页可自由数字化重聚。
+  
+  看这几页，先想「355片叶」这个数字——一册经被拆成三百多片，散入各家；再看叶面的彩绘如何贴合叶脉的纹理，材质本身就是书写史的一部分。
 note_en: 'These pages come from a long horizontal book of 355 palm leaves, now dispersed among many collections.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![入法界品（华严经）手稿的七页，蛋彩，1000s-1100s](https://pre19century.chenhua.net/paintings/1000s/seven-leaves-from-a-manuscript-of-the-gandavyuha-sutra-scriptu-1000-523c741b.jpg)
 
-这些书页来自一本长长的横向书籍，共包含355片棕榈叶，现已分散在许多收藏中。
+七页十一至十二世纪的贝叶手稿：《入法界品》（华严经）的散页，以蛋彩绘于棕榈叶。整体4.2×52.4厘米——细长一条，正是贝叶经的典型形制。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+源著录给出了关键背景：这些书页原属一部横向长书，全经共355片棕榈叶，如今分散于多处收藏。贝叶经是印度与东南亚写本的传统形态：铁笔刻字于贝叶，再以胶彩与墨填色，防潮防蛀，可保存千年。《入法界品》是华严经的核心品，画普贤、文殊与善财童子参访的故事，在印度、尼泊尔与西藏写本系统中都占有重要位置。CC0 使这些流散书页可自由数字化重聚。
+
+看这几页，先想「355片叶」这个数字——一册经被拆成三百多片，散入各家；再看叶面的彩绘如何贴合叶脉的纹理，材质本身就是书写史的一部分。

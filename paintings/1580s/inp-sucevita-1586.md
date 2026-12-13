@@ -39,8 +39,8 @@ narrative_hooks:
 region: 欧洲
 region_en: Europe
 place: 摩尔多瓦（今罗马尼亚）
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 摩尔多瓦修道院壁画
 movement_en: Moldavian monastery fresco
@@ -59,8 +59,8 @@ page_url: http://cartipostale.cimec.ro/Detaliu.php?id=6033
 page_url_basis: 馆藏记录页
 license: CC BY-SA 4.0
 license_status: cc-by-sa
-license_raw: http://creativecommons.org/licenses/by-sa/4.0/
-license_url: http://creativecommons.org/licenses/by-sa/4.0/
+license_raw: https://creativecommons.org/licenses/by-sa/4.0/
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
 tier: L0
 curation_tier: extension
 rights_status: CC-BY-SA
@@ -93,12 +93,16 @@ attribution_status: confirmed
 version_status: original
 provenance_note: Europeana 聚合记录；图像取自馆藏公开接口，不代替馆藏研究。
 description_zh: 《苏切维察修道院：德行之梯（局部）》，1586年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-description_en: '"Istoria mânăstirii Sucevița, cunoscută prin tradiție și confirmată de cercetările arheologice, este puternic legată de numele familiei Movileștilor. Avându-și începutul într-un modest schit de lemn, atribuit călugărului Pahomie, așezarea monahală ce astăzi poartă numele de Sucevița, ia ființă printr-o biserică din zid ridicată la sfârșitul secolului al XVI-lea de Gheorghe Movilă. Cel mai mare dintre frații Movilă, acesta îmbracă haina călugărească la mânăstirea Probota, ajungând mitropolit al Moldovei. Întregul complex pe care îl reprezintă mânăstirea Sucevița impresionează prin îmbinarea armonioasă dintre arhitectură (religioasă, de apărare și civilă), pictură, sculptură (în piatră și lemn) și exemple ale artei decorative religioase. Astfel, mânăstirea face dovada continuității tradiției autohtone a veacurilor XV și XVI, reprezentând un simbol al dăinuirii în timp." (https://manastirea-sucevita.ro/despre/).'
-note: '《苏切维察修道院：德行之梯（局部）》，1586年。欧洲。湿壁画；壁画现场；照片像素见图像著录。
-
-
-  补足「欧洲」区域页：《苏切维察修道院：德行之梯（局部）》以1586年入列，给出一条可核对的时段与材料。'
-note_en: '"Istoria mânăstirii Sucevița, cunoscută prin tradiție și confirmată de cercetările arheologice, este puternic legată de numele familiei Movileștilor. Avându-și începutul într-un modest schit de lemn, atribuit călugărului Pahomie, așezarea monahală ce astăzi poartă numele de Sucevița, ia ființă printr-o biserică din zid ridicată la sfârșitul secolului al XVI-lea de Gheorghe Movilă. Cel mai mare dintre frații Movilă, acesta îmbracă haina călugărească la mânăstirea Probota, ajungând mitropolit al Moldovei. Întregul complex pe care îl reprezintă mânăstirea Sucevița impresionează prin îmbinarea armonioasă dintre arhitectură (religioasă, de apărare și civilă), pictură, sculptură (în piatră și lemn) și exemple ale artei decorative religioase. Astfel, mânăstirea face dovada continuității tradiției autohtone a veacurilor XV și XVI, reprezentând un simbol al dăinuirii în timp." (https://manastirea-sucevita.ro/despre/).
+description_en: '"Istoria mânăstirii Sucevița, cunoscută prin tradiție și confirmată de cercetările arheologice, este puternic legată de numele familiei Movileștilor. Avându-și începutul într-un modest schit de lemn, atribuit călugărului Pahomie, așezarea monahală ce astăzi poartă numele de Sucevița, ia ființă printr-o biserică din zid ridicată la sfârșitul secolului al XVI-lea de Gheorghe Movilă. Cel mai mare dintre frații Movilă, acesta îmbracă haina călugărească la mânăstirea Probota, ajungând mitropolit al Moldovei. Întregul complex pe care îl reprezintă mânăstirea Sucevița impresionează prin îmbinarea armonioasă dintre arhitectură (religioasă, de apărare și civilă), pictură, sculptură (în piatră și lemn) și exemple ale artei decorative religioase. Astfel, mânăstirea face dovada continuității tradiției autohtone a veacurilor XV și XVI, reprezentând un simbol al dăinuirii în timp.".'
+note: |-
+  一幅 1586 年的湿壁画（局部）：苏切维察修道院外墙的《德行之梯》。记录署名「作者不详」，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放；源站注明为壁画现场照片，像素见图像著录。
+  
+  源注著录（罗马尼亚文）：苏切维察修道院的历史与 Movilă 家族紧密相连——修道院始于僧侣 Pahome 的木屋小隐修所，十六世纪末由 Gheorghe Movilă 建起砖石教堂。修道院以建筑、绘画、雕塑与装饰艺术的和谐结合著称，是十五、十六世纪本土传统延续的象征。
+  
+  看这幅壁画先找分层：德行之梯的题材靠人物沿梯排列成立。再看壁画与墙体的关系：外墙湿壁画的风化与色彩，是年代最直接的证据——剥落处即是历史。
+  
+  苏切维察的外墙壁画是罗马尼亚北部彩绘修道院群的一部分：建筑、绘画与装饰艺术和谐结合。看这幅壁画先找阶梯的排列，再看壁画的色彩层——外墙湿壁画经数百年风雨，剥落处即是历史的刻度。
+note_en: '"Istoria mânăstirii Sucevița, cunoscută prin tradiție și confirmată de cercetările arheologice, este puternic legată de numele familiei Movileștilor. Avându-și începutul într-un modest schit de lemn, atribuit călugărului Pahomie, așezarea monahală ce astăzi poartă numele de Sucevița, ia ființă printr-o biserică din zid ridicată la sfârșitul secolului al XVI-lea de Gheorghe Movilă. Cel mai mare dintre frații Movilă, acesta îmbracă haina călugărească la mânăstirea Probota, ajungând mitropolit al Moldovei. Întregul complex pe care îl reprezintă mânăstirea Sucevița impresionează prin îmbinarea armonioasă dintre arhitectură (religioasă, de apărare și civilă), pictură, sculptură (în piatră și lemn) și exemple ale artei decorative religioase. Astfel, mânăstirea face dovada continuității tradiției autohtone a veacurilor XV și XVI, reprezentând un simbol al dăinuirii în timp.".
 
 
   Builds the regional page for Europe: Mânăstirea Sucevița (sec. XVI). Scara Virtuților (detaliu) enters at 1586 with a verifiable date and medium.'
@@ -122,6 +126,10 @@ audit:
 ---
 ![苏切维察修道院：德行之梯（局部），湿壁画（外墙），1586年](https://pre19century.chenhua.net/paintings/1580s/inp-sucevita-1586-a3bf8a25.jpg)
 
-《苏切维察修道院：德行之梯（局部）》，1586年。欧洲。湿壁画（外墙）；壁画现场；照片像素见图像著录。
+一幅 1586 年的湿壁画（局部）：苏切维察修道院外墙的《德行之梯》。记录署名「作者不详」，图像由罗马尼亚遗产研究院（CIMEC）采集，以 CC BY-SA 4.0 开放；源站注明为壁画现场照片，像素见图像著录。
 
-补足「欧洲」区域页：《苏切维察修道院：德行之梯（局部）》以1586年入列，给出一条可核对的时段与材料。
+源注著录（罗马尼亚文）：苏切维察修道院的历史与 Movilă 家族紧密相连——修道院始于僧侣 Pahome 的木屋小隐修所，十六世纪末由 Gheorghe Movilă 建起砖石教堂。修道院以建筑、绘画、雕塑与装饰艺术的和谐结合著称，是十五、十六世纪本土传统延续的象征。
+
+看这幅壁画先找分层：德行之梯的题材靠人物沿梯排列成立。再看壁画与墙体的关系：外墙湿壁画的风化与色彩，是年代最直接的证据——剥落处即是历史。
+
+苏切维察的外墙壁画是罗马尼亚北部彩绘修道院群的一部分：建筑、绘画与装饰艺术和谐结合。看这幅壁画先找阶梯的排列，再看壁画的色彩层——外墙湿壁画经数百年风雨，剥落处即是历史的刻度。

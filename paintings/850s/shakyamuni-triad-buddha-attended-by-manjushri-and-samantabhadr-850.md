@@ -29,8 +29,8 @@ china: true
 medium: 绢本设色
 medium_en: Hanging scroll; ink and color on silk
 medium_detail: Hanging scroll; ink and color on silk
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 隋唐佛教绘画
 movement_en: Buddhist painting, Sui–Tang
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 普贤菩萨骑着一头六牙白象，文殊菩萨则端坐在狮子背上。
 description_en: Samantabhadra rides a six-tusked white elephant, while Manjusri is seated upon a lion.
-note: '普贤菩萨骑着一头六牙白象，文殊菩萨则端坐在狮子背上。
-
-
-  这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。'
+note: |-
+  一幅约作于九至十世纪的绢本设色佛像：释迦牟尼三尊——文殊菩萨与普贤菩萨侍奉佛陀；文殊端坐狮子背上，普贤骑六牙白象。画心94×61厘米，连同轴端整体179.5×87厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 William H. Marlatt 夫妇基金购藏，以 CC0 开放。
+  
+  「一佛二菩萨」的华严三尊式配置，在唐宋佛教绘画里是经典图样：文殊以智慧辩才著称，坐骑狮子表威猛；普贤以行愿著称，坐骑白象表负重致远的实践。二者分侍释迦，等于把「解」与「行」同时呈给观者。九世纪正值唐武宗灭佛（845）之后，中原佛教艺术重心南移、绢素佛像兴盛，此类作品多由供养人发愿绘製。CC0 使全图可自由下载与引用。
+  
+  看这幅三尊像，先数坐骑——狮之威与象之忍，两位菩萨的性格都在畜身上；再看主尊与二侍的尺度关系，佛陀居中而略大，尊卑秩序以大小见之。
 note_en: 'Samantabhadra rides a six-tusked white elephant, while Manjusri is seated upon a lion.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![释迦牟尼三尊：文殊菩萨与普贤菩萨侍奉的佛陀，绢本设色，c. 900](https://pre19century.chenhua.net/paintings/850s/shakyamuni-triad-buddha-attended-by-manjushri-and-samantabhadr-850-c679b41e.jpg)
 
-普贤菩萨骑着一头六牙白象，文殊菩萨则端坐在狮子背上。
+一幅约作于九至十世纪的绢本设色佛像：释迦牟尼三尊——文殊菩萨与普贤菩萨侍奉佛陀；文殊端坐狮子背上，普贤骑六牙白象。画心94×61厘米，连同轴端整体179.5×87厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 William H. Marlatt 夫妇基金购藏，以 CC0 开放。
 
-这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。
+「一佛二菩萨」的华严三尊式配置，在唐宋佛教绘画里是经典图样：文殊以智慧辩才著称，坐骑狮子表威猛；普贤以行愿著称，坐骑白象表负重致远的实践。二者分侍释迦，等于把「解」与「行」同时呈给观者。九世纪正值唐武宗灭佛（845）之后，中原佛教艺术重心南移、绢素佛像兴盛，此类作品多由供养人发愿绘製。CC0 使全图可自由下载与引用。
+
+看这幅三尊像，先数坐骑——狮之威与象之忍，两位菩萨的性格都在畜身上；再看主尊与二侍的尺度关系，佛陀居中而略大，尊卑秩序以大小见之。

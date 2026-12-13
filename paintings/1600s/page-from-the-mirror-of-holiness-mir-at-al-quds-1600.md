@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: gum tempera, ink, and gold on paper
 medium_detail: gum tempera, ink, and gold on paper
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 印度细密画
 movement_en: Indian miniature painting
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 据阿克巴的宫廷史官记载，皇帝下令为帝国的大臣们绘制肖像。
 description_en: According to Akbar's court historian, the emperor ordered likenesses to be taken of the grandees of his realm.
-note: '据阿克巴的宫廷史官记载，皇帝下令为帝国的大臣们绘制肖像。
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一页约 1605–1610 年的莫卧儿细密画：出自《圣洁之镜》（Mir’at al-quds）抄本，纸本蛋彩、墨与金，画页仅 17.8×12.5 厘米。记录署名作者不详，世称「印度细密画」——莫卧儿画院在阿克巴统治下（1556–1605） reached its zenith，融合波斯、印度与欧洲技法；现藏克利夫兰艺术博物馆，经多位藏家捐赠入藏，以 CC0 开放。
+  
+  源注著录了这幅画的关键背景：据阿克巴的宫廷史官记载，皇帝下令为帝国的大臣们绘制肖像。这类「他者肖像」的动机，在 16 世纪末的莫卧儿宫廷很直白——用图像记录帝国的多元面貌。画家用细密画的规整笔法，把人物放在可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。看这页先看边框与留白：细密画的「乱」是设计出来的秩序，书法、插图与空白互相挤压，一页之上叠着三个时代的趣味。
+  
+  莫卧儿细密画的写本插图传统延续两个多世纪：一页之上，文字与图像共用同一张纸面。这页出自《圣洁之镜》，书名本身就暗示了它的内容——不是政治编年，而是精神肖像的汇编。看时先数画面里的人物与装饰细节，再退一步看金与蛋彩如何在纸面上 layered——细密画的「工」不在写实，而在每一笔都经得起放大镜看。
 note_en: 'According to Akbar''s court historian, the emperor ordered likenesses to be taken of the grandees of his realm.
 
 
@@ -110,6 +112,8 @@ audit:
 
 ![圣洁之镜（Mir’at al-quds）中的一页，蛋彩，c. 1605–10](https://pre19century.chenhua.net/paintings/1600s/page-from-the-mirror-of-holiness-mir-at-al-quds-1600-c62cf402.jpg)
 
-据阿克巴的宫廷史官记载，皇帝下令为帝国的大臣们绘制肖像。
+一页约 1605–1610 年的莫卧儿细密画：出自《圣洁之镜》（Mir’at al-quds）抄本，纸本蛋彩、墨与金，画页仅 17.8×12.5 厘米。记录署名作者不详，世称「印度细密画」——莫卧儿画院在阿克巴统治下（1556–1605） reached its zenith，融合波斯、印度与欧洲技法；现藏克利夫兰艺术博物馆，经多位藏家捐赠入藏，以 CC0 开放。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+源注著录了这幅画的关键背景：据阿克巴的宫廷史官记载，皇帝下令为帝国的大臣们绘制肖像。这类「他者肖像」的动机，在 16 世纪末的莫卧儿宫廷很直白——用图像记录帝国的多元面貌。画家用细密画的规整笔法，把人物放在可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。看这页先看边框与留白：细密画的「乱」是设计出来的秩序，书法、插图与空白互相挤压，一页之上叠着三个时代的趣味。
+
+莫卧儿细密画的写本插图传统延续两个多世纪：一页之上，文字与图像共用同一张纸面。这页出自《圣洁之镜》，书名本身就暗示了它的内容——不是政治编年，而是精神肖像的汇编。看时先数画面里的人物与装饰细节，再退一步看金与蛋彩如何在纸面上 layered——细密画的「工」不在写实，而在每一笔都经得起放大镜看。

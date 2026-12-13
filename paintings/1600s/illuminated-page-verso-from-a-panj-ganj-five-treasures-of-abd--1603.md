@@ -81,10 +81,14 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这段文字摘自贾米（Jami）的诗作《优素福与祖莱哈》（Joseph and Zulaykha），以斜体书写在页边空白处，描述了祖莱哈（Zulaykha）宅邸的美景，她打算在那里勾引优素福。
 description_en: This section of text from Jami’s poem of Joseph and Zulaykha, written diagonally in the margins, describes the beauties of Zulaykha’s house, in which she intends to seduce Joseph.
-note: '这段文字摘自贾米（Jami）的诗作《优素福与祖莱哈》（Joseph and Zulaykha），以斜体书写在页边空白处，描述了祖莱哈（Zulaykha）宅邸的美景，她打算在那里勾引优素福。
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  一页莫卧儿细密画的背面插图页，出自阿卜杜勒-拉赫曼·贾米的《潘吉·甘吉（五宝）》：整页 31.6×20.4 厘米，文字区 17.8×9.5 厘米。记录署名 Mushfiq——细密画画师；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放；成书年代 1603–7 年。
+  
+  源注著录：这段文字摘自贾米的诗作《优素福与祖莱哈》，以斜体书写在页边空白处，描述了祖莱哈宅邸的美景，她打算在那里勾引优素福。《五宝》是贾米的诗集总称，含两部叙事长诗；此页背面以插图与页边书法共存，文字与图像互相解释。页边斜体文字与插图的共存，让这页成为图文互注的实例。
+  
+  读这页先找页边斜体文字：它与插图的关系就是图文互注。再看画面里的宅邸与人物——情节的铺垫由建筑与姿态承担。
+  
+  读这页先找页边斜体文字的起止：文字从哪里开始、到哪里结束，就是图文互注的边界；再看插图里人物的手势——情节的铺垫就在这些手势里。
 note_en: 'This section of text from Jami’s poem of Joseph and Zulaykha, written diagonally in the margins, describes the beauties of Zulaykha’s house, in which she intends to seduce Joseph.
 
 
@@ -120,6 +124,10 @@ images:
 
 ![插图页（背面），出自阿卜杜勒-拉赫曼·贾米（波斯，1414–1492）的潘吉·甘吉（五宝），包含两部波斯长篇叙事诗：优素福与祖莱哈（约瑟夫与，蛋彩，1603–7](https://pre19century.chenhua.net/paintings/1600s/illuminated-page-verso-from-a-panj-ganj-five-treasures-of-abd--1603-e3ec280d.jpg)
 
-这段文字摘自贾米（Jami）的诗作《优素福与祖莱哈》（Joseph and Zulaykha），以斜体书写在页边空白处，描述了祖莱哈（Zulaykha）宅邸的美景，她打算在那里勾引优素福。
+一页莫卧儿细密画的背面插图页，出自阿卜杜勒-拉赫曼·贾米的《潘吉·甘吉（五宝）》：整页 31.6×20.4 厘米，文字区 17.8×9.5 厘米。记录署名 Mushfiq——细密画画师；现藏克利夫兰艺术博物馆，经多位藏家转赠入藏，以 CC0 开放；成书年代 1603–7 年。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+源注著录：这段文字摘自贾米的诗作《优素福与祖莱哈》，以斜体书写在页边空白处，描述了祖莱哈宅邸的美景，她打算在那里勾引优素福。《五宝》是贾米的诗集总称，含两部叙事长诗；此页背面以插图与页边书法共存，文字与图像互相解释。页边斜体文字与插图的共存，让这页成为图文互注的实例。
+
+读这页先找页边斜体文字：它与插图的关系就是图文互注。再看画面里的宅邸与人物——情节的铺垫由建筑与姿态承担。
+
+读这页先找页边斜体文字的起止：文字从哪里开始、到哪里结束，就是图文互注的边界；再看插图里人物的手势——情节的铺垫就在这些手势里。

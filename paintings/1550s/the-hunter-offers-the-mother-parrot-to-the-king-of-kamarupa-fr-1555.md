@@ -81,10 +81,14 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 卡马拉帕国王患有麻风病，而“卡马拉帕”的字面意思讽刺地是“情欲之躯”。猎人将捕获的母鹦鹉带给国王，向他保证这只鸟知道如何治愈他的疾病。
 description_en: The king of Kamarupa, which ironically means “body of erotic love,” had leprosy. The hunter brought the captured mother parrot to the king, assuring him that the bird knew a cure.
-note: '卡马拉帕国王患有麻风病，而“卡马拉帕”的字面意思讽刺地是“情欲之躯”。猎人将捕获的母鹦鹉带给国王，向他保证这只鸟知道如何治愈他的疾病。
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.2×10.7 厘米，整页 20×14.3 厘米。记录署名 Basavana——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
+  
+  源注著录：卡马拉帕国王患有麻风病，而「卡马拉帕」的字面意思讽刺地是「情欲之躯」。猎人将捕获的母鹦鹉带给国王，向他保证这只鸟知道如何治愈他的疾病。第五夜围绕鹦鹉的忠诚与骗局展开，猎人与国王、鹦鹉与药方构成画面的三方关系。
+  
+  读这开先找鹦鹉：它停在画面哪个位置、朝谁说话；再看国王与猎人——三方视线交汇的点，就是叙事的中心。
+  
+  国王的病与「情欲之躯」的讽刺名字构成这夜寓言的张力：治愈的许诺与真实的病情在画面里对视。猎人、国王与鹦鹉的三方关系由视线连接——鹦鹉朝国王说话，国王朝猎人发问，猎人朝鹦鹉保证。
 note_en: 'The king of Kamarupa, which ironically means “body of erotic love,” had leprosy. The hunter brought the captured mother parrot to the king, assuring him that the bird knew a cure.
 
 
@@ -120,6 +124,10 @@ images:
 
 ![猎人将母鹦鹉献给卡玛鲁帕国王，选自鹦鹉传奇（Tuti-nama）：第五夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-hunter-offers-the-mother-parrot-to-the-king-of-kamarupa-fr-1555-fde9fec6.jpg)
 
-卡马拉帕国王患有麻风病，而“卡马拉帕”的字面意思讽刺地是“情欲之躯”。猎人将捕获的母鹦鹉带给国王，向他保证这只鸟知道如何治愈他的疾病。
+一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 10.2×10.7 厘米，整页 20×14.3 厘米。记录署名 Basavana——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+源注著录：卡马拉帕国王患有麻风病，而「卡马拉帕」的字面意思讽刺地是「情欲之躯」。猎人将捕获的母鹦鹉带给国王，向他保证这只鸟知道如何治愈他的疾病。第五夜围绕鹦鹉的忠诚与骗局展开，猎人与国王、鹦鹉与药方构成画面的三方关系。
+
+读这开先找鹦鹉：它停在画面哪个位置、朝谁说话；再看国王与猎人——三方视线交汇的点，就是叙事的中心。
+
+国王的病与「情欲之躯」的讽刺名字构成这夜寓言的张力：治愈的许诺与真实的病情在画面里对视。猎人、国王与鹦鹉的三方关系由视线连接——鹦鹉朝国王说话，国王朝猎人发问，猎人朝鹦鹉保证。

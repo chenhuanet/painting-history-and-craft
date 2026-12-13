@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 这幅册页现已装裱成挂轴，被认为是13世纪艺术家梁楷的作品。梁楷曾短暂地在南宋朝廷担任宫廷画家。
 description_en: This album leaf now mounted as a hanging scroll is attributed to the 13th-century artist Liang Kai, who served for a time in the Southern Song court as a court painter.
-note: '这幅册页现已装裱成挂轴，被认为是13世纪艺术家梁楷的作品。梁楷曾短暂地在南宋朝廷担任宫廷画家。
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  一幅约作于十三世纪初的绢本水墨册页：《水禽与芦苇》——水禽栖于苇渚之间。画心23.4×23.5厘米，连同装裱整体108×42.4厘米。此幅册页现已重裱为挂轴。记录传为梁楷所作——源著录记梁楷曾短暂在南宋朝廷担任宫廷画家，山水人物、佛道禅玄皆入画，简笔画之祖。现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
+  
+  芦苇水禽是「秋浦」题材的经典组合：芦花如雪、水禽浮沉，写的是江湖之远与隐逸之思。梁楷的「减笔」画法在花鸟上同样适用——芦以数笔扫出，禽以淡墨点出，形简而神全；此幅重裱为挂轴，小画大幅观之，是后世装裱趣味与原作尺幅的有趣错位。CC0 使全图可自由下载与引用。
+  
+  看这幅画，先找水禽的眼睛——梁楷减笔的「简」不是少，是把功夫放在最该多的地方；再看芦苇的数笔，一笔一笔都在风里。
 note_en: 'This album leaf now mounted as a hanging scroll is attributed to the 13th-century artist Liang Kai, who served for a time in the Southern Song court as a court painter.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![水禽与芦苇，绢本水墨，early 1200s](https://pre19century.chenhua.net/paintings/1200s/waterfowl-and-reeds-1200-f09607aa.jpg)
 
-这幅册页现已装裱成挂轴，被认为是13世纪艺术家梁楷的作品。梁楷曾短暂地在南宋朝廷担任宫廷画家。
+一幅约作于十三世纪初的绢本水墨册页：《水禽与芦苇》——水禽栖于苇渚之间。画心23.4×23.5厘米，连同装裱整体108×42.4厘米。此幅册页现已重裱为挂轴。记录传为梁楷所作——源著录记梁楷曾短暂在南宋朝廷担任宫廷画家，山水人物、佛道禅玄皆入画，简笔画之祖。现藏克利夫兰艺术博物馆，经 Leonard C. Hanna Jr. Fund 购藏，以 CC0 开放。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+芦苇水禽是「秋浦」题材的经典组合：芦花如雪、水禽浮沉，写的是江湖之远与隐逸之思。梁楷的「减笔」画法在花鸟上同样适用——芦以数笔扫出，禽以淡墨点出，形简而神全；此幅重裱为挂轴，小画大幅观之，是后世装裱趣味与原作尺幅的有趣错位。CC0 使全图可自由下载与引用。
+
+看这幅画，先找水禽的眼睛——梁楷减笔的「简」不是少，是把功夫放在最该多的地方；再看芦苇的数笔，一笔一笔都在风里。

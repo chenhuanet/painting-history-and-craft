@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 李松云被认为是于1424年20岁时移居日本的朝鲜画家。这对屏风是艺术家在这方面最重要的作品。
 description_en: Yi Sumun is believed to have been a Korean painter who migrated to Japan in 1424 at the age of 20. This pair of screens is the artist’s most important composition in this format.
-note: '李松云被认为是于1424年20岁时移居日本的朝鲜画家。这对屏风是艺术家在这方面最重要的作品。
-
-
-  它不把自然当作背景，而是让山、水、树、雾成为画面的骨架。视线沿路径移动，近景与远峰之间留出呼吸，风景因此有了可以进入的空间。'
+note: |-
+  一幅十五世纪晚期的纸本设色屏风：四季风景。源注著录：李松云被认为是于 1424 年（20 岁）移居日本的朝鲜画家，这对屏风是艺术家在这方面最重要的作品。画心每幅 93×57.1 厘米，整堂 92.7×348.7 厘米，现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，以 CC0 开放。
+  
+  「四季山水」是东亚绘画的经典题材：春山、夏山、秋山、冬山各成一格，等于把一年的气候与情绪画成可悬挂的时间。李松云作为移居日本的朝鲜画家，把朝鲜山水传统带进室町时代的日本——屏风的格式本身就是「可移动的墙」，四扇连屏，观者站在画前即站在一年的中央。
+  
+  看这堂屏风先看四扇的顺序：春生、夏长、秋收、冬藏——四季的排列就是时间的轴。再看每扇的留白：朝鲜水墨的空白比日本屏风更克制，空气就是画面的一部分。
 note_en: 'Yi Sumun is believed to have been a Korean painter who migrated to Japan in 1424 at the age of 20. This pair of screens is the artist’s most important composition in this format.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![四季风景，纸本设色，late 1400s](https://pre19century.chenhua.net/paintings/1450s/landscape-of-the-four-seasons-1450-d3d48973.jpg)
 
-李松云被认为是于1424年20岁时移居日本的朝鲜画家。这对屏风是艺术家在这方面最重要的作品。
+一幅十五世纪晚期的纸本设色屏风：四季风景。源注著录：李松云被认为是于 1424 年（20 岁）移居日本的朝鲜画家，这对屏风是艺术家在这方面最重要的作品。画心每幅 93×57.1 厘米，整堂 92.7×348.7 厘米，现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，以 CC0 开放。
 
-它不把自然当作背景，而是让山、水、树、雾成为画面的骨架。视线沿路径移动，近景与远峰之间留出呼吸，风景因此有了可以进入的空间。
+「四季山水」是东亚绘画的经典题材：春山、夏山、秋山、冬山各成一格，等于把一年的气候与情绪画成可悬挂的时间。李松云作为移居日本的朝鲜画家，把朝鲜山水传统带进室町时代的日本——屏风的格式本身就是「可移动的墙」，四扇连屏，观者站在画前即站在一年的中央。
+
+看这堂屏风先看四扇的顺序：春生、夏长、秋收、冬藏——四季的排列就是时间的轴。再看每扇的留白：朝鲜水墨的空白比日本屏风更克制，空气就是画面的一部分。

@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 塞巴斯蒂安是古罗马皇帝戴克里先的侍卫，因信仰基督教而被射箭，最终被淹死。
 description_en: Sebastian, a bodyguard for the ancient Roman emperor Diocletian, was shot with arrows and was eventually drowned for his commitment to Christianity.
-note: '塞巴斯蒂安是古罗马皇帝戴克里先的侍卫，因信仰基督教而被射箭，最终被淹死。
-
-
-  这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。'
+note: |-
+  一幅十五世纪末的木板油画：一位青年以圣塞巴斯蒂安的形象入画——这位圣人是古罗马皇帝戴克里先的侍卫，因信仰基督教而被乱箭射死，最终淹死。画心 30.5×24 厘米（含框 47.5×41 厘米），记录署名 Marco d＇Oggiono，现藏克利夫兰艺术博物馆，经 Severance 基金入藏，CC0 开放。
+  
+  「以圣者之名画青年肖像」是文艺复兴的常见做法：赞助人把自己或亲属放进圣徒图像，借圣者的德性与殉道来标定自己的信仰位置。圣塞巴斯蒂安因遭箭射而在图像传统里常以半裸、被缚于柱或树的姿态出现，是佛罗伦萨与威尼斯画室的热门题材。Marco d＇Oggiono 是达·芬奇作坊的学徒之一，笔法带有米兰地区的柔和阴影。
+  
+  看这幅画先找圣徒的标识物——箭或柱——再看青年本人的脸：肖像与圣像叠在一处，身份被讲了两次。
 note_en: 'Sebastian, a bodyguard for the ancient Roman emperor Diocletian, was shot with arrows and was eventually drowned for his commitment to Christianity.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![圣塞巴斯蒂安青年肖像，木板油画，late 1480s](https://pre19century.chenhua.net/paintings/1480s/portrait-of-a-youth-as-saint-sebastian-1485-36cd8a05.jpg)
 
-塞巴斯蒂安是古罗马皇帝戴克里先的侍卫，因信仰基督教而被射箭，最终被淹死。
+一幅十五世纪末的木板油画：一位青年以圣塞巴斯蒂安的形象入画——这位圣人是古罗马皇帝戴克里先的侍卫，因信仰基督教而被乱箭射死，最终淹死。画心 30.5×24 厘米（含框 47.5×41 厘米），记录署名 Marco d＇Oggiono，现藏克利夫兰艺术博物馆，经 Severance 基金入藏，CC0 开放。
 
-这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。
+「以圣者之名画青年肖像」是文艺复兴的常见做法：赞助人把自己或亲属放进圣徒图像，借圣者的德性与殉道来标定自己的信仰位置。圣塞巴斯蒂安因遭箭射而在图像传统里常以半裸、被缚于柱或树的姿态出现，是佛罗伦萨与威尼斯画室的热门题材。Marco d＇Oggiono 是达·芬奇作坊的学徒之一，笔法带有米兰地区的柔和阴影。
+
+看这幅画先找圣徒的标识物——箭或柱——再看青年本人的脸：肖像与圣像叠在一处，身份被讲了两次。

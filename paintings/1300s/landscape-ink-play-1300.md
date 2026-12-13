@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 画家巧妙地将宁静航行的船只与背景中高耸山脉的汹涌澎湃形成鲜明对比，营造出一种矛盾的并置效果。
 description_en: The painter created a paradoxical juxtaposition of the boat serenely sailing against the turbulent onrushing movement of the towering mountains in the background.
-note: '画家巧妙地将宁静航行的船只与背景中高耸山脉的汹涌澎湃形成鲜明对比，营造出一种矛盾的并置效果。
-
-
-  它不把自然当作背景，而是让山、水、树、雾成为画面的骨架。视线沿路径移动，近景与远峰之间留出呼吸，风景因此有了可以进入的空间。'
+note: |-
+  一幅十四世纪的纸本设色山水：平缓水面上扁舟安然航行，背景是高耸山脉翻卷而来的动势。记录署名方從義——元末明初活动于信州（今江西上饶）一带的云水方士画家，传世作品极少——作品属 1300 年代，现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，画心 46.6×43.3 厘米，装裱后 148.6×67.4 厘米，以 CC0 开放。
+  
+  源注点出全画的关键：一条安静的小船与翻涌的山形成鲜明对比，「矛盾的并置」正是题旨。山水自宋代以来便是文人安顿身心的坐标；方從義身居方外，把行旅、云气与山骨化进笔墨——设色在纸本上薄薄敷开，水色与墨色互相渗让，动与静因此共用同一层空气。
+  
+  看这幅画先找那条船——它越小，山的压迫感越强；再退一步看纸地的空白，那是云气与水汽的来处。
 note_en: 'The painter created a paradoxical juxtaposition of the boat serenely sailing against the turbulent onrushing movement of the towering mountains in the background.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![山水墨戏，纸本设色，1300s](https://pre19century.chenhua.net/paintings/1300s/landscape-ink-play-1300-5b518024.jpg)
 
-画家巧妙地将宁静航行的船只与背景中高耸山脉的汹涌澎湃形成鲜明对比，营造出一种矛盾的并置效果。
+一幅十四世纪的纸本设色山水：平缓水面上扁舟安然航行，背景是高耸山脉翻卷而来的动势。记录署名方從義——元末明初活动于信州（今江西上饶）一带的云水方士画家，传世作品极少——作品属 1300 年代，现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，画心 46.6×43.3 厘米，装裱后 148.6×67.4 厘米，以 CC0 开放。
 
-它不把自然当作背景，而是让山、水、树、雾成为画面的骨架。视线沿路径移动，近景与远峰之间留出呼吸，风景因此有了可以进入的空间。
+源注点出全画的关键：一条安静的小船与翻涌的山形成鲜明对比，「矛盾的并置」正是题旨。山水自宋代以来便是文人安顿身心的坐标；方從義身居方外，把行旅、云气与山骨化进笔墨——设色在纸本上薄薄敷开，水色与墨色互相渗让，动与静因此共用同一层空气。
+
+看这幅画先找那条船——它越小，山的压迫感越强；再退一步看纸地的空白，那是云气与水汽的来处。

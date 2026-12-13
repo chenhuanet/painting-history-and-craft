@@ -29,8 +29,8 @@ china: true
 medium: 绢本设色
 medium_en: album leaf; ink, color, and gold on silk
 medium_detail: album leaf; ink, color, and gold on silk
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 宋元绘画
 movement_en: Song–Yuan painting
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 《宫苑图》，11世纪。中国，北宋（960–1127）。册页；绢本设色、水墨、金彩；整体尺寸：33 x 41.6厘米（13 x 16 3/8英寸）。
 description_en: 'Palace Landscape, 1000s. China, Northern Song dynasty (960–1127). Album leaf; ink, color, and gold on silk; overall: 33 x 41.6 cm (13 x 16 3/8 in.).'
-note: '《宫苑图》，11世纪。中国，北宋（960–1127）。册页；绢本设色、水墨、金彩；整体尺寸：33 x 41.6厘米（13 x 16 3/8英寸）。
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  一幅十一世纪北宋的绢本设色册页：《宫苑图》——以设色、水墨兼金彩绘殿宇苑囿之景。整体33×41.6厘米，尺幅虽小，金彩与设色并施，是北宋宫殿画的小幅代表。记录未著录作者，现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
+  
+  宫苑题材在北宋属「宫室」门类：界画以straight edge 引线，殿阁楼观须合于规矩，宋代画院曾以「屋木」取士。金彩的用法在宋画里多用于瓦顶、栏杆与装饰细部，一点金使画面在设色之外再得一重光。此类册页原为folio 装裱，或为粉本、或为赏玩，是研究宋代宫苑想象的重要材料。CC0 使小页可自由高清使用。
+  
+  看这册页，先找金彩的落点——它在哪儿，哪儿就是建筑等级最高的地方；再看界画的直线与设色的晕染如何配合，宫苑画的功夫一半在「准」。
 note_en: 'Palace Landscape, 1000s. China, Northern Song dynasty (960–1127). Album leaf; ink, color, and gold on silk; overall: 33 x 41.6 cm (13 x 16 3/8 in.).
 
 
@@ -110,6 +112,8 @@ audit:
 
 ![宫殿景观，绢本设色，1000s](https://pre19century.chenhua.net/paintings/1000s/palace-landscape-1000-04b44a67.jpg)
 
-《宫苑图》，11世纪。中国，北宋（960–1127）。册页；绢本设色、水墨、金彩；整体尺寸：33 x 41.6厘米（13 x 16 3/8英寸）。
+一幅十一世纪北宋的绢本设色册页：《宫苑图》——以设色、水墨兼金彩绘殿宇苑囿之景。整体33×41.6厘米，尺幅虽小，金彩与设色并施，是北宋宫殿画的小幅代表。记录未著录作者，现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+宫苑题材在北宋属「宫室」门类：界画以straight edge 引线，殿阁楼观须合于规矩，宋代画院曾以「屋木」取士。金彩的用法在宋画里多用于瓦顶、栏杆与装饰细部，一点金使画面在设色之外再得一重光。此类册页原为folio 装裱，或为粉本、或为赏玩，是研究宋代宫苑想象的重要材料。CC0 使小页可自由高清使用。
+
+看这册页，先找金彩的落点——它在哪儿，哪儿就是建筑等级最高的地方；再看界画的直线与设色的晕染如何配合，宫苑画的功夫一半在「准」。

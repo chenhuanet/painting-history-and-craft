@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: gum tempera and ink on palm leaf
 medium_detail: gum tempera and ink on palm leaf
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 印度细密画
 movement_en: Indian miniature painting
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 本页出自《迦拉迦的故事》的结尾，讲述迦拉迦因绝食而死。
 description_en: This page is from the end of the Story of Kalakacharya, when Kalaka dies by fasting.
-note: '本页出自《迦拉迦的故事》的结尾，讲述迦拉迦因绝食而死。
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  一叶作于1279年的棕榈叶手稿：《劫经》与《德瓦钱德拉的卡拉卡查雅故事》书页——正面为文字，背面为布拉曼尚蒂夜叉像。整体5.1×34.8厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
+  
+  源著录给出情节背景：本页出自《迦拉迦的故事》的结尾，讲述迦拉迦因绝食而死——迦拉迦（Kalakacharya）是耆那教传统中因信仰而绝食殉道的典型，其故事与《劫经》合抄成册，是十二至十三世纪印度西部的常见配置。背面图像「布拉曼尚蒂夜叉」（Brahmanachandrayakshri 一类守护夜叉）在耆那教图像里是护法者，立于台座、手持标志物。CC0 使这页贝叶可自由高清使用。
+  
+  看这页贝叶，先翻背面找夜叉——护法像的姿态与持物是其身份记号；再看正面文字的刻写，贝叶上的字口与彩饰如何共用一套节奏。
 note_en: 'This page is from the end of the Story of Kalakacharya, when Kalaka dies by fasting.
 
 
@@ -110,6 +112,8 @@ audit:
 
 ![劫经和德瓦钱德拉的卡拉卡查雅故事中的书页：文字（正面）；布拉曼尚蒂夜叉（背面），蛋彩，1279](https://pre19century.chenhua.net/paintings/1270s/folio-from-a-kalpa-sutra-and-story-of-kalakacharya-of-devachan-1279-4bd85494.jpg)
 
-本页出自《迦拉迦的故事》的结尾，讲述迦拉迦因绝食而死。
+一叶作于1279年的棕榈叶手稿：《劫经》与《德瓦钱德拉的卡拉卡查雅故事》书页——正面为文字，背面为布拉曼尚蒂夜叉像。整体5.1×34.8厘米。记录未著录作者，现藏克利夫兰艺术博物馆，经 J. H. Wade 基金购藏，以 CC0 开放。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+源著录给出情节背景：本页出自《迦拉迦的故事》的结尾，讲述迦拉迦因绝食而死——迦拉迦（Kalakacharya）是耆那教传统中因信仰而绝食殉道的典型，其故事与《劫经》合抄成册，是十二至十三世纪印度西部的常见配置。背面图像「布拉曼尚蒂夜叉」（Brahmanachandrayakshri 一类守护夜叉）在耆那教图像里是护法者，立于台座、手持标志物。CC0 使这页贝叶可自由高清使用。
+
+看这页贝叶，先翻背面找夜叉——护法像的姿态与持物是其身份记号；再看正面文字的刻写，贝叶上的字口与彩饰如何共用一套节奏。

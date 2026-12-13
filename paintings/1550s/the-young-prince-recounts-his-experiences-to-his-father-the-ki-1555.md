@@ -81,10 +81,14 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 七天后，年轻的王子结束了沉默的誓言，终于能够开口说话，为自己辩护，驳斥女仆对他殴打的诬告。
 description_en: After seven days the young prince’s vow of silence has come to an end, and he is finally able to speak and defend himself against false charges of assault by the handmaiden.
-note: '七天后，年轻的王子结束了沉默的誓言，终于能够开口说话，为自己辩护，驳斥女仆对他殴打的诬告。
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 11×10.1 厘米，整页 20.3×14 厘米。记录署名 Suraju——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
+  
+  源注著录：七天后，年轻的王子结束了沉默的誓言，终于能够开口说话，为自己辩护，驳斥女仆对他殴打的诬告。此页画王子向父亲——国王讲述自己的经历：讲述与倾听的位置关系就是情节——王子开口，国王聆听。七天沉默的誓言是第八夜的枢纽，画面里的辩护 scene 就是情节的转折点。
+  
+  读这开先找两人的相对位置：父与子对坐或对立的方向就是叙事的轴；再看手势——讲述的手势与倾听的姿态各占画面哪一侧。
+  
+  七天沉默后的开口是第八夜的转折：王子从被动的受审者变成主动的陈述者。画面里的讲述与倾听由位置关系承担——王子开口、国王聆听，父与子的相对方向就是叙事的轴。
 note_en: 'After seven days the young prince’s vow of silence has come to an end, and he is finally able to speak and defend himself against false charges of assault by the handmaiden.
 
 
@@ -110,6 +114,10 @@ audit:
 
 ![年轻的王子向他的父亲（国王）讲述自己的经历，选自鹦鹉记（鹦鹉的故事）：第八夜，蛋彩，c. 1560](https://pre19century.chenhua.net/paintings/1550s/the-young-prince-recounts-his-experiences-to-his-father-the-ki-1555-eb215099.jpg)
 
-七天后，年轻的王子结束了沉默的誓言，终于能够开口说话，为自己辩护，驳斥女仆对他殴打的诬告。
+一幅约 1560 年的莫卧儿细密画页：蛋彩、墨与金施于纸上，画心 11×10.1 厘米，整页 20.3×14 厘米。记录署名 Suraju——《鹦鹉故事》画册的画家之一；现藏克利夫兰艺术博物馆，经 Mrs. A. Dean Perry 捐赠入藏，以 CC0 开放。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+源注著录：七天后，年轻的王子结束了沉默的誓言，终于能够开口说话，为自己辩护，驳斥女仆对他殴打的诬告。此页画王子向父亲——国王讲述自己的经历：讲述与倾听的位置关系就是情节——王子开口，国王聆听。七天沉默的誓言是第八夜的枢纽，画面里的辩护 scene 就是情节的转折点。
+
+读这开先找两人的相对位置：父与子对坐或对立的方向就是叙事的轴；再看手势——讲述的手势与倾听的姿态各占画面哪一侧。
+
+七天沉默后的开口是第八夜的转折：王子从被动的受审者变成主动的陈述者。画面里的讲述与倾听由位置关系承担——王子开口、国王聆听，父与子的相对方向就是叙事的轴。

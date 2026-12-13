@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 华岩的《士人赏菊图》让人联想到隐士诗人陶潜（又名陶渊明，公元365年—
 description_en: 'Hua Yan’s painting of a gentleman admiring orange chrysanthemums evokes a quote from the poem Drinking Wine by poet and recluse Tao Qian (also called Tao Yuanming, AD 365–427): "I'
-note: '华岩的《士人赏菊图》让人联想到隐士诗人陶潜（又名陶渊明，公元365年—
-
-
-  文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。'
+note: |-
+  一册1745年的中国纸本设色册页：《仿古诗意册页：倚杖观菊》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦的《士人赏菊图》让人联想到隐士诗人陶潜（又名陶渊明，公元365年起）；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
+  
+  倚杖观菊直取陶渊明的典故——「采菊东篱下，悠然见南山」之后，赏菊就成了隐逸题材的视觉代码：高士、杖、菊三样东西凑在一起，画面就把「不为五斗米折腰」的姿态画完了。华喦以设色写士人小景，菊的设色要艳而不俗。画面细节以著录为准。
+  
+  看这开先找菊：几丛、何色、放在人物哪一侧——菊在画上是位置的符号，士人倚杖看菊的方向决定画面的叙事；再看衣纹与杖的粗细对比，人的存在感靠道具撑。
 note_en: 'Hua Yan’s painting of a gentleman admiring orange chrysanthemums evokes a quote from the poem Drinking Wine by poet and recluse Tao Qian (also called Tao Yuanming, AD 365–427): "I
 
 
@@ -120,6 +122,8 @@ images:
 
 ![仿古诗意册页：倚杖观菊，纸本设色，1745](https://pre19century.chenhua.net/paintings/1740s/album-of-landscape-paintings-illustrating-old-poems-man-with-a-1745-fe10ce1d.jpg)
 
-华岩的《士人赏菊图》让人联想到隐士诗人陶潜（又名陶渊明，公元365年—
+一册1745年的中国纸本设色册页：《仿古诗意册页：倚杖观菊》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦的《士人赏菊图》让人联想到隐士诗人陶潜（又名陶渊明，公元365年起）；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
 
-文字与图像共用同一张纸面：书法、边框、插图与留白互相挤压。阅读的顺序既是文字的，也是图像的。
+倚杖观菊直取陶渊明的典故——「采菊东篱下，悠然见南山」之后，赏菊就成了隐逸题材的视觉代码：高士、杖、菊三样东西凑在一起，画面就把「不为五斗米折腰」的姿态画完了。华喦以设色写士人小景，菊的设色要艳而不俗。画面细节以著录为准。
+
+看这开先找菊：几丛、何色、放在人物哪一侧——菊在画上是位置的符号，士人倚杖看菊的方向决定画面的叙事；再看衣纹与杖的粗细对比，人的存在感靠道具撑。

@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 坎皮是北意大利著名画家家族的一员，他笔下的肖像对象面容并不完美，以精心观察的皱纹为主。
 description_en: Part of a distinguished family of Northern northern Italian painters, Campi depicts his sitter with an unidealized face dominated by carefully observed wrinkles.
-note: '坎皮是北意大利著名画家家族的一员，他笔下的肖像对象面容并不完美，以精心观察的皱纹为主。
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一幅十五世纪中叶的木板油画：《老人肖像》。画心 92.4×63.5 厘米（含框 120.7×91.4 厘米），记录署名朱利奥·坎皮（Giulio Campi），现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0 开放。记录年代字段标 mid-1500s，与 year 著录 1525 并存，此处以源注为准。
+  
+  源注著录：坎皮是北意大利著名画家家族的一员——克里蒙纳的坎皮家族数代以绘画为业；他笔下的肖像对象面容并不完美，以精心观察的皱纹为主。这类「不完美」的肖像在文艺复兴中晚期是一种诚实的姿态：老年、皱纹、皮肤松弛被如实记录，肖像的功能从「美化」转向「见证」。坎皮兼有威尼斯画派的色调与伦巴第的细部刻画。
+  
+  看这幅画先看皱纹的画法：每一条沟壑都是一笔一笔画上去的观察，不是一层阴影抹过去；再看眼睛——老年人的眼窝与光泽，坎皮画得比谁都耐心。
 note_en: 'Part of a distinguished family of Northern northern Italian painters, Campi depicts his sitter with an unidealized face dominated by carefully observed wrinkles.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![老人肖像，木板油画，mid-1500s](https://pre19century.chenhua.net/paintings/1520s/portrait-of-an-old-man-1525-21888776.jpg)
 
-坎皮是北意大利著名画家家族的一员，他笔下的肖像对象面容并不完美，以精心观察的皱纹为主。
+一幅十五世纪中叶的木板油画：《老人肖像》。画心 92.4×63.5 厘米（含框 120.7×91.4 厘米），记录署名朱利奥·坎皮（Giulio Campi），现藏克利夫兰艺术博物馆，经 Holden 收藏入藏，CC0 开放。记录年代字段标 mid-1500s，与 year 著录 1525 并存，此处以源注为准。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+源注著录：坎皮是北意大利著名画家家族的一员——克里蒙纳的坎皮家族数代以绘画为业；他笔下的肖像对象面容并不完美，以精心观察的皱纹为主。这类「不完美」的肖像在文艺复兴中晚期是一种诚实的姿态：老年、皱纹、皮肤松弛被如实记录，肖像的功能从「美化」转向「见证」。坎皮兼有威尼斯画派的色调与伦巴第的细部刻画。
+
+看这幅画先看皱纹的画法：每一条沟壑都是一笔一笔画上去的观察，不是一层阴影抹过去；再看眼睛——老年人的眼窝与光泽，坎皮画得比谁都耐心。

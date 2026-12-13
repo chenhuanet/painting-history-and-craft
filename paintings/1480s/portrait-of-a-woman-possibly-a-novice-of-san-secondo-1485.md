@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 最近，学者们推测，这幅作品实际上描绘的并不是修女，尽管自1543年以来它一直被描述为修女像。
 description_en: Scholars have recently speculated that this work does not actually depict a nun, although it has been described as such since 1543.
-note: '最近，学者们推测，这幅作品实际上描绘的并不是修女，尽管自1543年以来它一直被描述为修女像。
-
-
-  人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。'
+note: |-
+  一幅约 1490 年的木板油画：一位年轻女子的半身像，深色背景前，面容与手被仔细刻画。画心 24×17.5 厘米（含框 30.5×24 厘米），记录署名威尼斯画家 Jacometto Veneziano，现藏克利夫兰艺术博物馆，经 Marlatt 夫妇基金入藏，CC0 开放。
+  
+  此画的长期身份是个悬案：源注著录，自 1543 年以来它一直被描述为圣塞孔多修院见习修女的肖像，但最近学者推测，画中描绘的很可能并非修女。题材传统上，这种小幅木板女性肖像常与修道院奉献或家族纪念相连；画中人的服饰与手势按文艺复兴肖像惯例，承担「说明此人是谁」的功能。
+  
+  Jacometto 是十五世纪威尼斯以肖像与细笔著称的画家。看这幅画先看目光与手：画家用这两处定身份——至于她是不是修女，或许不如她怎样被看见重要——身份存疑，画法不存疑。
 note_en: 'Scholars have recently speculated that this work does not actually depict a nun, although it has been described as such since 1543.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![妇女肖像，可能是圣塞孔多的一名见习修女，木板油画，c. 1490](https://pre19century.chenhua.net/paintings/1480s/portrait-of-a-woman-possibly-a-novice-of-san-secondo-1485-366a219f.jpg)
 
-最近，学者们推测，这幅作品实际上描绘的并不是修女，尽管自1543年以来它一直被描述为修女像。
+一幅约 1490 年的木板油画：一位年轻女子的半身像，深色背景前，面容与手被仔细刻画。画心 24×17.5 厘米（含框 30.5×24 厘米），记录署名威尼斯画家 Jacometto Veneziano，现藏克利夫兰艺术博物馆，经 Marlatt 夫妇基金入藏，CC0 开放。
 
-人物被放在一个可读的姿态里：服饰、手势与目光共同说明身份。画像不只是记录长相，也在安排一个人如何被看见。
+此画的长期身份是个悬案：源注著录，自 1543 年以来它一直被描述为圣塞孔多修院见习修女的肖像，但最近学者推测，画中描绘的很可能并非修女。题材传统上，这种小幅木板女性肖像常与修道院奉献或家族纪念相连；画中人的服饰与手势按文艺复兴肖像惯例，承担「说明此人是谁」的功能。
+
+Jacometto 是十五世纪威尼斯以肖像与细笔著称的画家。看这幅画先看目光与手：画家用这两处定身份——至于她是不是修女，或许不如她怎样被看见重要——身份存疑，画法不存疑。

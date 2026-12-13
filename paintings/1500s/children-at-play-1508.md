@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 十六个儿童参与学术、宗教和军事活动，代表了表达对子嗣昌盛、成功愿望的流行主题“百子图”。
 description_en: Sixteen children engage in scholarly, religious, and military activities, representing the popular “one hundred boys” theme expressing the wish for abundant, successful male offspr
-note: '十六个儿童参与学术、宗教和军事活动，代表了表达对子嗣昌盛、成功愿望的流行主题“百子图”。
-
-
-  日常场景把城市、室内或劳作变成画面。器物、动作与衣饰这些细节，比情节更能说明当时的生活秩序。'
+note: |-
+  一幅 1508 年的绢本设色挂轴：十六个儿童参与学术、宗教与军事活动的场景。画心 62.5×113.7 厘米，连同轴头通高 214 厘米，记录署名夏葵，现藏克利夫兰艺术博物馆，由 Charles L. Freer 捐赠入藏，CC0 开放。记录年代字段标为清代绘画，而 year 著录为 1508 年，两处存在出入，此处以源注画面描述为准。
+  
+  源注点明主题：这些儿童活动代表了「百子图」——一个表达子嗣昌盛与科举成功愿望的流行题材。儿童扮作儒生、僧侣与武士，等于把家族的全部愿望投影在一个孩子身上：读书、修行、功名，一样不落。百子题材自宋代已成型，明清年间成为婚嫁与生育场合的应景之作。
+  
+  看这幅画先数人物：十六个儿童各有情节，衣饰与道具区分身份；再看布局——群像如何围出中心，绢地的设色在何处浓、何处淡。
 note_en: 'Sixteen children engage in scholarly, religious, and military activities, representing the popular “one hundred boys” theme expressing the wish for abundant, successful male offspr
 
 
@@ -120,6 +122,8 @@ images:
 
 ![玩耍的儿童，绢本设色，1508](https://pre19century.chenhua.net/paintings/1500s/children-at-play-1508-d9e700fb.jpg)
 
-十六个儿童参与学术、宗教和军事活动，代表了表达对子嗣昌盛、成功愿望的流行主题“百子图”。
+一幅 1508 年的绢本设色挂轴：十六个儿童参与学术、宗教与军事活动的场景。画心 62.5×113.7 厘米，连同轴头通高 214 厘米，记录署名夏葵，现藏克利夫兰艺术博物馆，由 Charles L. Freer 捐赠入藏，CC0 开放。记录年代字段标为清代绘画，而 year 著录为 1508 年，两处存在出入，此处以源注画面描述为准。
 
-日常场景把城市、室内或劳作变成画面。器物、动作与衣饰这些细节，比情节更能说明当时的生活秩序。
+源注点明主题：这些儿童活动代表了「百子图」——一个表达子嗣昌盛与科举成功愿望的流行题材。儿童扮作儒生、僧侣与武士，等于把家族的全部愿望投影在一个孩子身上：读书、修行、功名，一样不落。百子题材自宋代已成型，明清年间成为婚嫁与生育场合的应景之作。
+
+看这幅画先数人物：十六个儿童各有情节，衣饰与道具区分身份；再看布局——群像如何围出中心，绢地的设色在何处浓、何处淡。

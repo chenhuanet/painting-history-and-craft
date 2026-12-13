@@ -29,8 +29,8 @@ china: false
 medium: 蛋彩
 medium_en: Gum tempera, ink, and gold on paper
 medium_detail: Gum tempera, ink, and gold on paper
-creator: ''
-creator_en: ''
+creator: 作者不详（源站未著录）
+creator_en: 作者不详（源站未著录）
 creator_status: unknown
 movement: 喜马拉雅唐卡
 movement_en: Himalayan thangka
@@ -81,10 +81,12 @@ version_status: original
 provenance_note: 馆藏开放数据；本页不作真伪、归属或完残状态鉴定。
 description_zh: 佛教于7世纪传入西藏，但9世纪和10世纪随之而来的迫害摧毁了该时期的所有文物。
 description_en: Buddhism was introduced to Tibet in the 7th century, but the persecution that followed in the 9th and 10th centuries destroyed all artifacts of the period.
-note: '佛教于7世纪传入西藏，但9世纪和10世纪随之而来的迫害摧毁了该时期的所有文物。
-
-
-  这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。'
+note: |-
+  一张十一世纪的彩绘卡页：《释迦牟尼佛说法图祈愿灌顶卡（tsakali）》，以蛋彩绘于纸上，整体仅11.6×10.7厘米，是袖珍的随身法物。记录未著录作者，现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
+  
+  tsakali 是藏传佛教里的一种小型卡页，常绘本尊、上师或坛城，灌顶、祈愿时佩带或供奉，相当于可随身携带的「坛城票根」。源著录提示了一个重要史实：佛教于七世纪传入西藏，九、十世纪随之而来的迫害摧毁了该时期几乎所有文物——因此十一世纪的卡页在西藏艺术史上属于早期稀少的实物，每一页都弥足珍贵。CC0 使这张小卡可自由下载与研究。
+  
+  看这张卡，先量它的尺寸——不到十二厘米，却承载完整的说法图构图；再看色彩与线条的密度，小画面里的秩序，正是灌顶法物的功能使然：须在一呼一吸间被观想。
 note_en: 'Buddhism was introduced to Tibet in the 7th century, but the persecution that followed in the 9th and 10th centuries destroyed all artifacts of the period.
 
 
@@ -120,6 +122,8 @@ images:
 
 ![释迦牟尼佛说法图祈愿灌顶卡（tsakali），蛋彩，1000s](https://pre19century.chenhua.net/paintings/1000s/votive-initiation-card-tsakali-with-preaching-buddha-shakyamun-1000-e76db078.jpg)
 
-佛教于7世纪传入西藏，但9世纪和10世纪随之而来的迫害摧毁了该时期的所有文物。
+一张十一世纪的彩绘卡页：《释迦牟尼佛说法图祈愿灌顶卡（tsakali）》，以蛋彩绘于纸上，整体仅11.6×10.7厘米，是袖珍的随身法物。记录未著录作者，现藏克利夫兰艺术博物馆，经 John L. Severance 基金购藏，以 CC0 开放。
 
-这件作品把神圣形象放进可读的构图里：人物、手势、器物与边框共同规定观看的顺序。先看中心，再看两侧与下方，图像因而成为一套可以被重复使用的信仰语言。
+tsakali 是藏传佛教里的一种小型卡页，常绘本尊、上师或坛城，灌顶、祈愿时佩带或供奉，相当于可随身携带的「坛城票根」。源著录提示了一个重要史实：佛教于七世纪传入西藏，九、十世纪随之而来的迫害摧毁了该时期几乎所有文物——因此十一世纪的卡页在西藏艺术史上属于早期稀少的实物，每一页都弥足珍贵。CC0 使这张小卡可自由下载与研究。
+
+看这张卡，先量它的尺寸——不到十二厘米，却承载完整的说法图构图；再看色彩与线条的密度，小画面里的秩序，正是灌顶法物的功能使然：须在一呼一吸间被观想。
