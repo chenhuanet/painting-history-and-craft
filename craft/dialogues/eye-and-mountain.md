@@ -7,7 +7,6 @@ title_en: 'Mountain and Façade: Cézanne and Monet'
 ---
 
 ## 中文
-
 ### 1. cezanne-mont-sainte-victoire-1904 / monet-rouen-cathedral-1894
 
 **问题**
@@ -26,8 +25,11 @@ title_en: 'Mountain and Façade: Cézanne and Monet'
 
 真实不是对象本身，而是对象在眼睛里持续变化的样子。
 
----
+**语境补充**
 
+塞尚约在 1904 年前后反复描绘圣维克多山，现存的同题画作有十余幅；莫奈的鲁昂大教堂系列则在 1892 至 1894 年间完成了三十幅左右的连作，分「早晨」「正午」与「日落」若干组。两个画家都用系列把「观看」本身变成题材，这也成为二十世纪绘画的起点。
+
+---
 ## English
 
 ### 1. cezanne-mont-sainte-victoire-1904 / monet-rouen-cathedral-1894

@@ -7,7 +7,6 @@ title_en: 'Self and Century: Dürer and Schiele'
 ---
 
 ## 中文
-
 ### 1. durer-self-portrait-1500 / schiele-self-portrait-1912
 
 **问题**
@@ -26,8 +25,11 @@ title_en: 'Self and Century: Dürer and Schiele'
 
 自画像不是镜子，是一场关于“我还能是谁”的持续谈判。
 
----
+**语境补充**
 
+丢勒 1500 年的自画像在纽伦堡完成，正面构图与题辞使它被称为「北方的基督」，是艺术家社会身份转变的标志。席勒 1912 年的自画像属于他维也纳时期的素描与水彩作品，线条裸露、身体扭曲，与当时他所处的先锋圈氛围一致。
+
+---
 ## English
 
 ### 1. durer-self-portrait-1500 / schiele-self-portrait-1912

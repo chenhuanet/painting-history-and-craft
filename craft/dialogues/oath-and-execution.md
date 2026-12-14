@@ -7,7 +7,6 @@ title_en: 'Oath and Execution: David and Goya'
 ---
 
 ## 中文
-
 ### 1. david-oath-of-horatii-1784 / goya-third-of-may-1814
 
 **问题**
@@ -26,8 +25,11 @@ title_en: 'Oath and Execution: David and Goya'
 
 誓言可以美化暴力，行刑不会。
 
----
+**语境补充**
 
+大卫的《荷拉斯兄弟之誓》1784 年完成于罗马，翌年在沙龙展出后即被视为革命精神的预演；戈雅的《1808 年5月3日》作于 1814 年，西班牙光复后才被送回马德里，现藏普拉多博物馆，与同画家更血腥的「白色三部曲」共同构成战争记录画的传统。
+
+---
 ## English
 
 ### 1. david-oath-of-horatii-1784 / goya-third-of-may-1814

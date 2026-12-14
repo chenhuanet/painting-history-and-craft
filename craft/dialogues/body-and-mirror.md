@@ -7,7 +7,6 @@ title_en: 'Body and Mirror: Velázquez and Ingres'
 ---
 
 ## 中文
-
 ### 1. velazquez-las-meninas-1656 / ingres-grande-odalisque-1814
 
 **问题**
@@ -26,8 +25,11 @@ title_en: 'Body and Mirror: Velázquez and Ingres'
 
 当身体回头看你，谁才是画面的主人？
 
----
+**语境补充**
 
+《宫娥》作于 1656 年，是委拉斯开兹晚年的代表作，画面里的小公主玛格丽特与侏儒、侍臣同框，镜子与画框外观众的视线形成闭环，后世对它的光学与权力结构讨论极多。《大宫女》作于 1814 年，安格尔因拉长脊柱与调整比例被当时的评论讥为「几何学式的冒犯」，但它确立了线条至上的学院理想。
+
+---
 ## English
 
 ### 1. velazquez-las-meninas-1656 / ingres-grande-odalisque-1814

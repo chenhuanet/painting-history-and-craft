@@ -7,7 +7,6 @@ title_en: 'Supper and Kitchen: Leonardo and Chardin'
 ---
 
 ## 中文
-
 ### 1. leonardo-last-supper-1495 / chardin-kitchen-utensils-1734
 
 **问题**
@@ -26,8 +25,11 @@ title_en: 'Supper and Kitchen: Leonardo and Chardin'
 
 神圣不一定在中心，有时它只是让一只铜锅被认真看见。
 
----
+**语境补充**
 
+《最后的晚餐》约 1495 至 1498 年间绘于米兰圣玛丽亚感恩教堂餐厅墙面，用的是实验性的干壁画技法，因此保存状况不佳；夏尔丹自 1728 年起以静物画入会皇家绘画与雕塑学院，他的入会作品正是厨房器物，此后这类「物的尊严」成为法国静物传统的主线。
+
+---
 ## English
 
 ### 1. leonardo-last-supper-1495 / chardin-kitchen-utensils-1734

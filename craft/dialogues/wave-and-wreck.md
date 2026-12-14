@@ -7,7 +7,6 @@ title_en: 'Wave and Wreck: Hokusai and Turner'
 ---
 
 ## 中文
-
 ### 1. hokusai-great-wave-1831 / turner-fighting-temeraire-1839
 
 **问题**
@@ -26,8 +25,11 @@ title_en: 'Wave and Wreck: Hokusai and Turner'
 
 自然不需要被战胜，它只需要被看见；技术会退场，浪不会。
 
----
+**语境补充**
 
+《神奈川冲浪里》约刊于 1831 年，是《富岳三十六景》中最著名的一幅，普鲁士蓝的使用让它成为浮世绘外销欧洲后的标志图像；透纳的《被拖去解体的无畏号》作于 1839 年，画的是退役风帆战列舰被蒸汽拖船拖往拆解厂的场景，属于他晚年最自由的水彩与油画时期。
+
+---
 ## English
 
 ### 1. hokusai-great-wave-1831 / turner-fighting-temeraire-1839

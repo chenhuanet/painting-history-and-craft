@@ -7,7 +7,6 @@ title_en: 'Gold and Flesh: Klimt and Manet'
 ---
 
 ## 中文
-
 ### 1. klimt-the-kiss-1908 / manet-olympia-1863
 
 **问题**
@@ -26,8 +25,11 @@ title_en: 'Gold and Flesh: Klimt and Manet'
 
 最危险的情欲，往往不是被遮住的，而是被看见的。
 
----
+**语境补充**
 
+《吻》是克里姆特「金色时期」的巅峰，金箔取自拜占庭马赛克的工艺传统，1908 年在布鲁塞尔展览中亮相；《奥林匹亚》1865 年首次在沙龙展出时引发巨大争议，直视观众的目光与女仆的出现，把神话叙事改写为当代的场景。
+
+---
 ## English
 
 ### 1. klimt-the-kiss-1908 / manet-olympia-1863
