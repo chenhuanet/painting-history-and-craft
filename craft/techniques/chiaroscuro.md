@@ -50,13 +50,30 @@ title_en: Chiaroscuro
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Chiaroscuro uses strong light and dark to model volume and drama. It is not merely 'lighting' but makes light a narrative character: who is illuminated and who remains in darkness is a judgment.
 
-**步骤**
+**Steps**
 
 - Lay in the shadows so the picture sinks.
 - Light the illuminated side from a single source.
 - Keep small areas of deepest black and brightest light for focus.
+
+**A further layer**
+
+Chiaroscuro is not dimming the picture but using a limited light to organize reading order; the more concentrated the light, the more the dark needs reflections and breath. Caravaggio and Rembrandt both press the story into a single beam.
+
+**Materials and conditions**
+
+A steady single source, layered paint or charcoal, and a ground that can be darkened repeatedly; lay in mid-tones first, then raise and lower, which is easier to control than black and white directly.
+
+**FAQ**
+
+- Shadows painted as dead black lose reflections and layers.
+- The light area is too large, leaving no true dark.
+- Inconsistent source direction.
+
+**Exercise**
+
+Light a white ball with a desk lamp and paint only light, middle tone, shadow and reflection.

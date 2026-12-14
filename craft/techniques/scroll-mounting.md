@@ -52,13 +52,30 @@ title_en: Scroll Mounting
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 A scroll is not finished when the painting is finished: silk or paper is mounted with brocade, paper, top and bottom borders, spacers and rollers so it can be rolled, unrolled, stored and inscribed. Mounting determines viewing rhythm: a handscroll is opened section by section, a hanging scroll is seen at once. Material and time enter the picture.
 
-**步骤**
+**Steps**
 
 - Line the painting with paper and smooth creases.
 - Add silk borders, spacers, top and bottom panels.
 - Fit rollers and ties; open a handscroll in sections, hang a vertical scroll at once.
+
+**A further layer**
+
+Mounting builds a structure that can be rolled, hung and breathing; tension decides the flatness and the life of the painting.
+
+**Materials and conditions**
+
+Painting, backing paper, remount paper, silk, paste, top and bottom rods, axis ends, palm brush, burnishing stone.
+
+**FAQ**
+
+- Paste too thick hardens and lifts.
+- Uneven edge tension warps the painting.
+- Chemical glue instead of paste blocks remounting.
+
+**Exercise**
+
+Make a small sample from waste paper: back it, then stretch it on the wall and watch water and tension flatten it.

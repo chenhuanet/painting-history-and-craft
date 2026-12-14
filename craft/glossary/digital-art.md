@@ -21,7 +21,16 @@ title_en: Digital Art
 
 ---
 ## English
-
 **Definition**
 
 Art made with digital tools.
+
+Digital art is made on computers and software, or carried mainly as digital files. It can imitate oil and watercolour, or work in 3D, generative art and interactive installation. What matters is not which software is used, but files, output and versions: resolution, colour profile, and the gaps between screen and print all change the result. Collecting digital art also means storage format and long-term readability; a compressed image alone is not enough.
+
+Deliver layered files alongside an exported TIFF; JPEG is for preview only. Screen brightness and colour temperature also change judgement.
+
+Convert to sRGB before exporting and look once: fluorescent colours in a wide gamut are clipped outright on ordinary screens.
+
+**Historical context**
+
+Digital art is usually dated from computer drawing in the 1960s, and went mass-market after software became free and tablets spread in the 2000s. Its preservation problem differs from easel painting: hardware becomes obsolete and formats expire, so collecting digital art means collecting the files, the software environment and the output notes together.

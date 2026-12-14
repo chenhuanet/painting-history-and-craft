@@ -40,23 +40,30 @@ work: matisse-luxe-calme-volupte-1904
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why is Luxe, calme et volupté painted in dots?
 
-**论点**
+**Argument**
 
 Matisse takes his title from Baudelaire and paints bathers, a picnic and sailboats in dots. Colour is separated into points yet arranged into rhythmic patches; sensual pleasure is not relaxation but highly designed order.
 
-**背景**
+**Background**
 
 Oil on canvas, 1904, Centre Pompidou, Paris. Matisse painted it after working with Signac at Saint-Tropez.
 
-**观看**
+**Viewing**
 
 The title: which poem? The figures: what are they doing? The dots: how do they build rhythm?
 
-**为什么**
+**Why**
 
 The painting uses a scientific touch to build a paradise that is anything but spontaneous.
+
+**Creative context**
+
+In summer 1904 pointillism entered his work for the first time; the dots soon regrouped into larger areas.
+
+**Viewing**
+
+Compared with Signac's seas: he splits light into dots, Matisse gathers them again.

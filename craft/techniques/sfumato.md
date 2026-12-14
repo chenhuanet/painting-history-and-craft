@@ -47,13 +47,30 @@ title_en: Sfumato
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Sfumato treats colour and contour as smoke-like transitions, letting edges disappear. Leonardo does not seal the figure with line; light, air and skin permeate one another. The smile of the *Mona Lisa* therefore has no clear boundary and changes with the angle of looking.
 
-**步骤**
+**Steps**
 
 - Lay a thin middle tone.
 - Blend the boundary of light and dark with a very fine brush.
 - Avoid hard edges; let contour dissolve into the ground.
+
+**A further layer**
+
+The edges spread like smoke, but it is not simple blurring: many extremely fine middle tones are inserted between light and dark so the turn is invisible yet the volume holds.
+
+**Materials and conditions**
+
+Soft brush, transparent or semi-transparent colour, a slow medium; the ground must be dry against repeated sweeping.
+
+**FAQ**
+
+- Finger or dry-brush rubbing turns edges dirty grey.
+- Too few middle tones leave it hollow.
+- Every edge sfumato loses the focus.
+
+**Exercise**
+
+Paint one eye across the socket-to-cheekbone area only: no visible stroke, yet the bone turn reads.

@@ -48,13 +48,30 @@ title_en: Gold Ground
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Gold ground lays gold leaf on panel or canvas, then paints figures, drapery and architecture over it. Gold is not a 'background colour' but light itself: it does not illuminate objects, it makes them appear from a sacred space. Medieval icons and early Renaissance altarpieces use it to produce a brightness not of this world.
 
-**步骤**
+**Steps**
 
 - Prepare a gessoed panel and smooth it.
 - Lay bole or adhesive, apply gold leaf and burnish it.
 - Tool and punch the gold, then paint figures in tempera.
+
+**A further layer**
+
+The gold shifts with the viewing angle; the brightness flashes out as the viewer moves, not from pigment.
+
+**Materials and conditions**
+
+Panel, gesso, red bole or yellow ochre, gold leaf, garlic juice or size, agate burnisher.
+
+**FAQ**
+
+- Fingers touch the leaf and kill the gloss at once.
+- Bole too dry or too wet releases the leaf.
+- Over-burnishing wrinkles the layer.
+
+**Exercise**
+
+Make a 10 cm gold ground, burnish one corner only, and compare the sheen.

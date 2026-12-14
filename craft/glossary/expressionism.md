@@ -21,7 +21,16 @@ title_en: Expressionism
 
 ---
 ## English
-
 **Definition**
 
 Distortion and strong colour for emotion.
+
+Expressionism rose in Germany and elsewhere in the early twentieth century, using distorted form, strong colour and rough brushwork to express emotion rather than reproduce appearance. Die Brucke and Der Blaue Reiter are two major threads; Munch, Schiele and Kokoschka each differ. It is not "sloppy": the temperature of colours, the direction of strokes and the centre of gravity all build pressure. When looking at such paintings, describe the bodily feeling first, then find the devices that produced it.
+
+Compare Brucke and Blaue Reiter: the former rougher and more political, the latter more concerned with colour and the spiritual; one word does not mean one manner.
+
+In Munch's The Scream, note how the curves of the sky and the shape of the figure's ears use the same distortion.
+
+**Historical context**
+
+The word comes from a self-description by the painter Julius Meier-Graefe in 1901; Die Brucke was founded in 1905 and Der Blaue Reiter formed in Munich in 1911. It shared with French Fauvism the position that colour is emotion, but stressed social pressure and inner anxiety; German society around the Great War is its essential backdrop.

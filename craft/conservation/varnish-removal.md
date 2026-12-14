@@ -39,7 +39,6 @@ title_en: Varnish Removal
 
 ---
 ## English
-
 **Summary**
 
 Varnish removal is high risk and belongs to a conservator after tests and ventilation.
@@ -47,3 +46,23 @@ Varnish removal is high risk and belongs to a conservator after tests and ventil
 **Key points**
 
 - Test solvents first and record each layer's response.
+
+**Why it matters**
+
+Old varnish yellows and embrittles, sealing dust and past retouching inside it. Removing it is not washing off a dirty layer; it is deciding which layer is original and which was added later.
+
+**Boundaries**
+
+Proceed only when the varnish is confirmed soluble and the original paint stable; start with dot tests, never flood the whole surface at once. Any strong solvent belongs to a conservator.
+
+**Common mistakes**
+
+Scrubbing a large area without testing; solvent wicking into cracks and lifting the underlying paint; leaving the bare surface unprotected and weaker than before.
+
+**Practice**
+
+On a scrap oil painting, try three strengths of solvent with cotton swabs and watch which dissolves first and which harms the paint.
+
+**Working details**
+
+Start with the gentlest solvent: dot-test in an unobtrusive spot at the edge, record dissolving speed and odour, and widen the area only after confirming it softens the varnish without touching the paint. Keep the workspace ventilated at steady temperature and humidity, replace cotton swabs as soon as they load, and never circle repeatedly over the same spot.

@@ -21,7 +21,16 @@ title_en: Baroque
 
 ---
 ## English
-
 **Definition**
 
 Seventeenth-century movement, drama and splendour.
+
+Baroque is the art of seventeenth-century Europe: movement, theatrical light and full-bodied volume. Religious painting pushes figures out of darkness with strong contrast, while ceiling paintings fuse architecture, painting and sculpture into one. It is not "ornate decoration"; its core is pulling the viewer into the scene: diagonals drive the eye, bodies twist, and light lands only where it matters. When looking at a Baroque work, find the light source and direction of motion first, then see how blank space and darkness control the rhythm.
+
+Compare Bernini's sculpture with Rubens's paintings: both use twisting bodies as the engine of the composition, with light only pushing the action forward.
+
+Stand at the marked spot on the floor to look at a ceiling painting; away from it, the perspective deliberately breaks.
+
+**Historical context**
+
+Baroque art was born in early seventeenth-century Rome, bound up with the Catholic revival and court politics: Bernini's Saint Peter's Square, Caravaggio's chiaroscuro and Rubens's international workshop were different outlets of one force pulling the viewer in. North into Flanders and the Netherlands it evolved into another language in the secular market.

@@ -39,7 +39,6 @@ title_en: Humidity
 
 ---
 ## English
-
 **Summary**
 
 Rapid swings shrink canvas and lift paint. Use a dehumidifier and logger, not intuition.
@@ -47,3 +46,23 @@ Rapid swings shrink canvas and lift paint. Use a dehumidifier and logger, not in
 **Key points**
 
 - Log daily highs and lows through the wet season.
+
+**Why it matters**
+
+Relative humidity decides how much moisture the materials hold. Paper, silk, wood and glue all expand and contract with humidity, but at different rates; bound together, humidity change becomes internal stress.
+
+**Boundaries**
+
+Around 45–55% is a sound target for most collections, and large swings within one day should be avoided. A dehumidifier must never blow directly on a work, and its water tank should stay away from the objects.
+
+**Common mistakes**
+
+Reading only the humidity figure while ignoring the speed of change; placing works against a damp corner wall; using a hair dryer to dry damp paper, which deforms it locally.
+
+**Practice**
+
+Dry two sheets of paper side by side, one naturally in the shade and one with a dryer, and compare how flat each finishes.
+
+**Working details**
+
+Place the logger inside the same space as the works, not in a corridor or the next room. Let the dehumidifier bring levels down gradually, keeping daily change within about ten per cent. Works that have absorbed moisture should be interleaved with acid-free absorbent paper and dried slowly in the shade, never baked with direct heat.

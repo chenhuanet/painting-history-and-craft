@@ -39,7 +39,6 @@ title_en: Storage
 
 ---
 ## English
-
 **Summary**
 
 Acid-free materials, off the floor, no stacking. Buffer between works.
@@ -47,3 +46,23 @@ Acid-free materials, off the floor, no stacking. Buffer between works.
 **Key points**
 
 - Box small works; rack large ones with backboards.
+
+**Why it matters**
+
+The core of storage is stability, cleanliness and retrievability. Works need separation from each other, heavy below and light above; drawers and cabinets must not be freshly painted, because vapours are absorbed by paper first.
+
+**Boundaries**
+
+Acid-free boxes, interleaving paper and desiccants must all be kept off direct contact with the works. Scrolls must never stay rolled tightly, and photographs must never be stacked.
+
+**Common mistakes**
+
+Long-term storage in ordinary cardboard lets acids migrate; works touching mothballs or desiccants; heavy paintings pressing on light ones until they deform.
+
+**Practice**
+
+Organise one drawer: interleave three works on paper with acid-free sheets, label date and size, and leave room for fingers to lift items out.
+
+**Working details**
+
+Test storage containers first: wipe the inner walls with a damp pH strip and discard anything acidic. Zone the racks by size, group like with like, and store large works flat or upright with padding. Line drawers with acid-free paper and leave a finger gap; write labels on the sides of boxes, never on the works, so no adhesive residue is left behind.

@@ -40,23 +40,30 @@ work: monet-water-lilies-1906
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why do the water lilies have no bank or horizon?
 
-**论点**
+**Argument**
 
 Monet lets water fill the whole canvas, with sky light resting in the water rather than on it. Without a bank the viewer loses a standing place and floats among reflections and leaves; landscape becomes immersion rather than prospect.
 
-**背景**
+**Background**
 
 Oil on canvas, 1906, Art Institute of Chicago. Monet returned to the pond in his Giverny garden repeatedly.
 
-**观看**
+**Viewing**
 
 The edges: any bank? Leaves: which are solid, which reflected? Colour: where does sky light enter?
 
-**为什么**
+**Why**
 
 By removing the horizon, Monet makes water the subject and the viewer's body the missing shore.
+
+**Creative context**
+
+The late water-garden years made water lilies his last and largest theme, hundreds of canvases hung as requested in the curved Orangerie rooms.
+
+**Viewing**
+
+Every corner may be the centre; light is in the water, not on it.

@@ -21,7 +21,16 @@ title_en: Acrylic
 
 ---
 ## English
-
 **Definition**
 
 Fast-drying paint bound with acrylic polymer.
+
+Acrylic paint is pigment bound in an acrylic polymer emulsion: it thins with water, becomes water-insoluble once dry, dries quickly, suits layered covering and hard edges, and works on canvas, paper and board. The catch is speed: wet-over-wet leaves visible joins, and dark colours shift slightly darker as they dry. A retarder can extend open time, but too much makes the film tacky. It can be painted straight onto a primed surface, with no overnight wait as in oil.
+
+To paint oil over acrylic, wait until the film is fully dry and lightly abraded, or the oil layer will not grip; acrylic will not bond over oil at all.
+
+Wet colour reads about half a step darker when dry, so test on a scrap board first.
+
+**Historical context**
+
+Acrylics were commercialised in the United States in the 1950s, then spread to classrooms and street murals for drying fast, resisting water and washing up easily. Unlike tempera and oil, which dry by oxidation, acrylic dries by water evaporation, so fat-over-lean does not apply, though thick stacking invites cracking; build thin layers instead.

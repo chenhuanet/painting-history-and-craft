@@ -44,25 +44,32 @@ movement: baroque
 ---
 
 ## English
-
-**问题**
+**Question**
 
 How does one pearl quiet a whole room?
 
-**论点**
+**Argument**
 
 Vermeer turns the girl's head toward us, lips slightly open, eyes on the viewer; the pearl is only two highlights, yet it gathers light, skin and air into one point. The background is almost empty, and silence takes shape.
 
-**背景**
+**Background**
 
 Oil on canvas, c. 1665, held by the Mauritshuis, The Hague. Vermeer is the master of Dutch Golden Age interior painting.
 
-**观看**
+**Viewing**
 
 - Read the eyes: is she looking at us?
 - Then read the lips: is she about to speak?
 - Finally read the pearl: is it really a pearl?
 
-**为什么**
+**Why**
 
 It proves a tiny action can produce enormous psychological tension.
+
+**Creative context**
+
+Vermeer's slow, few-figure canvases make the quiet an exact effect; the pearl is two touches, white and grey.
+
+**Viewing**
+
+The tension rests between two unfinished actions: turning, about to speak.

@@ -39,23 +39,30 @@ work: caillebotte-paris-rainy-day-1877
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why does rainy Paris look like a perspective diagram?
 
-**论点**
+**Argument**
 
 Caillebotte drives the street into depth with two strong diagonals; wet paving reflects, umbrellas and frock coats are placed on a grid. Figures pass without speaking; the city is measurable, yet people are no closer for it.
 
-**背景**
+**Background**
 
 Oil on canvas, 1877, Art Institute of Chicago. It shows the junction of rue de Turin and rue de Moscou in Haussmann's new Paris.
 
-**观看**
+**Viewing**
 
 The diagonals: where do they lead? Umbrellas: why no two faces meet? Wet ground: whose reflection?
 
-**为什么**
+**Why**
 
 Perspective organizes the city but not the people; the painting's subject is the gap between geometry and sociability.
+
+**Background**
+
+Caillebotte was a key member and collector of the Impressionist group, and this work belongs to his 1870s series of modern Parisian life.
+
+**Viewing**
+
+Read as an early image of modernity, stand at the point where the diagonals meet and ask: if the city can be measured, why do people still pass one another?

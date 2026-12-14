@@ -40,23 +40,30 @@ work: turner-slave-ship-1840
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why can a sunset be beautiful and cruel at once?
 
-**论点**
+**Argument**
 
 Turner paints a slave ship sailing away after a storm, the sea swallowing those thrown overboard, while the sky burns gold and red. The more magnificent the colour, the harder the violence is to ignore; the sublime is forced to face profit and corpses.
 
-**背景**
+**Background**
 
 Oil on canvas, 1840, Museum of Fine Arts, Boston. It responds to the slave trade and abolitionism.
 
-**观看**
+**Viewing**
 
 The sun: where does it sit? The sea: which parts are bodies, which waves? The ship: why so far away?
 
-**为什么**
+**Why**
 
 Turner uses beauty as an accusation; the painting's splendour is inseparable from its guilt.
+
+**Creative context**
+
+The full title states the scene outright: the slaver throws the sick and dying into the sea as a storm approaches.
+
+**Viewing**
+
+The sun sits above the direction where people are swallowed; splendour and cruelty are one event.

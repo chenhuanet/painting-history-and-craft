@@ -40,23 +40,30 @@ work: van-gogh-sunflowers-1888
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why are the sunflowers painted almost entirely in yellow?
 
-**论点**
+**Argument**
 
 Van Gogh keeps petals, centres, table and background within yellow-orange, separating them through impasto and touches of green-blue. Some flowers open, some seed, some droop; yellow is not simple joy but the brightest state before decay.
 
-**背景**
+**Background**
 
 Oil on canvas, 1888, National Gallery, London. Van Gogh painted a group of sunflowers in Arles for Gauguin's arrival.
 
-**观看**
+**Viewing**
 
 The centres: which have seeded? The table: how does yellow separate from the wall? The touch: where is the impasto brightest?
 
-**为什么**
+**Why**
 
 The painting uses a single hue to measure time, not to celebrate a colour.
+
+**Creative context**
+
+The series decorated the Yellow House for Gauguin; letters call yellow the southern sun and an almost scorching promise.
+
+**Viewing**
+
+Count the states: open, seeded, drooping - a whole life cycle, not decoration.

@@ -44,25 +44,32 @@ movement: art-nouveau
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why do two people become one pattern?
 
-**论点**
+**Argument**
 
 Klimt wraps an embracing couple in gold, flower carpet and geometric pattern until the body almost disappears into decoration. Decoration does not hide the body; it turns the body into a surface one could touch.
 
-**背景**
+**Background**
 
 Oil on canvas, 1908, held by the Belvedere, Vienna. Klimt was central to the Vienna Secession.
 
-**观看**
+**Viewing**
 
 - Read the faces: who kisses whom?
 - Then read gold: does it bring the body closer or push it away?
 - Finally read pattern: what is cloth, what is ground?
 
-**为什么**
+**Why**
 
 It makes decoration a language of feeling rather than simple glitter.
+
+**Creative context**
+
+Byzantine mosaics seen in Ravenna became his source for gold leaf, ported into portrait and allegory as his signature.
+
+**Viewing**
+
+Distinguish the patterns: his straight lines and hard angles, her circles and flowers.

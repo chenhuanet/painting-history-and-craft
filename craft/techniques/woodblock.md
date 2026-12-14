@@ -50,13 +50,30 @@ title_en: Woodblock print
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Woodblock printing divides design, carving and printing: the artist draws, the carver cuts along contours, the printer prints one block per colour. It makes images reproducible, circulable and consumable, and makes line clear, flat and strong.
 
-**步骤**
+**Steps**
 
 - The artist draws on thin paper, pasted reversed onto the block.
 - The carver cuts away the blank areas, leaving the line.
 - One block per colour, registered to build flat colour.
+
+**A Further Layer**
+
+Woodblock is a relief process: the parts cut away take no ink, and the raised surface transfers to paper. Its lines carry the knife's flavour; edges can never be as fine as copperplate. In multicolour work every block must register on the same sheet, and misregistration itself becomes a language.
+
+**Materials and Conditions**
+
+Pear wood or plywood, carving knives, oil-based or water-based ink, a brayer, a wooden mushroom or press, absorbent paper.
+
+**Common Problems**
+
+- The image is not reversed; the print comes out left-right wrong.
+- Too much ink; the lines clog into a blob.
+- Blocks do not register; ghosting appears at the edges.
+
+**Exercise**
+
+Carve a small 10x10 cm block in black and white only, pull three prints, and compare how pressure and ink load change the line.

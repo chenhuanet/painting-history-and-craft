@@ -21,7 +21,16 @@ title_en: Cleaning
 
 ---
 ## English
-
 **Definition**
 
 Removing dirt without harming paint.
+
+Cleaning is the removal of surface dust, grime and old varnish. The gentlest form is dry dusting: a soft brush with low-suction vacuum, the head never touching the paint. Water-soluble grime can be lifted with a cotton swab barely damp with deionised water, tested at the edge first; oily grime and varnish need solvents and dissolution tests that only a conservator should run. Cleaning is irreversible; over-wiping damages the paint layer and original varnish. Before-and-after images of old masters show best how fragile the original surface is.
+
+Work one small area at a time and photograph it; leaving thin grime beats wiping down to the paint.
+
+Change cotton swabs as soon as they load; a dirty swab smears grime back into the cracks.
+
+**Historical context**
+
+Cleaning has become a stricter concept over the history of conservation ethics: nineteenth-century cleanings often stripped varnish and old retouching together, and from the mid-twentieth century reversibility and minimal intervention became consensus. Today a cleaning is judged not by how bright the surface looks, but by whether the original surface and information layers survived.

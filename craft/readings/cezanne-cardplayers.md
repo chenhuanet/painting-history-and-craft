@@ -39,23 +39,30 @@ work: cezanne-card-players-1892
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why do the card players never look at us?
 
-**论点**
+**Argument**
 
 Cézanne seats two or three men around a table, bodies stable as columns, their gaze on the cards. The composition is nearly symmetrical, colour repeating across sleeves, cloth and wall; silence is not atmosphere but structure.
 
-**背景**
+**Background**
 
 Oil on canvas, c. 1890–95, versions in the Musée d'Orsay, the Met and elsewhere. Cézanne often painted peasants near Aix in later years.
 
-**观看**
+**Viewing**
 
 The arms: how do they enclose the table? Hats and shoulders: why repeat the same shapes? The cards: can we read them?
 
-**为什么**
+**Why**
 
 The painting withholds the cards and the faces alike; attention is redirected to the architecture of the group.
+
+**Background**
+
+In his late years Cézanne returned to Provence and repeatedly revisited a few motifs; the Card Players series shows he sought recalibration, not a single finished state.
+
+**Viewing**
+
+Step back, see the stable triangle first, then the repeated colours between sleeves and cloth.

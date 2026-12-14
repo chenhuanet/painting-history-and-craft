@@ -39,7 +39,6 @@ title_en: Cleaning
 
 ---
 ## English
-
 **Summary**
 
 Dust only when necessary with a soft brush and low suction; never wet-clean.
@@ -47,3 +46,23 @@ Dust only when necessary with a soft brush and low suction; never wet-clean.
 **Key points**
 
 - Work centre outward so dust is not pushed into cracks.
+
+**Why it matters**
+
+Dust absorbs moisture and cakes; once pushed into the cracks it is very hard to remove. The first principle of cleaning is to do less rather than harder: whatever can be blown off should not be brushed, whatever can be brushed lightly should not be vacuumed, and whatever can be handled dry should never be wet.
+
+**Boundaries**
+
+Treat only the loose surface dust. Never touch the paint layer, gold leaf or areas where the paint is already lifting. Any operation that needs solvent, water or friction belongs to a conservator.
+
+**Common mistakes**
+
+A damp cotton swab turns dust into mud and drives it into the cracks; pressing a vacuum nozzle against the surface lets the suction lift loose pigment; repeated hard strokes in one direction grind a glossy shine into the paint.
+
+**Practice**
+
+Sprinkle a thin layer of talc on scrap paper, then sweep lightly outward from the centre with a soft brush, and watch how to carry the powder away without scratching the sheet.
+
+**Working details**
+
+Before dusting, assess the object: if there is lifting, cracking, powdering paint or losses in gold leaf, switch to a hand bulb for local blowing, or stop handling it altogether. Choose a wool or squirrel-hair brush, flick the loose dust off in the air before it touches the surface, then sweep with the brush tip in one direction only, never sawing back and forth. Cover no more than a quarter of the picture at a time and keep notes so the treated areas can be tracked.

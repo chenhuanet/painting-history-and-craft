@@ -40,23 +40,30 @@ work: manet-olympia-1863
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why is a nude looking back more offensive than nudity itself?
 
-**论点**
+**Argument**
 
 Manet's Olympia lies flat but turns her face to the viewer without lowering her eyes. Flowers, a black cat and a Black maid turn the picture into a transaction: the body is displayed and priced, and the viewer is no longer a safe voyeur but a party to the exchange.
 
-**背景**
+**Background**
 
 Oil on canvas, 1863, shown at the 1865 Salon, Musée d'Orsay. Titian's Venus of Urbino is rewritten as contemporary Paris.
 
-**观看**
+**Viewing**
 
 The eyes: at whom? The hand: why pressed on the thigh? The black cat: why does its tail stand up?
 
-**为什么**
+**Why**
 
 The scandal is not the body but the refusal to pretend that looking is disinterested.
+
+**Creative context**
+
+The Titian composition is moved into a modern Paris bedroom; the 1865 Salon scandal fixed its fame.
+
+**Viewing**
+
+The maid is the only one who receives the gift; her presence pulls the body from myth back to price.

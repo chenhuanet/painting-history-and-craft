@@ -50,17 +50,34 @@ title_en: Watercolour
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Watercolour uses transparent pigment and water; the white of the paper is the brightest light. It cannot easily be overpainted, so the painter must plan where to leave white and where to layer. It suits weather, mist, sea and a fleeting observation.
 
-**步骤**
+**Steps**
 
 - Reserve white: the paper is the brightest light.
 - Work from light to dark, layer by layer.
 - Join colours wet-in-wet so edges fuse naturally.
 
-**说明**
+**Notes**
 
 No Turner watercolour is in this collection; the thin colour layers of *The Fighting Temeraire* can serve as a 'watercolour way of seeing'.
+
+**A further layer**
+
+The white comes from the paper, not pigment; the more transparent the colour, the more the paper's reflection passes through.
+
+**Materials and conditions**
+
+Watercolour, soft brush, cotton paper, clean water, palette; the paper's weight and sizing decide how many times it can be revised.
+
+**FAQ**
+
+- Repeated rubbing raises the surface and greys the colour.
+- Lifting white with pigment instead of reserving paper.
+- Too much water in wet work loses the shape.
+
+**Exercise**
+
+Paint a gradient from dark to light using only dilution, no white, and watch the paper white become the brightest layer.

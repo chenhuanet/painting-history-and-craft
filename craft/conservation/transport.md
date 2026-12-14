@@ -39,7 +39,6 @@ title_en: Transport
 
 ---
 ## English
-
 **Summary**
 
 Custom crates, padding and shock indicators; insure and specify climate needs.
@@ -47,3 +46,23 @@ Custom crates, padding and shock indicators; insure and specify climate needs.
 **Key points**
 
 - Photograph sealing before loading and inspect on arrival.
+
+**Why it matters**
+
+Transport risk concentrates in vibration, climate and repeated handling. Packing is not about thicker being better; it fixes, cushions and waterproofs, and keeps the work from shifting inside the crate.
+
+**Boundaries**
+
+The work must never touch packing material directly; cushioning goes inside, and the outside is marked with orientation, moisture protection and fragility. Log temperature and humidity on long journeys.
+
+**Common mistakes**
+
+Wrapping in bubble wrap with no corner support; gaps too large so the work shifts and knocks in transit; loading in the rain so a wet crate carries moisture to the object.
+
+**Practice**
+
+Pack an egg in a small box with foam and drop it from 30 centimetres; the egg must survive and the box interior must stay still.
+
+**Working details**
+
+Packing order: wrap the work in acid-free paper and soft cloth, seat it in a fitted cradle, add corner guards, and fill all voids with inert foam. Mark the outer crate with this way up, keep dry, fragile and do not invert, and place a temperature and humidity logger inside. On arrival inspect the crate before opening, and photograph everything as you unpack.

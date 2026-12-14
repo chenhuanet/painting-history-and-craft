@@ -40,23 +40,30 @@ work: mondrian-broadway-boogie-woogie-1943
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why does Mondrian paint jazz as a grid?
 
-**论点**
+**Argument**
 
 In New York Mondrian replaced black lines with small coloured rectangles; the grid no longer settles but shifts and flickers. The title's boogie-woogie points to rhythm: city traffic and music are pressed into one network.
 
-**背景**
+**Background**
 
 Oil on canvas, 1943, Museum of Modern Art, New York. Mondrian moved to New York in 1940 and his style changed.
 
-**观看**
+**Viewing**
 
 The lines: any black left? The rectangles: which ones jump? The title: where is the music?
 
-**为什么**
+**Why**
 
 The grid is not a cage here; it is syncopation made visible.
+
+**Creative context**
+
+Jazz clubs, traffic and scores entered the studio; a second canvas of the same subject came from this period.
+
+**Viewing**
+
+Find where rectangles leave the grid, where rhythm speeds up and quiets down.

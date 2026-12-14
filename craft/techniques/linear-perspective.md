@@ -50,13 +50,30 @@ title_en: Linear perspective
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Linear perspective uses a horizon and a vanishing point so parallel lines converge in the distance, creating measurable depth on a flat surface. It is not only technique but a worldview: the world has an order the eye can calculate.
 
-**步骤**
+**Steps**
 
 - Set the horizon: the height of the eye.
 - Set the vanishing point: where parallels converge.
 - Use orthogonals to place architecture, figures and gaze.
+
+**A further layer**
+
+Horizon, vanishing point and proportion turn the plane into measurable space; it decides where the viewer stands and whether the picture is stable.
+
+**Materials and conditions**
+
+Ruler, long paper, erasable pencil; for architecture, set horizon and eye height first, then the vanishing point.
+
+**FAQ**
+
+- Two horizons in one line.
+- Distant objects not reduced proportionally.
+- All vanishing points crowded at the centre.
+
+**Exercise**
+
+Draw a corridor with one vanishing point: floor tiles first, then doors and windows, then check that all receding lines converge.

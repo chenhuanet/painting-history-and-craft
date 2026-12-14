@@ -47,13 +47,30 @@ title_en: Engraving
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Engraving cuts lines into a block or copper plate, inks it and prints. Line is both contour and modelling: denser lines make darker shadows, sparser lines let light through. Dürer turned this into a reproducible image language, making prints independent works rather than book illustrations.
 
-**步骤**
+**Steps**
 
 - Cut lines into the plate with a burin or needle.
 - Fill the lines with ink and wipe the surface.
 - Print under pressure; denser lines print darker.
+
+**A further layer**
+
+Intaglio: the ink sits in the grooves cut into the metal, so a single line can change continuously from grey to black.
+
+**Materials and conditions**
+
+Copper or zinc plate, graver or needle, ink, scraper, press, dampened paper.
+
+**FAQ**
+
+- An uncleaned plate leaves dirty grey.
+- Lines too shallow print broken.
+- Uneven pressure darkens one side.
+
+**Exercise**
+
+Cut parallel lines on an 8 cm plate in five steps and print to check the greys.

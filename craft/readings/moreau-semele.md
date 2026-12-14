@@ -42,23 +42,30 @@ work: moreau-jupiter-semele-1895
 ---
 
 ## English
-
-**问题**
+**Question**
 
 What happens when a mortal sees a god in full?
 
-**论点**
+**Argument**
 
 Moreau paints Semele asking Zeus to appear in his true form and being consumed by fire. Jewels, throne, cloud and flame pile up until the body almost disappears; looking is fatal here, and desire carries punishment.
 
-**背景**
+**Background**
 
 Oil on canvas, 1895, Musée Gustave Moreau, Paris. The subject comes from Ovid's Metamorphoses.
 
-**观看**
+**Viewing**
 
 The throne: why does it look like a reliquary? The flames: what is left of the body? The jewels: whose are they?
 
-**为什么**
+**Why**
 
 The painting makes divine revelation indistinguishable from ornamental violence.
+
+**Creative context**
+
+Moreau taught many young painters and treated decoration as a carrier of mystery; the later work is denser in jewels and flame.
+
+**Viewing**
+
+The symmetry reads like an altar; excessive splendour is the ruin.

@@ -39,7 +39,6 @@ title_en: Documentation
 
 ---
 ## English
-
 **Summary**
 
 Photograph, map and report with identical angle and light before and after treatment.
@@ -47,3 +46,23 @@ Photograph, map and report with identical angle and light before and after treat
 **Key points**
 
 - Number each condition issue for tracking.
+
+**Why it matters**
+
+Pre-treatment documentation is not administrative paperwork; it is the evidence base for every later decision. Visible light, ultraviolet, infrared, the reverse and detail shots all belong to one numbered set, with colour and scale references included.
+
+**Boundaries**
+
+Shoot the whole object first, then the details; the existing state first, any intervention afterwards. Never change the light source, colour temperature or cropping to make the images look better.
+
+**Common mistakes**
+
+Detail shots alone lose the overall proportions; direct flash hides condition issues under reflections and colour casts; after-treatment photos without a matched before shot prove nothing.
+
+**Practice**
+
+Choose a discarded drawing, shoot the front, the reverse and one crack detail from the same angle, and record the date, light source and scale.
+
+**Working details**
+
+The minimum filing set has four parts: the full front, the full reverse, several detail images of condition issues, and one reference photo with a scale bar. Numbering should correspond to a diagram: draw a grid over a copy of the sheet, plot each issue in its cell, and cite the numbers in the report to locate them. Use continuous lighting rather than flash, keep the colour temperature steady, and apply the same white balance across the whole set.

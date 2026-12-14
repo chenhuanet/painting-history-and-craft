@@ -40,23 +40,30 @@ work: monet-rouen-cathedral-1894
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why can one cathedral façade yield dozens of colours?
 
-**论点**
+**Argument**
 
 Monet painted the Rouen Cathedral façade from the same position again and again, filling stone hollows with small touches of blue, pink and cream. The building stops being solid and becomes a container of light; time is cut into comparable colour temperatures.
 
-**背景**
+**Background**
 
 Oil on canvas, 1894, versions in the Musée d'Orsay, the National Gallery and elsewhere. Monet rented rooms opposite the façade in 1892–94.
 
-**观看**
+**Viewing**
 
 The stone: where coldest, where warmest? The contour: is the edge still clear? The signature: why squeezed at the bottom?
 
-**为什么**
+**Why**
 
 The series turns a monument into a weather report; solidity is only one moment of light.
+
+**Creative context**
+
+He observed the same façade at morning, noon and dusk for years; without a series, a single canvas is only an impression.
+
+**Viewing**
+
+Place two versions side by side: cool and warm readings of the same stone.

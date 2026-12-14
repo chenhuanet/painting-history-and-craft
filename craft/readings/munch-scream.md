@@ -40,23 +40,30 @@ work: munch-scream-1893
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why does the scream not come out of the mouth?
 
-**论点**
+**Argument**
 
 Munch paints the scream as waves running through sky and body; the figure covers its ears and the mouth is only a hole. Sound becomes the vibration of the landscape; it is the environment that screams, and the person is forced to hear.
 
-**背景**
+**Background**
 
 Tempera and oil, 1893, National Gallery, Oslo. Munch described feeling 'an infinite scream through nature' while walking by the fjord.
 
-**观看**
+**Viewing**
 
 The sky: where do the waves begin? The ears: why cover them? The bridge: why do two figures walk on?
 
-**为什么**
+**Why**
 
 The figure is not the source of the scream but its receiver; landscape and body share one nervous system.
+
+**Creative context**
+
+He noted the fjord walk in his diary; versions in pastel, paint and print make the scream a lifelong self-narration.
+
+**Viewing**
+
+The bridge's diagonal pushes the distant backs into depth; the world keeps flowing.

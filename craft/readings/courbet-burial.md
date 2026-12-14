@@ -40,23 +40,30 @@ work: courbet-burial-ornans-1850
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why does a village funeral need such a long canvas?
 
-**论点**
+**Argument**
 
 Courbet ranges the funeral at Ornans in a nearly life-size horizontal band; figures are dispersed and no one performs grief. The scale of history painting is used for ordinary people, and solemnity comes from their actually being there rather than from heroic pose.
 
-**背景**
+**Background**
 
 Oil on canvas, 1850, Musée d'Orsay, Paris. Courbet called himself a realist and refused to idealize rural life.
 
-**观看**
+**Viewing**
 
 The line: is there a centre of attention? Faces: who weeps, who drifts? The dog and crucifix: which way do they pull the picture?
 
-**为什么**
+**Why**
 
 Realism's monumentality is not an ornament; it is a claim that these lives occupy full scale.
+
+**Creative context**
+
+History painting reserved such scale for sacred subjects; giving it to a village funeral was read as an affront, and the Salon controversy fixed his place in realism.
+
+**Viewing**
+
+Step back for the solemn procession, then closer, where every face is ordinary.

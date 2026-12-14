@@ -52,13 +52,30 @@ title_en: Ink painting
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Ink painting uses brush, ink, water and paper or silk. Ink has five tones: burnt, dense, heavy, light, clear; water makes a single stroke infinitely variable. Ink does not seek coverage but 'leaving' and 'yielding': where to put the brush and where to leave blank are both judgments.
 
-**步骤**
+**Steps**
 
 - Grind ink and mix water to control tone.
 - Use centered, side, dry and wet brush for texture.
 - Reserve blank: the unpainted area is also painting.
+
+**A further layer**
+
+The difficulty is not likeness but the ink-to-water ratio; one more drop of water in the brush, one more bloom at the edge.
+
+**Materials and conditions**
+
+Ink stick or bottled ink, inkstone, mixed or weasel-hair brush, xuan paper or silk, clean water, trial paper.
+
+**FAQ**
+
+- Dry ink scratches the paper.
+- Too wet a brush blurs the structure at once.
+- Repeated retouching greys the tone and clogs the blank.
+
+**Exercise**
+
+Draw five lines on xuan with one brush: burnt, dense, heavy, light, clear, each with a single dip.

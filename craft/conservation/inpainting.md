@@ -39,7 +39,6 @@ title_en: Inpainting
 
 ---
 ## English
-
 **Summary**
 
 Inpainting fills losses only, never original brushwork. Match on a test patch and judge when dry.
@@ -47,3 +46,23 @@ Inpainting fills losses only, never original brushwork. Match on a test patch an
 **Key points**
 
 - Retouching should read coherently at distance yet remain identifiable.
+
+**Why it matters**
+
+Inpainting does not complete the picture; it stops the loss from pulling the eye. The conservator retouches only where necessary, with reversible materials that stay distinguishable from the original layers.
+
+**Boundaries**
+
+Never cover original paint, alter the composition, or add decoration beyond the boundary of the loss. The retouching layer must be safely removable in future.
+
+**Common mistakes**
+
+The retouched area growing until it covers original edges; irreversible acrylic or oil paint applied directly; a match that holds only under gallery light and jumps out from another angle.
+
+**Practice**
+
+Cut a small hole in scrap paper and fill it with reversible paint until it disappears at a distance yet stays legible up close, and learn restraint.
+
+**Working details**
+
+Make colour tests first: mix a close match to the surrounding layers with reversible paint on a small paper patch, let it dry fully, then compare under natural light and gallery light. Let the retouching extend only one to two millimetres beyond the edge of the loss; less is always better. Wait for each pass to dry before judging the next, so wet-over-wet never dulls the colour.

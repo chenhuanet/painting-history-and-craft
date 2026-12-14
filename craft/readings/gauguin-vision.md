@@ -40,23 +40,30 @@ work: gauguin-vision-sermon-1888
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why do Breton women see Jacob wrestling the angel?
 
-**论点**
+**Argument**
 
 Gauguin places the Breton women in the foreground and the vision after the sermon at the upper right, divided by a diagonal tree. Flat colour makes vision and reality equally solid; religion is not a past story but an image shared by these people now.
 
-**背景**
+**Background**
 
 Oil on canvas, 1888, Scottish National Gallery, Edinburgh. Gauguin developed Synthetism during his time at Pont-Aven.
 
-**观看**
+**Viewing**
 
 The diagonal tree: how does it cut the picture? The headdresses: why the same white? The wrestlers: which century do they belong to?
 
-**为什么**
+**Why**
 
 The painting does not illustrate a sermon; it shows a community producing an image together.
+
+**Creative context**
+
+At Pont-Aven Gauguin and Bernard settled on simplified form and flat colour serving memory and imagination, not a copy of sight.
+
+**Viewing**
+
+The white headdress joins reality and vision.

@@ -40,23 +40,30 @@ work: rembrandt-self-portrait-1669
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why is the late self-portrait painted so roughly?
 
-**论点**
+**Argument**
 
 Rembrandt's late self-portrait faces us directly, the face divided by thick paint and shadow, hands barely described. Brushwork no longer smooths skin but records how light falls on slack flesh; introspection becomes material honesty.
 
-**背景**
+**Background**
 
 Oil on canvas, 1669, National Gallery, London. Rembrandt was bankrupt late in life and continued painting self-portraits.
 
-**观看**
+**Viewing**
 
 The eyes: which is clearer? The paint: where thickest? The hands: why almost gone?
 
-**为什么**
+**Why**
 
 The late style does not beautify age; it makes paint carry the weight of a face.
+
+**Creative context**
+
+Decades of self-portraits form an autobiography; bankruptcy and bereavement left the face as the stable theme.
+
+**Viewing**
+
+View the paint obliquely: thick where lit, thin in shadow; the face is built by thickness.

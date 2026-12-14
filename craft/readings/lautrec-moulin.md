@@ -40,23 +40,30 @@ work: toulouse-lautrec-moulin-rouge-1895
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why are faces clearer than dance steps in the ballroom?
 
-**论点**
+**Argument**
 
 Toulouse-Lautrec views the Moulin Rouge from behind the crowd; mirrors deepen the hall and foreground figures turn their backs. Dancers' faces are lit while bodies are blocked by tables and hats; nightlife is not continuous action but a stack of illuminated instants.
 
-**背景**
+**Background**
 
 Oil on canvas, 1895, Art Institute of Chicago. The figures include Montmartre celebrities such as La Goulue.
 
-**观看**
+**Viewing**
 
 The mirror: how far does it push space? The foreground backs: who blocks us? Faces: which is brightest?
 
-**为什么**
+**Why**
 
 The painting stages looking as obstruction: we are in the crowd, not on the stage.
+
+**Creative context**
+
+Excluded from the floor by illness and stature, he observed from the edge; his poster language shapes the flat colour and cropping.
+
+**Viewing**
+
+Count the foreground backs: he is one of the crowd, not a viewer from the stage.

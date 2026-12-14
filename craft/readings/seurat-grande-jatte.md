@@ -40,23 +40,30 @@ work: seurat-grande-jatte-1886
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why does pointillism make a Sunday park look like a ritual?
 
-**论点**
+**Argument**
 
 Seurat builds light and shadow from countless dots; figures are reduced to profile and frontal views, gestures stopped halfway. The leisure scene has no laughter, only arrangement; modern life becomes a plane that must be read slowly.
 
-**背景**
+**Background**
 
 Oil on canvas, 1886, Art Institute of Chicago. Seurat used colour theory and many studies for this large canvas.
 
-**观看**
+**Viewing**
 
 The edges: why do figures look cut from paper? The water: how do dots become distance? The dog and monkey: why are they frozen too?
 
-**为什么**
+**Why**
 
 The dots atomize colour, but the real subject is the social distance between people sharing one lawn.
+
+**Creative context**
+
+He called the method Divisionism and worked on the canvas for about two years; complementary colours are juxtaposed, not mixed.
+
+**Viewing**
+
+Step back for the mix, close for the dots; the method itself says separation.

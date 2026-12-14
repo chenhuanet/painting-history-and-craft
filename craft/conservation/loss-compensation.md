@@ -39,7 +39,6 @@ title_en: Loss Compensation
 
 ---
 ## English
-
 **Summary**
 
 Fill material must be reversible and similarly flexible. Support structure before large fills.
@@ -47,3 +46,23 @@ Fill material must be reversible and similarly flexible. Support structure befor
 **Key points**
 
 - Do not use rigid filler on a moving canvas.
+
+**Why it matters**
+
+First decide what is actually missing: support, ground, paint layer or gold leaf. The aim of compensation is twofold, structural stability and visual continuity, and the two can be done separately.
+
+**Boundaries**
+
+Structural compensation must not change the original edges or brushwork; visual compensation must be reversible and legible as such. Where there is no evidence, leave the loss open rather than invent.
+
+**Common mistakes**
+
+Filling with plaster above the original surface; inventing faces or ornament from imagination; filling a loss area with no separation layer, so it can never be removed.
+
+**Practice**
+
+Make three kinds of loss on a scrap panel, a pinhole, an edge loss and a large flake, and do structural support only on each, without colouring, to study the boundaries.
+
+**Working details**
+
+Photograph and map every loss first: shape, position and depth. Choose a fill board whose movement matches the original support, and keep the fill slightly below the original surface to leave room for colouring. Separate all fill material from the original with a removable barrier layer, so future disassembly always has a path.

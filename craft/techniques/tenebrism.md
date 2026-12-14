@@ -48,13 +48,30 @@ title_en: Tenebrism
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Tenebrism presses most of the picture into darkness and uses a single strong light to cut figures, gestures and expressions out of black. Caravaggio does not simply 'paint dark'; darkness becomes part of the narrative: where light comes from, who is lit, who stays in shadow are questions of power and faith.
 
-**步骤**
+**Steps**
 
 - Lay a dark brown or black ground and finish the shadows first.
 - Light from one side to fix the boundary of figures and gestures.
 - Use sparse impasto at the brightest points, keeping large dark areas.
+
+**A further layer**
+
+The difference from chiaroscuro is proportion: the dark is most of the picture; the less light, the more the story concentrates.
+
+**Materials and conditions**
+
+Dark ground, covering oil colours, a single source; lay mid-tones first, then darken step by step.
+
+**FAQ**
+
+- Dead black shadows without reflection.
+- Scattered light leaves nowhere to look.
+- Every object in the same beam loses depth.
+
+**Exercise**
+
+In a dark room light a cup with a torch and paint only light, shadow and one reflection; keep the background deep grey, not black.

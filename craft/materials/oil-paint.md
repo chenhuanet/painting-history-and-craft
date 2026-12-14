@@ -40,7 +40,6 @@ title_en: Oil Paint
 
 ---
 ## English
-
 **Summary**
 
 Pigment bound in oil; consistency decides transparency and coverage. Old paint skins over—test on paper first.
@@ -48,3 +47,26 @@ Pigment bound in oil; consistency decides transparency and coverage. Old paint s
 **Key points**
 
 - Opaque colours go on thick, transparent thin; drying varies by pigment, not brand.
+
+**What it solves**
+
+Oil paint is pigment ground in oil: slow to dry, tolerant of revision, but unforgiving if the fat-over-lean order is reversed.
+
+**How to judge**
+
+1. Check the transparency of each pigment: transparent colours suit glazing, opaque ones suit modelling.
+2. Slow-drying oils extend working time; fast-drying media shorten it.
+3. Keep fat over lean, with more oil in the upper layers.
+
+**Common mistakes**
+
+- An over-fat lower layer makes the dried surface wrinkle.
+- Too much oil in every colour leaves the film greasy.
+
+**Remember**
+
+Before buying, look at composition, compatibility and storage conditions, then talk about brand and price.
+
+**Craft notes**
+
+Drying speed in tube oil paint depends on the pigment-to-oil ratio: numbers containing lead white and cobalt dry quickly, while ultramarine and terre verte dry slowly, and mixing brands sharpens the difference. Thin underlayers and oilier upper layers, the 'fat over lean' sequence, prevent wrinkling and cracking; for a skinned tube, scoop out the unoxidised centre and discard the surface crust.

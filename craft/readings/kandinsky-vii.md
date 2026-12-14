@@ -40,23 +40,30 @@ work: kandinsky-composition-vii-1913
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why does an abstract painting still need the word composition?
 
-**论点**
+**Argument**
 
 Kandinsky piles colour fields, lines and black masses into a conflict, yet borrows a musical form for the title. With no recognizable object, rhythm, weight and direction replace narrative; abstraction is not disorder but another kind of organization.
 
-**背景**
+**Background**
 
 Oil on canvas, 1913, Tretyakov Gallery, Moscow. Painted during Kandinsky's Munich years.
 
-**观看**
+**Viewing**
 
 The black masses: where do they press? The lines: which one leads the eye? Colour: which patch is loudest?
 
-**为什么**
+**Why**
 
 The title asks us to hear the painting; composition is the score, not a description.
+
+**Creative context**
+
+Sketches show he weighed several structural schemes before finishing; the canvas is the densest of the period.
+
+**Viewing**
+
+Read it as a score: which colour enters, which line interrupts, where black quiets the picture?

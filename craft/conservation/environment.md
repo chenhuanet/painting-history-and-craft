@@ -39,7 +39,6 @@ title_en: Environment
 
 ---
 ## English
-
 **Summary**
 
 Stable temperature matters more than cold; keep RH around 45–55%.
@@ -47,3 +46,23 @@ Stable temperature matters more than cold; keep RH around 45–55%.
 **Key points**
 
 - Keep away from radiators, external walls and kitchen grease.
+
+**Why it matters**
+
+Fluctuation in temperature and humidity harms works far more than any single high or low reading. Materials swell as they take up moisture and shrink as they lose it; after a few cycles the paint layer separates from its support. A stable environment matters more than chasing a perfect number.
+
+**Boundaries**
+
+Avoid direct air-conditioning blasts, radiators, external walls and windows. Display cases should contain buffering materials so that humidity changes slowly.
+
+**Common mistakes**
+
+Hanging a painting on a damp external wall lets the reverse grow mould first; switching heating and cooling on and off swings humidity day by day; sealing an undried work in plastic traps condensation inside.
+
+**Practice**
+
+Place one thermo-hygrometer each on a wall, on the floor and by the window in the same room, log for 24 hours, and compare the swings.
+
+**Working details**
+
+Measure before you hang: run the equipment empty for several days and confirm the range is stable before the work goes on display. Leave an air gap between case and wall so the reverse cannot collect condensation. Heating season in winter and cooling season in summer are the peaks of fluctuation, so double the logging frequency to at least twice a day.

@@ -21,7 +21,16 @@ title_en: Alla Prima
 
 ---
 ## English
-
 **Definition**
 
 Painted wet-in-wet in one session.
+
+Alla prima is Italian for "at first attempt": the picture is finished while the paint is still wet, without waiting for intermediate layers to dry. It captures light and expression, keeps strokes crisp and the surface fresh. Typically the masses are blocked first, then thicker paint presses in highlights and darks; corrections happen inside the wet film, never by repeated dragging. The difficulty is time: on large areas the paint skins over before you reach it. Start with studies under thirty centimetres.
+
+Judge whether a work was done alla prima by checking whether highlights and darks join inside one wet film, and whether hard shells were added later.
+
+A dry edge means the moment is gone; better to wait and repaint than drag on.
+
+**Historical context**
+
+The direct method reaches back to Venice: late Titian completed lights and darks directly in impasto, and Velazquez and Hals pushed wet-over-wet to its limit. The Impressionists' race against outdoor light turned one-session painting from technique into method; the immediacy of the stroke is itself evidence of modernity.

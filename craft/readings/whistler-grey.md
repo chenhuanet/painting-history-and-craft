@@ -40,23 +40,30 @@ work: whistler-arrangement-grey-black-1871
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why is the portrait of the artist's mother called an arrangement in grey and black?
 
-**论点**
+**Argument**
 
 Whistler seats his mother in profile until her body becomes a dark plane against an even grey wall. Curtain, dress and wall are tuned by value; the figure is no longer a narrative centre but one note in the composition.
 
-**背景**
+**Background**
 
 Oil on canvas, 1871, Musée d'Orsay, Paris. Originally titled Arrangement in Grey and Black No. 1.
 
-**观看**
+**Viewing**
 
 The greys: how far apart are wall, curtain, dress? The profile: where does she look? The frame: why so much empty wall?
 
-**为什么**
+**Why**
 
 The title tells us to read the picture as music, but the sitter's silence is still a portrait.
+
+**Creative context**
+
+Whistler argued for years over titles and hangings, borrowing Concert, Harmony and Nocturne to refuse the anecdotal.
+
+**Viewing**
+
+Read as a score: wall grey, curtain grey and dress black are three voices; the figure is one low note.

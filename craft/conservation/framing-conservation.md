@@ -39,7 +39,6 @@ title_en: Framing Conservation
 
 ---
 ## English
-
 **Summary**
 
 Acid-free mount and backboard, artwork off the glazing with an air gap.
@@ -47,3 +46,23 @@ Acid-free mount and backboard, artwork off the glazing with an air gap.
 **Key points**
 
 - Vent the frame back to avoid condensation.
+
+**Why it matters**
+
+The frame is both support and micro-environment. An air gap must sit between the backboard, glazing, mount and the artwork itself; the materials must be acid-free, or they will stain the sheet within a few years.
+
+**Boundaries**
+
+The artwork must never touch the backboard directly, and the glazing must never press on paint or gold leaf. Framing materials should be removable so the work can be safely dismantled in future.
+
+**Common mistakes**
+
+Ordinary board as a backboard lets acids migrate into the sheet; glazing pressing on impasto flattens and sticks to the paint; strong tape fixed to the artwork pulls paper fibres away when removed.
+
+**Practice**
+
+Take apart an old frame, inspect the backboard, mount and tapes, and use a pH pen to test which materials need replacing.
+
+**Working details**
+
+Before framing, check backboard, mount and tapes with a pH pen or detection strips and discard every acidic material. Fix the artwork lightly at the edges with acid-free tape, leaving slack at the corners so the sheet can move. Keep at least a coin's thickness of air between glazing and image; for impasto, switch to non-glare glazing and add spacer strips.

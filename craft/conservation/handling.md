@@ -39,7 +39,6 @@ title_en: Handling
 
 ---
 ## English
-
 **Summary**
 
 Support the stretcher with both hands, never the canvas; wear cotton gloves and clear the table first.
@@ -47,3 +46,23 @@ Support the stretcher with both hands, never the canvas; wear cotton gloves and 
 **Key points**
 
 - Photograph condition before moving to avoid disputes.
+
+**Why it matters**
+
+Most damage happens in transit, not on display. Hand sweat, rings, cuffs and hard objects on the table all become scratches; gloves are not ceremony, they isolate oil and salt.
+
+**Boundaries**
+
+Carry with both hands under the frame edge, never gripping the top of the frame; use two or more people for large works and clear the route in advance. Lay works flat on a soft blanket, never directly on the floor.
+
+**Common mistakes**
+
+One-hand gripping splits the frame corners; cotton gloves snag the emulsion when handling photographs; leaning a work against a wall leaves the bottom edge to be kicked.
+
+**Practice**
+
+Use a thick book to practise the two-point lift from table to wall without touching the front face or loading a single corner.
+
+**Working details**
+
+Walk the transport route first: check door widths, the lift, corners and table heights. When two or more people carry, call one count for lifting and lowering and keep the work level throughout. Cover the table with a clean soft blanket or acid-free paper first, remove all hard objects and pens, and take off rings, watches and cufflinks before starting.

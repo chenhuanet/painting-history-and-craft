@@ -40,23 +40,30 @@ work: ingres-grande-odalisque-1814
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why does Ingres lengthen the odalisque's spine?
 
-**论点**
+**Argument**
 
 Ingres turns the nude away and then back over her shoulder; the spine is visibly lengthened and ankle and arm proportions are untrue. The body obeys line and rhythm rather than anatomy; desire is arranged as a refined, consumable Orient.
 
-**背景**
+**Background**
 
 Oil on canvas, 1814, Musée du Louvre, Paris. Commissioned by Queen Caroline Murat of Naples.
 
-**观看**
+**Viewing**
 
 The spine: how many extra vertebrae? The backward glance: at whom? The fabric: why does blue run so long?
 
-**为什么**
+**Why**
 
 Ingres sacrifices anatomy to design, and the sacrifice is exactly what makes the body an object of fantasy.
+
+**Creative context**
+
+Ingres held drawing honest and colour decorative; the odalisque gave him room to pursue the line.
+
+**Viewing**
+
+Compare the pose with the reclining nudes of the classical tradition: the design is recalculated, not mistaken.

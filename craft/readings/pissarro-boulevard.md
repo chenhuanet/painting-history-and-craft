@@ -40,23 +40,30 @@ work: pissarro-boulevard-montmartre-night-1897
 ---
 
 ## English
-
-**问题**
+**Question**
 
 When painting a boulevard from a window, what is the painter actually painting?
 
-**论点**
+**Argument**
 
 Pissarro paints Montmartre from a hotel window: carriage lights, crowds and gas lamps become moving dots of colour. The place is fixed while time and weather keep changing; the city is not a sum of buildings but a flow continually passing.
 
-**背景**
+**Background**
 
 Oil on canvas, 1897, versions in the Musée d'Orsay, the Hermitage and elsewhere. Pissarro lived in Paris late in life and painted the same window repeatedly.
 
-**观看**
+**Viewing**
 
 The window edge: what does it frame? Carriage lights: which are sources, which reflections? Crowd: can you recognize one person?
 
-**为什么**
+**Why**
 
 The window turns the city into a time-lapse; architecture stays and everything else moves.
+
+**Creative context**
+
+The series is the most systematic Impressionist study of the modern city: buildings recede, flux comes forward.
+
+**Viewing**
+
+No object is recognisable; the window is fixed, the city moves.

@@ -40,23 +40,30 @@ work: gauguin-where-do-we-come-from-1898
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why are the three questions of life arranged as a path from right to left?
 
-**论点**
+**Argument**
 
 Gauguin ranges infant, youth, old woman and deity across a tropical landscape, read from right to left like Tahitian script. The picture offers no answer, only stages; the question is handed to the viewer rather than explained by the painter.
 
-**背景**
+**Background**
 
 Oil on canvas, 1898, Museum of Fine Arts, Boston. Painted in Tahiti, the title is itself three philosophical questions.
 
-**观看**
+**Viewing**
 
 The right end: who is with the infant? The centre: who picks fruit? The left: why does the old woman turn away?
 
-**为什么**
+**Why**
 
 The mural-scale hangs a philosophical question on a colonial fantasy; both the ambition and the problem are visible.
+
+**Creative context**
+
+Painted in the low point of his health and finances, the work answers the Europe he disappointed with an idealised tropical paradise.
+
+**Viewing**
+
+Read right to left; the questions have no answer, only a path.

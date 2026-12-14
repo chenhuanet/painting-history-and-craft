@@ -48,13 +48,30 @@ title_en: Lithography
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Lithography works on the repulsion of oil and water: draw an oily image on stone, wet the blank areas, then ink and print. It is freer than copperplate and preserves brushwork and paper texture; nineteenth-century newspapers, posters and art prints used it to put images into the city.
 
-**步骤**
+**Steps**
 
 - Draw on the stone with an oily crayon or ink.
 - Wet the surface so blank areas reject ink.
 - Ink and print; brushwork and paper grain survive.
+
+**A further layer**
+
+Oil-loving areas hold ink, water stays in the blank; the grain survives, suiting posters and large runs.
+
+**Materials and conditions**
+
+Limestone or zinc, greasy crayon or litho ink, gum arabic, nitric acid, rosin, roller, press.
+
+**FAQ**
+
+- Hand grease prints fingerprints.
+- Uneven gum leaves scum.
+- Thick ink blurs fine lines.
+
+**Exercise**
+
+On one small stone make three areas - fine line, rough grain, solid black - and compare how each holds ink.

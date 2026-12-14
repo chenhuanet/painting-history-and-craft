@@ -39,7 +39,6 @@ title_en: Lining
 
 ---
 ## English
-
 **Summary**
 
 Lining reinforces canvas but alters structure. Treat locally whenever possible.
@@ -47,3 +46,23 @@ Lining reinforces canvas but alters structure. Treat locally whenever possible.
 **Key points**
 
 - Use reversible adhesives and keep original edges.
+
+**Why it matters**
+
+Lining adds overall support to a fragile original; it is not swapping in a stronger sheet of paper. Adhesive, pressure and humidity all act on the original, so every step must be reversible.
+
+**Boundaries**
+
+Consider lining only when the object itself can no longer be rolled, unrolled or carried safely; never stretch it forcibly for the sake of flatness, and never bond the original permanently.
+
+**Common mistakes**
+
+Bonding the whole canvas with ordinary glue, leaving no way to release it later; pulling too hard during lining and cracking the picture; a lining paper whose expansion differs so much from the original that the surface puckers on drying.
+
+**Practice**
+
+Paste two papers of different thickness together and watch which one wrinkles first as they dry.
+
+**Working details**
+
+Test on samples first: line papers with matching expansion rates, paste, and check flatness after 24 hours of drying. Keep the paste thin and even, the bench free of dust, and confirm that the paint layer tolerates moisture; any original that cannot take dampness must be lined dry or left unlined.

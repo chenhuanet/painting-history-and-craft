@@ -39,23 +39,30 @@ work: chardin-kitchen-utensils-1734
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why does an empty kitchen still feel occupied?
 
-**论点**
+**Argument**
 
 Chardin paints copper pans, earthenware, bread and cloth, light resting on metal and glaze. Objects are placed casually yet support one another; the everyday is not a humble subject but an order deserving attention.
 
-**背景**
+**Background**
 
 Oil on canvas, 1734, Musée du Louvre, Paris. Chardin was known for still life and domestic genre scenes.
 
-**观看**
+**Viewing**
 
 The copper: which side catches light? The jar: which is heavier, jar or pan? The cloth: how do folds connect things?
 
-**为什么**
+**Why**
 
 The painting gives objects the attention usually reserved for faces, and the room becomes a mind.
+
+**Background**
+
+Chardin's kitchens stand apart in the still-life tradition and are seen as giving everyday objects dignity.
+
+**Viewing**
+
+First find where light rests, then feel the weight and spacing between objects.

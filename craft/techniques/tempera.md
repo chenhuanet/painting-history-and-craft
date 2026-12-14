@@ -48,13 +48,30 @@ title_en: Tempera
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Tempera binds pigment with egg yolk or whole egg. It dries quickly, keeps colour clear, and suits fine layered work on panel. Medieval and Early Renaissance altarpieces mostly use tempera; its surface is not thick like oil but like luminous skin.
 
-**步骤**
+**Steps**
 
 - Mix pigment powder with egg emulsion.
 - Paint thin layers on a gessoed panel.
 - Combine gold leaf with tempera to make the light of an icon.
+
+**A further layer**
+
+Egg emulsion fixes the pigment to the board and is water-fast once dry; fine hatching builds a transparent, solid effect.
+
+**Materials and conditions**
+
+Pigment powder, yolk, a little water or vinegar, gessoed panel, fine soft brush; mix only a little at a time.
+
+**FAQ**
+
+- Coats too thick crack as they dry.
+- Wet-blending with oil habits drags the strokes.
+- An under-prepared ground lets colour float.
+
+**Exercise**
+
+Paint a sphere on a gessoed board with cross-hatching only, no flat wash, and watch density become tone.

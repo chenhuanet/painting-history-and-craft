@@ -21,7 +21,16 @@ title_en: Cubism
 
 ---
 ## English
-
 **Definition**
 
 Objects broken into facets from several viewpoints.
+
+Cubism, developed by Picasso and Braque in the early twentieth century, breaks objects into facets seen from several viewpoints and recombines them on a plane. Analytic Cubism used few colours, building structure from interlocking planes and short strokes; Synthetic Cubism added collage, letters and found materials. It is not "drawn crooked"; it refuses single-point perspective. When looking at a Cubist work, find the recognisable fragments first, the table edge, the rim of a glass, a piece of a face, then see how they are reassembled into one space.
+
+For early Analytic Cubism, find a guitar or a cup first, then trace how many pieces it is broken into and from which angles they return.
+
+For Synthetic Cubism, notice the letters and woodgrain paper, which paste "reality" straight into the picture.
+
+**Historical context**
+
+Cubism drew on Iberian sculpture and African masks, and formed in Paris between 1907 and 1914. Analytic Cubism sought simultaneous viewpoints beyond the single eye; Synthetic Cubism set paper, newspaper and paint side by side, directly challenging the idea that painting must imitate by hand, and paving the way for collage and conceptual art.

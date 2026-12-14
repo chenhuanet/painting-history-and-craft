@@ -40,23 +40,30 @@ work: wood-american-gothic-1930
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why do two farmers stand before a Gothic window?
 
-**论点**
+**Argument**
 
 Wood places a man and woman before an Iowa farmhouse, he with a pitchfork, she in an apron, a pointed Gothic window behind. Their expressions are stiff, shaped by local morality; the Gothic window transplants a European architectural sign into rural America.
 
-**背景**
+**Background**
 
 Oil on canvas, 1930, Art Institute of Chicago. It later became an icon of American regionalism.
 
-**观看**
+**Viewing**
 
 The pitchfork: what angle does it make with the window? Faces: at whom do they look? The window: why Gothic on a farmhouse?
 
-**为什么**
+**Why**
 
 The painting is less a portrait of farmers than a portrait of a myth about rural America.
+
+**Creative context**
+
+In the Depression Wood painted neighbours against a familiar farmhouse; the name became the label for this rural image.
+
+**Viewing**
+
+Three parallel verticals - fork, window frame, figure - turn the people into architecture.

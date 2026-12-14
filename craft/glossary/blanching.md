@@ -21,7 +21,16 @@ title_en: Blanching
 
 ---
 ## English
-
 **Definition**
 
 Varnish turning milky.
+
+Blanching is the phenomenon of a varnish or resin film taking up moisture in a damp environment and turning a semi-transparent white haze after drying. It usually appears on oil paint surfaces, especially thick varnish layers; mild cases only look hazy, severe ones hide the colours. Judge it in raking light: the haze sits on the surface, not inside the paint layer. Do not scrub with a wet cloth or oil it directly; lower the humidity first, and let a conservator treat it with extremely mild solvents. It is not the bloom caused by surface crystallisation.
+
+Blanching recurs; record the humidity swings of the display case before touching solvents, and do not treat it as ordinary surface dirt.
+
+For mild cases, wait a week in low humidity before varnishing; much of the haze retreats on its own.
+
+**Historical context**
+
+Blanching is common in both museums and home collections, usually triggered by sudden cold and damp, varnish framed before fully dry, or volatile materials inside a case. Prevention beats treatment: stable environment, renewing varnish before it ages badly, and fully dryed new paint all lower the risk.

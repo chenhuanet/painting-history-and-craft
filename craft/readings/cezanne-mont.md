@@ -39,23 +39,30 @@ work: cezanne-mont-sainte-victoire-1904
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why paint the same mountain dozens of times?
 
-**论点**
+**Argument**
 
 Cézanne presses mountain, sky and foreground onto one plane with parallel strokes; contour no longer closes, and the mountain seems built from many small facets. Repetition is not copying but recalibrating the distance between eye and object each time.
 
-**背景**
+**Background**
 
 Oil on canvas, 1904, Philadelphia Museum of Art. Mont Sainte-Victoire near Aix was a motif Cézanne painted repeatedly.
 
-**观看**
+**Viewing**
 
 The strokes: description or construction? The sky: why the same touch as the mountain? The foreground: which is farther, tree or mountain?
 
-**为什么**
+**Why**
 
 The series does not accumulate a final likeness; it exposes how seeing is built stroke by stroke.
+
+**Background**
+
+Dozens of versions span his later career; repetition approaches the structure, not a single moment.
+
+**Viewing**
+
+Ask what each stroke builds, not whether it resembles.

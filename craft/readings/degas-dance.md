@@ -40,23 +40,30 @@ work: degas-dance-class-1874
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why does a ballet rehearsal look like a casual glimpse backstage?
 
-**论点**
+**Argument**
 
 Degas scatters dancers across the rehearsal room: tying shoes, rubbing feet, yawning, waiting for instructions, with only a few actually dancing. The frame crops figures at the right and the floor takes a large empty area; elegance is postponed and labour brought forward.
 
-**背景**
+**Background**
 
 Oil on canvas, 1874, Musée d'Orsay, Paris. Degas had access to the opera's wings and rehearsal rooms.
 
-**观看**
+**Viewing**
 
 The floor: why so much emptiness? Actions: who works, who rests? The frame: who is cut off?
 
-**为什么**
+**Why**
 
 The painting refuses the stage picture and shows the repeated labour that makes the stage possible.
+
+**Creative context**
+
+Degas returned to ballet all his life and found the wings more honest than the stage; his snapshot cropping echoes photography and later film language.
+
+**Viewing**
+
+Count the actions: labour takes most of the picture.

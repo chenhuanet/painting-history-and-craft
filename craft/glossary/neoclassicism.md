@@ -21,7 +21,16 @@ title_en: Neoclassicism
 
 ---
 ## English
-
 **Definition**
 
 A return to Greek and Roman reason and order.
+
+Neoclassicism is the European style from the mid-eighteenth to the early nineteenth century: against Rococo lightness, back to Greek and Roman order, symmetry and heroic subject. Winckelmann's "noble simplicity and quiet grandeur" shaped the painters; David and Ingres placed drawing above colour. It is not copying antiquity; ancient form serves the politics and morality of its own time. Watch the clarity of contour and the flat structure of the picture.
+
+Neoclassicism was not pure revival: David used ancient heroes to serve the Revolution, while Ingres pulled classical form toward decoration; separate the politics from the form.
+
+Neoclassical contours are hard and colour relatively flat; in a print it can look overexposed, but the originals are like that.
+
+**Historical context**
+
+Neoclassicism is directly tied to the Pompeian excavations: Herculaneum and Pompey opened in 1748, and Winckelmann published History of Art in Antiquity in 1755, raising classical taste into scholarship. The French Revolution turned it into political language, giving David his citizens of the republic, while Ingres pushed the same language toward a purer ideal of drawing.

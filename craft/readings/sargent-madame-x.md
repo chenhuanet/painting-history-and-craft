@@ -40,23 +40,30 @@ work: sargent-madame-x-1884
 ---
 
 ## English
-
-**问题**
+**Question**
 
 Why did a slipping strap cause a scandal?
 
-**论点**
+**Argument**
 
 Sargent poses Madame X in profile, chin high, one strap slipping from her shoulder. The stance is both arrogant and fragile, skin glowing against black satin; the Paris Salon read not fashion but insubordination.
 
-**背景**
+**Background**
 
 Oil on canvas, 1884, Metropolitan Museum of Art, New York. The sitter was the socialite Virginie Gautreau.
 
-**观看**
+**Viewing**
 
 The strap: where does it stop? The face: why so high? The skin: how does it answer the black dress?
 
-**为什么**
+**Why**
 
 The scandal was about a woman who refused to be looked at safely; the strap made that refusal visible.
+
+**Creative context**
+
+Refused at the 1884 Salon, the portrait became a textbook of colour; the model was drawn into public dispute.
+
+**Viewing**
+
+The only bright note is the skin; all weight is pressed on her, and she holds her chin high.

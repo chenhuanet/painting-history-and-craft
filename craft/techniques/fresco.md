@@ -50,13 +50,30 @@ title_en: Fresco
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Fresco is painted onto wet lime plaster with mineral pigments; the colour sets with the wall. It cannot be easily revised, so the painter must decide composition, colour and modelling in one go. Fresco therefore carries an irrevocable decisiveness.
 
-**步骤**
+**Steps**
 
 - Spread fresh lime plaster and paint while it is still wet.
 - Pigment penetrates the wall and becomes part of it when dry.
 - Only one 'giornata' can be painted per day; seams remain visible.
+
+**A further layer**
+
+The colour becomes part of the wall as the lime carbonises; each giornata must be finished within one day, and the seams survive with the surface.
+
+**Materials and conditions**
+
+Slaked lime, fine sand, alkali-resistant mineral pigments, lime water, trowel, coarse cloth or straw.
+
+**FAQ**
+
+- Painting on dry plaster leaves the pigment floating.
+- A patch too large for one day leaves dried edges.
+- Alkali-sensitive pigments discolour within months.
+
+**Exercise**
+
+Make a 20 cm lime board, paint a single-tone sphere, and record the working window.

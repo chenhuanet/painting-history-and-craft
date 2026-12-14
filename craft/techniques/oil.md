@@ -52,13 +52,30 @@ title_en: Oil painting
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Oil painting binds pigment with oil. It dries slowly, allowing repeated glazing, revision and thick build-up. It can paint glassy skin and yellow thick enough to cast a shadow. The North pushed it to an extreme in the fifteenth century; Venice turned it into a drama of colour.
 
-**步骤**
+**Steps**
 
 - Lay in a thin underpainting.
 - Build transparent glazes so light reflects from below.
 - Finish with thick highlights at the brightest points.
+
+**A further layer**
+
+The long gift is slow drying and reworkability: colour can be mixed wet or covered dry, but fat-over-lean cannot be reversed or the surface wrinkles.
+
+**Materials and conditions**
+
+Oil paint, linseed or walnut oil, volatile solvent, hog or nylon brushes, a knife, primed canvas or panel.
+
+**FAQ**
+
+- Over-oiled lower layers over poor-drying pigments.
+- Repeated dragging turns colour to dirty grey.
+- Too thick at once dries outside before inside.
+
+**Exercise**
+
+Paint the same still life on three boards: one pass, two layers, three layers, then compare depth and edge control.

@@ -49,13 +49,30 @@ title_en: Impasto
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Impasto piles paint on the canvas, leaving the thickness and shadow of the stroke. It makes painting a tactile object: you see the speed of the wrist, the direction of pressure, even the weight of paint.
 
-**步骤**
+**Steps**
 
 - Load the brush or knife with thick paint.
 - Apply quickly and keep the edge.
 - Do not smooth it out; let the thickness speak.
+
+**A further layer**
+
+Ridges, valleys and piles cast small shadows under side light; Rembrandt and Van Gogh concentrate impasto at the highlights or the heaviest emotion, never across the whole surface.
+
+**Materials and conditions**
+
+Shape-holding oil or acrylic, stiff brushes, a knife, and a ground strong enough to carry heavy layers.
+
+**FAQ**
+
+- Thick everywhere loses weight and cracks.
+- Pressing thick paint onto an un dry layer drags colour into sludge.
+- Texture without form or light.
+
+**Exercise**
+
+Paint a monochrome apple: thin at the light, medium at the shadow, thickest at the highlight.

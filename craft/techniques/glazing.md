@@ -48,13 +48,30 @@ title_en: Glazing
 ---
 
 ## English
-
-**摘要**
+**Summary**
 
 Glazing applies a transparent colour over a dry layer so light passes through and reflects from below. It is like placing coloured glass over the picture: skin glows, shadows deepen, colour becomes more complex than direct mixing.
 
-**步骤**
+**Steps**
 
 - Paint the underpainting lighter and warmer than the target.
 - Wait until dry, then apply transparent colour.
 - Repeat until colour seems to glow from inside.
+
+**A further layer**
+
+Glazing changes temperature and depth, not the shape; a successful glaze still shows the brushwork beneath.
+
+**Materials and conditions**
+
+Transparent or semi-transparent oils, a slow-drying medium, a soft brush; the underlayer must be fully dry or the colour drags.
+
+**FAQ**
+
+- Glazing an undry layer smears the colour.
+- Too thick a glaze becomes opaque.
+- Too many layers turn the picture murky.
+
+**Exercise**
+
+On a dry grey sphere, glaze warm red and cool blue once each and compare the temperature shift.
