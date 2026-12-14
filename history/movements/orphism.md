@@ -3,7 +3,8 @@ id: orphism
 collection: movements
 source_module: paint-history/movements.py;movements_v2.py
 title_zh: 俄耳甫斯主义
-title_en: Orphism---
+title_en: Orphism
+---
 
 ## 中文
 

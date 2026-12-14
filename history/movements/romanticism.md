@@ -23,7 +23,8 @@ artists:
 - 艾瓦佐夫斯基
 chapter: 06-reason-and-storm
 title_zh: 浪漫主义
-title_en: Romanticism---
+title_en: Romanticism
+---
 
 ## 中文
 

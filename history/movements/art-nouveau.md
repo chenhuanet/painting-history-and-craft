@@ -11,7 +11,8 @@ artists:
 - 古斯塔夫·克里姆特
 chapter: 17-modernism-fracture
 title_zh: 新艺术运动
-title_en: Art Nouveau---
+title_en: Art Nouveau
+---
 
 ## 中文
 

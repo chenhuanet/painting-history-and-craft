@@ -12,7 +12,8 @@ artists:
 - 王希孟
 chapter: 01-line-awakening
 title_zh: 北宋青绿山水
-title_en: Northern Song blue-green landscape---
+title_en: Northern Song blue-green landscape
+---
 
 ## 中文
 

@@ -3,7 +3,8 @@ id: portrait-outside-academy
 collection: movements
 source_module: paint-history/movements.py;movements_v2.py
 title_zh: 学院之外的肖像
-title_en: Portrait Outside the Academy---
+title_en: Portrait Outside the Academy
+---
 
 ## 中文
 

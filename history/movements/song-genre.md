@@ -15,7 +15,8 @@ artists:
 - 马远
 chapter: 01-line-awakening
 title_zh: 北宋风俗画
-title_en: Northern Song genre painting---
+title_en: Northern Song genre painting
+---
 
 ## 中文
 

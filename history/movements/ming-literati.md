@@ -13,7 +13,8 @@ artists:
 - 沈周
 chapter: 15-ming-qing-literati
 title_zh: 吴门文人画
-title_en: Wu School Literati Painting---
+title_en: Wu School Literati Painting
+---
 
 ## 中文
 

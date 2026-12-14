@@ -3,7 +3,8 @@ id: suprematism
 collection: movements
 source_module: paint-history/movements.py;movements_v2.py
 title_zh: 至上主义
-title_en: Suprematism---
+title_en: Suprematism
+---
 
 ## 中文
 

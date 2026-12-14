@@ -17,7 +17,8 @@ artists:
 - 安格尔
 chapter: 06-reason-and-storm
 title_zh: 新古典主义
-title_en: Neoclassicism---
+title_en: Neoclassicism
+---
 
 ## 中文
 

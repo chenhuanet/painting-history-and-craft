@@ -12,7 +12,8 @@ artists:
 - 俵屋宗达
 chapter: 16-japan-south-asia
 title_zh: 琳派
-title_en: Rinpa---
+title_en: Rinpa
+---
 
 ## 中文
 

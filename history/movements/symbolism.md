@@ -17,7 +17,8 @@ artists:
 - 克里姆特
 chapter: 10-inner-theatre
 title_zh: 象征主义
-title_en: Symbolism---
+title_en: Symbolism
+---
 
 ## 中文
 

@@ -3,7 +3,8 @@ id: american-regionalism
 collection: movements
 source_module: paint-history/movements.py;movements_v2.py
 title_zh: 美国地域主义
-title_en: American Regionalism---
+title_en: American Regionalism
+---
 
 ## 中文
 

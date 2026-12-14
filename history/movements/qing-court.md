@@ -3,7 +3,8 @@ id: qing-court
 collection: movements
 source_module: paint-history/movements.py;movements_v2.py
 title_zh: 清代宫廷绘画
-title_en: Qing Court Painting---
+title_en: Qing Court Painting
+---
 
 ## 中文
 

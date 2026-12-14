@@ -19,7 +19,8 @@ artists:
 - 布歇
 chapter: 05-pleasure-and-enlightenment
 title_zh: 洛可可
-title_en: Rococo---
+title_en: Rococo
+---
 
 ## 中文
 

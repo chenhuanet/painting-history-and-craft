@@ -16,7 +16,8 @@ artists:
 - 倪瓒
 chapter: 12-mountains-and-scrolls
 title_zh: 元代文人山水
-title_en: Yuan Literati Landscape---
+title_en: Yuan Literati Landscape
+---
 
 ## 中文
 

@@ -3,7 +3,8 @@ id: aestheticism
 collection: movements
 source_module: paint-history/movements.py;movements_v2.py
 title_zh: 唯美主义
-title_en: Aestheticism---
+title_en: Aestheticism
+---
 
 ## 中文
 

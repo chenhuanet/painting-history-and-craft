@@ -113,6 +113,27 @@ updated: '2026-12-01'
 
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
+**代表作品**
+
+- 《孟特芳丹的回忆》（1864，巴黎奥赛博物馆藏）：湖边清晨，树影与光被画成银灰的呼吸。
+- 《纳尔尼桥》（约1826，卢浮宫藏）：意大利废墟与桥拱，记忆组织的典型。
+- 《威尼斯：朱代卡岛》（1880年前后，卢浮宫藏）：晚期水城风景，光比色更重要。
+
+**背景与影响（续）**
+
+他早年学画于巴黎，两次长途赴意大利写生，把古代废墟与阿尔班山丘画成记忆中的风景；生前以素描与水彩谋生，油画反而安静。他的银灰调与轻柔笔触被印象派继承，莫奈、毕沙罗都学过他的雾；晚年的人物画则被象征主义者重新珍视。
+
+**说明（续）**
+
+看他的树：边缘不硬，像被空气包住；远山不是背景，而是一层呼吸。风景因此像在呼吸，而不是被镜头切下来。
+
+**来源**
+
+- 奥赛博物馆与卢浮宫藏品著录
+- 柯罗书信与笔记相关版本
+- 19世纪法国风景画通论
+
+
 ## English
 
 Corot travelled between France and Italy, painting Roman ruins, French woods and Venice. His silver-grey tones and soft touch influenced the Impressionists; late in life he also painted young women reading or playing music, quiet to the point of absence.

@@ -17,7 +17,8 @@ artists:
 - 牧溪
 chapter: 01-line-awakening
 title_zh: 北宋山水
-title_en: Northern Song landscape---
+title_en: Northern Song landscape
+---
 
 ## 中文
 

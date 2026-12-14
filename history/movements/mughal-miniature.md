@@ -16,7 +16,8 @@ artists:
 - 达萨万塔
 chapter: 16-japan-south-asia
 title_zh: 莫卧儿细密画
-title_en: Mughal Miniature---
+title_en: Mughal Miniature
+---
 
 ## 中文
 

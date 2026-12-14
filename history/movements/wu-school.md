@@ -3,7 +3,8 @@ id: wu-school
 collection: movements
 source_module: paint-history/movements.py;movements_v2.py
 title_zh: 吴门画派
-title_en: Wu School---
+title_en: Wu School
+---
 
 ## 中文
 

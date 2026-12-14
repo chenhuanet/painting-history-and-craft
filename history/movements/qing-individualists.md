@@ -3,7 +3,8 @@ id: qing-individualists
 collection: movements
 source_module: paint-history/movements.py;movements_v2.py
 title_zh: 清初个性派
-title_en: Early Qing Individualists---
+title_en: Early Qing Individualists
+---
 
 ## 中文
 

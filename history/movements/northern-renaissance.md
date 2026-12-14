@@ -20,7 +20,8 @@ artists:
 - 老彼得·勃鲁盖尔
 chapter: 03-northern-mirror
 title_zh: 北方文艺复兴
-title_en: Northern Renaissance---
+title_en: Northern Renaissance
+---
 
 ## 中文
 

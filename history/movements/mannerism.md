@@ -17,7 +17,8 @@ artists:
 - 布龙齐诺
 chapter: 02-from-divine-to-human
 title_zh: 矫饰主义
-title_en: Mannerism---
+title_en: Mannerism
+---
 
 ## 中文
 

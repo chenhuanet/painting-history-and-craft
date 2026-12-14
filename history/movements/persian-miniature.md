@@ -17,7 +17,8 @@ artists:
 - 阿米尔·哈利勒
 chapter: 16-japan-south-asia
 title_zh: 波斯细密画
-title_en: Persian Miniature---
+title_en: Persian Miniature
+---
 
 ## 中文
 

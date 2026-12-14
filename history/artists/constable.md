@@ -113,6 +113,23 @@ updated: '2026-12-01'
 
 如果只打算细看一张，挑画面里有人物、且人物没有看镜头的那张。早期摄影的许多信息不在构图上，而在被拍者站着、等着、准备离开的那几秒里；姿势的僵硬，往往正是曝光时间留下的痕迹。
 
+**代表作品**
+
+- 《干草车》（1821，伦敦国家美术馆藏）：萨福克干草车渡过浅滩，1824年巴黎沙龙金奖。
+- 《弗拉特福米尔》（1819，伦敦国家美术馆藏）：磨坊、水闸与云影，英国风景画的里程碑。
+- 《视景》系列（1802年前后，维多利亚与阿尔伯特博物馆藏）：早期油画速写，云与天气的实验。
+
+**背景与影响（续）**
+
+他生于萨福克郡乡村教区牧师家庭，一生在埃塞克斯与萨福克的田野、磨坊和干草车之间写生，后来成为英国皇家学院成员，却在法国更受推崇：《干草车》在巴黎沙龙获奖后，德拉克洛瓦与巴比松画派把他的天空当作解放。他的「白漆技法」与速写式用笔，直接通向印象派对光与空气的追逐。
+
+**来源**
+
+- 伦敦国家美术馆藏品著录
+- 康斯太勃尔书信集相关版本
+- 英国风景画通论（如约翰·罗斯金论康斯太勃尔）
+
+
 ## English
 
 Constable refused to seek an ideal landscape in Italy and stayed with his native Suffolk. Quick oil sketches recorded cloud and weather, turning landscape from backdrop into a damp presence; he was more admired in France than at home during his lifetime.

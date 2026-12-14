@@ -3,7 +3,8 @@ id: de-stijl
 collection: movements
 source_module: paint-history/movements.py;movements_v2.py
 title_zh: 风格派
-title_en: De Stijl---
+title_en: De Stijl
+---
 
 ## 中文
 
