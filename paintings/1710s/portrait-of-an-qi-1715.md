@@ -83,10 +83,9 @@ description_zh: 肖像中的人物安岐是来自朝鲜的第二代盐商。他�
 description_en: An Qi, the subject of the portrait, was a second-generation salt merchant from Korea. He used part of his wealth to collect art.
 note: |-
   一幅1715年的中国纸本设色立轴：《安琪肖像》，画心122×53.6厘米，装裱后通高约259.7厘米。记录署名王翬、涂洛、楊晉——王翬为清初画坛正统领袖，楊晉为其弟子；克利夫兰艺术博物馆以 John L. Severance 基金入藏，CC0 开放。
-  
   源站著录点出了画中人：安岐是来自朝鲜的第二代盐商，他用自己财富的一部分来收藏艺术品——安岐正是清代著名的收藏家与鉴赏家，这幅立轴是他的容像。肖像不只是记录长相：服饰、坐姿与陈设共同安排一个人如何被看见，收藏家的身份尤其需要被画出来。画面细节以著录为准。
-  
   看这幅像先读衣饰与坐姿的规制——容像的程式越严格，身份越要强调；再找画面里的文人陈设，那才是画中人真正想被记住的部分。
+  补充：画面为安琪肖像，纸本设色的人物立轴构成主体；观看时先找人物的位置，再看衣纹的处理。
 note_en: 'An Qi, the subject of the portrait, was a second-generation salt merchant from Korea. He used part of his wealth to collect art.
 
 

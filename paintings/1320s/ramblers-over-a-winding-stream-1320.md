@@ -83,10 +83,9 @@ description_zh: 这幅册页是罗钦顺为数不多的存世画作之一。
 description_en: This album leaf is one of few surviving paintings by Luo Zichuan.
 note: |-
   一幅约 1330 年前的绢本水墨册页：漫步者穿过蜿蜒溪谷。记录署名羅稚川（源注又作罗钦顺），画心仅 24.5×25.2 厘米，现藏克利夫兰艺术博物馆，经 John Huntington Art and Polytechnic Trust 捐赠入藏，以 CC0 开放。
-  
   源注点出它的分量：这是画家为数不多的存世画作之一。册页是书画装裱的最小单位——一页一景，便于把玩与收藏；宋元以来文人以册页题咏往来，画面小而信息密。溪谷、行旅与水墨的干湿浓淡在这类小画里被压缩到极致，一笔一墨都没有回旋余地。
-  
   看这类册页先凑近看笔触的起止：绢本的墨色边缘比纸本更锐利，干湿之间的过渡也更果断——这是材质给观看方式的第一个提示。
+  补充：画面为漫步者穿过蜿蜒溪谷，绢本水墨册页的构图构成主体；观看时先找人物的位置，再看溪谷的走向。
 note_en: 'This album leaf is one of few surviving paintings by Luo Zichuan.
 
 

@@ -83,10 +83,9 @@ description_zh: 这幅作品以细腻的墨线和层次分明的晕染，栩栩�
 description_en: With a fine ink line and graded wash, the life-like depiction of these swiftly moving carp is representative of the high quality of works by Liu Jie, a Ming dynasty court painter k
 note: |-
   一幅明代（1368–1644）绢本设色：跃鲤图。源注著录：以细腻的墨线与层次分明的晕染，描绘游动迅捷的鲤鱼，体现明代宫廷画家的超高水准。记录署名劉節，画心 140.5×83.7 厘米，连同轴头通高 226×109.5 厘米，现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，以 CC0 开放。
-  
   鲤在中华文化里是「跃龙门」的主角：传说黄河鲤鱼登龙门则化为龙，鲤因此成为科举登第、士人进取的符号。以鲤入画自宋代已有，明代宫廷绘画更把这一题材做成规整的吉意图像——墨线勾鳞、层层晕染，水纹与鱼身互相生发。
-  
   看这幅画先找鱼鳞的墨线：细腻到每一片鳞都是一个独立的椭圆，这是宫廷画的功夫；再看晕染的层次——水在鱼身周围不是背景，而是被画出来的「场」。
+  补充：画面为跃鲤图，绢本设色的鲤鱼与墨线构成主体；观看时先找鱼的动势，再看晕染的层次。
 note_en: 'With a fine ink line and graded wash, the life-like depiction of these swiftly moving carp is representative of the high quality of works by Liu Jie, a Ming dynasty court painter k
 
 

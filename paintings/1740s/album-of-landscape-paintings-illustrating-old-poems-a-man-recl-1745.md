@@ -83,10 +83,9 @@ description_zh: 《山水画册：古诗意境》：倚坐观景图，1745年。
 description_en: 'Album of Landscape Paintings Illustrating Old Poems: A Man Reclining and Enjoying the View, 1745. Hua Yan (Chinese, 1682–c. 1765).'
 note: |-
   一册1745年的中国纸本设色册页：《仿古诗意册页：倚石观泉图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦（中国，1682–约1765）作《山水画册：古诗意境》之倚坐观景图；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
-  
   倚石观泉是文人册页的常景：高士倚坐于石，听泉看水，画面把「仁者乐山、智者乐水」的古典理想画成一个具体的午后。华喦的山水以松秀见长，人物虽细而不弱。仿古诗意意味着画面另有所本——或取诗意、或袭古人笔意，册页把两种传统叠在一开之间。画面细节以著录为准。
-  
   看这开先找泉声的画法：水在画上是看不见的，全凭石头的位置与人物侧耳的姿态「制造」声音；再看人物衣纹的松笔——华喦的人物画以简胜。
+  补充：画面为倚石观泉的士人与山石泉流，设色清淡；观看时先找水的走向与士人的位置，再看石块的皴法。
 note_en: 'Album of Landscape Paintings Illustrating Old Poems: A Man Reclining and Enjoying the View, 1745. Hua Yan (Chinese, 1682–c. 1765).
 
 

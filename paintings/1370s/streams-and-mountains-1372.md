@@ -83,10 +83,9 @@ description_zh: 与元末明初的许多文人一样，徐贲也深陷王朝更�
 description_en: Like many literati of the late Yuan and early Ming dynasties, Xu Ben was entangled with the perils of dynastic change as well as the ups and downs of his official career.
 note: |-
   一幅 1372 年的纸本水墨山水：山川。源注著录：与元末明初的许多文人一样，徐贲也深陷王朝更迭的动荡与仕途沉浮的困扰之中。画心 92.2×37.6 厘米，连同裱件 228×54.5 厘米，现藏克利夫兰艺术博物馆，经 A. Dean Perry 夫人遗赠入藏，以 CC0 开放。
-  
   徐贲（1335–1393）是元末明初「北郭十友」之一，明初曾入仕，后受牵累而死——他的山水因此带着「乱世安放」的意味。元明易代之际，文人画家把山水当作可以居住的精神领土：山川不是风景，是处世的姿态。
-  
   看这幅画先看构图的经营：窄长的画心（92×37 厘米）迫使山势纵向生长，水脉与山脊平行而下——这是元末明初文人画「以书入画」的章法，画如立轴上的字，气脉要贯。
+  补充：画面为山川图，纸本水墨的山水构成主体，文人画意；观看时先找山势的走向，再看水面的留白。
 note_en: 'Like many literati of the late Yuan and early Ming dynasties, Xu Ben was entangled with the perils of dynastic change as well as the ups and downs of his official career.
 
 

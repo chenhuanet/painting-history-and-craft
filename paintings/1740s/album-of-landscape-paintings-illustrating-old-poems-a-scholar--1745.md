@@ -83,10 +83,9 @@ description_zh: 华岩是“扬州八怪”之一，他拒绝接受正统的绘�
 description_en: Hua Yan is one of the Eight Eccentrics of Yangzhou, who rejected Orthodox ideas about painting.
 note: |-
   一册1745年的中国纸本设色册页：《古诗为画册：书案旁侍童研墨图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。记录署名華喦——源站著录：扬州八怪之一，拒绝接受正统的绘画观念；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
-  
   书案旁研墨的场景是文人画里「书画本身」的镜像：士人执笔，侍童研墨，画画的动作被画成画面内容——画者在画自己如何作画，这一开因此具有自况意味。册页题材取自古诗意境，华喦以松秀的笔墨处理书斋小景，案头器物虽细而不板。画面细节以著录为准。
-  
   看这开先找研墨的手与执笔的手：两只手的分工就是画面的叙事；再看案上笔砚的摆置——文房清供的位置，透露画者的趣味与身份想象。
+  补充：画面为书案旁侍童研墨的场景，文房器具与人物动作清晰；观看时先找案上文具，再看人物姿态的呼应。
 note_en: 'Hua Yan is one of the Eight Eccentrics of Yangzhou, who rejected Orthodox ideas about painting.
 
 

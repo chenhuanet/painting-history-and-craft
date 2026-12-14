@@ -83,10 +83,9 @@ description_zh: 这幅山水画展现了中国画的传统性：虽然笔法新�
 description_en: 'This landscape illustrates the traditionalism of Chinese painting: while the brush manner is novel, the composition is based on early Song dynasty (960-1127) models.'
 note: |-
   一幅 1366 年的绢本水墨山水：罗浮樵夫。源注著录：笔法新颖，构图仍以早期宋代（960–1127）范本为基础。画心 107.2×53.6 厘米，连同轴头通高 253.5×88.7 厘米，记录署名陳汝言——元末明初的画家——现藏克利夫兰艺术博物馆，经 A. Dean Perry 夫人捐赠入藏，以 CC0 开放。
-  
   罗浮是岭南名山，道教与隐逸传统深厚；樵夫在山水谱系里是「不入世」的符号——以砍柴为业、不事王侯，等于把许由、孙登的故事搬到山里。这件作品正处在「师宋人而自出机杼」的转折点上：构图还站在宋代全景山水的骨架上，笔性已经向元的疏朗松动。
-  
   看这幅画先分两层：宋代的「骨架」（主峰、近树、远山的三段式）与元代的「笔性」（干笔、疏皴）——一件作品里的两个时代，看画就是看它们如何共存。
+  补充：画面为罗浮樵夫，绢本水墨的山水与人物构成主体；观看时先找樵夫的位置，再看山石的构图。
 note_en: 'This landscape illustrates the traditionalism of Chinese painting: while the brush manner is novel, the composition is based on early Song dynasty (960-1127) models.
 
 

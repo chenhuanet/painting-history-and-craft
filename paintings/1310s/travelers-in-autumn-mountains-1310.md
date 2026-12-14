@@ -83,10 +83,9 @@ description_zh: 画家的款识大多已被刮掉，因此只有“盛”字清�
 description_en: Most of the signature of the artist has been scraped away, so that only the character "Sheng" is legible.
 note: |-
   一幅约 1300–1350 年间的绢本设色山水：秋山之中行旅往来。记录署名盛懋——元末活跃于嘉兴一带的职业画家——画心仅 24.4×26.5 厘米，现藏克利夫兰艺术博物馆，经 Severance A. Millikin 夫妇捐赠入藏，以 CC0 开放。
-  
   源注留下一个耐人寻味的细节：画家的款识大多已被刮掉，如今只有「盛」字清晰可辨。款识被刮在传世书画里并不罕见——或是重装时裁损，或是后人意图改变归属，无论哪种，都让今天的署名只能靠残字与画风推定。盛懋传世作品不多，这件小画因此更显珍贵。
-  
   秋山行旅是宋代以来最成熟的山水母题：山脚路径、溪桥、行人与驮夫构成可游可居的空间。看这幅画先顺着被刮掉款识的位置找——残存的「盛」字与画面一起，构成这件作品身份的两层证据。
+  补充：画面为秋山行旅，绢本设色的行旅与秋山构成主体；观看时先找行旅的位置，再看山势的层叠。
 note_en: 'Most of the signature of the artist has been scraped away, so that only the character "Sheng" is legible.
 
 

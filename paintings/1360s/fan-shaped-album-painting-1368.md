@@ -83,10 +83,9 @@ description_zh: 扇形册页画，1368–1644年。范宽（中国，活跃于�
 description_en: 'Fan-shaped Album Painting, 1368–1644. Copy after Fan Kuan (Chinese, active c. 990–c. 1030). Ink and slight color on silk; overall: 27.9 x 23 cm (11 x 9 1/16 in.).'
 note: |-
   一幅扇形册页：绢本水墨设色的山水小景。记录署名范寬——源注著录其活跃于约 990–1030 年的北宋山水大师——作品被归入 1368–1644 年（明代）名下，整体 27.9×23 厘米，现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，以 CC0 开放。
-  
   这里有一个值得注意的归属层叠：范寬是北宋初人，与李成、关同并称「北宋三家」，以关陕山水的雄强著称；此件却系于明代名下，说明它是后世托名或风格摹本——书画史上的「范宽」既是一个画家，也是一个被不断仿写的符号。扇形册页是宋元明以来最便携的山水载体，一扇一景。
-  
   看这幅画先找「仿」的痕迹：明代画家学范寬，学的是他的山形与皴意，但笔性终究不同——看画先看笔的迟速，时代藏在手腕里。
+  补充：画面为扇形册页山水小景，绢本水墨的扇形构图构成主体；观看时先找扇形的边界，再看山水的布局。
 note_en: 'Fan-shaped Album Painting, 1368–1644. Copy after Fan Kuan (Chinese, active c. 990–c. 1030). Ink and slight color on silk; overall: 27.9 x 23 cm (11 x 9 1/16 in.).
 
 

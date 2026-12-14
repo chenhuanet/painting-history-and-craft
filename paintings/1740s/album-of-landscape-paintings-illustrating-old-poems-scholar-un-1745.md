@@ -83,10 +83,9 @@ description_zh: 《古诗图册·松下高士》，1745年。华岩（中国，1
 description_en: 'Album of Landscape Paintings Illustrating Old Poems: Scholar under a Pine Tree, 1745. Hua Yan (Chinese, 1682–c. 1765).'
 note: |-
   一册1745年的中国纸本设色册页：《古诗为画册：松下高士图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦（中国，1682–约1765）作《古诗图册·松下高士》，1745年；此册属《古诗为画册》系列，克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
-  
   松下高士是人物山水的经典配置：松为百木之长，岁寒后凋，高士在松下独坐或漫步，画面即把「君子」的比喻具象化。册页以古诗意为本，此开是其中一景：松树的姿态由画师定格，人物被安置在树荫与留白之间。华喦的人物虽小，却是全开的中心。画面细节以著录为准。
-  
   看这开先读松：树干的方向与松针的层次决定画面的骨；再找高士的位置——他坐在画面的哪条线上，决定了观者的视线往哪里走。
+  补充：画面为松下高士小景，松干与高士构成主体；观看时先找松枝的走向，再看高士的位置与神态。
 note_en: 'Album of Landscape Paintings Illustrating Old Poems: Scholar under a Pine Tree, 1745. Hua Yan (Chinese, 1682–c. 1765).
 
 

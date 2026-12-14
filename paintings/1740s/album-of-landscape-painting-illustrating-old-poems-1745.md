@@ -83,10 +83,9 @@ description_zh: 华岩是“扬州八怪”之一，他摒弃了正统的绘画�
 description_en: Hua Yan is one of the Eight Eccentrics of Yangzhou, who rejected orthodox ideas about painting.
 note: |-
   一册1745年的中国纸本设色山水册页：《古诗为画册》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。记录署名華喦——源站著录：扬州八怪之一，摒弃了正统的绘画观念；克利夫兰艺术博物馆以 Edwin R. 与 Harriet Pelton Perkins 纪念基金入藏，CC0 开放。
-  
   以古诗意为图是文人册页的经典做法：一首诗就是一处景，画家用笔墨把诗翻译成图像，读者在诗与画之间往返。华喦的山水脱化于传统而不守正统谱系，笔致松秀。册页的每一开都可独立成景，合起来又是一次完整的阅读。画面具体开数与逐开内容源站未详注。
-  
   翻这册先找诗与画的对应：题诗的字里行间藏着构图的理由——哪一句是画面重点，哪一句只是背景音；册页的读法是诗画互文，慢翻才有滋味。
+  补充：册页以设色山水配古诗，每开画心不足巴掌大；观看时先找诗句与画面的对应，再看山水小景的构图。
 note_en: 'Hua Yan is one of the Eight Eccentrics of Yangzhou, who rejected orthodox ideas about painting.
 
 

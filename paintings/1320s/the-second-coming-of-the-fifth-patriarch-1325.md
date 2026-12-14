@@ -83,10 +83,9 @@ description_zh: 一个小男孩在母亲的陪同下，双手合十向一位老�
 description_en: A small boy, accompanied by his mother, is closing his hands in greeting to an old monk who has a young attendant standing behind him.
 note: |-
   一幅约十四世纪中叶的纸本水墨：一位老僧与侍者，接见一个由母亲陪同、双手合十行礼的小男孩。记录署名因陀羅，整体 117.3×56.6 厘米，画心 32.7×44.6 厘米，现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
-  
   源注著录的画面关系很清楚：礼拜、陪同与侍立，三种身体姿态构成一场「参见」。禅宗史上「祖师再来」的叙事传统，让这类高僧图像承担了法脉见证的功能。因陀羅是画史上少见的、带着异域音译的名字，这件作品因此在禅宗人物画之外多了一层身份悬念。
-  
   看这幅画先读手势：小男孩合十的双手、老僧的坐姿、侍者的站位——三个人的身体语言构成一场无声的仪式，读图先读姿态。
+  补充：画面为老僧接见小男孩的场景，纸本水墨的人物构成主体；观看时先找人物的位置关系，再看衣纹。
 note_en: 'A small boy, accompanied by his mother, is closing his hands in greeting to an old monk who has a young attendant standing behind him.
 
 

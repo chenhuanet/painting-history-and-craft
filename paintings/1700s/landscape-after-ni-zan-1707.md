@@ -83,10 +83,9 @@ description_zh: 王原祁是康熙皇帝（1662–1722年在位）朝廷的官�
 description_en: Wang Yuanqi, an official in Emperor Kangxi’s (reigned 1662–1722) court, grew up in an artistic family.
 note: |-
   一幅1707年的中国纸本设色山水：《仿倪瓒山水图》，画心80.6×43.8厘米。记录署名王原祁——源站著录：他出生于艺术世家，是康熙皇帝（1662–1722年在位）朝廷的官员；此轴现藏克利夫兰艺术博物馆，以 John L. Severance 基金入藏，CC0 开放。
-  
   倪瓒是元四家之一，以「一河两岸」的简景与干笔皴著称，是后世文人山水推崇备至的典范；王原祁身为清初画坛正统领袖、又身居朝廷，画仿倪瓒既是功课也是立场。设色仿倪在简淡上加一层温润，难在色不掩笔。画面细节以著录为准。
-  
   看这幅画先找构图骨架：倪瓒式的「一河两岸」——近坡、中水、远山，中间大片留白；再看王原祁的积墨层叠与设色的分寸，简与繁、淡与厚之间的拿捏就是鉴定的看点。
+  补充：画面为仿倪瓒山水，设色的折带皴与疏林构成主体；观看时先找坡岸的层次，再看树的疏密。
 note_en: 'Wang Yuanqi, an official in Emperor Kangxi’s (reigned 1662–1722) court, grew up in an artistic family.
 
 

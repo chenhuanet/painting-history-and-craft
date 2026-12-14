@@ -83,10 +83,9 @@ description_zh: 华岩是“扬州八怪”之一，他摒弃了正统的绘画�
 description_en: Hua Yan is one of the Eight Eccentrics of Yangzhou, who rejected orthodox ideas about painting.
 note: |-
   一册1745年的中国纸本设色册页：《仿古诗意册页：牧童》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。记录署名華喦——源站著录：扬州八怪之一，摒弃了正统的绘画观念；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
-  
   牧童是唐宋以来诗歌与绘画共享的母题：借问酒家何处有、牧童遥指杏花村——牛背上的孩子是全诗的眼睛。册页以古诗意为本，华喦把牧童话成山水里的一点生机：人物虽小，却是画面的气眼。扬州八怪的「怪」正在这类不受正统拘束的题材选择上。画面细节以著录为准。
-  
   看这开先找牧童与牛的大小对比：人物点景在山水里是尺度也是戏剧；再看牛的画法——湿墨晕出体积，华喦的牛有毛的质感，这是细功。
+  补充：画面为牧童小景，牛、童与草木构成田园一角；观看时先找牧童与牛的相对位置，再看田埂与草木的用笔。
 note_en: 'Hua Yan is one of the Eight Eccentrics of Yangzhou, who rejected orthodox ideas about painting.
 
 

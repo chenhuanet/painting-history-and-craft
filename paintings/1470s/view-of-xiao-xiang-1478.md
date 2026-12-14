@@ -83,10 +83,9 @@ description_zh: 这幅画描绘了著名的“潇湘八景”主题。我们收�
 description_en: This scene illustrates the famous theme of Eight Views of the Xiao-Xiang River. This subject is also depicted in other paintings in our collection.
 note: |-
   一幅约 1478–1506 年间的纸本设色：《潇湘景观》——著名的「潇湘八景」主题。源注著录：本收藏中还有其他描绘这一主题的作品。画心 26.8×30.6 厘米，现藏克利夫兰艺术博物馆，经 A. Dean Perry 夫人遗赠入藏，以 CC0 开放。
-  
   「潇湘八景」源自宋迪的山水组画与沈括的题咏，到室町时代的日本成为绘画与连歌的流行主题：平沙落雁、远浦归帆、山市晴岚……八个场景共享同一种「水云之间」的调性。贤江祥启这件作品以设色写潇湘，小尺幅（不足三十厘米）说明它是册页或案头把玩之物——八景的传统让「小」与「大」并置：小的是纸，大的是楚地的云水。
-  
   看这幅画先找水与天的交界：潇湘八景的识别度全在「烟水」——画面中景的空白处就是潇湘的烟波。小画看气局，先看留白的位置。
+  补充：画面为潇湘景观，纸本设色的潇湘八景主题构成主体；观看时先找水面的留白，再看岸线的排布。
 note_en: 'This scene illustrates the famous theme of Eight Views of the Xiao-Xiang River. This subject is also depicted in other paintings in our collection.
 
 

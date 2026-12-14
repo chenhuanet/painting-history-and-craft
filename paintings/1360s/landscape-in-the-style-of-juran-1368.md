@@ -83,10 +83,9 @@ description_zh: 左下方的悬岩下有一处极小的伪造款识。
 description_en: There is a tiny apocryphal signature under the overhanging rocks on the lower left side.
 note: |-
   一幅明代（1368–1644）绢本设色山水：巨然风格——巨然是五代北宋初的南方山水大师，与董源并称「董巨」。整体 169.5×105.1 厘米，记录署名劉度，现藏克利夫兰艺术博物馆，经 John Huntington Art and Polytechnic Trust 捐赠入藏，以 CC0 开放。
-  
   源注留下一个诚实的细节：左下方悬岩下有一处极小的伪造款识。书画上的伪款不等于伪作——后世藏家或画商为提升身价而添款，是书画史的常态；这件作品的价值不在「是不是巨然」，而在明代画家如何理解并转译巨然的矾头、长披麻皴与江南湿润的山气。
-  
   看这幅画先找款识的位置——左下角悬岩之下，极小；再看整幅的山：巨然的「矾头」是山顶的一团团小石，那是辨认董巨一脉的指纹。
+  补充：画面为巨然风格山水，绢本设色的长披麻皴与矾头构成主体；观看时先找山体的结构，再看点苔的分布。
 note_en: 'There is a tiny apocryphal signature under the overhanging rocks on the lower left side.
 
 

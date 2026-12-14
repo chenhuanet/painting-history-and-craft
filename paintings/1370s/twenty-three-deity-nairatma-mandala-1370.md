@@ -83,10 +83,9 @@ description_zh: 曼荼罗是觉悟众生世界的图示。这幅曼荼罗描绘�
 description_en: A mandala is a diagram of a realm of enlightened beings. This mandala depicts the palace of Nairatma, who dances in the center.
 note: |-
   一幅约 1375 年的曼荼罗：二十三尊本性空曼荼罗——觉悟众生世界的图示，无我在中央起舞，环绕其宫殿。整体 82.5×72.4 厘米，作者不详（源站未著录），现藏克利夫兰艺术博物馆，经 J. H. Wade Fund 购藏入馆，以 CC0 开放。
-  
   曼荼罗是密教修行的空间地图：中央本尊、四方四门、七重圆轮，每一格都是一层觉悟。无我（本性空）在中央起舞，等于把「空」画成了有情节的场景——这是图像对教义最直接的翻译。这类曼荼罗在灌顶仪式中被展开、观看、再收起，图像本身即是仪轨。
-  
   看这幅曼荼罗先看中心：无我的舞姿是全图唯一「动」的元素，其余诸尊都在各自的格子里静止——动与静的分配就是教义的分配。
+  补充：画面为二十三尊本性空曼荼罗，宫殿与尊神构成主体；观看时先找中央的无我，再看宫殿的布局。
 note_en: 'A mandala is a diagram of a realm of enlightened beings. This mandala depicts the palace of Nairatma, who dances in the center.
 
 

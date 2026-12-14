@@ -83,10 +83,9 @@ description_zh: 在这个场景中，狂风暴雨肆虐村庄，巧妙的构图�
 description_en: In this scene, windswept rain pelting a village captures the power of nature in a masterful composition.
 note: |-
   一幅约 1480–1507 年间的绢本设色：《暴雨中的河畔村庄》。源注著录：狂风暴雨肆虐村庄，巧妙的构图捕捉到了大自然的力量。画心 170.5×103.4 厘米，连同轴头通高 279.6×134.3 厘米，记录署名呂文英，现藏克利夫兰艺术博物馆，经 John L. Severance Fund 入藏，以 CC0 开放。
-  
   暴雨题材在中国画里属于「气象山水」的分支：画的不是风景而是「天气事件」——风的方向、雨的密度、树的俯仰共同构成一场可以被观看的暴风雨。这件作品把风雨画成构图：树与屋的倾斜方向一致，等于用物象画出了风的路径。
-  
   看这幅画先找雨的线：绢本上的雨脚以淡墨斜线铺出，线的角度就是风向。再看人与物的「抗」——暴雨里的人与物都在倾斜，但倾斜的方向是否一致，决定了画面的秩序感。
+  补充：画面为暴雨中的河畔村庄，绢本设色的风雨与村庄构成主体；观看时先找风雨的动势，再看村庄的布局。
 note_en: 'In this scene, windswept rain pelting a village captures the power of nature in a masterful composition.
 
 

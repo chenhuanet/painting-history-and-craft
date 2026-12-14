@@ -83,10 +83,9 @@ description_zh: 华岩是“扬州八怪”之一，他摒弃了正统的绘画�
 description_en: Hua Yan is one of the Eight Eccentrics of Yangzhou, who rejected orthodox ideas about painting.
 note: |-
   一册1745年的中国纸本设色册页：《仿古诗意册页：园圃嬉游》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。记录署名華喦——源站著录：扬州八怪之一，摒弃了正统的绘画观念；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
-  
   园圃嬉游画的是孩童在庭园里的玩耍：扑蝶、捉迷藏、追闹——儿童题材在明清绘画里带着民俗温度，也是「含饴弄孙」的世俗理想。华喦的人物画以灵动著称，孩童的动势最难画：太静则板，太闹则乱。册页以古诗意为本，这一开是把诗句里的天真搬到纸上。画面细节以著录为准。
-  
   看这开先找孩童的动势线：几个孩子的朝向与动作如何构成一个圆圈或三角；再看园圃里的花草——孩童戏于其中，花树既是背景也是游戏场地。
+  补充：画面为园圃嬉游的孩童群像，草木与人物构成热闹场面；观看时先找孩童的位置关系，再看园圃景物的安排。
 note_en: 'Hua Yan is one of the Eight Eccentrics of Yangzhou, who rejected orthodox ideas about painting.
 
 

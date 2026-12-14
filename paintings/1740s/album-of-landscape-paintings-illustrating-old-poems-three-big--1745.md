@@ -83,10 +83,9 @@ description_zh: 《山水画册：古诗意境》：三棵大树，溪畔坐着�
 description_en: 'Album of Landscape Paintings Illustrating Old Poems: Three Big Trees, a Stream with an Old Man Sitting on the Bank, 1745. Hua Yan (Chinese, 1682–c. 1765).'
 note: |-
   一册1745年的中国纸本设色册页：《仿古诗意册页·三株大树，溪边坐一老者》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦（中国，1682–约1765）作《山水画册：古诗意境》，1745年；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
-  
   三株大树与溪边老者，是一个极简的构图命题：树占画幅大半，人被压得很小，坐着，看溪。册页以古诗意为本，这一开的看点在「以少总多」——三棵树就是林，一条溪就是水，老者就是隐。华喦的树以松秀的笔画出，老者点景虽小，位置却是画面的重心。画面细节以著录为准。
-  
   看这开先量比例：树与人的大小差有多大，华喦故意把人画小——那是文人画对自然的姿态；再找溪的走向，水线把视线从树引到老者。
+  补充：画面为三株大树与溪边老者，树冠与溪水构成上下两层；观看时先找树的体量，再看溪边老者的位置。
 note_en: 'Album of Landscape Paintings Illustrating Old Poems: Three Big Trees, a Stream with an Old Man Sitting on the Bank, 1745. Hua Yan (Chinese, 1682–c. 1765).
 
 

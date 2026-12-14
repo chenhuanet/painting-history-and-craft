@@ -83,10 +83,9 @@ description_zh: 《仿古诗意山水册页：观鱼图》，1745年。华岩（
 description_en: 'Album of Landscape Paintings Illustrating Old Poems: Scholar watching Fish, 1745. Hua Yan (Chinese, 1682–c. 1765).'
 note: |-
   一册1745年的中国纸本设色册页：《古诗为画册：观鱼图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦（中国，1682–约1765）作《仿古诗意山水册页：观鱼图》，1745年；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
-  
   观鱼图有一个著名的典故源头：庄子与惠子游于濠梁之上， debate「鱼之乐」——观鱼因此不只是看鱼，而是关于快乐与认知的哲学场景。后世画家画观鱼，常取士人临水、鱼影可数的瞬间：水的透明与鱼的游动全靠留白与淡墨。华喦以设色册页处理这个题材，人物与鱼的大小对比是画面关键。画面细节以著录为准。
-  
   看这开先找水：水在画上是「无笔之笔」——全凭鱼的位置与岸线的走向让人相信水的存在；再看观鱼者的视线方向，那决定画面里谁在看谁。
+  补充：画面为观鱼图，士人临水观鱼，水纹与鱼影是看点；观看时先找水面的波纹，再看鱼的方位。
 note_en: 'Album of Landscape Paintings Illustrating Old Poems: Scholar watching Fish, 1745. Hua Yan (Chinese, 1682–c. 1765).
 
 

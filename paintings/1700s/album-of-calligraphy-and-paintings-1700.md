@@ -83,10 +83,9 @@ description_zh: 画家卞守民以描绘野雁、水和芦苇而闻名。
 description_en: The artist Bian Shoumin is known for his depiction of wild geese, water, and reeds.
 note: |-
   一册约十八世纪上半的《书法绘画册》，纸本设色，每开纵18.6、横27.6厘米。记录署名邊壽民——源站著录：画家以描绘野雁、水和芦苇而闻名；現藏克利夫兰艺术博物馆，经徐氏家族纪念 Robert P. Bergman 的赠予入藏，CC0 开放。
-  
   册页是文人书画的标准载体：一页一景、一景一题，书法与图像在同一张纸上互相生发。野雁是其中经典母题——水边芦苇、翔集之雁，既是实景写生，也承载着漂泊与书信的古典比喻。源站仅著录画家的题材专长，画面细节以册页实物为准，不作推想。
-  
   翻这本册先读一页上的字，再看字旁或字下的画：题与画谁先谁后、留白给了谁——册页的阅读顺序既是文字的也是图像的，一开一合之间全是分寸，急不得。
+  补充：册页以书法与设色画相间，纸本墨色与淡彩并存；观看时先看字与画的排布顺序，再看水、芦苇等题材的笔意延续。
 note_en: 'The artist Bian Shoumin is known for his depiction of wild geese, water, and reeds.
 
 

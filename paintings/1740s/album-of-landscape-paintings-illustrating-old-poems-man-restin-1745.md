@@ -83,10 +83,9 @@ description_zh: 《古诗意山水画册：竹下幽篁图》，1745年。华岩
 description_en: 'Album of Landscape Paintings Illustrating Old Poems: Man Resting under Bamboo, 1745. Hua Yan (Chinese, 1682–c. 1765).'
 note: |-
   一册1745年的中国纸本设色册页：《仿古诗意图册：竹下幽栖图》，每开画心11.2×13.1厘米，册页合起15.4×18.5厘米。源站著录：华喦（中国，1682–约1765）作《古诗意山水画册：竹下幽篁图》；克利夫兰艺术博物馆以 Perkins 纪念基金入藏，CC0 开放。
-  
   竹下幽栖是文人隐逸题材的标准图式：独坐竹林、避世清居，源头可溯到《诗经》的竹与「竹林七贤」的典故。华喦此开以竹为骨架——竹在画上是「无叶不成竹」的功课，竿、枝、叶的次序错不得；人物在竹荫下小坐，画面因此有了叙事。册页以古诗意为本，此开即竹下幽栖的具体一景。画面细节以著录为准。
-  
   看这开先读竹：几组竿、几丛叶、留白在哪里——竹的疏密就是画面的呼吸；再找人物坐处，竹下的小小空间是隐逸的全部布景。
+  补充：画面为竹下幽栖的士人与竹石，设色清雅；观看时先找竹的疏密，再看士人的姿态与石的皴法。
 note_en: 'Album of Landscape Paintings Illustrating Old Poems: Man Resting under Bamboo, 1745. Hua Yan (Chinese, 1682–c. 1765).
 
 
