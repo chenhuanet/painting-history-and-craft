@@ -58,19 +58,35 @@ title_en: Wu School Literati Painting
 
 
 ## English
-
-**摘要**
+**summary**
 
 Wu school literati painting returns painting to a way of life: in Suzhou gardens, studios, tea gatherings and circles of friends, a picture is not a commodity but part of poetry exchange, colophon, collecting and education. Shen Zhou, Wen Zhengming, Tang Yin and Qiu Ying turn landscape, figure and flower into exchangeable time on paper.
 
-**特征**
+**features**
 
 - Painting shares the field with poetry, calligraphy and seals: a picture is often an ensemble of text and image.
 - Garden as subject: visitable, livable, viewable, more everyday than famous mountains.
 - Lineage is visible: 'after the brush idea of X' is not copying but turning tradition into conversation.
 
-**观看**
+**viewing**
 
 - Read the colophon first: who wrote it, to whom, and how does it relate to the picture?
 - Then read the garden: where can one sit, look, or only pass?
 - Finally read the brush: which predecessor does it resemble, and where does it differ?
+
+**Key facts**
+
+- The Wu School centred on Suzhou; the "Four Masters of Ming" Shen Zhou, Wen Zhengming, Tang Yin and Qiu Ying were active in the 15th-16th centuries.
+- Wen Zhengming led the painting world with his three perfections in poetry, calligraphy and painting; his sons, nephews and students formed amassive Wu School lineage.
+- Tang Yin and Qiu Ying proved that literati painting and professional painting could coexist; style boundaries were far less important than reputation boundaries.
+- The establishment of the Wu School made Suzhou the centre of the Jiangnan art market and taste; painting prices and collecting became mutually causal.
+
+**Common misconceptions**
+
+- "Literati painting = hermitage" is a misunderstanding: Wu School literati painting is precisely the art of urban sociality; painting is the medium of exchange and gifting.
+- "Four Masters of Ming = one style" is a misunderstanding: the four differ greatly in brush nature and subject; the collective name is latercategorised.
+- The Wu School is not "revival": it turns imitation of a master's brush intent into a discussable dialogue; tradition can therefore be modified.
+
+**Legacy and influence**
+
+The Wu School pushed literati painting from hermitage landscape to urban sociality, establishing Suzhou as the centre of the Jiangnan art market and taste; it also left a long-term question: whenelegant gathering becomes commodity, how does literati taste maintain the posture of "not for sale"? Dong Qichang's later evaluation and the Qing "Four Wangs" lineage construction both start from Wu School.

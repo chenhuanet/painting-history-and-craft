@@ -229,7 +229,6 @@ updated: 2026-11-29
 ---
 
 ## English
-
 In 1907 Picasso was painting Les Demoiselles d'Avignon in the Bateau-Lavoir in Paris; Braque, in another street, was pressing the houses of L'Estaque into geometric blocks. The two began looking at each other's canvases and taking each other apart. Cubism grew out of that private conversation.
 
 But it soon ceased to be a conversation between two men. Room 41 at the 1911 Salon des Indépendants and the 1912 Section d'Or exhibition pushed Gleizes, Metzinger, Léger, Delaunay, Picabia and La Fresnaye into public view. They wrote books, organised exhibitions and argued, turning Cubism into a public movement.
@@ -311,3 +310,21 @@ To look at Cubism, do four things: find the grid, identify the objects, read the
 **'Collage is just decoration.'** Collage cuts the ready-made world into the picture: news, advertising, tickets, wallpaper. It makes the painting admit that it is a flat surface made of fragments, not a window.
 
 Cubism takes the world apart not to destroy it, but to show you how it is put together.
+
+**Key facts**
+
+- Picasso's "Les Demoiselles d'Avignon" (1907) and Braque's L'Estaque landscapes (1908) are the starting points; the two worked in dialogue。
+- Analytic Cubism (1909-1912) fragmented objects into planes; Synthetic Cubism (1912-) introduced collage and paper.
+- Gris brought papiers collés and clearer colour; Léger turned to mechanical forms.
+- Cubism spread through Section d'Or, Ozenfant and Le Corbusier's Purism, and American Precisionism.
+
+**Common misconceptions**
+
+- "Cubism is just drawing thingsaskew" is a misunderstanding: it is not distortion but multi-point observation—showing several viewpoints at once.
+- "Cubism is only Picasso and Braque" is a misunderstanding: Gris, Léger, Metzinger and Duchamp (Nude Descending a Staircase) all contributed.
+- "Cubism is pure abstraction" is a misunderstanding: early Cubism keeps identifiable objects—fragmentation, not disappearance.
+- "Collage is just decoration" is a misunderstanding: collageintroduced real paper into painting, breaking the illusion of representation.
+
+**Legacy and influence**
+
+Cubism broke the single-viewpoint tradition since the Renaissance, paving the way for Futurism, Constructivism and conceptual art. Its multi-point observation became a basic grammar of modern design; its collage techniqueprefigureded pop art and postmodern quotation. Today, from Cubist-style fonts to data visualisation, its legacy is everywhere.

@@ -57,7 +57,6 @@ title_en: Rinpa
 
 
 ## English
-
 **Summary**
 
 Rinpa is the most decorative painting tradition of Edo Japan, its name taken from Ogata Korin. It sets gold and silver foil, mineral pigment, tarashikomi and calligraphy on one sheet, letting pattern, text and material interpenetrate. Rinpa seeks not naturalistic depth but rhythm on the plane. Rising from Tawaraya Sotatsu and continuing into Meiji design, its influence far exceeds painting itself.
@@ -73,3 +72,20 @@ Rinpa is the most decorative painting tradition of Edo Japan, its name taken fro
 - First read the material's reflection: where is gold, where colour?
 - Then read the repetition: does it look like nature, or like cloth?
 - Finally read text and image: what catches your eye first?
+
+**Key facts**
+
+- The Rinpa school is named after Ogata Korin (1658-1716), but the source is Tawaraya Sotatsu; the name "Rinpa" is latercategorised.
+- Tarashikomi (dropped-in colour) and gold leaf silvermud are its signature techniques; thelustre of material belongs to picture structure.
+- Sakai Hoitsu and Suzuki Kiitsu continued Rinpa in Edo, bringing pattern into screens, letters and object decoration.
+- After Meiji, Rinpa patterns entered Japanese design, influencing European decorative art with "Japonisme".
+
+**Common misconceptions**
+
+- Rinpa is not "ornament only": it is thewhole grammar of material, pattern and text—ornament is structure.
+- "Rinpa = Korin" is a misunderstanding: Sotatsu founded, Korincodifieded, Hoitsu and Kiitsu continued—it is a lineage.
+- It is not "naturalism": nature is refined into pattern; patterned nature is its truth.
+
+**Legacy and influence**
+
+Rinpa's influence passed through Meiji design, decorative art and "Japonisme"—from furniture and textile to graphic design one can find its pattern and material grammar; the viewing mode "patternclose viewing, rhythmdistant viewing" remains the viewing rule of decorative painting.

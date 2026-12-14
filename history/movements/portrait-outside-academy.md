@@ -41,7 +41,6 @@ title_en: Portrait Outside the Academy
 
 
 ## English
-
 **Context and claim**
 
 For centuries European portraiture was regulated by academies, courts and official exhibitions: pose, dress and setting carried rank. Portraits made outside the academy came from travelling painters, artisan workshops, miniatures, prints and later photography; they were cheaper, faster and more willing to record ordinary faces.
@@ -53,3 +52,20 @@ Start with scale and material: miniatures, works on paper, prints and oils assum
 **Legacy and question**
 
 Portraiture outside the academy widened who could be painted and prepared the poses, prices and circulation of nineteenth-century photography. It reminds us that portrait history is not only a history of masterpieces but of how ordinary people acquired a face in public.
+
+**Key facts**
+
+- Academic portrait prescribes posture, dress and background hierarchy; portrait outside the academy records thetruth state of ordinary people—hierarchy is replaced by the everyday.
+- Miniature portrait, paper sketch and engraving are the main non-academic carriers: close viewing distance, low price, portable.
+- 19th-century photography (daguerreotype, wet plate, dry plate)thoroughly changed the cost and circulation of portrait, making "keeping a face" daily.
+- Travelling and folk paintersconstitute "the underground network of portrait", serving peasants, merchants and citizens—forming a huge market outside the academy.
+
+**Common misconceptions**
+
+- "Outside academy = amateurrough" is a misunderstanding: many folk portraits' technique and observation are no less than academic—only the function differs.
+- It is not "without style": the informal detail is precisely its style; the unfinished is thetruth.
+- "Photography replaced portrait painting" is a misunderstanding: the two ran parallel for a long time—academic portrait became art, non-academic portrait became life.
+
+**Legacy and influence**
+
+Portrait outside the academy expanded the range of "who can be painted" and prepared posture, price and dissemination for 19th-century photographic portrait. It reminds us: portrait history is not only the history of masters' masterpieces, but also the history of how ordinary people kept their faces—every face deserves to be recorded, every record is an presence.

@@ -41,7 +41,6 @@ title_en: Qing Court Painting
 
 
 ## English
-
 **Context and claim**
 
 Qing court painting was organised through institutions such as the Ruyiguan, serving the emperor, ceremonies, war records and diplomacy. It absorbed Western perspective and copperplate techniques while keeping Chinese silk, fine-line colour and inscription as its frame; painters' names were often obscured by institution and imperial colophon.
@@ -53,3 +52,20 @@ First identify function: ceremony, military record, hunt, tour or diplomatic gif
 **Legacy and question**
 
 Qing court painting was at once art, administrative record and display of power. It turned war, ethnicity, territory and diplomacy into viewable images and gives historians rich detail, though always from a commissioned point of view.
+
+**Key facts**
+
+- The Ruyi Guan (Assembled Hall of Auspiciousness) was the Qing court painting institution; it flourished under Kangxi and Qianlong; painters were often summoned to court.
+- Jesuit painters such as Castiglione served in the workshop, bringing perspective and chiaroscuro into fine heavy-colour painting, forming a "Sino-Western fusion" manner.
+- "Kangxi's Southern Inspection Tour", "Qianlong's Southern Inspection Tour" and "Illustrations of Victories over the Dzungars and Qurqi" are representatives of court documentary imagery.
+- Court painters' names were often covered by the institution and the emperor's inscription; signature rights belong to the court, not the individual.
+
+**Common misconceptions**
+
+- Court painting is not "artistic creation": it is first administrative archive and power display; function determines form.
+- "Sino-Western fusion" is not equal blending: perspective serves Chinese subjects; Western technique istransformeded into a "documentary tool".
+- Court painting is not "without author": painters have technique but no signature right—the author yields to the institution.
+
+**Legacy and influence**
+
+Qing court painting is at once art, administrative archive and power display—a trinity of record, declaration and ornament. It turned war, ethnicity, territory and diplomacy into viewable images—more intuitive and credible than text—providing detail for studying Qing political culture today. Castiglione's mixed mannerforeshadoweded the largercurrent of "Western painting eastward" in the 19th century.

@@ -67,23 +67,39 @@ title_en: Northern Song landscape
 
 
 ## English
-
-**说明**
+**notes**
 
 Centered on Fan Kuan's *Travelers among Mountains and Streams*: the main peak dominates, travelers are tiny.
 
-**摘要**
+**summary**
 
 Song landscape is not one style but a set of answers to where humans stand in nature. Northern Song places the main peak at the centre and makes the mountain the centre of order; Southern Song pushes it to a corner and lets blank space carry distance. Fan Kuan, Juran, Ma Yuan and Muqi give different scales: the mountain can weigh on a person, or be watched from a corner.
 
-**特征**
+**features**
 
 - Centre and corner: the Northern Song peak is order; the Southern Song corner is choice.
 - Texture strokes are geology: raindrop, hemp-fibre and axe-cut strokes are stone structure, not decoration.
 - Blank space narrates: mist, water, sky and distance are carried by what is not painted.
 
-**观看**
+**viewing**
 
 - Start with the main peak: centre, corner, or cut off?
 - Then read texture strokes: earthen slope, stone wall, or rain-cut gully?
 - Finally read the human: traveller, fisherman, waterfall watcher, or almost invisible?
+
+**Key facts**
+
+- Fan Kuan's "Travelers among Mountains and Streams" is known for the main peakpressing down and tiny travelers—the representative of Northern Songpanoramic landscape.
+- Li Cheng, Fan Kuan and Guan Tong are the three Northern Song masters; Southern Song Ma Yuan is called "Ma One-Corner" and Xia Gui "Xia Half-Side".
+- Texture methods (raindrop cun, hemp-fibre cun, axe-cut cun) are the brushwork expression of mountain-rock structure, not decoration.
+- Southern Song corner composition turnsblank into space—blank space carries distance and emotion.
+
+**Common misconceptions**
+
+- Song landscape is not "one style": Northern Songpanoramic and Southern Song corner are two worldviews, not the same trend.
+- "Texture method = brushstroke" is a misunderstanding: it is geological structure—brushwork is the testimony of mountain-rock.
+- "Blank = unfinished" is a misunderstanding: blank is space and emotion—half of the picture.
+
+**Legacy and influence**
+
+The order and position view of two-Song landscape turned tobrush and ink through Yuan literati painting, was repeatedlyrepeateded by Ming-Qingcopies, and remains the classic answer to "the scale of humans and nature"; today's landscape photography and game scenes still answer Fan Kuan's question.

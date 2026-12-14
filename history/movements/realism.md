@@ -228,7 +228,6 @@ updated: 2026-11-28
 ---
 
 ## English
-
 In 1855 the Paris World's Fair opened. Courbet's submissions were rejected, so he rented a plot beside the official grounds, put up a wooden shed and hung a sign: Pavilion of Realism. Inside were more than forty of his own paintings, including The Painter's Studio, with its long subtitle — "a real allegory summing up seven years of my artistic and moral life".
 
 This was not a tantrum. The shed made an argument about who decides what is worth painting, how large it may be and where it may hang. From that moment Realism was not only a way of painting but a claim about power in art.
@@ -302,3 +301,21 @@ Realism was not only French. Repin painted Barge Haulers on the Volga in 1870–
 **"Realism only paints the poor."** It also paints prostitutes, bars, stations, lawyers, doctors and painters themselves. The key is not poverty but contemporaneity without idealisation.
 
 **"Realism ended with Impressionism."** Impressionism inherited its contemporary subjects and turned attention from people to light. One path became two; neither replaced the other.
+
+**Key facts**
+
+- Courbet's manifesto (1855) and "The Stonebreakers" (1849) declared the turn to the everyday; Millet's "The Gleaners" (1857) made peasants monumental.
+- Daumier's lithographs_critiqued the July Monarchy from 1830s.
+- The Realist exhibition of 1855 (Courbet's pavilion) and the Salon des Refusés of 1863 broke official taste.
+- Photography (1839) offered a new "evidence" standard but did not replace painting.
+
+**Common misconceptions**
+
+- "Realism is just photography" is a misunderstanding: photography was announced in 1839, over a decade before Courbet's manifesto; Realist painters did not copy photos—some used photos as reference, more relied onon-site sketches and memory.
+- "Realism has no style" is a misunderstanding: exactly the opposite—Courbet's impasto, Millet's soft edges, Daumier's sketchy brushwork, Manet's flat colour differ greatly; the common point is only subject ethics: refusing to fit the present into myth.
+- "Realism equals socialism" is a misunderstanding: it is an artistic program first—political readings came later.
+- "Realism only paints the poor" is one-sided: Courbet's self-portraits, Millet's anglers and Manet's Olympia are not "the poor".
+
+**Legacy and influence**
+
+Realism invited "the bottom" into the picture and made the everyday a worthy subject— paving the way for Impressionism's modern life and documentary photography. Its ethics (who deserves to be painted monumental) remains a live debate. Today, from street photography to social realist film, Realism's question still governs.

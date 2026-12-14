@@ -240,7 +240,6 @@ updated: 2026-11-28
 ---
 
 ## English
-
 The word "baroque" began as an insult. Eighteenth-century critics used it — from a Portuguese term for an irregular pearl — for art they found odd, excessive and disobedient. Only in the nineteenth century did art history adopt it as the name of a period, and the insult faded.
 
 A second misunderstanding took its place: that Baroque means gold, ornament and angels on ceilings. That is only part of it. What makes Baroque a period is a way of making the viewer unsteady.
@@ -326,3 +325,21 @@ Poussin represents the classical pole of Baroque: structure rather than drama. H
 **"Baroque has one style."** Caravaggio's naturalism, Rubens's movement, Poussin's classicism and Vermeer's quiet have less in common than they differ. They are grouped together because they all break the stable centre of the Renaissance.
 
 **"Baroque equals exaggeration."** Exaggeration is the surface impression. The real Baroque puts the viewer inside the picture and forces a position.
+
+**Key facts**
+
+- The word "Baroque" was originally an insult: 18th-century critics used the Portuguese word for a misshapen pearl to call it irregular and disobedient; 19th-century art historiansco-opteded it as a period name.
+- What makes Baroque work is not gold and ornament but a composition method that leaves the viewer "unsteady": the centre can be empty, figures can walk out of the frame, light canilluminate only half a face, and the viewer's position is painted in.
+- Caravaggio's tenebrism digs figures out of darkness with a single beam; Rubens's diagonals make the bodyanytime fall before you; Velazquez's Las Meninas puts the viewer in the position of the painting's subject.
+- The same method served three uses: Catholic churches showed miracles, absolute monarchs showed power, Dutch citizens saw their own life.
+
+**Common misconceptions**
+
+- "Baroque is just full ornament" is a misunderstanding: ornament is the result, not the method. Baroque's core is composition: diagonals,dark light, off-frame space, viewer position.
+- "Baroque is Counter-Reformation propaganda" is one-sided: many Baroque masterpieces did serve the Catholic reform, but Rembrandt and Vermeer in the Netherlands were Protestant, and Poussin in France mainly served private collectors.
+- "Baroque is only one style" is a misunderstanding: Caravaggio's naturalism, Rubens's motion, Poussin's classicism and Vermeer's quietness differ more than they share.
+- "Baroque equals exaggeration" is a misunderstanding: exaggeration is the surface impression; real Baroque puts the viewer into the picture.
+
+**Legacy and influence**
+
+Baroque's stagecraft was rewritten by Rococo as private pleasure, trimmed by Neoclassicism as civic virtue; Rembrandt and Vermeer's chiaroscuro and light entered all later imaginations of "the sacred in the everyday". Tenebrism became the prehistory of cinematic lighting; Velazquez's gaze structure has been repeatedly quoted by modernism. The Baroque also left the long debate between "drawingschool" and "colourschool" in the academy.

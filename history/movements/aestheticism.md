@@ -41,7 +41,6 @@ title_en: Aestheticism
 
 
 ## English
-
 **Context and claim**
 
 In late nineteenth-century Britain, painters and writers treated beauty as an end in itself and resisted moral or social storytelling in art. Whistler titled a portrait Arrangement in Grey and Black, pointing first to colour and musical rhythm rather than to the sitter's identity; Wilde turned the attitude into a way of life.
@@ -53,3 +52,20 @@ To read Aestheticism, first notice how the picture removes story: figures sit in
 **Legacy and question**
 
 Aestheticism never became a single school, but it changed the language of criticism: one could ask how a picture organises colour, line and mood before asking what moral it teaches. It also gave later Symbolism and decorative art a tone to borrow.
+
+**Key facts**
+
+- The slogan "art for art's sake" comes from Gautier; Wilde developed it into a way of life.
+- Whistler named his portrait series "Arrangements in grey and green" as "Nocturnes", letting title precede identity.
+- Aestheticism and Symbolism share the credo "suggestion above description", but the former values ornament and form, the latter myth and psychology.
+- The 1882 trial of Whistler vs Ruskin is the movement's most famous public event.
+
+**Common misconceptions**
+
+- Aestheticism is not "ornament without thought": it opposes moral preaching and narrative obligation, not all thought.
+- It is not a school: there is no unified society, manifesto or lineage—only a critical attitude and a way of life.
+- "Aestheticism = decadence" is a misunderstanding: decadence is a labelstucked by its critics, not its self-description.
+
+**Legacy and influence**
+
+Aestheticism changed the language of art criticism: one can first ask how a painting organises colour, line and mood, before asking what moral it teaches. It also provided the tone for later Symbolism, Art Nouveau and Art Deco; "art for art's sake" became one of modernism's basic positions, still debated today.

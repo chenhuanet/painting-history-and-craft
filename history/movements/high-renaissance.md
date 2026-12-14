@@ -212,7 +212,6 @@ updated: 2026-11-29
 ---
 
 ## English
-
 "High Renaissance" was invented by nineteenth-century art historians. Nobody in the sixteenth century called themselves "High"; they called themselves Florentine, Roman or Venetian.
 
 The term covers roughly thirty years, 1490 to 1520, when several groups of painters pushed space, body and light to an extreme almost at once: Leonardo in Milan and Florence, Michelangelo and Raphael in Rome, Giorgione and Titian in Venice.
@@ -286,3 +285,21 @@ The Adoration of the Magi, c. 1520, Cleveland Museum of Art. The Virgin sits at 
 **"The Renaissance began suddenly."** It was gradual: Giotto was painting space in the fourteenth century and Masaccio perspective in the fifteenth. The High Renaissance was a concentration after long accumulation.
 
 **"High Renaissance painters had it easy."** Leonardo procrastinated, Michelangelo was foul-tempered, Raphael worked himself to death. Stable pictures came out of unstable lives.
+
+**Key facts**
+
+- Leonardo, Michelangelo and Raphael are thethree giants;Venice has Giorgione and Titian, the North has Durer and Bruegel, Spain has Greco.
+- Michelangelo's Sistine ceiling (1508-1512) and Last Judgment (1536-1541) pushed the human body to heroic scale.
+- Raphael's School of Athens (1511) synthesised perspective, architecture and philosophy into one image.
+- Titian liberated colour from drawing—"colore" vs "disegno" became the long academy debate.
+
+**Common misconceptions**
+
+- "High Renaissance is the best period" is a misunderstanding: it is the period pushed as standard by academies—standard does not equal best; many later painters created new things byagainst it.
+- "Three giants are everything" is a misunderstanding: Leonardo, Michelangelo and Raphael are important, but Venice has Giorgione and Titian, the North has Durer and Bruegel, Spain has Greco—compressing to three people misses half.
+- "Renaissance started suddenly" is a misunderstanding: it is gradual—Giotto was already painting space in the 14th century, Masaccio perspective in the 15th; the High Renaissance is the culmination, not the origin.
+- "High Renaissance painters were alleasy" is a misunderstanding: Michelangelo's ceiling was physically agonising; Leonardo's notebooks are full of unresolved problems.
+
+**Legacy and influence**
+
+The classical norms established in the High Renaissance were used by academies for centuries, becoming the default answer to "what is a good painting". Its balance, proportion and ideal beauty remain the reference point against which modernism defined itself. Today, from academic training to film epic, its grammar still governs "grand" images.

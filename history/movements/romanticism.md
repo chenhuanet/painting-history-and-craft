@@ -69,7 +69,6 @@ title_en: Romanticism
 
 
 ## English
-
 **Summary**
 
 Romanticism believed in storms, ruins, solitude and uncontrollable nature. It placed the individual at the centre of the picture and at the edge of nature. Goya recorded massacre, Friedrich turned a back to a sea of mist, Turner painted sunset as a burning, Delacroix let Liberty raise a flag, Aivazovsky let waves rise above ships. It rose in the late eighteenth century against Enlightenment reason, stressing emotion, imagination and violent historical change.
@@ -85,3 +84,20 @@ Romanticism believed in storms, ruins, solitude and uncontrollable nature. It pl
 - Read the sky: how much of the picture does it take?
 - Read the figure: is he a hero, or a small point in nature?
 - Read the motion: which way does the picture move?
+
+**Key facts**
+
+- Romanticism opposed Enlightenment reason: it advocated emotion, imagination and national feeling, with nounified manifesto.
+- Friedrich's "Wanderer above the Sea of Fog" turned the "back view" into a viewing posture—the viewer isinserteded.
+- Goya's "The Third of May 1808" paints massacre as a present event, not history painting.
+- Delacroix's "Liberty Leading the People" (1830) paints revolution as allegory—romantic and political confluence.
+
+**Common misconceptions**
+
+- Romanticism is not "sentimentality": its core is the sublime and motion—emotion is intensity, not mood.
+- It is not a simple "anti-reason" movement: it is deeply entangled with science, nationalism and politics.
+- "Romanticism = landscape painting" is a misunderstanding: history painting, portrait and literature are equally important; landscape is only one.
+
+**Legacy and influence**
+
+Romanticism prepared the legitimacy of "individual feeling" for modernism; its sublime and motion entered Symbolism and Expressionism; today "natural sublime" and "individual perspective" remain basic grammar of film, photography and literature. Its vocabulary and questions remain part of how images are made and read today.

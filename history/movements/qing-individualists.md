@@ -40,7 +40,6 @@ title_en: Early Qing Individualists
 
 
 ## English
-
 **Context and claim**
 
 After the Ming collapse, a group of yimin painters refused office and expressed grief and defiance through landscape, bird-and-flower and calligraphy, including Bada Shanren, Shitao, Kuncan and Hongren. Their work avoids academic regularity and stresses stubborn brushline, precarious composition and a personal voice in inscriptions.
@@ -52,3 +51,20 @@ Begin with speed and pressure of the brush: individualist lines often feel awkwa
 **Legacy and question**
 
 The Early Qing individualists turned loyalist identity into formal choice: not serving the new dynasty also meant not painting the expected way. Their influence runs through the Yangzhou eccentrics and modern literati painting to present debates about an artist's politics.
+
+**Key facts**
+
+- The "Four Monks" are Bada Shanren (Zhu Da), Shitao (Yuan Ji), Kuncan (Shixi) and Hongren (Jianjiang), mostly Ming loyalists or monks.
+- Bada Shanren is known forwhite-eyed fish and birds andminimal landscape; his signature "Bada" is read as "laughing-crying".
+- Shitao's "Paintingquotes" advocates "one stroke" and "exhausting all strange peaks to sketchsketch"—the most systematic theory of the Individualists.
+- The Individualists influenced the Yangzhou Eccentrics and modern Qi Baishi and Huang Binhong; "likeness in unlikeness" became modernevaluation language—formretreated to second, spirit became the highest standard.
+
+**Common misconceptions**
+
+- The Individualists are not "anti-tradition": they take Song and Yuan as models without copyingestablished methods; tradition is resource, notshackles.
+- It is not "a style school": the four paths differ; the collective name is latercategorised; the commonality issolitary indignation and individuality.
+- "Monk painter =world-fleeing" is a misunderstanding: they mostly entered the world through painting; inscriptions and sociality are full of responses to the age.
+
+**Legacy and influence**
+
+The early Qing Individualists turned loyalist identity into formal choice: not cooperating with the new dynasty, and not needing to paint "like". Their influence passed through the Yangzhou Eccentrics and modern literati painting to today's debates on artists' political positions; "individuality" became the core word of Chinese painting evaluation—one first asks "does it look like him", then "does it look like the age".

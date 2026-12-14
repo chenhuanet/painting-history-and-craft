@@ -41,7 +41,6 @@ title_en: Orphism
 
 
 ## English
-
 **Context and claim**
 
 In the early 1910s the poet Apollinaire used Orphism for abstract painting centred on colour, notably by the Delaunays and Kupka. It began from Cubist fragmentation but turned to the simultaneity of light: adjacent colours were to fuse in the eye like chords.
@@ -53,3 +52,20 @@ Read the colour circle before the object. Orphism often sets complementary colou
 **Legacy and question**
 
 Orphism freed colour from describing objects and directly shaped later abstraction, stage design and Op art. It is also one of the concentrated experiments in the modernist belief that painting can work like music.
+
+**Key facts**
+
+- The name comes from Apollinaire's 1912 review, taken from Orpheus who charmed all things with his lyre, declaring colour's musicality.
+- Delaunay's "Windows" series and Eiffel Tower series are the movement's core works; colours vibrate in complementary opposition, the city dissolves in light.
+- Kupka pushed colour abstraction tonon-figurative; his "Rhythm 448b" is considered one of the earliest pure abstract paintings.
+- The movement was interrupted by World War I and never institutionalised, but its colour theory entered Futurism and the Bauhaus.
+
+**Common misconceptions**
+
+- Orphism is not "a variant of Cubism": it starts fromfragmentation but gives the object to light and colour.
+- It is not "pure decoration": the musicality of colour is a serious theory of perception, not beautification.
+- "Delaunay = Kupka" is a misunderstanding: their paths differ—one keeps city and tower, the othertoward pure abstraction.
+
+**Legacy and influence**
+
+Orphism liberated colour from the function of describing objects, directly influencing later abstract painting, stage design and optical art; after colour became independent, painting gained a new temporality. It is also one of the most concentrated experiments of the modernist belief that "painting can be like music"—a belief still echoing in abstraction and design.

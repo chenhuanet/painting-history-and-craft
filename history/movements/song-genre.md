@@ -64,23 +64,39 @@ title_en: Northern Song genre painting
 
 
 ## English
-
-**说明**
+**notes**
 
 Zhang Zeduan's *Qingming* scroll organises city, bridge, boats and traders into a social panorama.
 
-**摘要**
+**summary**
 
 Song genre painting puts ordinary people, children, pedlars, boatmen and festivals into the picture, not as background but as subject. It shares brush language with court, literati and religious painting, yet attends to what happens in a day: who is on the bridge, who is selling, who is chasing a runaway cat.
 
-**特征**
+**features**
 
 - The city as machine: bridges, boats, shops and gates form a working transport system.
 - Figures as social relations: who looks, who yields, who is pushed aside matters more than likeness.
 - Detail as evidence: signs, goods, clothes, animals testify to the period.
 
-**观看**
+**viewing**
 
 - Start with traffic: how do people, boats, carts and donkeys avoid one another?
 - Then read exchange: who sells, who buys, who only watches?
 - Finally read the edge: who is at the very edge of the picture?
+
+**Key facts**
+
+- Zhang Zeduan's "Along the River During the Qingming Festival" was made around the early 12th century in Bianjing, thepeak of Song genre painting.
+- Li Tang, Su Hanchen and Li Song left their name with different subjects;ruled-line painting and misc paints togetherconstitute the urban image archive.
+- Song cities had night markets,entertainment quarters (entertainment quarters) and guilds—commerce and festival are daily subjects of genre painting.
+- Genre painting sharesbrush and ink with court, literati and religious painting, but replaces the protagonist with ordinary people.
+
+**Common misconceptions**
+
+- "Qingming" is not a festival name: most scholars think it means "Qingming season" or takes the meaning of "political clarity"—the debate remains open.
+- Genre painting is not "without thought": its depiction of city, class and traffic is itself a view of the age.
+- "Long scroll = disorderly" is a misunderstanding: "Along the River" has strict rhythm—density is narrative.
+
+**Legacy and influence**
+
+Song genre painting invited ordinary people into the picture, setting the standard for later urban imagery (successivecopies of "Along the River" and Qing court versions); it proves: themarketplace is history, the everyday is monument.

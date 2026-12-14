@@ -41,7 +41,6 @@ title_en: Wu School
 
 
 ## English
-
 **Context and claim**
 
 In the mid-Ming, Suzhou became the centre of Jiangnan literati painting. Shen Zhou, Wen Zhengming, Tang Yin and Qiu Ying, associated with the Wu region, formed what later became known as the Wu School. They inherited the literati landscape of the Yuan masters and wove calligraphy, poetry, collecting and garden life into a social art of gifts and gatherings.
@@ -53,3 +52,20 @@ First test whether the brushwork is legible as calligraphy: Wu School painters u
 **Legacy and question**
 
 The Wu School moved literati painting from reclusive landscape toward urban sociability and established Suzhou as a centre of art dealing and taste. It also left a lasting question: when gathering becomes commodity, how does literati taste keep its claim not to sell?
+
+**Key facts**
+
+- The Wu School centred on Suzhou; the "Four Masters of Ming" Shen Zhou, Wen Zhengming, Tang Yin and Qiu Ying were active in the 15th-16th centuries.
+- Wen Zhengming led the painting world with his three perffections in poetry, calligraphy and painting; his family and students formed amassive Wu School lineage.
+- Tang Yin and Qiu Ying proved that literati painting and professional painting could coexist; style boundaries were far less important than reputation boundaries.
+- The Wu School pushed literati painting from hermitage landscape to urban sociality—painting became the medium of exchange and gifting.
+
+**Common misconceptions**
+
+- "Literati painting = hermitage" is a misunderstanding: Wu School literati painting is precisely the art of urban sociality—painting is gift and exchange.
+- "Four Masters of Ming = one style" is a misunderstanding: the four differ greatly in brush nature and subject; the collective name is latercategorised.
+- "Wu School = revival" is a misunderstanding: it turns imitation of a master's brush intent into a discussable dialogue; tradition can therefore be modified.
+
+**Legacy and influence**
+
+The Wu School established Suzhou as the centre of the Jiangnan art market and taste, and left a long-term question: whenelegant gathering becomes commodity, how does literati taste maintain the posture of "not for sale"? Dong Qichang's Southern-Northernschool theory and the Qing "Four Wangs" lineage construction both start from Wu School.

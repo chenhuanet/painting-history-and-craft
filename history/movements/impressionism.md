@@ -255,7 +255,6 @@ updated: 2026-11-28
 ---
 
 ## English
-
 In April 1874, thirty artists hung 165 works in the former studio of the photographer Nadar on the boulevard des Capucines. There was no jury at the door and no medals. Ten days later the critic Louis Leroy published a dialogue calling them "impressionists". The name outlived the exhibition and flattened a complicated argument into a single word.
 
 This page does not retell the exhibition; chapter 8 does that. It asks three narrower questions: what makes a painting recognisably Impressionist, where exactly the break with the Academy occurred, and which claims about light and speed actually hold.
@@ -347,3 +346,21 @@ The series follows from that modernity. Haystacks, Rouen Cathedral, Boulevard Mo
 {{figure:monet-water-lilies-1906}}
 
 Monet's late water lilies push the method to its limit. In the 1906 canvas there is no bank and no horizon; water fills the whole surface, and sky light sits in the water rather than on it. Look long enough and water and sky swap places. Impressionism moves toward abstraction here without crossing over: the lilies remain, the water remains, only the bank is gone.
+
+**Key facts**
+
+- The first Impressionist exhibition was 1874; the third and last was 1886—eight exhibitions in total.
+- Monet, Renoir, Pissarro, Degas, Morisot, Sisley and Berthe Morisot are the core; Manet is the precursor.
+- The name comes from Monet's "Impression, Sunrise" (1872), initially a mocking review.
+- Japanese prints (ukiyoe-e) and photography shaped its flat colour and snapshot cropping.
+
+**Common misconceptions**
+
+- "Impressionism paints fast" is a misunderstanding: speed is a consequence of plein-air practice, not the goal—Monet's Haystacks series took months.
+- "Impressionism only paints light, not structure" is a misunderstanding: Cézanne and Pissarro kept structural concerns; light and structure are not opposites.
+- "Impressionism is just Monet" is a misunderstanding: the movement is a group experiment—eight artists, eight exhibitions, shared light not shared style.
+- "Impressionism rebelled to the end" is a misunderstanding: Renoir and Pissarro later returned to academic composition—the rebellion was about seeing, not institution.
+
+**Legacy and influence**
+
+Impressionism liberated colour from description—paint became light itself. Its snapshot cropping and Japanese flatnessprefigureded modern design. The debate it started (what counts as a finished painting) runs through all modern art. Today, from fashion photography to game rendering, Impressionist light is acommon vocabulary.

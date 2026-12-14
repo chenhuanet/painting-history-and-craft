@@ -216,7 +216,6 @@ updated: 2026-11-28
 ---
 
 ## English
-
 In 1905 four architecture students founded a group in Dresden called Die Brücke, the Bridge. They had no manifesto, only a woodcut leaflet: we will leave behind everything old that is rotting.
 
 That same year Munch exhibited in Germany. Twelve years earlier he had already painted The Scream. Expressionism did not begin on a single day; it was more like a pressure drop felt at once in Norway, Germany and Austria.
@@ -290,3 +289,21 @@ Beckmann lived through the First World War, exile and the Second. His painting n
 **"Expressionism has no composition."** The opposite. Kirchner's streets, Beckmann's stages and Munch's bridge are tightly arranged; the chaos is designed.
 
 **"Expressionism ended with the First World War."** It continued through the 1920s and shaped film, theatre and later Neo-Expressionism. The war changed it; it did not end it.
+
+**Key facts**
+
+- Die Brücke (Dresden, 1905: Kirchner, Heckel, Schmidt-Rottluff) and Der Blaue Reiter (Munich, 1911: Kandinsky, Macke) are the two centres.
+- Kirchner's street scenes, Macke's animal pieces and Kandinsky's early landscapes are Brücke/Reiter classics.
+- New Objectivity (Otto Dix, George Grosz) responded to Weimar with cold documentation.
+- Expressionism was suppressed by the Nazis as "degenerate"; many artists emigrated.
+
+**Common misconceptions**
+
+- "Expressionism is just distortion" is a misunderstanding: distortion is the means, not the purpose—the purpose is to give emotion shape; if a straight line is more accurate, they use a straight line.
+- "Expressionism is German art" is a misunderstanding: Germany is the centre, but Munch is Norwegian, Schiele Austrian, Beckmann later exiled to America—it is a transnational route.
+- "Expressionism only paints pain" is a misunderstanding: it also paints circus, cafés, love and religion—pain is more visible but not the whole.
+- "Expressionism has no composition" is a misunderstanding: exactly the opposite—Kirchner's street scenes, Beckmann's stages, Munch's fjords all have strict composition.
+
+**Legacy and influence**
+
+Expressionism gave modern art the legitimacy of "emotion as form"—its distortion became the grammar of horror films, comic art and political caricature. Its political fate (suppressed as degenerate, exiled artists) pre-figured the later debate on art and power. Today, from graphic novels to game art, Expressionist distortion is acommon vocabulary.

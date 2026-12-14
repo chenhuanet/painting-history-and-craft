@@ -64,19 +64,35 @@ title_en: Rococo
 
 
 ## English
-
-**摘要**
+**summary**
 
 Rococo is the art of the eighteenth-century court and drawing room: curves, pink, gold, silk, swings, gardens and love games. It is often dismissed as frivolous, but it invents a new viewer: a citizen with leisure, privacy and curiosity. Watteau's melancholy, Fragonard's mischief and Chardin's objects are different faces of the same century.
 
-**特征**
+**features**
 
 - Curve and asymmetry: the picture is like furniture or music — light, turning, pausing.
 - Private space: drawing room, bedroom, garden, not church or square.
 - Pleasure and time: love, games, music and tea all carry the shadow of ending.
 
-**观看**
+**viewing**
 
 - Read the space: interior or garden, and how private is it?
 - Read the action: playing, hesitating or peeking?
 - Read the objects: silk, porcelain, flowers, swing — which one speaks for the figures?
+
+**Key facts**
+
+- "Rococo" comes from French rocaille (shell work), spreading from Paris around 1730.
+- Watteau's "Pilgrimage to Cythera"pioneereded the "fête galante", painting love as a melancholic game—nostalgia always within pleasure.
+- Boucher and Fragonard represent the pastoral-playful pole; Chardin's objects are the other side's still life.
+- Rococo rose under Madame de Pompadour; after the Revolution it was replaced by Neoclassicism as evidence of "frivolity".
+
+**Common misconceptions**
+
+- Rococo is not "frivolous without substance": its melancholy and shadow (Watteau) are precisely its depth.
+- It is not only court taste: the urban salon and the private space of thenouveau riche are its main stages.
+- "Rococo = feminine" is a misunderstanding: it is the visual language of the wholeAncien Régime; men were equallyobsessed.
+
+**Legacy and influence**
+
+Rococo's curves and privacy entered the opposing side of Neoclassicism and the Romantic imagination of "the past"; today its patterns and colours remaincommon vocabulary of decoration, fashion and film art; its concept of "the viewer" (with leisure and privacy) is part of modern life. Its vocabulary and questions remain part of how images are made and read today.

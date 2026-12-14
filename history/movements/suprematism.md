@@ -40,7 +40,6 @@ title_en: Suprematism
 
 
 ## English
-
 **Context and claim**
 
 In 1915 Malevich showed Black Square in Petrograd, reducing painting to elementary shape and colour. Suprematism abandoned representation so that pure geometry could build a world of non-objectivity in white space; born on the eve of revolution, it soon entered a complicated relation with Soviet propaganda and teaching.
@@ -52,3 +51,20 @@ In Suprematism, first weigh figure against ground: squares, circles and crosses 
 **Legacy and question**
 
 Suprematism pushed abstraction to an extreme and influenced Constructivism, the Bauhaus and Minimalism. Its political fate also shows that even the purest form can be asked to serve an institution.
+
+**Key facts**
+
+- At the 0.10 Exhibition of 1915, Malevich hung "Black Square" in the icon corner of the room, declaring "pure feeling".
+- Suprematism's representative works include "Black Square", "White on White" and colour geometric series—the geometric form is the flying body.
+- After the revolution Suprematism was once suppressed; Tatlin and others turned to Constructivism—pure art yielded to propaganda.
+- Its influence flowed through Constructivism and the Bauhaus to modern design—geometry and grid became thelingua franca of design.
+
+**Common misconceptions**
+
+- Suprematism is not "minimalism": its white is infinite space, its form the flying body—reduction to the limit is for take-off.
+- It is not "pure formal game": it was born on the eve of revolution, deeply entangled with the politics of the age.
+- "Malevich = Suprematism" is one-sided: Suprematism also had group members such as Udaltsova and Puni.
+
+**Legacy and influence**
+
+Suprematism pushed abstraction to the extreme, influencing Constructivism, the Bauhaus and Minimalism. Its political fate also shows: the purest form is still required to serve the institution; its "world without object" became the source of geometric vocabulary in modern design.

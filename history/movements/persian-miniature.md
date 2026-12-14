@@ -63,7 +63,6 @@ title_en: Persian Miniature
 
 
 ## English
-
 **Summary**
 
 Persian miniature puts poetry, history, love and court etiquette onto a highly decorated plane. It does not seek single-point perspective; colour, gold, garden and architecture stratify the story, and figures can appear at different times on the same page. Often made to illustrate manuscripts, it accompanies the reader page by page into the world of the text.
@@ -79,3 +78,20 @@ Persian miniature puts poetry, history, love and court etiquette onto a highly d
 - Find the repeated figure: why appear twice?
 - Read colour hierarchy: who gets gold?
 - Finally read the frame: where is the story cut?
+
+**Key facts**
+
+- Miniature and Persian poetry areintertextual: manuscripts of Ferdowsi's "Shahnameh" and Nezami's "Khanjama" are its most important carriers.
+- The Tabriz and Herat schools of the 15th century established the classic style; Bihzad is the representative before the Safavids.
+- The Safavid court pushed miniature to its peak; gold leaf, lapis lazuli and lacca red are its colour vocabulary.
+- European technique entered in the Qajar period; miniature turned to portrait and realism; tradition began todifferentiation.
+
+**Common misconceptions**
+
+- "Islam forbids images" does not apply to miniature: in court and book tradition, images have always been poetry's companion.
+- Miniature is not "backward without perspective": its time-folding andflat layering are another narrative grammar.
+- It is not "decorative craft": it is thesynthesis of poetry, history and etiquette; ornament is part of narrative.
+
+**Legacy and influence**
+
+Persian miniature entered India through the Mughal court, merging with Indian tradition into Mughal miniature; itsflat narrative and colour coding werere- quoted by modern Iranian artists, becoming a modern echo of "poetry and painting as one". Its vocabulary and questions remain part of how images are made and read today.

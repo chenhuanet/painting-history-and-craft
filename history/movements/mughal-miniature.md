@@ -61,19 +61,35 @@ title_en: Mughal Miniature
 
 
 ## English
-
-**摘要**
+**summary**
 
 Mughal miniature joins Persian book layout, Indian figure traditions and European perspective on one page. It paints court, hunt, war and love, but also an antelope, a tree and a dream. Its scale demands closeness: you must bring your eye to the paper to see the details of power and poetry.
 
-**特征**
+**features**
 
 - Book and image are one body: miniatures illustrate manuscripts, serve the text and compete with it for space.
 - Court and nature together: figures, animals, gardens and architecture form a readable symbolic system.
 - Close viewing: small page, dense detail, looking is a bodily act.
 
-**观看**
+**viewing**
 
 - Find the text frame: is the image contained by words, or escaping it?
 - Read scale: who is painted larger, and why?
 - Finally read animals and garden: decoration, or narrative?
+
+**Key facts**
+
+- Akbar established a court workshop; Persian masters such as Abd al-Samad brought Tabriz and Herat techniques.
+- During Jahangir's reign (Akbar's son) European engravings flowed in; perspective and chiaroscuro were absorbed into Mughal painting.
+- Miniature paintingattached to manuscripts and albums (muraqqa); one page one scene—viewing must be close to the paper.
+- Under Shah Jahan, Rajput colour and floral patterns becameindependent style; miniature painting entered a localised phase.
+
+**Common misconceptions**
+
+- Miniature is not "small painting": its scale is a mode of viewing, not a size question—close viewing is the correct answer.
+- It is not individual art: it is workshop collaboration; painters' names are often erased; works belong to the court.
+- "Islam forbids images" does not apply to the Mughals: miniature is precisely the court's machine of worship and memory.
+
+**Legacy and influence**
+
+The Persian-Indian-Europeanhybrid language of miniature influenced 18th-century local schools and provides the earliest sample for understanding "cross-cultural images" today: three traditions on the same page can translate each other without losing themselves. Its vocabulary and questions remain part of how images are made and read today.

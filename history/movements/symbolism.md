@@ -62,19 +62,35 @@ title_en: Symbolism
 
 
 ## English
-
-**摘要**
+**summary**
 
 Symbolism does not believe painting should explain the world. It believes painting should work like a dream, offering atmosphere, colour and suggestion rather than answers. Böcklin paints the Isle of the Dead, Moreau paints Jupiter and Semele, Munch paints a scream passing through nature, Klimt wraps the body in gold pattern. Myth, desire, fear and death return to the picture.
 
-**特征**
+**features**
 
 - Atmosphere first: colour, mist, light and silence matter more than story.
 - Myth as psychology: gods are not objects of faith but embodiments of desire and fear.
 - Decoration and danger: gold, pattern, vines — beautiful and unsettling.
 
-**观看**
+**viewing**
 
 - Read atmosphere: what does colour make you feel?
 - Read the body: intact, transforming or disappearing?
 - Read detail: which symbols repeat, and what do they suggest?
+
+**Key facts**
+
+- Symbolism's core is "suggestion above description": painting gives atmosphere and suggestion, not answers and preaching.
+- Moreau is the representative of Symbolist painting; Bocklin's "Isle of the Dead" and Ensor's masked crowds are another pole.
+- Literary Verlaine, Rimbaud and painting share the credo—poetry and painting are mirrors of each other at the fin-de-siecle.
+- Symbolism directly influenced the Vienna Secession and Klimt—dream and myth entered the eve of modernism.
+
+**Common misconceptions**
+
+- Symbolism is not "mysticism": it uses myth and dream tohandle psychology, not to preach faith.
+- It is not "decoration": gold leaf and pattern are bothnumbing andtrap—danger lies under ornament.
+- "Symbol = sign decoding" is a misunderstanding: its signs are open—suggestion does not equal the answer.
+
+**Legacy and influence**
+
+Symbolism invited myth, desire and fear back into the picture, paving the way for Expressionism and Surrealism; it proves: painting can work like a dream—atmosphere and suggestion themselves are a kind of truth. Its vocabulary and questions remain part of how images are made and read today. This legacy continues to shape visual culture across media.

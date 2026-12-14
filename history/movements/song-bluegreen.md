@@ -61,23 +61,39 @@ title_en: Northern Song blue-green landscape
 
 
 ## English
-
-**说明**
+**notes**
 
 Wang Ximeng's *A Thousand Li* turns landscape into a portable realm using azurite and malachite.
 
-**摘要**
+**summary**
 
 Blue-green landscape uses azurite and malachite to make mountains glow like minerals rather than grey ink. It does not aim at greater realism but turns territory, paradise and dynastic imagination into portable colour. Wang Ximeng's *A Thousand Li of Rivers and Mountains* lets an eighteen-year-old paint a realm he never walked.
 
-**特征**
+**features**
 
 - Colour is structure: azurite and malachite are layered until ridges gain volume.
 - The handscroll is territory: not single-point perspective but a journey one can move through and pause in.
 - Paradise and politics: blue-green is both a paradise and the territory a court wants to possess.
 
-**观看**
+**viewing**
 
 - Start with colour layers: where is azurite brightest?
 - Then read ridges: contour, or architectural boundary?
 - Finally read the scroll's pauses: where could one live, where only pass through?
+
+**Key facts**
+
+- Wang Ximeng's "A Thousand Li of Rivers and Mountains" was made around 1113 (3rd year of Zhenghe), themodel of earlybig blue-green.
+- Azurite and malachite are mineralmineral pigment, requiringglue mixing andlayer by layer glazing—complexprocess, expensive.
+- The blue-green tradition traces back to Zhan Ziqian's "Stroll About on a Spring Day"; between the two Song it became the mainstream ofbig blue-green.
+- "A Thousand Li of Rivers and Mountains" is a long handscroll—viewing is amoving experience, unfolding like a boat journey.
+
+**Common misconceptions**
+
+- Blue-green is not "colouring": colour is structure—azurite and malachite carry the volume andlustre of the mountain body.
+- "big blue-green = wonderland" is one-sided: it is also the imagination of the realm—colour has a political dimension.
+- "meticulous style = rigid" is a misunderstanding: thelayer by layer glazing of blue-green is a rhythm, not mechanical replication.
+
+**Legacy and influence**
+
+Blue-green landscape continued through Song academy and Ming Qiu Ying tradition, remaining an important resource ofmeticulous style heavy-colour painting; its concept of "the portable realm" reminds us: landscape painting can be geography, and also nation. Today blue-green revives inChina-chic illustration and game art.

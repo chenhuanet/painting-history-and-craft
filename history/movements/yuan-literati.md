@@ -62,7 +62,6 @@ title_en: Yuan Literati Landscape
 
 
 ## English
-
 **Summary**
 
 Yuan literati landscape was a spiritual territory built by Han scholars under foreign rule. Huang Gongwang, Ni Zan, Wu Zhen and Wang Meng treated painting as diary, letter and philosophy: mountain as refuge, water as distance, blank as refusal. Brushwork no longer described terrain but left a person's character, lineage and weariness. As the exams lapsed, many turned to painting to occupy the mind, so landscape shifted from 'representing nature' to 'expressing the self'.
@@ -78,3 +77,20 @@ Yuan literati landscape was a spiritual territory built by Han scholars under fo
 - Read the brush: dry, wet, thick or pale—which stroke is most like the painter?
 - Read the blank: water, cloud, or refusal?
 - Read the colophons: who wrote on the painting, and how are they related to the painter?
+
+**Key facts**
+
+- The Four Masters of Yuan are Huang Gongwang, Ni Zan, Wu Zhen and Wang Meng—they turned landscape into the personality ofbrush and ink.
+- Zhao Mengfu championed "antiquity in painting", establishing therevival direction of Yuan literati painting.
+- The Yuan suspended the civil examination; literati turned to painting and calligraphy for self-cultivation—painting became a spiritual territory.
+- The evaluation standard of literati painting turned from "does it look like" to "does it have scholar's spirit"—shaping the next six hundred years.
+
+**Common misconceptions**
+
+- Yuan literati painting is not "regression": it is the directional turn from representation to expression, not technicalregression.
+- "Scholar's spirit = morality" is a misunderstanding: it is the evaluation of cultural identity and personality, not political position.
+- "Four Masters of Yuan = one style" is a misunderstanding: the four differ in appearance; the collective name is latercategorised.
+
+**Legacy and influence**
+
+The Yuan literati landscape view ofbrush and ink personality became orthodoxy through Ming Wu School, Dong Qichang and Qing Four Wangs, and also transmitted to Japan and Korea, forming the common tradition of East Asian literati painting; "painting as person" remains the default grammar of Chinese painting evaluation.

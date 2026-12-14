@@ -205,7 +205,6 @@ updated: 2026-11-29
 ---
 
 ## English
-
 Around 1910 several painters decided, almost at once, to stop painting anything recognisable.
 
 Kandinsky painted colour in Munich, Delaunay painted the Eiffel Tower in Paris, Malevich painted a black square in Petrograd, Mondrian painted grids in Paris. They knew one another and disagreed with one another; what they shared was a canvas without "things", holding only colour, line, shape and their relations.
@@ -275,3 +274,21 @@ Klee does not pursue purity: he paints birds, machines, faces and grids. His abs
 **"Abstract art was one movement."** It was several routes: colour abstraction, Suprematism, Neoplasticism, biomorphic abstraction. They influenced and opposed one another.
 
 **"Abstraction is the peak of Western modernism."** It appeared in Russia, the Netherlands, Germany and France at once, and has older analogues in Islamic ornament, Chinese calligraphy and Japanese design. Calling it a Western invention loses much.
+
+**Key facts**
+
+- Kandinsky's "Concerning the Spiritual in Art" (1911) and Mondrian's Neoplasticism are two maintheory routes; Malevich's Suprematism is a third.
+- The Armory Show of 1913 brought European modernism to America; abstract art became a global language.
+- Abstract art was suppressed by the Nazis as "degenerate" and revived after the war through Abstract Expressionism.
+- Its grammar (colour, line, plane, rhythm) became thefoundation of graphic design, UI and data visualisation.
+
+**Common misconceptions**
+
+- "Abstract painting has no content" is a misunderstanding: content turned from object to relationship. Not understanding "what is this" is normal, but one can see "who is heavy, who is light, who is fast, who is slow".
+- "Abstract israndom painted" is a misunderstanding: Kandinsky had dozens of sketches, Mondrian repeatedly adjusted line positions, Malevich painted edges not straight—improvisation is the result, not the process.
+- "Abstract art is one movement" is a misunderstanding: it is several routes—colour abstraction, Suprematism, Neoplasticism, biomorphic abstraction—which influence and oppose each other.
+- "Abstract is the peak of Western modernism" is one-sided: it is one peak, not the only one.
+
+**Legacy and influence**
+
+Abstract art replaced the question "what to paint" with "how to organise sensation", establishing the grammar for later Minimalism, conceptual art, graphic design and UI. Its political fate also shows: the purest form is still required to serve or be suppressed by institutions. Today, from app icons to album covers, abstract grammar is everywhere.

@@ -60,23 +60,39 @@ title_en: Art Nouveau
 
 
 ## English
-
-**说明**
+**notes**
 
 Klimt and others turn the body into a decorative surface of gold, curves and pattern.
 
-**摘要**
+**summary**
 
 Art Nouveau brought curve, plant, female body and decorative plane into painting, posters, architecture and furniture. It opposed academic stiffness and industrial ugliness, wanting modern life to look like a flowing line. Klimt's *The Kiss* turns that curve into two people on gold.
 
-**特征**
+**features**
 
 - Line is life: plants, hair, drapery and architectural edges share one curve.
 - Decoration is content: gold, pattern and flat plane are the surface of feeling, not background.
 - Total art: painting, poster, furniture and architecture share one visual language.
 
-**观看**
+**viewing**
 
 - Start with line: where does it begin, where does it entangle the body?
 - Then read gold: does it warm the picture, or make it colder?
 - Finally read the bodies: one shape, or two?
+
+**Key facts**
+
+- The movement's name comes from Paris's "Maison Art Nouveau" (Art Nouveau House), opened by Siegfried Bing in 1895.
+- Gaudi's Casa Batlló and Casa Milà, Mucha's decorative posters, Tiffany's glass lamps share one curve vocabulary.
+- Klimt's "The Kiss" (1907-1908) turns the body into a decorative surface with gold leaf and pattern.
+- The movement was replaced by Art Deco around 1910;geometrisation replacedcurves.
+
+**Common misconceptions**
+
+- Art Nouveau is not just "a curve style": it is a cross-media total art ideal, opposing the separation of art and life.
+- It is notrevival: it absorbs Japanese prints, plants and machines, but rejects historical styles.
+- It is not failed modernism: it left a complete visual vocabulary for graphic design, architecture and industrial design.
+
+**Legacy and influence**
+
+Art Nouveau's curve vocabulary entered Art Deco, poster design, animation and contemporary illustration; its "total art" ideal was re-examined at the Bauhaus and Constructivism. Today, from subway signage to fashion prints, one can still see the descendants of that flowing line. Its vocabulary and questions remain part of how images are made and read today.

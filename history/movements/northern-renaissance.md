@@ -65,19 +65,35 @@ title_en: Northern Renaissance
 
 
 ## English
-
-**摘要**
+**summary**
 
 Northern Renaissance painters did not work in Italian sunlight; they worked in the rain, stone walls, wool and ledgers of the Low Countries. Oil paint let them make the world transparent as glass: mirrors, windows, coins, fur, distant snow. Religious painting was not abandoned but filled with everyday detail; every object could be evidence of faith or a moral warning.
 
-**特征**
+**features**
 
 - Detail as evidence: mirrors, notes, shoes, dogs and candles all take part in the narrative.
 - Transparent oil: layers of glaze give metal, fur and skin different reflections.
 - Everyday and moral: kitchen, snow, peasants and fools can all be parables.
 
-**观看**
+**viewing**
 
 - Zoom in for small things: why are they painted so precisely?
 - Read light: does it come from inside the picture rather than through a window?
 - Read space: is the room deep, or flattened by a mirror?
+
+**Key facts**
+
+- The Van Eyck brothers' transparent glazing and layered technique made oil paint "like glass" for the first time; the Ghent Altarpiece (1432) is its milestone.
+- Bosch's "Garden of Earthly Delights" paints moral allegory asvision, becoming the mostbizarre sample of Northern Renaissance.
+- Bruegel paints peasant life as world allegory; "Hunters in the Snow" and "The Census at Bethlehem" are his representatives.
+- Northern patrons were mostly urban guilds, merchants and citizens, not popes and monarchs; subjects are therefore more secular.
+
+**Common misconceptions**
+
+- "The North imitated Italy" is a misunderstanding: Northern perspective and anatomy were weaker than Italy's, but detail and materiality are another achievement.
+- "Detail = trivial" is a misunderstanding: in the North detail is the carrier of evidence and faith; every small object speaks.
+- "Northern Renaissance = Gothic continuation" is a misunderstanding: it both absorbed Italian new ideas and kept its own material tradition.
+
+**Legacy and influence**
+
+The Northern detail tradition passed through Bruegel into 17th-century Dutch genre painting; oil technique became the common foundation of European painting; the perspective "the everyday as morality" extends to still life and documentary photography today.

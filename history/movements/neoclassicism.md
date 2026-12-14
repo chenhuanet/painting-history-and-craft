@@ -62,19 +62,35 @@ title_en: Neoclassicism
 
 
 ## English
-
-**摘要**
+**summary**
 
 Neoclassicism turns the body into a citizen and the picture into a manifesto. It believes in contour, duty, reason and ancient virtue, and rejects Rococo frivolity. David's *Oath of the Horatii* raises three hands toward the swords at once; *The Death of Marat* arranges political murder into an icon. Ingres inherits David's line but turns it into a cold, sensual technique.
 
-**特征**
+**features**
 
 - Contour first: the body is sculptural, edges clear, colour reduced.
 - Civic gesture: figures are not being themselves but demonstrating a virtue.
 - History as present: ancient stories comment on revolution, state and individual.
 
-**观看**
+**viewing**
 
 - Read contour: does the body look like plaster?
 - Read gesture: is it performing or swearing?
 - Read colour: why so little, and what does it make room for?
+
+**Key facts**
+
+- Neoclassicism's push came from archaeology: the excavations of Pompeii and Herculaneum and Winckelmann's writings made "the classical" a citable authority.
+- David's "Oath of the Horatii" (1784) was made for Louis XVI's salon, becoming the image of revolutionary virtue.
+- Ingres took line as hisguiding principle; the dispute with Delacroix's colour dominated the French academy for half a century.
+- Neoclassicism merged with imperial propaganda: David turned from revolutionary painter to Napoleon's official painter.
+
+**Common misconceptions**
+
+- Neoclassicism is not "revival": it uses ancient grammar to tell the present; history painting is political allegory, not archaeology.
+- It is not just "serious":cool sensuality hides in Ingres's line; rigour and temptation coexist.
+- "Neoclassical = academicrigidity" is a misunderstanding: its source is precisely the revolt against Rococo and the call to virtue.
+
+**Legacy and influence**
+
+Neoclassicism established the "drawing-line" academic orthodoxy and left a long-term competition with Romanticism; its civic posture entered later commemorative images—political images still use its grammar today. Its vocabulary and questions remain part of how images are made and read today. This legacy continues to shape visual culture across media.

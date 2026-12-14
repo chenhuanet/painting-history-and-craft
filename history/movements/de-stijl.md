@@ -41,7 +41,6 @@ title_en: De Stijl
 
 
 ## English
-
 **Context and claim**
 
 Founded in the Netherlands in 1917, De Stijl put painting, architecture, furniture and print under one set of formal rules: horizontals, verticals, the three primaries, black, white and grey. Mondrian began from studies of trees and sea, then removed curves and mixed colour to find a dynamic balance independent of objects.
@@ -53,3 +52,20 @@ Do not begin by asking what a De Stijl picture depicts; look at line weight, blo
 **Legacy and question**
 
 De Stijl ideas fed into the Bauhaus, modernist graphic design and postwar Minimalism. Its utopian side is equally clear: reforming daily life through universal form liberated decoration and also flattened local difference.
+
+**Key facts**
+
+- De Stijl was founded in the Netherlands in 1917; its core organ is the magazine "De Stijl"; members include Mondrian, van Doesburg and Rietveld.
+- Rietveld's "Red Blue Chair" and the Schröder House are De Stijl's spatial manifestos; furniture became "a inhabitable painting".
+- Mondrian called his path "Neoplasticism": straight lines, right angles, three primary colours and black-white-grey.
+- De Stijl dissolved in the late 1920s; its influence spread to global design via the Bauhaus and the International Style.
+
+**Common misconceptions**
+
+- De Stijl is not "Mondrian alone": it is a movement composed of magazine, architecture, furniture and painting together.
+- It is not just "a precursor of minimalism": its goal was social reform and universal harmony, not only formal simplification.
+- "Three primary colours = naive" is a misunderstanding: De Stijl's primary colour system is a strict balance system; the position of colour blocks decides weight—asy mm etrical equilibrium is its core technique.
+
+**Legacy and influence**
+
+De Stijl's ideas influenced the Bauhaus, modernist graphic design and post-war minimalist art; its utopian colour is also obvious: using universal forms totransformed daily life, liberating ornament while levelling local difference. Today, from interface design to product colour schemes, one can still see the legacy of that grid.

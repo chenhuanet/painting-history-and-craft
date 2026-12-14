@@ -203,7 +203,6 @@ updated: 2026-11-29
 ---
 
 ## English
-
 "Early Renaissance" sounds like a Renaissance that has not learned to draw yet. It is better described as a two-hundred-year experiment: how people stand in space, how space can be measured, how a body can have weight.
 
 The experiment had no single centre. Florence, Siena, Padua, Venice and Urbino each gave different answers. What they shared was a belief that what the eye sees can be measured, compared and painted.
@@ -271,3 +270,21 @@ This is perspective at its extreme: feet largest, head smallest. Mantegna does n
 **"Perspective is objective."** Perspective fixes the viewer at one point; move and the space changes. It is a convention of seeing, not a law of nature.
 
 **"Only Florence matters."** Siena, Padua, Venice and Urbino each had their own traditions; Florence was simply the best at writing its own autobiography.
+
+**Key facts**
+
+- Giotto's Scrovegni Chapel frescoes (1305) gave figures weight and space; Duccio's Maestà (1311) brought colour and gold to Siena.
+- Masaccio's Holy Trinity (c. 1427) is the earliest linear-perspective fresco; Brunelleschi's perspective demonstration and Alberti's treatise codified it.
+- Jan van Eyck's oil technique (c. 1420s) travelled south through trade routes.
+- The Medici patronised Ficino's Platonist academy—Neoplatonism entered painting through Botticelli.
+
+**Common misconceptions**
+
+- "Early Renaissance is the preparation for the High Renaissance" is a misunderstanding: it has its own achievements and taste—Giotto's weight, Duccio's colour, Botticelli's line, Mantegna's perspective are not "preparation" but completions.
+- "Renaissance is just paintinglikeness" is a misunderstanding: Botticelli's Venus is not "likeness", Mantegna's Christ is not "comfortable"—the core is observation and measurement, not photographic accuracy.
+- "Perspective is objective" is a misunderstanding: perspective fixes the viewer at one point; change position and space changes—it is a viewing convention, not nature.
+- "Only Florence matters" is one-sided: Siena, Urbino, Padua and the North all contributed.
+
+**Legacy and influence**
+
+The Early Renaissance established the observational grammar (perspective, anatomy, light) that the High Renaissance refined into canon. Its humanism—recovering antiquity for Christian and civic purposes—became the model for later cultural movements. Today, the "window" metaphor of painting still rests on its foundations.

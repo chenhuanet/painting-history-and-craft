@@ -249,7 +249,6 @@ updated: 2026-11-28
 ---
 
 ## English
-
 In 1886 the Impressionists held their eighth exhibition, and their last. Seurat's A Sunday on La Grande Jatte hung in it like a panel carried in from another century: figures still, edges clear, colour made of dots. The group fell out on the spot. Impressionism ended and "Post-Impressionism" began.
 
 The name itself waited until 1910. The British critic Roger Fry needed a title for an exhibition in London and invented it. The paintings came first, the word later — and the word is lazy: it says these artists came after Impressionism, not how little they resemble one another.
@@ -337,3 +336,21 @@ Four answers together: Seurat with system, Van Gogh with action, Gauguin with fl
 **"Cézanne is a precursor of Cubism."** Cubism did start from him, but Cézanne refused abstraction and kept painting particular apples and mountains. Treating him as a transitional figure misses what he actually did.
 
 **"Post-Impressionism is only four people."** Lautrec, Signac, Bernard and Van Dongen belong to the same current; the four are simply the most tellable story.
+
+**Key facts**
+
+- The term was coined by Fry in 1910 to describe van Gogh, Cézanne and Gauguin—three paths different from Impressionism.
+- Van Gogh's Arles and Saint-Remy periods (1888-1890) produced 200+ paintings in two years.
+- Cézanne's Mont Saint-Victoire series (1885-1906) fragmented space into planes—Picasso called him "the father of us all".
+- Gauguin's Tahiti periods (1891-1893) invented a primitive colour language later used by Fauvism.
+
+**Common misconceptions**
+
+- "Post-Impressionism continues Impressionism" is a misunderstanding: time continues, method breaks—Impressionism believes in the eye's instant impression; all four Post-Impressionists oppose this.
+- "Van Gogh was mad, so he paintedmessy" is a misunderstanding: his paintings have strict composition and colour calculation—clearly written in his letters; emotion is in the painting but does not equal loss of control.
+- "Gauguin escaped civilization" is one-sided: he went to Tahiti partly for market failure andbody illness; his paintings have imagination of "the primitive" but also colonial power relations—both must be seen together.
+- "Cézanne is the precursor of Cubism" is true but incomplete: he also inspired Fauvism (Matisse) and abstract art.
+
+**Legacy and influence**
+
+Post-Impressionism split painting three ways: van Gogh to Expressionism, Cézanne to Cubism, Gauguin to Fauvism and Symbolism. Its insistence that painting is construction (not transcription) became the modernist consensus. Today, from animation to virtual reality, its spatial experiments still resonate.

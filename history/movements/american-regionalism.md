@@ -41,7 +41,6 @@ title_en: American Regionalism
 
 
 ## English
-
 **Context and claim**
 
 During the Great Depression, Grant Wood, Thomas Hart Benton and John Steuart Curry turned to Midwestern towns, farms and everyday labour. They opposed European avant-garde abstraction and argued for legible pictures about American regional life; the stance has also been criticised for idealising the countryside.
@@ -53,3 +52,20 @@ Begin with posture and gaze: Regionalism often places solid figures in the foreg
 **Legacy and question**
 
 Regionalism drew public and government attention in the 1930s and was marginalised by the modernist narrative after 1945. Seen again today, it is both an image of American local identity and a site of argument over who may represent ordinary people.
+
+**Key facts**
+
+- Three representatives of Regionalism: Grant Wood, Thomas Hart Benton and John Steuart Curry, all with Midwest subjects.
+- Wood's "American Gothic" (1930) was made from a local Gothic farmhouse and a pair of models.
+- The Federal Art Project (1935-1943) supported muralists with government wages; Regionalism gained public exhibition opportunities.
+- After the war Regionalism was marginalised by the Abstract Expressionist narrative; it was re-evaluated after the 1970s.
+
+**Common misconceptions**
+
+- Regionalism is not a synonym for "conservative": it ran parallel to European modernism, simply choosing readability.
+- It is not just "rural romance": the excessive neatness in the pictures often hides unease and criticism.
+- "American art = Regionalism" is a misunderstanding: abstraction, surrealism and urban subjects existed in the same period.
+
+**Legacy and influence**
+
+Regionalism gained government and public attention in the 1930s and was marginalised by the modernist narrative after World War II. Seen today, it is both an image of American local identity and a debate site over who has the right to represent "the ordinary person"; it proves that "readability" can be a political choice, not technical backwardness; Regionalism proves that modern and readable are not necessarily opposed; its image grammar is still borrowed in advertising, illustration and film posters.

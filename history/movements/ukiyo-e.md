@@ -209,7 +209,6 @@ updated: 2026-11-28
 ---
 
 ## English
-
 Ukiyo-e is often treated as the face of "Japanese painting", hung on museum walls with a paragraph about Zen. That picture is not quite right.
 
 In Edo, ukiyo-e was printed matter. A publisher paid, an artist drew the design, a carver cut it into woodblocks, a printer inked each block; several hundred sheets were pulled and sold by the sheet. A print cost about as much as a bowl of noodles, perhaps a little more. It went on townspeople's walls, around gifts, onto shop signs, and was thrown away when it wore out.
@@ -277,3 +276,21 @@ Sharaku was active for about ten months, left more than a hundred actor portrait
 **"It influenced Impressionism, so it is a precursor of modern art."** The influence is real: from the 1860s ukiyo-e flooded into Paris, and Manet, Monet and Van Gogh collected it. But ukiyo-e was not modern art; it was a mature commercial image system.
 
 **"Ukiyo-e has no perspective."** It often avoids Western single-point perspective, but has its own space: enlarged foreground, compressed background, diagonals for movement. Not incapacity but choice.
+
+**Key facts**
+
+- Ukiyo-e ("pictures of the floating world") arose in Edo-period Japan (17th century); producers were publishers, designers and carvers—not one "artist".
+- Masters: Moronobu (founder), Harunobu (colour prints), Sharaku (actor portraits), Hiroshige (landscape series), Kuniyoshi (warriors).
+- Technique: woodblock multi-colour printing (nishiki-e, 1765-); one block per colour, registration critical.
+- Subjects: kabuki actors, beauty, landscape, bijin-ga—popular, not courtly.
+
+**Common misconceptions**
+
+- "Ukiyo-e is cheap print, so not art" is a misunderstanding: cheapness is the medium's democracy—its composition and colour influence changed European painting.
+- "Ukiyo-e is only Hokusai" is a misunderstanding: Hiroshige, Sharaku, Utamaro and Kitagawa are equally canonical.
+- "Ukiyo-e influenced Impressionism, so it is the predecessor of modern art" is true but reductive: Degas's compositions, Monet'sbridges, Cassatt's prints—all owe it.
+- "Ukiyo-e has no perspective" is a misunderstanding: it has a different spatial logic—flat pattern and bird's-eye view are deliberate conventions, not backwardness.
+
+**Legacy and influence**
+
+Ukiyo-e's flat colour, cropped composition and series logic directly shaped Impressionism, Art Nouveau and modern graphic design. Manga and anime inherit its narrative panel structure. Today, from poster design to game art, ukiyo-e's "floating world" grammar is globally alive.

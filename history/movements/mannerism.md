@@ -62,19 +62,35 @@ title_en: Mannerism
 
 
 ## English
-
-**摘要**
+**summary**
 
 Mannerism is the 'over-consciousness' of the High Renaissance. Once proportion, perspective and the body had been solved, painters began to stretch, twist and pile up forms, making the picture elegant and unsettled. Parmigianino lengthens the Virgin's neck, El Greco paints Toledo as lightning, colour goes wild and space becomes unstable. It is doubt about 'perfection', and the first time modern painting openly performs 'style'.
 
-**特征**
+**features**
 
 - Proportion deliberately broken: long necks, long fingers, small heads; elegance becomes distortion.
 - Colour turns artificial: acid green, cool pink, lead grey; colour no longer obeys objects.
 - Space is flattened: figures seem on stage, background like a backdrop.
 
-**观看**
+**viewing**
 
 - Find the 'wrong': which proportion makes you uncomfortable?
 - Read colour: does it look like a spilled palette rather than natural light?
 - Read the body: stretched, twisted or dismantled?
+
+**Key facts**
+
+- "Maniera" originally meant "style/technique", initially pejorative; it was re-evaluated as a transitional bridge in the 1920s.
+- Parmigianino's "Madonna of the Long Neck" (c. 1533-1540) is a specimen of Mannerist proportiondisruption.
+- El Greco developed lightning-like colour and elongated bodies in Toledo, Spain; representative work "The Burial of the Count of Orgaz".
+- Pontormo, Rosso and Bronzino form the core of Florence and Fontainebleau, bringing style to the court.
+
+**Common misconceptions**
+
+- Mannerism is not "the decline of the Renaissance": it is self-aware "excess", the starting point of modern style.
+- It is not "without technique": elongation and stacking requirevery high skill—the difficulty lies precisely in "deliberately wrong".
+- It is not a local style: it is across-national "style international", from Florence to Madrid one language.
+
+**Legacy and influence**
+
+Mannerism's influence passed through the Baroque: Rubens's motion and Greco'stransformation meet in Spain; it also prepared the modernist logic of "style as manifesto"—painting performed its own technique publicly for the first time, rather than only representing the world.
