@@ -1,6 +1,7 @@
 ---
 id: fresco
 collection: techniques
+difficulty: 精通
 source_module: paint-history/techniques.py
 kind_zh: 媒介
 kind_en: Medium

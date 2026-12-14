@@ -1,6 +1,7 @@
 ---
 id: scroll-mounting
 collection: techniques
+difficulty: 精通
 source_module: paint-history/techniques_v2.py
 kind_zh: 形制
 kind_en: Format

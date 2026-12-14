@@ -1,6 +1,7 @@
 ---
 id: lithography
 collection: techniques
+difficulty: 精通
 source_module: paint-history/techniques_v2.py
 kind_zh: 版画
 kind_en: Print

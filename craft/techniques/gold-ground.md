@@ -1,6 +1,7 @@
 ---
 id: gold-ground
 collection: techniques
+difficulty: 精通
 source_module: paint-history/techniques_v2.py
 kind_zh: 材料
 kind_en: Material

@@ -1,6 +1,7 @@
 ---
 id: tenebrism
 collection: techniques
+difficulty: 进阶
 source_module: paint-history/techniques_v2.py
 kind_zh: 技法
 kind_en: Technique

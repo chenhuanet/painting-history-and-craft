@@ -1,6 +1,7 @@
 ---
 id: chiaroscuro
 collection: techniques
+difficulty: 进阶
 source_module: paint-history/techniques.py
 kind_zh: 技法
 kind_en: Technique

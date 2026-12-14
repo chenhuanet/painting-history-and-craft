@@ -3,6 +3,7 @@ id: aerial-perspective
 collection: techniques
 site: painting
 tier: A
+difficulty: 进阶
 title_zh: 空气透视
 title_en: Aerial perspective
 dek_zh: 远山为什么变淡？答案不只是“画虚一点”，而是空气、颜色和观看距离之间的一整套换算。

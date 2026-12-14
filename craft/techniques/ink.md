@@ -1,6 +1,7 @@
 ---
 id: ink
 collection: techniques
+difficulty: 入门
 source_module: paint-history/techniques.py
 kind_zh: 媒介
 kind_en: Medium
