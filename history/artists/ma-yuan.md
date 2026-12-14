@@ -56,13 +56,28 @@ title_en: Ma Yuan
 
 
 ## English
-
 **Biography**
 
 - Ma Yuan was a representative of the Southern Song painting academy, from a family of painters, paired with Xia Gui as 'Ma-Xia'. He excelled at pushing scenery into one corner and leaving large blanks, letting the viewer supply mountains, water, mist and wind. This 'corner composition' is not economy but a choice: the less you see, the more you judge what happens in the blank.
 - 'Deer Beneath a Pine' lets a pine slant from the upper left with a deer drinking below, the water nearly empty between; 'Sipping Wine Under Moonlight' presses figures into a corner, moonlight washed in pale ink. Ma Yuan's blank is not absence but time, air and distance entering together.
-- Because he often framed a corner, contemporaries called him 'Ma One-Corner'. He turned from the grandeur of the Northern Song to a simpler, emptier layout, deeply influencing later painting and resonating with Zen ideas of emptiness.
+- Because he often framed a corner, contemporaries called him 'Ma One-Corner'. He turned from the grandeur of the Five Dynasties and Northern Song to a simpler, emptier layout, compressing ink landscape from panorama to an instant corner. This method of 'the few containing the many' deeply influenced later painting, resonated with the Zen view of emptiness, and was learned in blank-making by Japanese painting and later literati painting.
 
-**Note**
+**Context and influence**
 
-First read the blank: what is it? Then read the corner: who is pushed out of the frame?
+Ma Yuan represented the Southern Song painting academy and came from a family of painters; he is paired with Xia Gui as 'Ma-Xia'. Because he often framed a corner, contemporaries gave him the nickname 'Ma One-Corner'. He inherited the grandeur of the Five Dynasties and Northern Song and turned to a simpler, emptier layout, compressing ink landscape from the whole view into an instant corner. This method of 'the few containing the many' deeply influenced later ages, shares the Zen view of blank space, and Japanese painting and later literati painting both learned blank-making from him.
+
+**Representative works**
+
+- Deer Beneath a Pine (Southern Song, various collections): a pine slanting from the upper left, a deer drinking below, the water nearly empty between.
+- Sipping Wine Under Moonlight (Southern Song, museum collections): figures pressed into a corner, moonlight washed in pale ink.
+- Solitary Angler on a Cold River (Tokyo National Museum): one boat, one old man, large blank — the most extreme example of Ma One-Corner.
+
+**Viewing notes**
+
+First read the blank: what is it? Then read the corner: who is pushed out of the frame? Ma Yuan's blank is not absence but time, air and distance entering together; the less you see, the more you judge what happens in the blank — looking becomes a choice. In Solitary Angler on a Cold River one boat and one old man hardly fill the picture; water and sky are replaced by blank, and the rigor of the Song academy is compressed into an instant corner.
+
+**Sources**
+
+- Catalogue records of Southern Song academy painting (Tokyo National Museum, etc.)
+- Studies of Ma Yuan and Xia Gui
+- General studies of Song painting

@@ -50,13 +50,28 @@ title_en: Jean-Antoine Watteau
 
 
 ## English
-
 **Biography**
 
 - Watteau was the starting point of Rococo and also its most melancholy painter. He invented the 'fête galante': groups in costume courting, playing music and departing in gardens. But Watteau painted not enjoyment but the moment enjoyment is about to end.
 - In 'Pilgrimage to Cythera' some already walk to the boat, some look back, some are pulled by companions. The colours are like faded silk, the trees enclosing the figures in a secret theatre. Under Watteau's lightness there is always a layer of farewell.
-- His life was short; he died of lung illness at thirty-seven, already suffering in old age. He brought the stock characters of Italian commedia dell'arte into painting, adding performance and distance to elegance. His fêtes galante regained fashion decades after his death, influencing Romanticism and nineteenth-century society painting.
+- His life was short; he died of lung illness at thirty-seven, already suffering in old age. He brought the stock characters of Italian commedia dell'arte — Arlequin, Pierrot — into painting, adding performance and distance to elegance. His fêtes galante regained fashion half a century after his death, deeply influencing Romanticism and nineteenth-century society painting; he is honoured as the founder of the Rococo manner.
 
-**Note**
+**Context and influence**
 
-Read the direction: who leaves, who stays? Read the colour: why does it look like faded silk?
+Watteau was the starting point of Rococo and also its most melancholy painter. He invented the fête galante: groups of men and women in costume courting, playing music and setting off in gardens; but what Watteau painted was not enjoyment — it was the moment when enjoyment is about to end. His life was short: he died of lung illness at thirty-seven, already troubled by disease in his late years. He brought the stock characters of Italian commedia dell'arte (Arlequin, Pierrot and others) into painting, so that elegance carries performance and distance. His fêtes galante became fashionable again half a century after his death, deeply influencing Romanticism and nineteenth-century society painting; he is honoured as the founder of the Rococo style.
+
+**Representative works**
+
+- Pilgrimage to Cythera (series, 1717, Louvre): some already walk to the boat, some look back, some are pulled by companions.
+- The Bathers (various collections): Rococo frivolity and melancholy in one frame.
+- Gersaint's Studio (c. 1720, various collections): the painter's studio painted as a fête galante.
+
+**Viewing notes**
+
+Read the direction: who leaves, who stays? Read the colour: why does it look like faded silk? In Pilgrimage to Cythera the trees enclose the figures in a secret theatre; under Watteau's lightness there is always a layer of farewell. His life was short — he died of lung illness at thirty-seven — so the elegance in his pictures always carries performance and distance: the characters of the commedia dell'arte entered the garden and became himself.
+
+**Sources**
+
+- Louvre catalogue records
+- Watteau biography and studies
+- General studies of Rococo art

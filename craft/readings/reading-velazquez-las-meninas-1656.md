@@ -39,7 +39,26 @@ movement: baroque
 
 
 ## English
+**Question**
 
-**Summary**
+Who is looking at whom?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Velazquez puts the painter, the mirror, the door, the dog, the princess and the king and queen into the same picture. The mirror reflects the canvas, and the viewer outside is drawn into the chain of looking: this is not a portrait but an apparatus about who has the right to be seen. Velazquez paints himself in as well, making painting itself a site of power and looking. The Spanish title is Las Meninas; the painter in the picture is Velazquez himself, and the mirror reflects King Philip IV and the queen. Velazquez put himself in, making painting itself a site of power and looking: the princess stands at the centre, the ladies-in-waiting, dwarfs and dog scattered around, figures standing in shadow behind the door in the background. The painting influenced Manet and Picasso enormously; Picasso even painted a series of variations after it.
+
+**Background**
+
+Oil on canvas, 1656, Museo del Prado, Madrid. The painter in the picture is Velazquez himself; the mirror reflects King Philip IV and the queen. It is a representative painting of the Spanish Golden Age and had an enormous influence on Manet and Picasso.
+
+**Viewing**
+
+Find the mirror first: what does it reflect? Then the painter: which canvas is he painting? Finally the door: who stands in the light?
+
+**Why**
+
+It turns painting itself into a site of power and looking.
+
+**Significance and viewing**
+
+Note: the mirror reflects the king and queen, but the canvas faces the viewer: we stand in the position of the king and queen looking at this painting. What is the painter painting? What is the princess doing? Who stands behind the door? Every layer of looking is drawn in, and the picture becomes an apparatus about who is looking at whom.

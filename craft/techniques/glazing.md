@@ -96,20 +96,60 @@ Glazing applies a transparent colour over a dry layer so light passes through an
 - Wait until dry, then apply transparent colour.
 - Repeat until colour seems to glow from inside.
 
+Before each glaze, touch the surface with the back of a finger and go in only when it is not tacky; keep each layer so thin that it is nearly transparent, and wait an extra day rather than forcing a layer.
+
 **A further layer**
 
-Glazing changes temperature and depth, not the shape; a successful glaze still shows the brushwork beneath.
+Glazing waits until the underlayer is fully dry, then lays on a thin transparent colour so the structure beneath comes up through it. What it changes is colour temperature and depth, not shape; a successful glaze still shows the brushwork below.
 
 **Materials and conditions**
 
-Transparent or semi-transparent oils, a slow-drying medium, a soft brush; the underlayer must be fully dry or the colour drags.
+Transparent or semi-transparent oils, a slow-drying medium, a soft brush; the underlayer must be fully dry or the glaze dissolves it.
 
 **FAQ**
 
-- Glazing an undry layer smears the colour.
+- Glazing an underlayer that is not dry smears the colour.
 - Too thick a glaze becomes opaque.
-- Too many layers turn the picture murky.
+- Too many layers turn the picture murky and black.
 
 **Exercise**
 
-On a dry grey sphere, glaze warm red and cool blue once each and compare the temperature shift.
+On a dry grey sphere, glaze warm red and cool blue once each and compare the shift in temperature rather than in value. Photograph before and after each layer; comparing the pair makes the difference much easier to see.
+
+**History**
+
+Glazing matured together with the oil technique of the North. The van Eyck brothers took layered transparent colour to its limit, and the flesh of the Ghent Altarpiece (1432) seems to glow like a gem from within; the Italian classical method equally gained depth from light and shade in the underlayer plus transparent glazes above. In the nineteenth century the academy turned it into a standard procedure: monochrome ground, thin local colour, then successive transparent glazes. Today's tube paints labelled transparent and the slow-drying media still follow the same logic.
+
+**Materials**
+
+Transparent or semi-transparent oil colours such as madder crimson, ultramarine and deep green; a slow-drying medium; a soft brush. The underlayer must be fully dry.
+
+**Examples**
+
+The van Eycks, Ghent Altarpiece (1432); the glazed layers of Italian classical altarpieces; nineteenth-century academic method manuals.
+
+**Common mistakes**
+
+Glazing over an underlayer that is not dry, dragging the colour; laying one glaze too thick, so it becomes flat and opaque; too many layers, which make the picture murk and go black.
+
+**Exercise**
+
+On a fully dry grey sphere, glaze warm red and cool blue and compare the change of temperature; photograph before and after.
+
+**Sources**
+
+- Conservation and pigment analysis of van Eyck's technique.
+- Historical manuals of classical oil glazing.
+- Layer examination records of the Ghent Altarpiece held in the museum.
+
+### Working detail
+
+When practising glazing, decide first which plane and which light this pass serves, then choose tool and speed; after each step, step back two paces and check, so that local detail never eats the overall relations.
+
+### What to look for
+
+When you look at a picture, first ask why the painter treated glazing this way: do its direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Break glazing into three small drills and do each once: one for direction only, one for tonal weight only, one for speed only; then make a complete picture and check which part is weakest.

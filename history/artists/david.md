@@ -54,7 +54,27 @@ title_en: Jacques-Louis David
 
 
 ## English
+**Biography**
 
-**Summary**
+- David was the standard-bearer of Neoclassicism and the art director of the French Revolution. He believed painting should educate citizens: bodies like sculpture, gestures like oaths, colour yielding to contour.
+- The Oath of the Horatii raises three sons' swords together with their father's while the women weep in the background; The Death of Marat arranges a political murder into an icon, the note on the wooden box as evidence, the knife on the floor. David's reason was not calm — it could organise violence into a clean picture.
 
-Jacques-Louis David represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.
+**Context and influence**
+
+David (1748–1825) was a central painter of the French Revolution and Neoclassicism. He served as a Jacobin member, witnessed the execution of Louis XVI, and turned political events into visual declarations in The Oath of the Horatii, The Death of Marat and The Coronation of Napoleon. Neoclassicism's reason, contour and sculptural sense influenced all of Europe through the nineteenth century; Ingres was his pupil. He won the Rome Prize twice in his youth and studied Poussin and classical sculpture in Italy; back home he became the official artist of the revolution. His student Ingres carried the line forward, and history painting became, for the first time, an instrument of political education.
+
+**Representative works**
+
+- The Oath of the Horatii (1784, Louvre): three sons raise swords and swear while the women weep in the background; the declaration of Neoclassicism.
+- The Death of Marat (1793, Louvre): a political murder arranged into an icon, the note on the wooden box as evidence.
+- The Coronation of Napoleon (1805–07, Louvre): the official image of the coronation, power painted as ritual.
+
+**Viewing notes**
+
+Watch the gesture: is it swearing an oath? Watch the colour: why does it yield to contour? In The Oath of the Horatii note that bodies are like sculpture and gestures like oaths, colour yielding to contour — reason here is not the absence of emotion but the arrangement of violence into a clean picture.
+
+**Sources**
+
+- Louvre catalogue records and studies of Revolutionary France imagery
+- David's biography and correspondence (e.g. the Jacques-Louis David archives)
+- General studies of Neoclassicism

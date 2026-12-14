@@ -39,7 +39,31 @@ movement: realism
 
 
 ## English
+**Question**
 
-**Summary**
+Why does the studio look like a social map?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Courbet places himself at the centre of the studio: ordinary people and the discarded on the left, friends, patrons and intellectuals on the right. The picture is not a gathering but a distribution map of class; the painter in the middle is painting a landscape. With this painting Courbet declared his artistic position: realism is not painting the poor but painting the whole social relation. The subtitle is a real allegory of my seven years of artistic and moral life. It hung in the Pavilion of Realism he built himself outside the Universal Exposition of 1855, standing against the official Salon. The models and figures on the left are his allies and the forgotten; the friends, patrons and intellectuals on the right represent his social network; the painter himself in the middle is painting a landscape: landscape here is not a subject but his way of understanding the world.
+
+**Background**
+
+Oil on canvas, 1855, Musée d'Orsay, Paris. In 1855 Courbet refused to take part in the Universal Exposition and built his own Pavilion of Realism; this painting was the core of that exhibition.
+
+**Viewing**
+
+The painter: what is he painting? The left: who is put at the edge? The right: who watches the painter?
+
+**Why**
+
+It upgrades realism from painting the poor to painting social relations.
+
+**Notes on viewing**
+
+Note the arrangement: workers, peasants and the discarded on the left, friends, patrons and intellectuals on the right, the painter in the middle painting a landscape: not a gathering but a distribution map of class. Courbet put himself in the centre of social relations, using painting to understand the world. The subtitle calls it a real allegory of his seven years of artistic and moral life.
+
+**Significance and viewing**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+

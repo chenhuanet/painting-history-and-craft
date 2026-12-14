@@ -53,7 +53,29 @@ title_en: Ivan Aivazovsky
 
 
 ## English
+**Biography**
 
-**Summary**
+- Aivazovsky was the most famous marine painter of nineteenth-century Russia. Born in Feodosia on the Black Sea coast, he painted thousands of seascapes in a lifetime. He worked not from direct observation but from memory, sketches and a highly practiced method of painting wave and light, turning the sea into a giant that seems to breathe.
+- The Ninth Wave puts the survivors on a broken mast, a wave pressing in from the right while morning light breaks through a gap in the clouds; Shipwreck on the Black Sea Coast and Shipwreck Morning in a Storm turn the same fear into different weather. Aivazovsky's Romanticism is not escape but a way of keeping clear-eyed before nature.
 
-Ivan Aivazovsky represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.
+**Context and influence**
+
+Aivazovsky (1817–1900) lived through the Romantic period of the Russian Empire. He studied in Paris and Düsseldorf and later became an academician of the Imperial Academy of Arts in St Petersburg. His seascapes were regarded in Russia as representative of national art, and he shaped the nineteenth-century Russian marine tradition. His method of painting wave and light — layered transparent colour with thick highlights — became the foundation of later Russian realist seascape painting.
+
+He held numerous European academic titles, and his works travelled with merchant ships and diplomatic channels to Paris, Berlin and London, where he was received with honours. His technique — layers of transparent colour beneath, thick highlights on top — lets the sea surface both rise in brightness and sink in weight. Later Russian marine painters used it repeatedly, and it became the technical basis of Russian ocean painting in the second half of the nineteenth century.
+
+**Representative works**
+
+- The Ninth Wave (1850, Tretyakov Gallery): the wreck of a sailing ship floats in the trough of a wave, morning light entering through a gap in the clouds; Russia's most famous sea-disaster painting.
+- Shipwreck on the Black Sea Coast (1840s, Tretyakov Gallery): the shore after a storm and the wrecked ships, fear painted as the aftermath of weather.
+- Shipwreck Morning in a Storm (c. 1850, Tretyakov Gallery): the same subject in another weather, light fighting wave against cloud.
+
+**Viewing notes**
+
+Watch where the light comes from: does it save people, or only make the danger visible? In The Ninth Wave note that morning light enters through a gap in the clouds while the wave presses in from the right — the light is not hope but a cruel light that makes danger visible. Watch the transparency of the water: the near wave is lit green where the light passes through it, the far waves grey-blue — the same sea, but different light means different depth. Watch the position of the figures: the survivors are placed at the lowest point of the picture, the wave far higher than the human body, and fear acquires its measure.
+
+**Sources**
+
+- Tretyakov Gallery holdings and catalogue records of Aivazovsky's works
+- Archives of the Imperial Academy of Arts, St Petersburg (predecessor of the Repin Institute)
+- General volumes on nineteenth-century Russian art history

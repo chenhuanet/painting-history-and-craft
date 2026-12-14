@@ -47,13 +47,28 @@ title_en: Zhang Zeduan
 
 
 ## English
-
 **Biography**
 
-- Zhang Zeduan was a late-Northern-Song court painter, little recorded in life, yet 'Along the River During the Qingming Festival' made him the painter who best understood the city. The long scroll runs from outskirts, the Bian River and the Rainbow Bridge to the city gate and market, with boatmen, traders, doctors, beggars, camels, litters and wine banners—almost a social encyclopaedia of Northern Song Bianjing.
+- Zhang Zeduan was a late-Northern-Song court painter, little recorded in life, yet 'Along the River During the Qingming Festival' made him the painter who best understood the city. The long scroll runs from outskirts, the Bian River and the Rainbow Bridge to the city gate and market, with boatmen, traders, doctors, beggars, camels, litters and wine banners — almost a social encyclopaedia of Northern Song Bianjing.
 - Zhang does not rely on perspective but on occlusion, density and direction of gaze. Near the Rainbow Bridge figures grow dense and actions urgent; those on the bridge watch the boat, those in the boat watch the bridge, and we outside watch everyone. Here the city is not background but a working machine.
-- The scroll, in colour on silk, has many copies and debates over whether it depicts Qingming or Bianjing. With its scattered perspective and minute social detail, it is widely acknowledged as one of the greatest urban genre paintings in world art history.
+- The scroll, in colour on silk, has many copies and debates over whether it depicts Qingming or Bianjing. With its scattered perspective and minute social detail, it is widely acknowledged as one of the greatest urban genre paintings in world art history and is also pictorial historical material for the study of Song cities.
 
-**Note**
+**Context and influence**
 
-Find the Rainbow Bridge: who watches the boat, who the bridge, who watches us?
+Zhang Zeduan was a late-Northern-Song court painter with few biographical records, yet Along the River During the Qingming Festival made him the painter who best understood the city. He does not rely on perspective but creates space through occlusion, density and the direction of gaze: the closer to the Rainbow Bridge, the denser the figures and the more urgent the actions; those on the bridge watch the boat, those in the boat watch the bridge, and we outside the picture watch everyone. The city here is not a background but a machine in motion. The scroll is in colour on silk; it has many copies through the ages and scholars still debate whether the scene falls at Qingming and whether the place is Bianjing. With its scattered perspective and minute social detail it is widely acknowledged as one of the greatest urban genre paintings in the history of world painting, and also pictorial historical material for studying Song cities.
+
+**Representative works**
+
+- Along the River During the Qingming Festival (c. 1100, Palace Museum, Beijing): from outskirts, the Bian River and the Rainbow Bridge to the city gate and market; almost a social encyclopaedia of Northern Song Bianjing.
+- Boat Race at the Golden Ming Pool (attributed, Tianjin Museum): a scene of boat racing on the water; scattered perspective.
+- Boat Race at the West Lake (attributed, various versions): the same subject in another arrangement.
+
+**Viewing notes**
+
+Find the Rainbow Bridge: who watches the boat, who the bridge, who watches us? Read the density: the closer to the city centre, the denser the figures and the more urgent the actions — Zhang Zeduan uses density and the direction of gaze to make space; the city is painted as a machine in motion and the viewer is placed inside the crowd.
+
+**Sources**
+
+- Palace Museum catalogue and studies of Along the River During the Qingming Festival
+- Studies of Song cities and genre painting
+- General studies of Northern Song painting

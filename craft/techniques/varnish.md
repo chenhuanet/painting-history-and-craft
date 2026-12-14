@@ -153,7 +153,6 @@ updated: '2026-12-01'
 把「罩光」拆成三个小练习各做一遍：一遍只练方向，一遍只练浓淡，一遍只练速度；合起来再画一张完整的，检查哪一环最弱。
 
 ## English
-
 Varnish is not a simple protective film. It changes refraction, deepening shadows and warming lights, and over time yellows and embrittles, becoming the most troublesome variable in reading old colour.
 
 ### Refraction
@@ -168,6 +167,48 @@ Natural resins yellow as they oxidise: blues turn green, whites turn cream. What
 
 Removing old varnish may restore colour or take paint with it. Every cleaning is an irreversible judgment, so conservators usually test in small areas.
 
+### History
+
+Varnishing matured together with oil painting. Fifteenth-century Netherlandish painters already used resin varnish to protect the paint layer; seventeenth-century Dutch fine painting fixed it as the last operation, and "let the picture dry through before varnishing" became the rule. Synthetic resins and modern varnishes entered the studio in the nineteenth century with better reversibility and colour stability; yet natural resin on old pictures still yellows with time, remaining the most common variable in judging colour today.
+
+### Materials
+
+Natural resins (dammar, mastic), synthetic resin varnish, a soft brush or spray, a dust-free room; the picture must be dry through before varnishing.
+
+### Steps
+
+One: let the picture dry through, weeks to months. Two: varnish thinly in a dust-free room. Three: check that refraction is even once dry.
+
+### Examples
+
+The varnishing tradition of Dutch small-scale painting; the varnish layers of seventeenth-century fine painting; small-area tests before cleaning old pictures.
+
+### Common mistakes
+
+Varnishing before the picture is dry, sealing the paint in; varnish too thick, which turns white and misty as it dries; dust in the air, leaving grains in the varnish.
+
+### Exercise
+
+On one dry grey board, varnish half and leave half bare, then compare in side light how much the colour looks wet again.
+
+### Sources
+
+- Conservation literature on oil varnishes and cleaning.
+- Manuals of the Dutch varnishing tradition.
+- Case studies of varnish yellowing in reading old colour.
+
+### Working detail
+
+When practising varnishing, decide which part of the surface each pass serves, then choose tool and speed; after each step, step back two paces and check, so local detail never eats the whole.
+
+### What to look for
+
+Ask why the picture was varnished this way: does the layer answer to the colours beneath, and does it change with the angle of light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Three drills: one for direction only, one for tonal weight only, one for speed only; then a complete picture, and check which is weakest.
+
 {{figure:bosch-garden-earthly-delights-1500}}
 
 {{figure:calligraphy-of-chaghatai-turkish-poems-in-praise-of-wine-verso-1500}}
@@ -176,4 +217,4 @@ Removing old varnish may restore colour or take paint with it. Every cleaning is
 
 {{figure:cle-1989-67-1500}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.

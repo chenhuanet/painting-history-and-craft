@@ -51,7 +51,7 @@ Why does a ballet rehearsal look like a casual glimpse backstage?
 
 **Argument**
 
-Degas scatters dancers across the rehearsal room: tying shoes, rubbing feet, yawning, waiting for instructions, with only a few actually dancing. The frame crops figures at the right and the floor takes a large empty area; elegance is postponed and labour brought forward.
+Degas scatters dancers across the rehearsal room: tying shoes, rubbing feet, yawning, waiting for instructions, with only a few actually dancing. The frame crops figures at the right and the floor takes a large empty area; elegance is postponed and labour brought forward. Degas differs from his Impressionist companions in that he hardly ever painted outdoors: he fixed his workplace in the studio and the theatre and worked repeatedly over the same models in pastel and oil. He had an almost anatomical interest in bodies under stage light: twisting muscle, shifting weight, the outline hidden by the tutu. The cropping and tilt of this painting clearly draw on contemporary photography and Japanese prints, folding chance into design.
 
 **Background**
 
@@ -63,12 +63,17 @@ The floor: why so much emptiness? Actions: who works, who rests? The frame: who 
 
 **Why**
 
-The painting refuses the stage picture and shows the repeated labour that makes the stage possible.
+The painting refuses the stage picture and shows the repeated labour that makes the stage possible. Imagine the frame as a camera viewfinder: we are not invited to admire the dance but squeezed into a gap backstage.
 
 **Creative context**
 
 Degas returned to ballet all his life and found the wings more honest than the stage; his snapshot cropping echoes photography and later film language.
 
-**Viewing**
+**Notes on viewing**
 
-Count the actions: labour takes most of the picture.
+Count the actions: labour takes most of the picture. Degas was fascinated by what lies beyond the front of the stage, believing the rehearsal and waiting more honest than the pose on it. His cropping and tilt draw on photography and Japanese prints: we are not invited to admire the dance but squeezed into a gap backstage, and labour is the true protagonist.
+
+**Significance and viewing**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+

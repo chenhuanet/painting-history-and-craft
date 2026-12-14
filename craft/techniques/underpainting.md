@@ -154,7 +154,6 @@ updated: '2026-12-01'
 把「底色层」拆成三个小练习各做一遍：一遍只练方向，一遍只练浓淡，一遍只练速度；合起来再画一张完整的，检查哪一环最弱。
 
 ## English
-
 An underpainting uses one colour or a narrow range to block in shape and tone before glazing or covering. It lets the painter solve structure first and colour second, and gives later layers something to sit on.
 
 ### Structure first
@@ -169,6 +168,48 @@ Thin paint and glazes let the ground show through, making a cool base vibrate un
 
 The underpainting is also where revisions happen: fixing form here costs less than fixing the finished surface. X-rays often reveal this buried drawing.
 
+### History
+
+The underpainting is the standard procedure of classical method. The Italian Renaissance blocked in light and shade over a brown ground; the Venetian school switched to a warm ground so that the glazes above would carry its temperature; Dutch small-scale painting preferred a grey single layer. The academy of the nineteenth century fixed it as three steps — ground, middle, light. Today X-ray and infrared reflectography often reveal the buried drawing under the finished surface, and it becomes evidence for dating and attribution.
+
+### Materials
+
+Thin paint, a large brush, erasable pencil; a neutral grey or warm brown is the safest ground, not too light and not too saturated.
+
+### Steps
+
+One: choose a middle value and cover the surface. Two: press out the brightest and the darkest. Three: let it dry, then add colour and check whether the ground shows through.
+
+### Examples
+
+The Italian brown-ground tradition; Dutch grey single-layer painting; nineteenth-century academic method manuals.
+
+### Common mistakes
+
+A ground too saturated, which biases everything above it; uneven thickness, which leaves patches; colour laid on before the ground was dry, smearing it.
+
+### Exercise
+
+Paint a white sphere over a warm brown ground, a cool grey ground and a white ground, and compare which is easiest to lighten.
+
+### Sources
+
+- Studies of classical underpainting technique.
+- X-ray examination cases of old masters' underdrawings.
+- Academic method manuals.
+
+### Working detail
+
+When practising underpainting, decide which plane and which light each pass serves, then choose tool and speed; after each step, step back two paces and check, so local detail never eats the whole.
+
+### What to look for
+
+Ask why the painter treated the ground this way: do direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Three drills: one for direction only, one for tonal weight only, one for speed only; then a complete picture, and check which is weakest.
+
 {{figure:cle-1927-197-1400}}
 
 {{figure:cle-1985-132-1400}}
@@ -177,4 +218,4 @@ The underpainting is also where revisions happen: fixing form here costs less th
 
 {{figure:cle-2001-76-1420}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.

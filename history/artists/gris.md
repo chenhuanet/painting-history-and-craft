@@ -49,13 +49,28 @@ title_en: Juan Gris
 
 
 ## English
-
 **Biography**
 
 - Gris is the most 'architectural' of the Cubist trio. Unlike Picasso, who destroys, or Braque, who loosens, he rebuilds fragments into structure, making the picture like a house with load-bearing walls.
 - Portrait of Picasso places front, profile and top view on one face; grey-blue, ochre and cool white form a monochrome chord. Background diagonals interlock with the collar's triangles. Gris moves Analytical Cubism from dismantling objects to constructing a picture.
-- Trained as an architect in Madrid, he moved to Paris and turned to Cubism after first seeing Picasso's work. Though his life was short, his still lifes and portraits carried the rational side of Cubism to its limit.
+- Trained in architecture in Madrid, he moved to Paris and made a living drawing illustrations and posters before turning to Cubism after first seeing Picasso's work. He died of stomach illness around 1913, only forty-four, yet left a large body of still lifes and portraits and is counted one of the representatives of French Cubism; his rational structures were later quoted by De Stijl and Minimalism.
 
-**Note**
+**Context and influence**
 
-Read structure: where is the load-bearing wall? Read the face: how many angles coexist?
+Gris studied architecture in Madrid in his early years, moved to Paris and earned his living with illustrations and posters, and turned to Cubism after first seeing Picasso's painting. He is grouped with Picasso and Braque as one of the Cubist trio, but he is the man who pushed Cubism from 'dismantling' toward 'constructing': the picture is like a house with load-bearing walls. He died of stomach illness around 1913 at only forty-four, yet left many still lifes and portraits and is regarded as one of the representative figures of French Cubism; his rational structure was later cited by De Stijl and Minimalism.
+
+**Representative works**
+
+- Portrait of Picasso (1912, Art Institute of Chicago): front, profile and top view on one face at once.
+- Guitar and Bottle (c. 1912, Philadelphia Museum of Art): still life built as a structure with load-bearing walls.
+- Three Musicians (c. 1920, various collections): reconstruction after analysis, the picture like architecture.
+
+**Viewing notes**
+
+Read structure: where is the load-bearing wall? Read the face: how many angles coexist? In Portrait of Picasso note that grey-blue, ochre and cool white are pressed into a monochrome chord while the background diagonals interlock with the collar's triangles — Cubism with Gris is not destruction but building a house.
+
+**Sources**
+
+- Art Institute of Chicago and Philadelphia Museum of Art catalogue records
+- Gris studies (e.g. the chronicle by Douglas Cooper)
+- General studies of Cubism

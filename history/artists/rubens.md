@@ -54,12 +54,27 @@ title_en: Peter Paul Rubens
 
 
 ## English
-
-**小传**
+**Biography**
 
 - Rubens was one of the most successful painters in seventeenth-century Antwerp, also a diplomat and workshop head. He could organise altarpieces, myths, portraits and hunts with the same full-bodied language; workshop collaboration made 'Rubens' a brand and a mode of production.
 - *The Descent from the Cross* drops a dead body diagonally from upper right to lower left, red, white and flesh pushing against a dark ground; the *Portrait of Isabella Brant* makes intimacy quiet. Rubens's power is not exaggeration but weight: every muscle seems held by gravity.
 
-**说明**
+**Context and influence**
 
-Read the body's direction: is it lifted, or lowered?
+Rubens was born in Antwerp in 1577. After eight years travelling in Italy he served as a painter-diplomat at courts across Europe, and around 1630 he built his large workshop. He could organise commissions, replicas and student collaboration into a pipeline while keeping his personally signed works at high finish — the earliest successful practitioner of the 'studio brand' model. His full-bodied language became the standard of Baroque painting and influenced all of Europe from Watteau to Delacroix.
+
+**Representative works**
+
+- The Descent from the Cross (1612–14, Cathedral of Our Lady, Antwerp): Christ's body lowered diagonally from upper right to lower left; red, white and flesh pushing against one another.
+- Portrait of Isabella Brant (c. 1630, Los Angeles County Museum of Art): intimacy painted very quietly.
+- The Lion Hunt (c. 1617, Louvre): the movement of horse and lion painted as a Baroque climax.
+
+**Viewing notes**
+
+Read the body's direction: is it lifted, or lowered? The Descent from the Cross drops the dead body diagonally from upper right to lower left, every muscle seeming truly held by the earth; Rubens's power is not exaggeration but weight. Read the portrait: the Portrait of Isabella Brant makes intimacy quiet, sharing the same body language as the altarpieces.
+
+**Sources**
+
+- Cathedral of Our Lady, Antwerp and Louvre catalogue records
+- Rubens studies (e.g. the chronicle by Roger Van Schoute)
+- General studies of the Baroque

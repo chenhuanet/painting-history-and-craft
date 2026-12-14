@@ -52,12 +52,27 @@ title_en: Lucas Cranach the Elder
 
 
 ## English
-
-**小传**
+**Biography**
 
 - Cranach was a German Renaissance painter, printmaker and publisher who worked for the Saxon electors at Wittenberg and became a key image-maker of the Reformation. He produced religious pictures, portraits, myths and hunts; bodies are slender, colour bright and flat.
-- *The Baptism of Christ* places a sacred event on a recognisable riverbank with trees; John's hand, the angel's cloth and Christ's feet are all clear. *Hunting near Hartenfels Castle* turns court entertainment into a map of power. Cranach's sacred and secular worlds are not split; they share one visual language.
+- The Baptism of Christ places a sacred event on a recognisable riverbank with trees; John's hand, the angel's cloth and Christ's feet are all clear. The hunt near Hartenfels Castle turns court entertainment into a map of power. Cranach's sacred and secular worlds are not split; they share one visual language.
 
-**说明**
+**Viewing notes**
 
-Read water and bank: where does the sacred event happen?
+Read water and bank: where does the sacred event happen? Then read the faces: his models' faces often carry a slightly exaggerated curve, as if serving the printed line — slender bodies and flat colour are the extension of printmaking thought. The Jordan has become a river near Wittenberg.
+
+**Context and influence**
+
+Cranach was born in Leipzig in 1472; from 1505 he served the Saxon electoral court at Wittenberg. He lived in the same city as Luther, and much Reformation propaganda spread through his prints. Both Lucas the Elder and Lucas the Cranach the Younger carried the name; their work is known for slender bodies, clear flat colour and print-like lines. As painter and publisher, Cranach made Wittenberg an image factory of the Reformation and became one of the most recognisable faces of the German Renaissance.
+
+**Representative works**
+
+- The Baptism of Christ (1520s, versions in several collections): a sacred event set on a recognisable riverbank, lines as clear as print.
+- The Hunt near Hartenfels Castle (1540s, Grünes Gewölbe collection): the elector's hunt and the castle; the image is a map of power.
+- Portraits related to Luther and Melanchthon (1520s–40s): public images made for the Reformation.
+
+**Sources**
+
+- Gemäldegalerie Alte Meister Dresden and Grünes Gewölbe Berlin catalogue records
+- Studies of Reformation imagery at Wittenberg
+- Chronology of Lucas Cranach the Elder (e.g. Sigwig Wahle's chronology)

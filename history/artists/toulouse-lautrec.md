@@ -138,7 +138,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Born into an aristocratic family, Toulouse-Lautrec stopped growing after fractures and illness in adolescence. He spent much of his time in Montmartre's dance halls, circuses and brothels, recording performers and clients in oil, lithography and posters without moralising or romance.
 
 The last 4 plates are period references, not works by the subject of this page.
@@ -154,6 +153,26 @@ His lithograph posters use flat colour, heavy contour and silhouette so the mess
 ### Without judgment
 
 He painted brothels and same-sex couples without turning them into moral fables. The viewer is left in the room and must decide where to stand.
+
+### Representative works
+
+- Moulin Rouge posters (Moulin Rouge series, c. 1891, various collections): flat colour, heavy contour and silhouette.
+- At the Café series (c. 1893, various collections): scenes of women waiting; the view low or sidelong.
+- The Brothel / prostitutes on a sofa series (c. 1893, various collections): neither moralising nor romanticising.
+
+### Context and influence
+
+Toulouse-Lautrec was born into an aristocratic family and stopped growing after fractures and illness in adolescence. He spent much of his time in Montmartre's dance halls, circuses and brothels. His lithograph posters established the basic grammar of modern graphic design, from Art Nouveau to Japanese animation.
+
+### Viewing notes
+
+Read the night shift: he painted not only entertainment but its labour — a dancer lifting a leg, a barman pouring, a prostitute waiting. Read the viewpoint: often low or sidelong, as if from the same table. Read the absence of judgment: brothels and same-sex couples painted without moral fables; the viewer must decide where to stand.
+
+### Sources
+
+- Musée d'Orsay and Musée Toulouse-Lautrec catalogue records
+- Toulouse-Lautrec correspondence and research literature
+- General studies of the modern poster and graphic design
 
 {{figure:auto-ad61b00e}}
 

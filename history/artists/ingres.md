@@ -135,7 +135,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Ingres guarded Neoclassicism, worshipped Raphael and opposed Delacroix's Romanticism. He painted portraits, bathers and history pictures, stretching and twisting bodies to fit the design; line is precise to the point of coldness while colour stays warm.
 
 The last 3 plates are period references, not works by the subject of this page.
@@ -151,6 +150,26 @@ The Grande Odalisque has an elongated spine and improbable arms and feet, yet th
 ### Rival
 
 His quarrel with Delacroix stood for two paths in French painting: line and colour, reason and passion. Their work provoked each other in the same era.
+
+### Representative works
+
+- The Grande Odalisque (1814, Louvre): the spine elongated, arms and feet improbable, yet the design flows.
+- The Spring (1856, Musée d'Orsay): a girl's back drawn as one fluent line; contour precise to coldness.
+- The Turkish Bath (1859–63, Louvre): bodies twisted and coiled; lines dense like a score.
+
+### Context and influence
+
+Ingres was David's student, worshipped Raphael and opposed Delacroix's Romanticism. He made his name at the Salon with the Antiochus and Stratonice in the 1820s, kept a studio long in Rome and Florence, and late in life became rector of the Académie de France in Rome. His debate with Delacroix stood for two paths in French painting — line and colour, reason and passion — and their work provoked each other in the same era. His view of drawing shaped later academic education, and the twentieth century cited him again through photography and fashion.
+
+### Viewing notes
+
+Read the line: he held drawing to be art's honesty and colour its ornament; contours are clean past hesitation, and folds and hair look calculated. Read the distortion: the Grande Odalisque's elongated spine — Ingres sacrificed anatomy to line. Read the rival: the quarrel with Delacroix was not personal but a war between two ways of seeing.
+
+### Sources
+
+- Louvre and Musée d'Orsay catalogue records
+- Ingres correspondence and notebooks (e.g. Ingres on art)
+- General studies of Neoclassicism
 
 {{figure:ingres-antiochus-stratonice-1838}}
 

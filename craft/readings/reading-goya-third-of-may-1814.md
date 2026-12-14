@@ -39,7 +39,26 @@ movement: romanticism
 
 
 ## English
+**Question**
 
-**Summary**
+How does light speak for the victims?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Goya paints the execution as a massacre happening at night: the victim in the white shirt opens his arms, the soldiers' backs form a wall, and a lantern presses fear to the ground. There are no heroes in the picture, only lit dead and invisible faces. With this painting Goya turned history painting from a monument of victory into an accusation against violence: light is not glory but testimony. The painting forms a pair with the Third of May 1808: the former paints the fearlessness of the insurrection, the latter the coldness of the suppression. The events of 1808 were a turning point in the Spanish War of Independence; Goya took no part in the fighting, but his status as a citizen made him a direct witness. The only light is a lantern: it lights the kneeling victims in white and their spread hands and faces; the line of soldiers is painted as a wall without faces, so the violence appears impersonal. This painting hung on the wall of Goya's own house in his late years and only entered the Prado at the end of the nineteenth century; its existence is itself a testimony without commentary.
+
+**Background**
+
+Oil on canvas, 1814, Museo del Prado, Madrid. It responds to the execution of the Madrid insurrectionaries by French troops on 3 May 1808. Goya witnessed the failure of the uprising; this painting is his direct testimony to violence.
+
+**Viewing**
+
+The white shirt: why is it brightest? The soldiers: do they have faces? The lantern: where does the light come from?
+
+**Why**
+
+It turns history painting from a monument of victory into an accusation against violence.
+
+**Significance and viewing**
+
+The light comes not from a hero but from a lantern: it lights the victims and their fear. The soldiers' backs form a wall without faces or personality, only collective violence. The white shirt is brightest and most stained with blood: light speaks for the victims.

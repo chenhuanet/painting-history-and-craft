@@ -138,7 +138,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Homer began as a commercial illustrator and became America's leading painter of landscape and sea. Settling on the Maine coast late in life, he painted surf, rocks, rescues and canoes, with simpler colour and smaller human figures.
 
 The last 5 plates are period references, not works by the subject of this page.
@@ -154,6 +153,26 @@ A boy sits on the sand in The Boy on the Beach, empty sea beyond. There is no st
 ### Late style
 
 In late watercolours a few colour masses remain and form is swallowed by light. He stops explaining the sea and leaves only its pressure.
+
+### Representative works
+
+- The Boy in the Gap / The Boys Between the Rocks (1878, Metropolitan Museum of Art): a boy stands between two rocks with empty sea beyond; solitude painted as proportion.
+- Salmon Fishing (c. 1885, Metropolitan Museum of Art): a person fishing in the surf; the gesture small against the wave.
+- Breeze Before the Storm (1880s–90s, various collections): late watercolours reduced to a few colour masses.
+
+### Context and influence
+
+Homer began as a commercial illustrator and became America's leading painter of landscape and sea; his war sketches from the Civil War years made his name, and he settled on the Maine coast late in life. His colours grew simpler and his figures smaller. He was almost forgotten in America late in the nineteenth century and rediscovered early in the twentieth; today he is seen as a precursor of American modernism. His sea is not a postcard but a workplace of wind, fog and undertow.
+
+### Viewing notes
+
+Read the weather: his sea has wind, fog and undertow. Read the solitude: the boy sits on the sand with empty sea beyond — no story, only waiting and scale. Read the late work: watercolours reduced to a few colour masses, form swallowed by light; he no longer explains the sea and leaves only its pressure.
+
+### Sources
+
+- Metropolitan Museum of Art catalogue records
+- Homer biography and documents (e.g. the research of Lloyd Goodrich)
+- Relevant chapters in general studies of American painting
 
 {{figure:manet-dejeuner-sur-herbe-1863}}
 

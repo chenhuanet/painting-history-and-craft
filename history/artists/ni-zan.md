@@ -54,13 +54,28 @@ title_en: Ni Zan
 
 
 ## English
-
 **Biography**
 
-- Ni Zan is the coldest painter of the Yuan. From a wealthy family, he later gave away his fortune and drifted by boat on Lake Taihui, so his painting became minimal: a few trees, an empty pavilion, a stretch of water, a range of distant hills. He painted no people and no clouds; the blank is water and sky.
+- Ni Zan is the coldest painter of the Yuan. From a wealthy family, he later gave away his fortune and drifted by boat on Lake Taihu, so his painting became minimal: a few trees, an empty pavilion, a stretch of water, a range of distant hills. He painted no people and no clouds; the blank is water and sky.
 - 'Fish Village in Clearing after Rain' uses side-brush dry strokes, light and loose, almost without washing. Ni Zan's 'casual brush' is not carelessness but refusal: of complexity, of flattery, of turning landscape into a map. His empty pavilion is both an invitation and a refusal—you may enter, but no one is there.
-- Ranked with Huang Gongwang, Wang Meng and Wu Zhen among the Four Masters, he developed the 'sash-band' texture stroke, sweeping dry side-brush across. His repeated, stable composition of one river, two banks and distant hills pushed literati simplicity toward abstraction.
+- Ranked with Huang Gongwang, Wang Meng and Wu Zhen among the Four Masters, he developed the 'sash-band' texture stroke, sweeping dry side-brush across. His repeated, stable composition of one river, two banks and distant hills pushed literati simplicity toward abstraction; Dong Qichang and later critics honoured him as a transcendent masterpiece.
 
-**Note**
+**Context and influence**
 
-Read the empty pavilion: whom does it wait for? Read the blank: water, or refusal?
+Ni Zan was the coldest painter of the Yuan, ranked with Huang Gongwang, Wang Meng and Wu Zhen among the Four Masters of the Yuan. He developed the distinctive 'sash-band' texture stroke, sweeping a dry side-brush across and using almost no wet-ink washing. His pictures are usually one river with two banks, trees and rocks near, rivers and mountains far; the composition repeats and stays stable, pushing literati 'simplicity' to the edge of abstraction. Dong Qichang and others of later ages honoured him as a transcendent masterpiece. He painted no people and no clouds; the blank is water and sky — refusing complexity, refusing flattery, refusing to turn landscape into a map.
+
+**Representative works**
+
+- Fish Village in Clearing after Rain (Shanghai Museum): side-brush dry strokes, light and loose, almost without washing.
+- Six Gentlemen (Shanghai Museum): one river, two banks, trees and rocks near, rivers and mountains far; the composition repeated and stable.
+- The Rongxi Studio (National Palace Museum, Taipei): an empty pavilion without water; literati simplicity pushed to the edge of abstraction.
+
+**Viewing notes**
+
+Read the empty pavilion: whom does it wait for? Read the blank: water, or refusal? Ni Zan's empty pavilion is both an invitation and a refusal — you may enter, but no one is there. His 'casual brush' is not carelessness but a position. Read the sash-band strokes: dry side-brush swept across, almost no wet washing; the rocks look like a sand bank blown by the wind, dry and loose.
+
+**Sources**
+
+- Shanghai Museum and National Palace Museum, Taipei catalogue records
+- Ni Zan studies (e.g. relevant chapters by Xu Fuguan and James Cahill)
+- General studies of Yuan literati painting

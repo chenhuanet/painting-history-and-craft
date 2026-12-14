@@ -52,7 +52,27 @@ title_en: Caravaggio
 
 
 ## English
+**Biography**
 
-**Summary**
+- Caravaggio was the most dangerous painter of the Baroque. He painted saints as the poor of the street and light as a blade cut out of darkness. There is no elegant distance in his pictures: blood splatters onto the pillow, feet are dirty, tax collectors count money.
+- In The Calling of Saint Matthew Christ's hand reaches in from the dark and a slanting light falls on the tax collector's table. Matthew points at himself, as if asking "Me?" The light is not natural light but election: the one lit is called, the one left in the dark goes on counting money.
 
-Caravaggio represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.
+**Context and influence**
+
+Caravaggio (1571–1610) was a representative of Italian Baroque painting. His short life left about forty works, yet it shaped all of Europe. His tenebrism and his matter-of-fact readiness to ask models off the street inspired Rubens, Rembrandt, Vermeer and La Tour in the seventeenth century; twentieth-century realism and film noir also took from him. His life was turbulent — a brawl, a wanted notice, exile in Malta and Naples, and death of fever on the way back to Rome. His darkness was not technical display but a theology: light cut out of darkness, the lit chosen, those in the dark left to their own business. This "moment of election" worked especially well in Counter-Reformation Rome, and church and nobility competed for his pictures.
+
+**Representative works**
+
+- The Calling of Saint Matthew (1599–1600, Contarelli Chapel, San Luigi dei Francesi, Rome): a slanting light pulls the tax collector away from his money; the beginning of Roman Baroque.
+- The Taking of Christ (c. 1600, private collection): light falls only on Christ's hand; the onlookers stay in the dark.
+- The Entombment of Christ (1600–1604, Vatican Museums): the dead body carried away, light like a stage spotlight on the corpse.
+
+**Viewing notes**
+
+Find the light: why does it shine on only one person? Watch the hands: who calls, who answers? In The Calling of Saint Matthew note that the light is not natural light but election — the lit man is called, the man left in the dark goes on counting money.
+
+**Sources**
+
+- Catalogue records of Roman churches and museums (San Luigi dei Francesi, Vatican Museums)
+- Caravaggio studies (e.g. the catalogue by John Andreano Scalin)
+- General studies of Baroque painting

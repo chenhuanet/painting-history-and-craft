@@ -41,7 +41,26 @@ movement: song-landscape
 
 
 ## English
+**Question**
 
-**Summary**
+How does a few strokes leave the bird and the wind?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Muxi uses very little ink and a very fast brush to leave willow branches, a magpie and the wind on paper. He does not chase likeness but the aura an object leaves in an instant. Muxi's identity as a Chan monk makes his painting not merely ink wash but a carrier of sudden awakening: a few strokes leave bird and wind because what is painted is aura, not form. Muxi's dharma name was Fachang, a Southern Song Chan monk active around Hangzhou. His painting is honoured in Japan as the ancestor of ink painting and influenced Japanese Noh and ink-painting Chan. In this painting of willow and swallow he uses very little ink and a very fast brush to leave willow, magpie and wind on paper: he does not chase likeness but the aura an object leaves in an instant. The willow hangs down, the magpie calls up: stillness and motion in one picture.
+
+**Background**
+
+Southern Song Chan monk painting, ink on paper, Cleveland Museum of Art. Muxi's dharma name was Fachang, active around Hangzhou. His painting is honoured in Japan as the ancestor of ink painting and influenced Japanese Noh and Chan painting.
+
+**Viewing**
+
+The magpie: about to fly or just landed? The willow: which stroke is the wind? The blank: does it make the picture light or empty?
+
+**Why**
+
+It proves ink wash can record life more directly than meticulous painting.
+
+**Significance and viewing**
+
+Note: the willow and magpie move in opposite directions: the willow hangs, the magpie calls: stillness and motion in one picture. Look first at the arc of the branches, then at the tail of the bird. The blank makes the picture light and empty, but air and distance both enter. Muxi was once dismissed as coarse in China but pushed high in Japan; that reversal of reception is itself a case in art history.

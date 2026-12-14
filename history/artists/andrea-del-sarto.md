@@ -52,7 +52,27 @@ title_en: Andrea del Sarto
 
 
 ## English
+**Biography**
 
-**Summary**
+- Sarto was a painter of the Florentine High Renaissance; Vasari called him "the painter without errors". His compositions are balanced, his colour soft, his figures graceful, yet a quiet melancholy often runs beneath them: the more perfect the picture, the more it seems to be covering something.
+- The Sacrifice of Isaac stops the act of violence at the last second: the knife is raised, an angel's hand seizes the wrist, the child's body is twisted into an arc; the Portrait of a Woman draws identity, fabric and gaze all tightly in. Sarto's perfection is not coldness but emotion pressed below the surface.
 
-Andrea del Sarto represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.
+**Context and influence**
+
+Sarto (Andrea d'Agnolo, 1486–1530) was a representative of the Florentine High Renaissance, a contemporary of Michelangelo and Raphael with a different manner. Vasari praised him in the Lives as the painter without errors, but after the nineteenth century his reputation declined and he was reassessed only in the twentieth. His soft tonality — an early version of sfumato — influenced the School of Fontainebleau and Mannerism. He stood alongside Michelangelo and Raphael in his lifetime and was still imitated late in the sixteenth century; the academic tradition neglected him in the nineteenth century, and early-twentieth-century studies of Expressionism and Mannerism restored his standing. Looking at Sarto today, the point is not technical completeness but the way he makes perfection serve emotion: the more balanced the picture, the more the figures seem to be holding something down.
+
+**Representative works**
+
+- The Sacrifice of Isaac (c. 1510–15, Galleria dell'Accademia, Florence): the act of sacrifice stopped at the second the knife is raised; the figures' poses form a spiral.
+- Adoration of the Magi (c. 1510–15, Uffizi): the summa of Florentine school group composition, studied repeatedly ever since.
+- Portrait of a Woman (c. 1520s, private collection): identity, fabric and gaze drawn tightly in, quiet and distanced.
+
+**Viewing notes**
+
+Watch the pause: why is the action never completed? In The Sacrifice of Isaac note the raised knife, the angel's hand on the wrist, the child's body curved into an arc — the action stops at the last second. Then watch the drapery and the breathing of the rocks behind: they move slowly together and flatten the drama. Sarto's colour layers are thin and transparent, the contours dissolve into the air; this "errorlessness" is in fact a carefully calculated quiet.
+
+**Sources**
+
+- Giorgio Vasari, Lives of the Artists (1550 edition), life of Sarto
+- Catalogue records of the Uffizi and the Galleria dell'Accademia, Florence
+- Twentieth-century reassessment studies of Sarto (e.g. the chronicle catalogue by Claudio Paolini)

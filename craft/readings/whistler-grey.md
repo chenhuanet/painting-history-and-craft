@@ -51,7 +51,7 @@ Why is the portrait of the artist's mother called an arrangement in grey and bla
 
 **Argument**
 
-Whistler seats his mother in profile until her body becomes a dark plane against an even grey wall. Curtain, dress and wall are tuned by value; the figure is no longer a narrative centre but one note in the composition.
+Whistler seats his mother in profile until her body becomes a dark plane against an even grey wall. Curtain, dress and wall are tuned by value; the figure is no longer a narrative centre but one note in the composition. Whistler argued for years with critics and the public over titles and hangings; he insisted that a painter should express feeling like a musician, and borrowed musical terms such as Concert, Harmony and Nocturne for his titles. The original title of this portrait is precisely an Arrangement in Grey and Black: with it he refused to be taken as an anecdote. Whistler's mother sits in profile until her body becomes a dark plane; curtain, dress and wall are tuned by value: the figure is no longer a narrative centre but one note in the composition.
 
 **Background**
 
@@ -69,6 +69,6 @@ The title tells us to read the picture as music, but the sitter's silence is sti
 
 Whistler argued for years over titles and hangings, borrowing Concert, Harmony and Nocturne to refuse the anecdotal.
 
-**Viewing**
+**Significance and viewing**
 
-Read as a score: wall grey, curtain grey and dress black are three voices; the figure is one low note.
+Read as a score: wall grey, curtain grey and dress black are three voices; the figure is one low note. The painting is popularly called Whistler's Mother and is one of the most reproduced paintings in American cultural memory; the dispute between the original title and the popular name is itself a case in art history. The title asks us to read the picture as music, but the silence of the sitting figure remains a portrait.

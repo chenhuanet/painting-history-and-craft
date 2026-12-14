@@ -51,7 +51,7 @@ Why does Ingres lengthen the odalisque's spine?
 
 **Argument**
 
-Ingres turns the nude away and then back over her shoulder; the spine is visibly lengthened and ankle and arm proportions are untrue. The body obeys line and rhythm rather than anatomy; desire is arranged as a refined, consumable Orient.
+Ingres turns the nude away and then back over her shoulder; the spine is visibly lengthened and ankle and arm proportions are untrue. The body obeys line and rhythm rather than anatomy; desire is arranged as a refined, consumable Orient. The pose is borrowed from Raphael and the classical reclining nude, but Ingres stretches the back to an almost unreasonable degree, with an extra curve between the shoulder blade and the spine. This treatment recurs in his drawings and oils: he held that line is the essence of painting and colour merely an ornament of the eye. The odalisque subject gave him room to evade the taboo of nudity under the name of the exotic, and Orientalist fantasy entered the academy for the first time with academic authority.
 
 **Background**
 
@@ -67,8 +67,13 @@ Ingres sacrifices anatomy to design, and the sacrifice is exactly what makes the
 
 **Creative context**
 
-Ingres held drawing honest and colour decorative; the odalisque gave him room to pursue the line.
+Ingres held drawing honest and colour decorative; the odalisque gave him room to pursue the line. The painting was finished in his Neapolitan years for Queen Caroline Murat.
 
-**Viewing**
+**Notes on viewing**
 
-Compare the pose with the reclining nudes of the classical tradition: the design is recalculated, not mistaken.
+Compare the pose with the reclining nudes of the classical tradition: the design is recalculated, not mistaken. The elongated spine is not a mistake but a taste: it proves that line can stand independently of anatomy, and it settles desire into a refined distance. The body obeys line and rhythm, not anatomy.
+
+**Significance and viewing**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+

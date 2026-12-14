@@ -51,7 +51,27 @@ title_en: Max Beckmann
 
 
 ## English
+**Biography**
 
-**Summary**
+- Beckmann was a German painter, printmaker and writer. He served as a medical orderly in the First World War and was later branded "degenerate" by the Nazis, fleeing to the Netherlands and the United States. His pictures often press myth, circus, city and exile into one crowded stage.
+- The Last Battle of Perseus turns a Greek hero into a trapped man, surrounded by distorted bodies and a dark space. Beckmann does not retell myth; he makes myth speak for the violence of the twentieth century.
 
-Max Beckmann represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.
+**Context and influence**
+
+Beckmann (1884–1933) was born in Leipzig, Germany. During the First World War he served as an orderly in a military hospital and saw the violence of war at first hand. In 1937 the Nazis branded his work degenerate; he went into exile in Amsterdam and later moved to the United States. His paintings are the visualisation of German Expressionism and existentialism — twentieth-century violence rendered through crowded stages, distorted bodies and dark spaces. He taught at the Frankfurt Academy in the Weimar era; after his work was banned he fled, and his reputation was restored after the war. Like Käthe Kollwitz he was listed as degenerate art; his crowded stages and distorted bodies became a core vocabulary of twentieth-century violence imagery, and European painting, stage design and cinema have repeatedly quoted his picture structures after the war.
+
+**Representative works**
+
+- The Last Battle of Perseus (1935, Los Angeles County Museum of Art): hero myth set beside a torture scene, in triptych form.
+- Night (1934, private collection): three fully armed men standing in the night, violence suspended and about to break.
+- Shipwreck on the Tamames River (1939, Städel Institute of Art, Frankfurt): remains floating on dark water, the viewer required to testify.
+
+**Viewing notes**
+
+Watch the hero: is he still a hero? Who surrounds him? In The Last Battle of Perseus note that the Greek hero Perseus is painted as a trapped man, hemmed in by distorted bodies and dark space — Beckmann is not retelling myth but making myth speak for twentieth-century violence. Then look at the left and right edges: anonymous onlookers are often standing there, and the viewer is placed among them. Beckmann paints "watching violence" as a moral situation — you are not looking at a myth, you are at the scene of the crime.
+
+**Sources**
+
+- Beckmann collections and archives, Städel Institute of Art, Frankfurt
+- Records relating to the Nazi "degenerate art" exhibitions of 1937
+- Beckmann's writings and correspondence

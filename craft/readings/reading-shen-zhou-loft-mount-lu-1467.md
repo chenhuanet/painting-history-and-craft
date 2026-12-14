@@ -41,7 +41,26 @@ movement: ming-literati
 
 
 ## English
+**Question**
 
-**Summary**
+Why must a birthday tribute be painted as a mountain?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Shen Zhou puts inheritance, birthday tribute and landscape into the same hanging scroll: Mount Lu is high and dense, yet the brushwork is loose. The mountain is both nature and a man's virtue and lifespan. Shen Zhou painted this Mount Lu as a birthday tribute to his teacher Chen Kuan, taking the mountain as the symbol of virtue: the higher the mountain, the heavier the virtue; the longer the range, the longer the life. The painting is at once a gift, an inheritance and a self-portrait. Shen Zhou was the core of the Suzhou literati school; his students and friends called him Master Shitian. This early representative work shows his understanding of Song and Yuan landscape and his control of brush and ink. The ranges are high and dense while the brushwork is loose: hemp-fiber and loosened-hemp texture are used to give the slopes volume and warmth; the blank at the top is cloud and also where the picture breathes.
+
+**Background**
+
+Ming dynasty, Wu school, colour on paper hanging scroll, National Palace Museum, Taipei. Shen Zhou was the core of Suzhou literati painting; students and friends called him Master Shitian. This painting is an early representative work showing his understanding of Song and Yuan landscape and control of brush and ink.
+
+**Viewing**
+
+The foot of the mountain: where does one enter? The top: stone or cloud? The inscription: who is being honoured?
+
+**Why**
+
+It paints relationship into landscape: one picture at once a gift, an inheritance and a self-portrait.
+
+**Significance and viewing**
+
+Note: Mount Lu is high and dense, but the brushwork is loose: Shen Zhou does not use strange peaks but a flat distant range and loose brushwork, making the mountain a place where one could live. The blank at the top is cloud and also where the picture breathes: look at the blank first, then at how the bold brush flattens the mountain: the weight of the mountain and the tension of the brush answer each other, and the higher the mountain, the heavier the virtue.

@@ -39,7 +39,26 @@ movement: high-renaissance
 
 
 ## English
+**Question**
 
-**Summary**
+How does one hall hold the whole intellectual world?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Raphael arranges Plato, Aristotle, Pythagoras, Euclid and many contemporaries in the same hall. At the centre are two philosophers, their gestures pointing to heaven and earth; the picture becomes a map of knowledge. Raphael letting people of different centuries share one room is not a historical error but a declaration that knowledge transcends time: Plato and Aristotle, Pythagoras and Euclid all argue under the same truth. The frescoes of the Stanza della Segnatura are among the rooms Raphael completed for Pope Julius II, forming with the other Vatican rooms the visual programme of High Renaissance. The School of Athens arranges Plato, Aristotle, Pythagoras, Euclid and many contemporaries in the same hall: Plato points to heaven, Aristotle to the earth, Pythagoras computes, Euclid uses the compass. The architecture diminishes to the centre in strict perspective, leading the eye to the two philosophers under the arch.
+
+**Background**
+
+Fresco in the Stanza della Segnatura, Vatican Palace, 1509–1511. Raphael ranks with Michelangelo and Leonardo as the three masters of High Renaissance. This painting is one of the frescoes he painted for Pope Julius II in the Room of the Signatura.
+
+**Viewing**
+
+The centre: who points to heaven, who to earth? The crowd: who argues, who computes? The architecture: where does perspective lead?
+
+**Why**
+
+It paints knowledge as a social order that can be arranged.
+
+**Significance and viewing**
+
+Note: Plato points to heaven, the world of ideas; Aristotle to the earth, the world of experience; Pythagoras computes, Euclid uses the compass: everyone is doing his own work, and the whole picture is a map of knowledge. Raphael put himself and his contemporaries in as well, declaring that painting too is one of the liberal arts: knowledge here is a social order that can be arranged.

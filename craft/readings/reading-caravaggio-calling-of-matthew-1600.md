@@ -39,7 +39,26 @@ movement: baroque
 
 
 ## English
+**Question**
 
-**Summary**
+Where does the light come from, and who is chosen?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Christ's hand reaches in from the darkness on the right and points to Matthew; Matthew's hand points at himself, as if asking, Is it me? The light cuts in diagonally from Christ's direction and lights a face in the middle of counting money. Caravaggio placed a sacred calling inside a customs house at work and made faith a sudden interruption: not a gradual revelation but a beam of light and the words Rise, follow me. The painting was Caravaggio's first important commission in Rome, from the financier of the Contarelli family, who asked for a sacred scene inside a working customs house. The figures wear contemporary clothes: the tax clerks in gloves, frowning; Matthew's finger at himself is both the question and the surprise of being chosen. The light cuts in from the right in the classic manner of dark painting: no ambient light, only a selective beam pulling the key figures out of the dark. When it was shown in 1600 it caused a sensation and fixed the visual grammar of Baroque drama: the sacred is not in heaven but in a lit face.
+
+**Background**
+
+Oil on canvas, 1600, Contarelli Chapel, San Luigi dei Francesi, Rome. Caravaggio is representative of dark painting and Baroque drama. This painting was his first important commission in Rome and caused an immediate sensation.
+
+**Viewing**
+
+The hands: who points at whom? The light: on whose face? The table: is the money still counted?
+
+**Why**
+
+It places a sacred calling inside a working customs house and makes faith a sudden interruption.
+
+**Significance and viewing**
+
+The light is not natural but selective: the lit are called, and those in the dark keep counting. Matthew's finger at himself is the question, Is it me, and the surprise of being chosen. Christ's hand reaches in from the dark; a beam of light and the words Rise, follow me replace gradual revelation.

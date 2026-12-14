@@ -137,7 +137,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Moreau was a French Symbolist who returned to Salome, Oedipus, Zeus and Semele. He did not seek a realistic scene but piled colour, pattern and detail to the edge of suffocation; late in life he taught at the École des Beaux-Arts, where Matisse and Rouault studied.
 
 The last 4 plates are period references, not works by the subject of this page.
@@ -153,6 +152,26 @@ Gauze, peacock feathers, gems and wounds are painted with equal precision, so th
 ### Teaching
 
 His studio encouraged museum study and imagination rather than only the model. Matisse moved on to colour fields, but the idea of painting as an inner world came from Moreau.
+
+### Representative works
+
+- Salome Dancing (1874–76, versions in several collections): Salome wrapped layer by layer in jewels, gesture and gaze.
+- Oedipus and the Sphinx (1864, Musée d'Orsay): hero and monster facing each other in a Symbolist nature.
+- Zeus and Semele (c. 1894, various collections): the god painted as a mass of light; the mortal swallowed by it.
+
+### Context and influence
+
+Moreau was a French Symbolist who painted Salome, Oedipus, Zeus and Semele for years. He did not seek a realistic scene but piled colour, pattern and detail to the edge of suffocation. His studio at the academy encouraged students to visit museums and paint from imagination rather than only the model; Matisse and Rouault both came from it. The mythic shell of Symbolism was borrowed by modernism to hold an inner world.
+
+### Viewing notes
+
+Read the myth: his Salome is not a historical person but an image wrapped in jewels, gesture and gaze; the story provides only a shell. Read the detail: gauze, feathers, gems and wounds painted with equal precision — the more detail, the more the picture resembles a dream. Read the teaching: his studio encouraged museum study and imagination.
+
+### Sources
+
+- Musée d'Orsay and Musée Moreau (Paris) catalogue records
+- Moreau research literature (e.g. the research of Jean-Louis Cohen)
+- General studies of Symbolism
 
 {{figure:courbet-attributes-music-1863}}
 

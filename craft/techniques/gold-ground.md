@@ -100,6 +100,8 @@ Gold ground lays gold leaf on panel or canvas, then paints figures, drapery and 
 - Lay bole or adhesive, apply gold leaf and burnish it.
 - Tool and punch the gold, then paint figures in tempera.
 
+Polish the gesso until a shadow is reflected in it, and keep the bole thin and even; hold your breath while laying leaf, since it follows the air.
+
 **A further layer**
 
 The gold shifts with the viewing angle; the brightness flashes out as the viewer moves, not from pigment.
@@ -116,4 +118,46 @@ Panel, gesso, red bole or yellow ochre, gold leaf, garlic juice or size, agate b
 
 **Exercise**
 
-Make a 10 cm gold ground, burnish one corner only, and compare the sheen.
+Make a 10 × 10 cm gold ground on a small board: lay the bole, apply three leaves, then burnish one corner only with the agate and compare the difference in sheen.
+
+**History**
+
+The gold ground is the keynote of medieval visual culture. Byzantine icons fixed gold as "light that does not belong to this world"; in thirteenth- and fourteenth-century Italy, from Cimabue to Duccio and Simone Martini, the gold ground was combined with punching and incised line so that altarpieces shone like metal reliquaries, and the Sienese school in particular became known for cool gold over a red bole. After oil painting rose in the fifteenth century the gold ground stepped back for a while, and the Gothic Revival of the nineteenth century together with modern painters in the twentieth brought it back into the picture.
+
+**Materials**
+
+Panel, gesso, red bole earth or yellow ochre, gold leaf, garlic juice or animal glue, agate burnisher.
+
+**Examples**
+
+Duccio, the Suite of the Life of Christ with its frames (1302–1311, Siena); the gold grounds of Simone Martini's altarpieces; Cimabue, Maestà (c. 1290).
+
+**Common mistakes**
+
+Touching the leaf by hand, which loses the gloss; losing control of the bole's moisture, so the leaf will not hold; over-burnishing, which wrinkles and splits the layer.
+
+**Exercise**
+
+A 10 × 10 cm gold ground: lay bole, apply three leaves, burnish one corner only with the agate, and compare the sheen.
+
+**Sources**
+
+- Examination and conservation reports on Italian altarpiece gold grounds.
+- Studies related to medieval goldsmiths' handbooks.
+- Catalogue records from the Museo dell'Opera del Duomo in Siena.
+
+### Working detail
+
+When practising gold ground, decide first which plane and which light this pass serves, then choose tool and speed; after each step, step back two paces and check, so that local detail never eats the overall relations.
+
+### What to look for
+
+When you look at a gold-ground picture, first ask why the painter treated it this way: do its direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Break gold ground into three drills: one for direction only, one for tonal weight only, one for speed only; then make a complete picture and check which is weakest.
+
+### Method reminder
+
+Do not try to master gold ground all at once: watch one variable at a time — direction, thickness or speed — and only add the next once that one is steady. Looking at the whole from a distance matters more than moving in to touch up an edge.

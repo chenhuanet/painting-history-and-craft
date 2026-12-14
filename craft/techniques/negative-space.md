@@ -149,7 +149,6 @@ updated: '2026-12-01'
 看一幅画时，先问画家为什么这样处理「负形」：它的方向、厚薄、速度是否符合形体与光线？观众第一眼会落在哪里，最后停在哪里？
 
 ## English
-
 Negative space is the gap between subjects: between arm and body, tree and mountain, figure and door frame. If the painter watches only the subject, the gaps break; clean gaps give the subject its contour.
 
 ### Watch the gap
@@ -164,6 +163,44 @@ Compress the gap and the subject feels heavier and closer; enlarge it and the su
 
 The white of Chinese painting and the void of Japanese painting often make negative space the protagonist. The blank beside a plum branch needs as much work as the branch.
 
+### History
+
+Awareness of negative space took shape earliest in the East. Song landscape treated reserved blank as cloud, water and air, giving the void the same weight as the solid; the Japanese idea of ma and the cropped corners of ukiyo-e made blank a leading actor in composition. Western modern painting turned it into method: Matisse's cut-outs simplified the seams between shapes into a graphic language, and geometric abstraction let negative space carry the whole structure. The term "negative space" in today's graphic and logo design inherits that line directly.
+
+### Materials
+
+Nothing special is needed: a pencil, a folding paper frame, or simply filling the sheet with black and looking only at the gaps will all practise it.
+
+### Steps
+
+One: squint until the subject reduces to black masses and look only at the gaps. Two: check the shape and direction of each gap. Three: shrink or enlarge a gap and compare what happens to the weight of the subject.
+
+### Examples
+
+The simplified planes of Matisse's The Red Studio (1911); the corner compositions of Ma Yuan and Xia Gui in the Song; the cropped corners of Hiroshige's prints.
+
+### Common mistakes
+
+Watching the subject and not the gaps; gaps broken and without direction; gaps all the same size, so the subject has no weight.
+
+### Exercise
+
+Draw the silhouette of a figure with folded arms, checking only the triangle between arm and torso, without drawing the arm itself.
+
+### Sources
+
+- Song painting theory on reserved blank.
+- Studies of Matisse's cut-outs and negative space.
+- Plate comparisons of ukiyo-e composition.
+
+### Working detail
+
+When practising negative space, decide which plane and which light each pass serves, then choose tool and speed; after each step, step back two paces and check, so local detail never eats the whole.
+
+### What to look for
+
+Ask why the painter treated the gaps this way: do their direction, weight and speed answer to form and light? Where does the eye land first, and where does it stop?
+
 {{figure:dwelling-in-the-longmian-sleeping-dragon-mountains-1100}}
 
 {{figure:one-hundred-children-at-play-1100}}
@@ -172,4 +209,4 @@ The white of Chinese painting and the void of Japanese painting often make negat
 
 {{figure:wang-ximeng-thousand-li-1113}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.

@@ -53,7 +53,7 @@ What happens when a mortal sees a god in full?
 
 **Argument**
 
-Moreau paints Semele asking Zeus to appear in his true form and being consumed by fire. Jewels, throne, cloud and flame pile up until the body almost disappears; looking is fatal here, and desire carries punishment.
+Moreau paints Semele asking Zeus to appear in his true form and being consumed by fire. Jewels, throne, cloud and flame pile up until the body almost disappears; looking is fatal here, and desire carries punishment. Moreau kept his teaching studio and his painting studio separate all his life: he taught by day and painted at night, and among his students came a generation including Matisse and Rouault. For him the subject of Semele was not a mythological illustration but an allegory of seeing: a mortal cannot bear the true form of a god, just as art cannot bear excessive splendour. Jewels, peacocks, throne and flame are stacked into an ornamental density, every detail plated with symbolic light. The painting was finished in the year before his death, in the late style that pushed decoration to its limit.
 
 **Background**
 
@@ -65,12 +65,12 @@ The throne: why does it look like a reliquary? The flames: what is left of the b
 
 **Why**
 
-The painting makes divine revelation indistinguishable from ornamental violence.
+The painting makes divine revelation indistinguishable from ornamental violence. The more brilliant the jewels, the more completely the body disappears.
 
 **Creative context**
 
 Moreau taught many young painters and treated decoration as a carrier of mystery; the later work is denser in jewels and flame.
 
-**Viewing**
+**Significance and viewing**
 
-The symmetry reads like an altar; excessive splendour is the ruin.
+The symmetry reads like an altar; excessive splendour is the ruin. The story of Semele swallowed by divine fire is often read as an allegory of art and desire: excessive splendour is itself destruction. Watch the symmetry of the picture: throne, columns and halo like the setting of an altar; the act of looking at a god is here also the price of presumption.

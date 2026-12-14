@@ -153,7 +153,6 @@ updated: '2026-12-01'
 把「湿画法」拆成三个小练习各做一遍：一遍只练方向，一遍只练浓淡，一遍只练速度；合起来再画一张完整的，检查哪一环最弱。
 
 ## English
-
 Wet-on-wet demands that an area be finished in one go, with no dry seam between strokes. It suits cloud, water, fog and fast light because colour transitions by itself, and also muddies where least wanted.
 
 ### Time
@@ -168,6 +167,48 @@ Sky and water need this continuity most. Colours bite into each other on the wet
 
 Half control, half letting colour go. The painter must accept accident and stop before accident turns to mud.
 
+### History
+
+Wet-on-wet is an old shared instinct of watercolour and Chinese ink painting, but it was British watercolour that made a full method of it: Turner's open-air work let colours bite into each other on wet paper, with sky and water done in one breath, and nineteenth-century British watercolour fixed the term "wet-in-wet". The Chinese practices of breaking ink and splashing ink rely on the same wet transition, and the pale ink accumulations of the Dong Qichang line are another wet path.
+
+### Materials
+
+Paper or cloth of moderate absorbency, a large brush, plenty of clean water; humidity and the paper's weight decide how long the surface stays wet.
+
+### Steps
+
+One: wet the surface first. Two: drop colour in while it is wet, letting edges bite naturally. Three: stop before it turns muddy, and accept the accident.
+
+### Examples
+
+Turner's open-air watercolours; breaking ink and splashing ink in Chinese painting; the wet joins in Impressionist open-air sketches.
+
+### Common mistakes
+
+Joining onto a layer that is half dry, leaving a seam; too much water, losing the shape; dragging repeatedly into mud.
+
+### Exercise
+
+Drop red once and blue once on wet paper, let them bite into purple on the wet surface, and note the moment the join happens.
+
+### Sources
+
+- Studies of Turner's watercolour technique.
+- Chinese painting theory on breaking and splashing ink.
+- Manuals of watercolour wet-on-wet technique.
+
+### Working detail
+
+When practising wet-on-wet, decide which area and which light each pass serves, then choose brush and speed; after each step, step back two paces and check, so local detail never eats the whole.
+
+### What to look for
+
+Ask why the painter treated wet-on-wet this way: do direction, weight and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Three drills: one for direction only, one for tonal weight only, one for speed only; then a complete picture, and check which is weakest.
+
 {{figure:ingres-grande-odalisque-1814}}
 
 {{figure:auto-d49e9fd0}}
@@ -176,4 +217,4 @@ Half control, half letting colour go. The painter must accept accident and stop 
 
 {{figure:friedrich-wanderer-1818}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.

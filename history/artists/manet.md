@@ -51,13 +51,28 @@ title_en: Édouard Manet
 
 
 ## English
-
 **Biography**
 
 - Édouard Manet is the bridge from realism to modern art. He refused to turn the nude into myth, or viewing into politeness. 'Olympia' lets a real Parisian woman stare at the viewer; 'Le Déjeuner sur l'herbe' puts dressed men with a nude woman on one lawn.
 - Manet's brushwork is flat, colours bright, space pressed down. He seeks not depth but fact: the canvas is canvas, the woman a woman, the viewer a viewer. The 1865 salon called him filthy, but modern painting begins with him.
-- After early travels to Germany and Italy, he absorbed Velázquez and Spanish painting. Repeatedly rejected by the salon, he showed 'Le Déjeuner' at the 1863 Salon des Refusés, causing great controversy. His flat handling and strong contrast directly influenced the Impressionists.
+- After early travels to Germany and Italy he saw Velázquez and Spanish painting and profited deeply. Repeatedly rejected by the salon, he showed 'Le Déjeuner' at the 1863 Salon des Refusés, causing great controversy; later he supported artists of the Paris Commune. His flat handling and strong contrast directly influenced the Impressionists, and he is called the father of modern painting.
 
-**Note**
+**Context and influence**
 
-Read the gaze: who is looking at us? Read the space: why is it flattened?
+Manet travelled in his youth through Germany and Italy, saw Velázquez and Spanish painting, and profited deeply. After repeated salon rejections he exhibited Le Déjeuner sur l'herbe at the Salon des Refusés of 1863, causing enormous controversy; later he supported artists of the Paris Commune. His flat handling and strong contrast directly inspired the Impressionists, and he was called the father of modern painting — the bridge from realism to modern art, making the canvas admit it is a canvas and letting the viewer be seen by the figures in the picture.
+
+**Representative works**
+
+- Le Déjeuner sur l'herbe (1863, Musée d'Orsay): dressed men and a nude woman on one lawn; space flattened.
+- Olympia (1863, Musée d'Orsay): a real Parisian woman staring at the viewer, the black cat at the foot of the bed.
+- Manet at the Brasserie Lepic (1868–69, Courtauld Gallery): the Paris crowd at the bar, brushwork flat and bright.
+
+**Viewing notes**
+
+Read the gaze: who is looking at us? In Olympia she stares directly at the viewer, flipping the power of looking. Read the space: why is it flattened? Manet seeks not depth but fact: the canvas is canvas, the woman a woman, the viewer a viewer. His brushwork is flat and his colours bright; the 1865 salon called him filthy, but modern painting begins with him.
+
+**Sources**
+
+- Musée d'Orsay and Courtauld Gallery catalogue records
+- Manet studies (e.g. the chronicle by Thierry Dufrêne)
+- General studies of Impressionism

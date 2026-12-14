@@ -51,7 +51,7 @@ Why do Breton women see Jacob wrestling the angel?
 
 **Argument**
 
-Gauguin places the Breton women in the foreground and the vision after the sermon at the upper right, divided by a diagonal tree. Flat colour makes vision and reality equally solid; religion is not a past story but an image shared by these people now.
+Gauguin places the Breton women in the foreground and the vision after the sermon at the upper right, divided by a diagonal tree. Flat colour makes vision and reality equally solid; religion is not a past story but an image shared by these people now. The subject comes from a vision after a sermon: it is recorded that while a preacher told the story of Jacob wrestling the angel, several farm women claimed to have seen the struggle in a vision. Gauguin painted the seeing itself as the subject: the women in the foreground and the vision in the upper right are joined into one body by the same diagonal tree and the same red ground; space is no longer a container of depth but a plane of colour. The lines are thickened, the outlines inked in black, and the colour painted from part to whole: the laws later absorbed by Synthetism are all present here.
 
 **Background**
 
@@ -63,12 +63,12 @@ The diagonal tree: how does it cut the picture? The headdresses: why the same wh
 
 **Why**
 
-The painting does not illustrate a sermon; it shows a community producing an image together.
+The painting does not illustrate a sermon; it shows a community producing an image together. Reality and vision are pressed into the same plane: the women and the struggle joined by the same diagonal tree and red ground; the white of the headdress is the only colour shared by the two worlds, and is the true seam between them.
 
 **Creative context**
 
 At Pont-Aven Gauguin and Bernard settled on simplified form and flat colour serving memory and imagination, not a copy of sight.
 
-**Viewing**
+**Significance and viewing**
 
-The white headdress joins reality and vision.
+Vision after the Sermon is taken as the founding work of Synthetism, where flat treatment of colour and form first attained full form. The painting is not an illustration of a sermon but a display of how a community produces an image together.

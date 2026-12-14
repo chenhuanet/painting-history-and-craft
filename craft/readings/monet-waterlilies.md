@@ -51,7 +51,7 @@ Why do the water lilies have no bank or horizon?
 
 **Argument**
 
-Monet lets water fill the whole canvas, with sky light resting in the water rather than on it. Without a bank the viewer loses a standing place and floats among reflections and leaves; landscape becomes immersion rather than prospect.
+Monet lets water fill the whole canvas, with sky light resting in the water rather than on it. Without a bank the viewer loses a standing place and floats among reflections and leaves; landscape becomes immersion rather than prospect. The water-lily series reached hundreds of canvases in Monet's late years; for it he built a dedicated water garden at Giverny and controlled the plants and light on the surface. There is no horizon and no bank: water and sky are compressed into one continuous field of colour and the lilies float like punctuation. The late brushwork became loose, even blurry; layers of paint cover one another and detail gives way to an overall sense of light. The large group was designed by him for a ring display in curved rooms, with the viewer surrounded by water: his earliest conception of immersive viewing, and aforeshadowing of certain directions of twentieth-century abstraction.
 
 **Background**
 
@@ -69,6 +69,11 @@ By removing the horizon, Monet makes water the subject and the viewer's body the
 
 The late water-garden years made water lilies his last and largest theme, hundreds of canvases hung as requested in the curved Orangerie rooms.
 
-**Viewing**
+**Notes on viewing**
 
-Every corner may be the centre; light is in the water, not on it.
+Every corner may be the centre; light is in the water, not on it. The series is seen as one of the summits of late modernism: give up looking for a focus; the whole canvas is one continuous water surface.
+
+**Significance and viewing**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+

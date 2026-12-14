@@ -51,7 +51,7 @@ Why is Luxe, calme et volupté painted in dots?
 
 **Argument**
 
-Matisse takes his title from Baudelaire and paints bathers, a picnic and sailboats in dots. Colour is separated into points yet arranged into rhythmic patches; sensual pleasure is not relaxation but highly designed order.
+Matisse takes his title from Baudelaire and paints bathers, a picnic and sailboats in dots. Colour is separated into points yet arranged into rhythmic patches; sensual pleasure is not relaxation but highly designed order. Matisse's pointillism was not a copy of Signac: he quickly found that pure dots weakened the overall rhythm, so he let the dots regroup into larger areas of colour, and colour began to carry structural function. The title comes from Baudelaire's poem Voyage, and the three words, luxury, calm and pleasure, name a sensory order. The bathers, the picnic and the shore are arranged as a decorative plane; the foreground figures have no individual identity, only gestures and colour blocks. The painting is therefore a sample of the eve of Fauvism: colour was about to become an independent value rather than a descriptive tool.
 
 **Background**
 
@@ -69,6 +69,15 @@ The painting uses a scientific touch to build a paradise that is anything but sp
 
 In summer 1904 pointillism entered his work for the first time; the dots soon regrouped into larger areas.
 
-**Viewing**
+**Notes on viewing**
 
-Compared with Signac's seas: he splits light into dots, Matisse gathers them again.
+Compared with Signac's seas: he splits light into dots, Matisse gathers them again. The painting sums up his pointillist period and stands at the door of Fauvism: pleasure here is the result of high organization.
+
+**Notes on viewing 2**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+
+**Significance and viewing**
+
+Read the title against the picture: what the name promises, the touch delivers in a different key.
+

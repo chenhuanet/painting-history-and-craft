@@ -53,13 +53,28 @@ title_en: Sesshū Tōyō
 
 
 ## English
-
 **Biography**
 
 - Sesshu was a Zen monk-painter of Japan's Muromachi period. He travelled to China in 1468–1469 with a Ming embassy, and after returning rewrote Southern Song academy painting and Chan ink into harder landscape. His late 'Long Scroll of Landscapes' is famed for bold axe-cut strokes and strong spatial advance.
 - The 'Birds and Flowers' on this page is a coloured silk flower-and-bird work, with fine, decisive lines, the bird's posture and the turn of a branch pressed into a tight composition. It reminds us that Sesshu painted not only great mountains and rivers, but also very small lives.
-- He entered the Tendo monastery as a monk, studied Ma Qi, the Yuan and Song masters, and joined Chinese ink emptiness to Japanese decorative flatness. His long scroll is seen as the peak of Japanese ink, and he was called a sage of painting.
+- He entered the Tendo monastery as a monk, studied Muqi, the Yuan and Song masters, and joined Chinese ink 'blankness' to Japanese decorative flatness. His long scroll is seen as the peak of Japanese ink, and he was called a sage of painting.
 
-**Note**
+**Context and influence**
 
-Read the bird's turn: is it about to fly off, or has it just landed?
+Sesshu's status as 'sage of painting' was established by his disciples and the Zen sangha; his Long Scroll of Landscapes is honoured as a national treasure of Japan, and later ink painters took it as a model. He joined the 'blankness' of Chinese ink with Japanese decorative flatness, creating a landscape language at once Chinese and Japanese. After the nineteenth century his ink painting was rediscovered by Meiji-era literati and became a reference for the modernisation of Japanese painting.
+
+**Representative works**
+
+- Long Scroll of Landscapes (c. 1495, Daitoku-ji, Kyoto): bold axe-cut strokes and strong spatial advance; the peak of Japanese ink.
+- Summer Landscape (Tokyo National Museum): a buffalo and a herd boy; splashed ink and fine line used together.
+- Birds and Flowers (coloured on silk, Kyoto collections): a flower-and-bird subject; fine, decisive lines; the bird's posture and the turn of the branch pressed into a tight composition.
+
+**Viewing notes**
+
+Read the bird's turn: is it about to fly off, or has it just landed? Birds and Flowers reminds us that Sesshu painted not only great mountains and rivers but also very small lives. Read the axe-cut strokes: bold touches turn rock into hard blocks, wholly different from the wetness of Chinese ink — this is his evidence of Japanising the Southern Song academy manner.
+
+**Sources**
+
+- Daitoku-ji, Kyoto and Tokyo National Museum catalogue records
+- Sesshu biography and studies
+- General studies of the history of Japanese ink painting

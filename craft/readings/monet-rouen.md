@@ -51,7 +51,7 @@ Why can one cathedral façade yield dozens of colours?
 
 **Argument**
 
-Monet painted the Rouen Cathedral façade from the same position again and again, filling stone hollows with small touches of blue, pink and cream. The building stops being solid and becomes a container of light; time is cut into comparable colour temperatures.
+Monet painted the Rouen Cathedral façade from the same position again and again, filling stone hollows with small touches of blue, pink and cream. The building stops being solid and becomes a container of light; time is cut into comparable colour temperatures. The way of seeing the Rouen series requires putting a single canvas back into the series: Monet rented rooms facing the west front of the cathedral and worked in sequence at dawn, noon, dusk and in different weather, each canvas showing the same wall of stone in a different colour temperature. The contours are deliberately dissolved: the edges of arches and towers vanish in the light and the building becomes a container of light. The value of the series lies in comparison: alone a canvas is only an impression; side by side it shows how light was measured. Critics later summed this up as the most systematic archiving of the instant in Impressionism.
 
 **Background**
 
@@ -69,6 +69,11 @@ The series turns a monument into a weather report; solidity is only one moment o
 
 He observed the same façade at morning, noon and dusk for years; without a series, a single canvas is only an impression.
 
-**Viewing**
+**Notes on viewing**
 
-Place two versions side by side: cool and warm readings of the same stone.
+Place two versions side by side: cool and warm readings of the same stone. The series is regarded as the most systematic attempt of Impressionism to handle light and time: solidity is only one moment of light.
+
+**Significance and viewing**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+

@@ -39,7 +39,26 @@ movement: ukiyo-e
 
 
 ## English
+**Question**
 
-**Summary**
+Why is the wave bigger than the boats and men?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Hokusai paints the wave as an open hand; the boats sit in the trough and Mount Fuji is small in the distance. The picture is not a record of disaster but places the power of nature, human labour and the emblem of Japan in one diagonal composition. The crest is like a claw, the boats struggle in the trough, and Fuji stands quietly far off: this contrast gives the picture both motion and eternity. The Thirty-six Views of Mount Fuji is a late series of over forty prints, each using the mountain as reference and painting waterside scenes in various weather and seasons. The Great Wave is the most famous: the wave is painted as an open claw, three boats rise and fall in the trough, and distant Fuji is small as a silhouette. The use of Prussian blue made it one of the earliest large-scale uses of imported chemical pigment in ukiyo-e. The diagonal and the pressure of thegiant wave later proved cross-culturally attractive; Impressionism and Art Nouveau both borrowed its formal grammar.
+
+**Background**
+
+Woodblock print, c. 1831, part of the Thirty-six Views of Mount Fuji series. Hokusai was one of the best-known ukiyo-e masters of the Edo period. This is the most famous print of the series and one of the best-known images of Japanese art abroad.
+
+**Viewing**
+
+The crest: hand or claw? The boats: what are the people doing? Fuji: why so small?
+
+**Why**
+
+It paints landscape as a contrast of forces between people and nature, not a postcard.
+
+**Significance and viewing**
+
+The crest is like an open hand or claw, the boats in the trough, Fuji small in the distance: this proportion is not an error but a deliberate contrast. The vastness of nature and smallness of man, the eternity of Fuji and the instantaneity of the wave are placed in the same diagonal composition. The boats' direction is opposite to the motion of the wave; that collision gives the picture both motion and eternity.

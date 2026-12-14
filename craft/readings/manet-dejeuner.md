@@ -45,23 +45,30 @@ work: manet-dejeuner-sur-herbe-1863
 
 
 ## English
-
-**问题**
+**Question**
 
 Why are two men dressed at a picnic with a nude woman?
 
-**论点**
+**Argument**
 
-Manet puts a nude woman between two fully dressed men; the three do not converse and their glances scatter. The nude is no longer a mythological goddess but a reality familiar to Parisians, and the collage-like construction turns the lunch into an unnatural stage.
+Manet puts a nude woman between two fully dressed men; the three do not converse and their glances scatter. The nude is no longer a mythological goddess but a reality familiar to Parisians, and the collage-like construction turns the lunch into an unnatural stage. At the Salon des Refusés of 1863 the most conservative critics read the juxtaposition as a deliberate affront: the nude with dressed men has no mythological buffer, and the candid bather in the background turns looking itself into a question. Manet's handling was equally radical: the foreground figures are lit by a strong frontal light while the background stays in dark flat areas; the traditional half-tones and gradations are cancelled, so the figures look pasted in front of the water. This flattening later proved a key step toward modern painting: space is made by relations of colour fields, not by modelling.
 
-**背景**
+**Background**
 
 Oil on canvas, 1863, shown at the Salon des Refusés, Musée d'Orsay. It angered the academy for both subject and flat handling.
 
-**观看**
+**Viewing**
 
 The glances: do the three meet? Light: why do the figures look pasted onto the landscape? The lower right: why are clothes and basket piled there?
 
-**为什么**
+**Why**
 
 Manet does not resolve the scene; he leaves the viewer standing in the awkward gap between clothed and nude.
+
+**Creative context**
+
+The work was rejected by the official Salon first; in 1863 Napoleon III established the Salon des Refusés and it became the most talked-about work there. The woman is Victorine Meurent, Manet's regular model, and the bather borrows the composition of a famous print of the time.
+
+**Significance and viewing**
+
+Often taken as one of the starting points of modern painting, it was read by later painters as a declaration of the liberation of colour and space. Note the bather in the background: the root of the controversy is not the lunch in the foreground but the person bathing openly in the distance.

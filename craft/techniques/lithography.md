@@ -100,6 +100,8 @@ Lithography works on the repulsion of oil and water: draw an oily image on stone
 - Wet the surface so blank areas reject ink.
 - Ink and print; brushwork and paper grain survive.
 
+After drawing, the stone has to be etched: gum arabic with a little acid fixes the image, and if the solution is laid unevenly the plate prints dirty.
+
 **A further layer**
 
 Oil-loving areas hold ink, water stays in the blank; the grain survives, suiting posters and large runs.
@@ -116,4 +118,46 @@ Limestone or zinc, greasy crayon or litho ink, gum arabic, nitric acid, rosin, r
 
 **Exercise**
 
-On one small stone make three areas - fine line, rough grain, solid black - and compare how each holds ink.
+On one small stone make three areas — fine line, rough grain, solid black — and compare how each stroke holds ink.
+
+**History**
+
+In 1796 Alois Senefelder, a draughtsman at a Bavarian theatre, drew a printable image on stone by accident and lithography was invented. It needs no cutting, since it works by the repulsion of oil and water, and it costs less than copperplate. Its commercial and artistic value exploded together in the nineteenth century: newspaper illustrations, posters and fashion plates all relied on it, while Toulouse-Lautrec raised lithography to the rank of art, and his "Kabuki" poster series is still sought by collectors. In the early twentieth century colour lithography and zinc plates spread, and lithography remains a main line of printing history.
+
+**Materials**
+
+Limestone or zinc, greasy crayon and lithographic ink, gum arabic, nitric acid, rosin, roller, ink, press.
+
+**Examples**
+
+Toulouse-Lautrec's Japan poster series (1891–1897); Mucha's decorative lithographic posters; nineteenth-century newspaper lithographs.
+
+**Common mistakes**
+
+Hand grease touching the blanks and printing fingerprints; gum laid unevenly so the plate scums; ink too thick, so the fine lines fill in.
+
+**Exercise**
+
+On one small stone make three areas — fine line, rough grain, solid black — and compare how each stroke holds ink.
+
+**Sources**
+
+- Historical records of Senefelder's invention of lithography.
+- Museum catalogues of Toulouse-Lautrec's posters.
+- Handbooks of lithographic technique.
+
+### Working detail
+
+When practising lithography, decide first which plane and which light this pass serves, then choose tool and speed; after each step, step back two paces and check, so that local detail never eats the overall relations.
+
+### What to look for
+
+When you look at a lithograph, first ask why the artist treated it this way: do its direction, weight and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Break lithography into three small drills and do each once: one for direction only, one for tonal weight only, one for speed only; then make a complete print and check which part is weakest.
+
+### Method reminder
+
+Do not try to master lithography all at once: watch one variable at a time — direction, weight or speed — and only add the next once that one is steady. Looking at the whole from a distance matters more than moving in to touch up an edge.

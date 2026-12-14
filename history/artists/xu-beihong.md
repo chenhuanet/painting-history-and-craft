@@ -51,13 +51,28 @@ title_en: Xu Beihong
 
 
 ## English
-
 **Biography**
 
-- Xu Beihong was an important figure in modern Chinese art education. He studied early in France— anatomy, perspective and oil painting—and after returning promoted realist teaching. He painted oil works and ink horses, lions and chickens, arguing that Western modelling ability should reform Chinese painting.
-- 'Five Hundred Retainers of Tian Heng' paints a historical story as a group of voluminous, expressive people, the hero at the centre, the crowd falling back on both sides. Xu Beihong's ambition was not to turn Chinese painting into Western painting, but to give Chinese history a public, monumental weight within a realistic picture.
-- He studied in Paris and later led institutions such as the Central Academy of Fine Arts, building an education system joining Western realism to Chinese brushwork. His ink horses, simple yet spirited, became one of the most recognisable images of twentieth-century China.
+- Xu Beihong was an important figure in modern Chinese art education. He studied early in France — anatomy, perspective and oil painting — and after returning promoted realist teaching. He painted oil works and ink horses, lions and chickens, arguing that Western modelling ability should reform Chinese painting.
+- 'The Five Hundred Retainers of Tian Heng' paints a historical story as a group of voluminous, expressive people, the hero at the centre, the crowd falling back on both sides. Xu Beihong's ambition was not to turn Chinese painting into Western painting, but to give Chinese history a public, monumental weight within a realistic picture.
+- He studied in Paris and later led institutions such as the Central Academy of Fine Arts, building an education system joining Western realism to Chinese brushwork. His ink horses, simple yet spirited, became one of the most recognisable images of twentieth-century China. His system — sketching fundamentals, anatomy and perspective, realist reform — became the standard curriculum of twentieth-century Chinese academies, with influence continuing to today; his ink horses became a popular symbol of 'national art' and are often parodied. He associated with cultural figures such as Tian Han and Xu Zhimo, and his works were used as mobilising images during the War of Resistance — realism in his hands was not only technique but an ideal of public art.
 
-**Note**
+**Context and influence**
 
-Read the crowd's yielding: who is left, who is pushed away?
+Xu Beihong's education system — sketching fundamentals, anatomy and perspective, the realist reform of Chinese painting — became the standard curriculum of twentieth-century Chinese fine arts academies, and its influence continues to this day. His ink horses became a symbol of 'national art' among the people and are also often parodied. He associated with cultural figures such as Tian Han and Xu Zhimo, and his works were used as mobilising images during the War of Resistance. Realism in his hands was not only technique but an ideal of public art.
+
+**Representative works**
+
+- The Five Hundred Retainers of Tian Heng (1928–30, Xu Beihong Memorial): a historical story painted as a group of voluminous, expressive people.
+- The Foolish Old Man Who Removed the Mountains (1940, various versions): figures painted as a monumental collective.
+- Galloping Horses series (1940s, various collections): ink and Western method combined; the brush simple yet the spirit complete.
+
+**Viewing notes**
+
+Read the crowd's yielding: who is left, who is pushed away? In The Five Hundred Retainers of Tian Heng the hero stands at the centre while the crowd falls back on both sides — Xu Beihong's ambition was not to turn Chinese painting into Western painting but to give Chinese history a public, monumental weight within a realistic picture. Read the horses: the simplicity of ink and the accuracy of anatomy hold at once — this is his answer to 'reforming Chinese painting'.
+
+**Sources**
+
+- Xu Beihong Memorial catalogue records
+- Xu Beihong correspondence and education documents
+- General studies of modern Chinese art history

@@ -51,7 +51,7 @@ Why does Mondrian paint jazz as a grid?
 
 **Argument**
 
-In New York Mondrian replaced black lines with small coloured rectangles; the grid no longer settles but shifts and flickers. The title's boogie-woogie points to rhythm: city traffic and music are pressed into one network.
+In New York Mondrian replaced black lines with small coloured rectangles; the grid no longer settles but shifts and flickers. The title's boogie-woogie points to rhythm: city traffic and music are pressed into one network. The ten New York years were a thorough self-rewrite: he abandoned the symbolic grid and straight lines of the European period and let coloured rectangles fall out of the grid, floating on a grey ground. The title Boogie-Woogie came from the jazz clubs he frequented and the rhythm of the streets: the rectangles in the picture are displaced and jumping, like a syncopated melody. With the black lines cancelled, the grid no longer bears weight; rhythm replaces balance. This is the work closest to music of his late years and his final translation of the American urban experience: the grid is no longer order but a beat made visible.
 
 **Background**
 
@@ -69,6 +69,15 @@ The grid is not a cage here; it is syncopation made visible.
 
 Jazz clubs, traffic and scores entered the studio; a second canvas of the same subject came from this period.
 
-**Viewing**
+**Notes on viewing**
 
-Find where rectangles leave the grid, where rhythm speeds up and quiets down.
+Find where rectangles leave the grid, where rhythm speeds up and quiets down. The title's boogie-woogie points to rhythm: city traffic and music are pressed into one network.
+
+**Notes on viewing 2**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+
+**Significance and viewing**
+
+Read the title against the picture: what the name promises, the touch delivers in a different key.
+

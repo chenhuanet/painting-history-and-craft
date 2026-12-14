@@ -49,13 +49,28 @@ title_en: Michelangelo Buonarroti
 
 
 ## English
-
 **Biography**
 
 - Michelangelo saw himself first as a sculptor, yet one of his most famous works is the Sistine Chapel ceiling fresco 'The Creation of Adam'. He used anatomy to paint the body as architecture: muscles as arches, joints as nodes, fingers as the final points of contact.
 - The most moving part of 'The Creation of Adam' is not God but the gap: God's finger reaches, Adam's lifts lazily, and the distance between the two fingertips is larger than the whole sky. Michelangelo paints creation as an electric shock about to happen.
-- He spent years alone painting the ceiling on his back, filling it with hundreds of figures organised around Genesis and prophets. His 'David' made a biblical youth into the build of a city guardian, shaping European art for centuries.
+- He spent years alone painting the ceiling on his back, filling it with hundreds of figures organised around Genesis and prophets into a grand narrative frame. His 'David' made a biblical youth into the build of a city guardian. Michelangelo used the human body as a container for spiritual tension and deeply shaped European art for centuries; Mannerism and later portraiture were both moved by him.
 
-**Note**
+**Context and influence**
 
-Read the fingers: did they touch? Read the body: is it flesh or architecture?
+Michelangelo saw himself first as a sculptor, yet one of his most famous works is the Sistine ceiling. He spent years alone painting the ceiling lying on his back, filling it with hundreds of figures organised around Genesis and prophets into a grand narrative framework; his David turned a biblical youth into the build of a guardian of the city. He used anatomy to paint the body as architecture: muscles as arches, joints as nodes, fingers as the final points of contact. He treated the human body as a container for spiritual tension and deeply shaped European art for the following centuries; Mannerism and later portraiture both felt his pull.
+
+**Representative works**
+
+- The Creation of Adam (Sistine ceiling, 1508–12, Vatican): God's finger reaches, Adam's lifts lazily; the two fingertips never meet.
+- David (1501–04, Galleria dell'Accademia, Florence): a biblical youth painted with the build of a city's guardian.
+- The Last Judgment (1536–41, Sistine Chapel altar wall): hundreds of figures around the judgment; the body as architecture.
+
+**Viewing notes**
+
+Read the fingers: did they touch? The most moving part of The Creation of Adam is not God but the gap: God's finger reaches, Adam's lifts lazily, and the distance between the fingertips unmet is larger than the whole sky — Michelangelo paints creation as an electric shock about to happen. Read the body: is it flesh or architecture?
+
+**Sources**
+
+- Vatican Museums and Accademia catalogue records
+- Michelangelo correspondence and studies (e.g. the chronicle by Charles de Tolnay)
+- General studies of the Renaissance

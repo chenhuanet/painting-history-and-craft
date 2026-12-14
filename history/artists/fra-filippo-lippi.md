@@ -52,7 +52,27 @@ title_en: Fra Filippo Lippi
 
 
 ## English
+**Biography**
 
-**Summary**
+- Filippo Lippi was a Carmelite friar of Florence who later became a professional painter. His religious pictures always carry a little human warmth: the Virgin's face is like a young woman from the next street, angels' hair is messed by the wind, and the rocks and windows in the background are specific enough to walk into.
+- The Triptych: Archangel Michael and Saint Anthony puts two saints in one golden space, armour, beards and book pages all painted in fine detail; The Funeral of Saint Stephen turns a manuscript scene into a ceremony with a crowd. Lippi's devotion is not abstract: it grows out of cloth and skin.
 
-Filippo Lippi represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.
+**Context and influence**
+
+Filippo Lippi (1406–1469) was a Carmelite friar of Florence who later became a professional painter. His pupil Botticelli inherited his tradition of line. Lippi's religious paintings paint the Virgin as a young woman one might meet and let angels' hair be messed by the wind — devotion is not abstract; it grows out of cloth and skin. Tradition holds that he loved a nun, Lucrezia, and left the convent; after returning to lay life he became a professional painter and returned to the Church in old age. This human warmth was a key step in Florentine religious painting's move from divinity to humanity.
+
+**Representative works**
+
+- The Funeral of Saint Stephen (c. 1455–60s, Spoleto/Milan): a manuscript scene turned into a ceremony with a crowd.
+- Triptych: Archangel Michael and Saint Anthony (c. 1460s, Galleria dell'Accademia, Florence): two saints in a golden space, armour, beards and pages in fine detail.
+- Madonnas and Angels series (1460s, various Florentine collections): the Virgin's face like a young woman from the next street.
+
+**Viewing notes**
+
+Watch the saints' faces: do they look like gods or like people? In The Funeral of Saint Stephen note that the Virgin's face is like a young woman from the next street and the angels' hair is messed by the wind — Lippi's devotion grows out of cloth and skin; it is not abstract. Watch the angels' hair: messed by wind, showing that the picture seeks living breath rather than static perfection.
+
+**Sources**
+
+- Galleria dell'Accademia and Uffizi catalogue records
+- Lippi biography (e.g. Vasari's account) and studies
+- General studies of Florentine Renaissance painting

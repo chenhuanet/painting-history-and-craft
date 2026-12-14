@@ -138,7 +138,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Born in Florence to American parents, Sargent studied in Paris and settled in London. Famous for portraits, he used the same facility for Venice, North Africa and the WWI front; late in life he took on Boston library murals to escape the label of society portraitist.
 
 The last 4 plates are period references, not works by the subject of this page.
@@ -154,6 +153,26 @@ Madame X with a slipping strap was judged indecent at the Paris Salon. Sargent l
 ### Watercolour
 
 He made many watercolours while travelling, fast and full of reserve, more relaxed than the formal portraits. They later shaped light and air in his murals.
+
+### Representative works
+
+- Madame X (1883–84, Louvre): a slipping strap judged indecent at the Paris Salon.
+- Portrait of Mrs. Claude Debussy (c. 1900, various collections): the contrast of a white dress and black gloves; the brushwork done in a few strokes.
+- The Boit Children (1882, Metropolitan Museum of Art): children on grass; light and speed.
+
+### Context and influence
+
+Sargent was born in Florence to American parents abroad, studied in Paris and settled in London. He made his name with portraits and used the same facility for Venice, North Africa and the WWI front; late in life he took on the Boston Public Library murals to escape the label of society portraitist. After the twentieth century his watercolours and brushwork were re-evaluated as a precursor of modernism.
+
+### Viewing notes
+
+Read the brushwork: dresses and hands done in a few strokes — silk at a distance, paint up close; the speed shows mastery and a slight impatience with the sitter. Read the scandal: Madame X's slipping strap; one portrait changed his career. Read the watercolour: fast and full of reserve, more relaxed than the formal portraits; they later shaped light and air in his murals.
+
+### Sources
+
+- Louvre and Metropolitan Museum of Art catalogue records
+- Sargent correspondence and research literature
+- General studies of American painting
 
 {{figure:renoir-bal-moulin-galette-1876}}
 

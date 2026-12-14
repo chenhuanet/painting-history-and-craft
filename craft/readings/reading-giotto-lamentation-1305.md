@@ -41,7 +41,26 @@ movement: early-renaissance
 
 
 ## English
+**Question**
 
-**Summary**
+Why does grief not need to be loud?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Giotto presses everyone into a shallow stage; the rock cuts diagonally across the picture and leads the eye to Christ's face. The Virgin does not cry aloud; she only lowers her head and brings her face close to her son. Giotto's restraint is more powerful than exaggeration: grief is not a performance but the weight of a body. Before Giotto, the figures of Byzantine icons floated like symbols; Giotto made them stand on the ground, with weight, expression and relations to one another. The fresco cycle of the Arena Chapel is the key site of the transition from the medieval to the Renaissance: here Giotto first painted a religious story into a space with weight. In the Lamentation the figures are pressed into a shallow stage, the rock cuts in at a diagonal and leads the eye to Christ's body; the Virgin does not wail but lowers her head and brings her face close to her son: restrained grief is more powerful than exaggeration.
+
+**Background**
+
+Fresco in the Arena Chapel, Padua, c. 1305. Giotto is regarded as the starting point of Renaissance painting. The Arena Chapel cycle is his representative work but is now severely faded; the original colours were brighter.
+
+**Viewing**
+
+The Virgin's face: why does she not cry aloud? The rock: where does it push the eye? The figure with her back to us: why does she turn?
+
+**Why**
+
+It gives a religious story, for the first time, the weight of a body.
+
+**Significance and viewing**
+
+Giotto pressed every figure's gaze onto Christ's face; only two figures with their backs to the viewer push the space open: find those two backs first. Before Giotto, Byzantine icon figures floated like symbols with golden flat garments; Giotto made them stand on the ground, with weight, folds and relations to one another. This painting is seen as the starting point of painting moving from symbol to body.

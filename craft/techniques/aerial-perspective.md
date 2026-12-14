@@ -245,7 +245,6 @@ updated: 2026-11-28
 练习可以很简单：拿一张有远山的照片，把它归纳成四个明度层，用单色重画一遍。不要画细节，只画层次。画完再看原照片，你会发现自己以前漏掉了多少“空气”。
 
 ## English
-
 ### Three distances at once
 
 In Bruegel's Hunters in the Snow, the first thing that catches the eye is a row of black trees. They stand on the left, bare and heavy, holding the picture down. Follow the hunters' gaze and you drop into a frozen village: skaters on the ice, birds over the roofs. Further still, the valley steps back in layers until the mountains are almost transparent.

@@ -56,13 +56,28 @@ title_en: Shen Zhou
 
 
 ## English
-
 **Biography**
 
 - Shen Zhou was the central figure of the Ming Wumen school, long resident in Suzhou, from a family of letters and property. He did not live by selling paintings, yet turned literati painting from amateur pastime into a sustainable practice: writing poetry, calligraphy, viewing gardens, teaching students, and painting daily scenes as albums to reread.
 - 'Lofty Mount Lu' puts lineage, landscape and a birthday tribute into one hanging scroll, the mass high and dense yet the brush loose; 'Twelve Scenes of Gusu Terrace' breaks the real scenery of Tiger Hill into twelve visitable fragments. Shen Zhou's importance lies not in likeness but in making viewing a time that circulates among friends.
 - His students and followers formed the main force of the Wumen school, with Wen Zhengming and Tang Yin among his pupils or influenced by him. His long, prolific life turned literati painting from private pastime into urban cultural activity.
 
-**Note**
+**Context and influence**
 
-First read the mountain's density and the brush's looseness: why is it both heavy and light?
+Shen Zhou's influence spread outward from Suzhou: his students and their students formed the main force of the Wumen school, and the mid-to-late Ming painting-selling market in Jiangnan became active because of him. He turned literati painting from the self-entertainment of reclusion into a public activity within the urban cultural circle; inscribed poems and collection seals became part of the works. Dong Qichang's later theory of the Northern and Southern Schools retrospectively recognised him as literati orthodoxy, and his album format became the standard daily exercise of Ming and Qing literati.
+
+**Representative works**
+
+- Lofty Mount Lu (1467, National Palace Museum, Taipei): the mass high and dense, the brush loose; a birthday tribute.
+- Twelve Scenes of Gusu Terrace (various collections): the real scenery around Tiger Hill broken into twelve visitable fragments.
+- Delights of Cangzhou (Shanghai Museum): hometown scenery in a long scroll; the brush intent loose and elegant.
+
+**Viewing notes**
+
+First read the mountain's density and the brush's looseness: why is it both heavy and light? Read the albums: viewing becomes a time that can be passed around among friends — Shen Zhou's importance lies not in likeness but in making viewing social. His pictures sold well without being vulgar; between elegance and commonness there is a loosened line.
+
+**Sources**
+
+- National Palace Museum, Taipei and Shanghai Museum catalogue records
+- Shen Zhou studies (e.g. the chronicle by Cao Yunzhong)
+- General studies of the Wumen school

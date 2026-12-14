@@ -39,7 +39,26 @@ movement: baroque
 
 
 ## English
+**Question**
 
-**Summary**
+How does a group portrait become an action in progress?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Rembrandt lets the militia company walk out of the shadow of the building: the captain in the middle, the lieutenant beside him, and the guns, colours, drum, dog and onlookers cut by light into different layers. This is not standing in rows but a group of people just beginning to move. Rembrandt turned the group portrait from a record of identity into dramatic time: he does not paint a company photo but the moment the company sets out. The official title is The Militia Company of Captain Frans Banning Cocq and Lieutenant Willem van Ruytenburch; the commissioners were the members of the company, each expected to pay a share. Rembrandt did not handle it as rows: the company has just begun to move, the captain gesturing in the middle, the lieutenant raising the colours, the guns, drum, dog and onlookers cut by light into layers. The painting caused controversy when finished because it turned the group portrait into dramatic time.
+
+**Background**
+
+Oil on canvas, 1642, Rijksmuseum, Amsterdam. The official title is The Militia Company of Captain Frans Banning Cocq and Lieutenant Willem van Ruytenburch. It caused controversy when finished because the painter did not arrange the figures in traditional rows but filled the picture with motion.
+
+**Viewing**
+
+The captain: where does his gesture point? The light: who is lit, who stays dark? The dog: why is it in the picture?
+
+**Why**
+
+It turns the group portrait from a record of identity into dramatic time.
+
+**Significance and viewing**
+
+Note: the captain in the middle, his gesture pointing out of the picture; the lieutenant beside him raising the colours; the guns, drum, dog and onlookers cut by light into different layers: not a group photo but an action in progress. The light cuts in from the left, lighting the captain and lieutenant and leaving the others in the dark: the action is happening, not being recorded. In the nineteenth century the painting was cut during restoration and later fully repaired; its history is itself a reception history.

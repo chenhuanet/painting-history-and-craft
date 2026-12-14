@@ -51,7 +51,7 @@ Why does rainy Paris look like a perspective diagram?
 
 **Argument**
 
-Caillebotte drives the street into depth with two strong diagonals; wet paving reflects, umbrellas and frock coats are placed on a grid. Figures pass without speaking; the city is measurable, yet people are no closer for it.
+Caillebotte drives the street into depth with two strong diagonals; wet paving reflects, umbrellas and frock coats are placed on a grid. Figures pass without speaking; the city is measurable, yet people are no closer for it. The two diagonals meet right of centre, and the eye is pushed toward the depth of the street corner, moving against the crowd under the umbrellas: the more precise the perspective, the more the distance between people is magnified. The round domes of the umbrellas read like commas frozen on the page, cutting the street into an even beat. Caillebotte himself loved steel structures and machinery; his interest in the modern city was not criticism but recording a changed way of measuring: the narrow streets of old Paris were replaced by straight boulevards, the distance between people was recalculated, and this painting is that calculation made visible.
 
 **Background**
 
@@ -63,12 +63,12 @@ The diagonals: where do they lead? Umbrellas: why no two faces meet? Wet ground:
 
 **Why**
 
-Perspective organizes the city but not the people; the painting's subject is the gap between geometry and sociability.
+Perspective organizes the city but not the people; the painting's subject is the gap between geometry and sociability. Stand at the point where the diagonals meet and ask: if the city can be measured, why do people still pass one another? Step back and look at the whole street: the wet paving reflects the sky, and the pedestrians' reflections are brighter than the figures themselves; the order of perspective and the disorder of reflections are present at once.
 
 **Background**
 
-Caillebotte was a key member and collector of the Impressionist group, and this work belongs to his 1870s series of modern Parisian life.
+Caillebotte was a key member and collector of the Impressionist group, and this work belongs to his 1870s series of modern Parisian life, recording the new streets after Haussmann's rebuild. It is generally read as a response to the new relationship between people and space in modern city life.
 
-**Viewing**
+**Significance and viewing**
 
-Read as an early image of modernity, stand at the point where the diagonals meet and ask: if the city can be measured, why do people still pass one another?
+This painting is often read as an early image of modernity: the order of perspective and the distance between people hold at once. Place it beside prints of the same Haussmann works: the prints record the shape of the street, the oil records its temperature. The two diagonals vanish at their meeting point, the faces are hidden by umbrellas and hats, and the city gains a measurable completeness while the people lose their faces: the first complete development of modernity on canvas.

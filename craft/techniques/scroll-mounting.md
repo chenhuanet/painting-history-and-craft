@@ -108,6 +108,8 @@ A scroll is not finished when the painting is finished: silk or paper is mounted
 - Add silk borders, spacers, top and bottom panels.
 - Fit rollers and ties; open a handscroll in sections, hang a vertical scroll at once.
 
+The paste used to back the painting must be thin and penetrating; too stiff and it hardens when dry. When the work is stretched on the wall, take it down at about ninety per cent dry — fully dry paste cracks the edges.
+
 **A further layer**
 
 Mounting builds a structure that can be rolled, hung and breathing; tension decides the flatness and the life of the painting.
@@ -125,3 +127,49 @@ Painting, backing paper, remount paper, silk, paste, top and bottom rods, axis e
 **Exercise**
 
 Make a small sample from waste paper: back it, then stretch it on the wall and watch water and tension flatten it.
+
+**History**
+
+Mounting matured together with the scroll system. After paper and silk came into painting in the Eastern Han, records of mounting already exist in the Southern Dynasties; the Tang and Song fixed the hanging scroll, the handscroll and the album, and the Xuanhe court workshop employed mounters as a speciality; in the Ming and Qing the Suzhou, Zhejiang and Beijing schools each formed a system, and mounted pieces themselves became part of a collection. Japanese and Korean traditions branched off from this, so that a scroll is not a container but decides how and at what rhythm a work is seen.
+
+**Materials**
+
+Painting, backing paper, remount paper, silk, paste, top and bottom rods, axis ends, palm brush, burnishing stone.
+
+**Examples**
+
+The original mounting of Emperor Huizong's Painted Birds (Palace Museum); the Tang and Song hanging scroll tradition; Japanese scroll mounting.
+
+**Common mistakes**
+
+Paste too thick, hardening when dry; uneven tension on the four edges, warping the painting; chemical glue, which makes remounting impossible later.
+
+**Exercise**
+
+Waste paper as a sample: back it, stretch it on the wall, and watch water and tension flatten the sheet.
+
+**Sources**
+
+- Technical literature on Chinese painting and calligraphy mounting.
+- Catalogue records of the Palace Museum collection.
+- Studies of traditional Japanese scroll mounting.
+
+### Working detail
+
+When practising mounting, decide which part of the structure each step serves, then choose tool and speed; after each step, step back two paces and check, so local tidiness never eats the whole.
+
+### What to look for
+
+Ask why the piece was mounted this way: do the borders, tension and rhythm answer to the painting? How is the work meant to be seen, and at what pace?
+
+### Exercise reminder
+
+Three drills: one for direction only, one for tonal weight only, one for speed only; then a complete piece, and check which is weakest.
+
+### Method reminder
+
+Do not try to master it all at once: watch one variable at a time, and only add the next once that one is steady. Looking at the whole from a distance matters more than touching up an edge.
+
+### Further reminder
+
+One more point: the condition of the tools matters more than skill — brush true, paste even, work dry; with everything in order the task takes half the effort.

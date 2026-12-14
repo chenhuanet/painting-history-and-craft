@@ -51,12 +51,27 @@ title_en: Raphael
 
 
 ## English
-
-**小传**
+**Biography**
 
 - Raphael is the great arranger of the High Renaissance. He is less mysterious than Leonardo and less violent than Michelangelo; his gift is to organise complex people, ideas and space into an order where the eye wants to stay.
-- *The School of Athens* brings Plato, Aristotle, Socrates, Pythagoras and Euclid from different eras into one hall. Plato points up, Aristotle holds his palm down; two philosophies divide at the center, while architectural perspective wraps everyone in a rational dome. Raphael's harmony is not the absence of conflict but the ability to let conflict share a room.
+- *The School of Athens* brings Plato, Aristotle, Socrates, Pythagoras and Euclid from different eras into one hall. Plato points up, Aristotle holds his palm down; two philosophies divide at the centre, while architectural perspective wraps everyone in a rational dome. Raphael's harmony is not the absence of conflict but the ability to let conflict share a room.
 
-**说明**
+**Context and influence**
 
-Read the two hands: one points up, one down. Read the architecture: whom does it enclose?
+Raphael was born in Urbino in 1483 and studied successively under Perugino. In 1508 Pope Julius II called him to Rome, where he painted the Vatican Signature Hall and chapels together with Michelangelo. He died early at thirty-seven, leaving a great many frescoes, portraits and Madonnas; his workshop model and his influence on later academy systems were both profound. He is the painter who best knew how to 'arrange' at the High Renaissance: his gift was to organise complex people, ideas and space into an order the eye wants to stay in — a harmony that later became the highest ideal of academic painting.
+
+**Representative works**
+
+- The School of Athens (1509–11, Vatican Signature Hall): Plato, Aristotle, Socrates, Pythagoras and Euclid in one room.
+- The Sistine Madonna (1512–13, Gemäldegalerie, Dresden): the Virgin steps out from the clouds, her feet on the crescent moon.
+- The Madonna of San Sisto? no — Madonna of Foligno (1511–12, Vatican): a group of the Virgin and saints, with an extremely strong sense of order.
+
+**Viewing notes**
+
+Read the two hands: one points up, one down. Read the architecture: whom does it enclose? In The School of Athens note that Plato points up and Aristotle holds his palm down — two philosophies divide at the centre — while the architectural perspective wraps everyone in a rational dome. Raphael's harmony is not the absence of conflict but the ability to let conflict share a room.
+
+**Sources**
+
+- Vatican Museums and Gemäldegalerie, Dresden catalogue records
+- Raphael biography and studies (e.g. the account of Giovanni Vasari)
+- General studies of the Renaissance

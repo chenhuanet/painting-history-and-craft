@@ -52,7 +52,27 @@ title_en: Francisco Goya
 
 
 ## English
+**Biography**
 
-**Summary**
+- Goya was a court painter and also a witness to war. The first half of his life he painted aristocratic portraits and tapestry designs; the second half he painted massacres, madhouses, the Inquisition and "the monsters that appear when reason sleeps". He made Spanish painting face violence directly for the first time.
+- The Third of May 1808 puts a musket muzzle against a man's face; the blood on the white shirt is the only lamp. Saturn Devouring His Son paints power as a giant god eating his children. Goya offers no consolation; he offers testimony.
 
-Francisco Goya represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.
+**Context and influence**
+
+Goya (1746–1828) was a Spanish court painter, chief painter to Charles IV. After the French invasion of 1808 he witnessed the Madrid uprising and the massacres by the French army, and painted The Third of May 1808 and The Executions of the Third of May. In his late years he gave up his court post and painted the "Black Paintings" directly on the walls of his house, including Saturn Devouring His Son. Goya made Spanish painting face violence directly for the first time; twentieth-century Expressionism and Surrealism both took from him — Manet, Picasso and Lucian Freud all acknowledged his influence.
+
+**Representative works**
+
+- The Third of May 1808 (1814, Prado Museum): a musket muzzle against a face; the blood on the white shirt is the only lamp.
+- The Executions of the Third of May (1814, Prado Museum): the insurgents chosen by light, the soldiers left as silhouettes.
+- Saturn Devouring His Son (Black Paintings, c. 1819–23, Prado Museum): power painted as a giant god eating his children.
+
+**Viewing notes**
+
+Watch the white shirt: why does the light fall on it? Watch the monster: for whom does it speak? In The Third of May 1808 note that the white shirt is the brightest and also the most bloodied — the light speaks for the victim. Goya offers no consolation; he offers testimony.
+
+**Sources**
+
+- Prado Museum catalogue records and volumes
+- Goya biography and literature (e.g. the research of Jean Ferrand)
+- General studies of the Spanish school

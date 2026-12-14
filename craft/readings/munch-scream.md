@@ -51,7 +51,7 @@ Why does the scream not come out of the mouth?
 
 **Argument**
 
-Munch paints the scream as waves running through sky and body; the figure covers its ears and the mouth is only a hole. Sound becomes the vibration of the landscape; it is the environment that screams, and the person is forced to hear.
+Munch paints the scream as waves running through sky and body; the figure covers its ears and the mouth is only a hole. Sound becomes the vibration of the landscape; it is the environment that screams, and the person is forced to hear. Munch recorded the experience in his diary: walking with friends by the fjord at sunset, his friends walked on while he stayed, feeling an infinite scream pass through nature, himself trembling. The subject was therefore not one work but a lifelong self-narration: he made lithographs, charcoal, pastel and several oil versions, and the most famous was stolen and robbed, and is still the treasure of the National Gallery in Oslo. The wave lines come both from nature and from the nervous grammar of the fin-de-siècle: Munch painted anxiety as visible vibration.
 
 **Background**
 
@@ -69,6 +69,11 @@ The figure is not the source of the scream but its receiver; landscape and body 
 
 He noted the fjord walk in his diary; versions in pastel, paint and print make the scream a lifelong self-narration.
 
-**Viewing**
+**Notes on viewing**
 
-The bridge's diagonal pushes the distant backs into depth; the world keeps flowing.
+The bridge's diagonal pushes the distant backs into depth; the world keeps flowing. The Scream has become the best-known image of modern anxiety, and its wave lines have entered posters, stickers and everyday signs: it is the environment that screams, and the person is only forced to hear.
+
+**Significance and viewing**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+

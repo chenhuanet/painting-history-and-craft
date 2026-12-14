@@ -141,20 +141,49 @@ updated: '2026-12-01'
 - 各美术馆对印象派画作的笔触高清晰图版比对。
 
 ## English
-
-The same paint can be smoothed, piled up or dragged into a dry streak. Brushwork builds form and exposes speed and pressure, so it often reaches the eye before the subject does.
+The same paint can be smoothed, piled up or dragged into a dry streak. Brushwork builds form and exposes speed and pressure, so it reaches the eye before subject does.
 
 ### Direction
 
-Strokes that follow a form make volume look round; strokes cutting across it flatten the volume. Direction is not decoration; it decides how a plane turns.
+Strokes that follow a form make volume look round; strokes cutting across it flatten it. Direction is not decoration; it decides how a plane turns. Before counting objects in a still life, ask whether each stroke grows along the thing or slices across it: the first swells the volume, the second presses it into scenery.
 
 ### Thickness
 
-Impasto catches light on the paint surface; thin paint lets the ground show through. In one picture, thickness often separates foreground from distance and emphasis from support.
+Impasto catches light on the surface; thin paint lets the ground show through. Thickness often separates foreground from distance and emphasis from support: thick paint reflects strongly and holds a hard edge, thin paint absorbs and lets edges melt. Thickness is itself a language of space.
 
 ### Speed
 
-A fast stroke leaves dry gaps; a slow one presses colour flat. Speed gives the surface breath and lets later viewers reconstruct the rhythm of work.
+A fast stroke leaves dry gaps; a slow one presses colour flat. Speed gives the surface breath and lets later viewers reconstruct the rhythm of work. A stroke cut off halfway is often more convincing than one carried through.
+
+### History
+
+Brushwork is tangled with the history of writing. Chinese calligraphy long turned the lift and press of the brush into an aesthetic of its own; "bone method using the brush" stands among Xie He's Six Principles, and literati painting pushed calligraphy into picture-making, so the trace of the hand testified to the person. In the West it stayed hidden until the seventeenth century, when a smooth markless surface was the aim. Romanticism then the Impressionists released it, and Monet and Van Gogh made handwriting carry pictorial rhythm; by Expressionism the stroke had become emotion itself. To date a picture, look first for whether the brush is still visible.
+
+### Materials
+
+Brushwork is almost decided by the tool: a stiff brush leaves rough teeth, a soft one sweeps smooth transitions, hog and nylon each give their own texture. The body of paint decides whether the mark stands — too thin it runs, too stiff it will not drag. Canvas weave and paper tooth take part too. To study brushwork, change paper, brush and paint body and try each once; that beats ten articles of theory.
+
+### Steps
+
+One: decide which plane each stroke serves before setting direction and speed, not letting the hand wander. Two: lay large areas with the side of the brush, long strokes following the volume. Three: switch to a stiff brush or knife for the passages that matter. Four: check the rhythm across the whole — where dense, where sparse, whether there is only one speed.
+
+### Examples
+
+Van Gogh's The Starry Night (1889) turns night into flowing energy through revolving strokes; Velázquez's drapery in Pope Innocent X (1650) is made in single broad passes with almost no revision; Liang Kai's reduced figures of the Southern Song gather a whole body into the fewest strokes.
+
+### Common mistakes
+
+One: every stroke in one direction, like a painted wall. Two: repeated touching-up that grinds the marks into mush. Three: brushwork for its own sake, unrelated to form and light.
+
+### Exercise
+
+With one brush, draw five blocks on a sheet, each with a different stroke direction, then step back and see which carries the most volume.
+
+### Sources
+
+- Xie He, Records of the Classification of Old Painters, on "bone method using the brush".
+- Kenneth Clark on handwriting and looking.
+- Museum comparisons of Impressionist surfaces.
 
 {{figure:bosch-garden-earthly-delights-1500}}
 
@@ -164,4 +193,4 @@ A fast stroke leaves dry gaps; a slow one presses colour flat. Speed gives the s
 
 {{figure:cle-1989-67-1500}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.

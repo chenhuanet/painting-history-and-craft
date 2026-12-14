@@ -39,7 +39,31 @@ movement: early-renaissance
 
 
 ## English
+**Question**
 
-**Summary**
+Why does the goddess stand on a shell?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Botticelli lets Venus rise from sea waves and a shell, her body elongated, her weight shifted, the wind gods and the seasons holding the picture open. She is not a copy of a classical statue but a body reinvented by poetry. Botticelli's Medici circle background makes the painting a visualisation of Neoplatonic philosophy: Venus is both the mythological goddess and the incarnation of divine love. The painting is not large, yet the Medici circle read it as a visual footnote to poetry: Poliziano's poem and Ficino's Neoplatonic lectures were all discussed in its context. The pose borrows from classical sculpture, but the body is stretched, the neck lengthened, the weight on one foot: a deliberate instability. The wind gods blow at the sides and flower petals fall from the air: the whole picture is diagonal and floating, opposite to the static poise of classical statues.
+
+**Background**
+
+Tempera on panel, c. 1485, Uffizi Gallery. The work is connected with Neoplatonic poetry of the Lorenzo de' Medici circle. Botticelli belonged to the Medici cultural circle and was influenced by Neoplatonists such as Poliziano and Ficino.
+
+**Viewing**
+
+The weight: does she really stand on the shell? The wind: how does the wind god's body push her? The flowers: a carpet or a rain?
+
+**Why**
+
+It lets myth stop being the opposite of doctrine and become a new psychological space.
+
+**Notes on viewing**
+
+Note the shifted weight: she does not really stand on the shell but is pushed by the wind and surrounded by a rain of flowers; the whole picture feels like a descent, not the stability of classical sculpture. It became a declaration of the Renaissance rebirth: myth as a psychological space retold by philosophy.
+
+**Significance and viewing**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+

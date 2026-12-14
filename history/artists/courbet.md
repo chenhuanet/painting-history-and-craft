@@ -173,7 +173,6 @@ updated: 2026-11-29
 ---
 
 ## English
-
 Courbet does not work well as a enshrined "master". He drank, boasted, quarrelled, sold well and spent faster; he joined a revolution, went to prison, and died in Switzerland. But his paintings contain something rare: they do not tidy reality for the viewer.
 
 ### From Ornans to Paris

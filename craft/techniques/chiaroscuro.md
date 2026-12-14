@@ -90,20 +90,52 @@ Chiaroscuro uses strong light and dark to model volume and drama. It is not mere
 - Light the illuminated side from a single source.
 - Keep small areas of deepest black and brightest light for focus.
 
+In practice: first, lay a breathable mid grey rather than driving the shadow at once. Second, obey one source direction. Third, hold the deepest black under roughly a tenth of the picture and the brightest note under half of that.
+
 **A further layer**
 
-Chiaroscuro is not dimming the picture but using a limited light to organize reading order; the more concentrated the light, the more the dark needs reflections and breath. Caravaggio and Rembrandt both press the story into a single beam.
+Chiaroscuro is not dimming the picture but using a limited light to organize reading order; the more concentrated the light, the more the dark needs reflections and breath. Save true black for the deepest turns. Both Caravaggio and Rembrandt press the story into a single beam.
 
 **Materials and conditions**
 
-A steady single source, layered paint or charcoal, and a ground that can be darkened repeatedly; lay in mid-tones first, then raise and lower, which is easier to control than black and white directly.
+A steady single source, layered paint or charcoal, and a ground that can be darkened repeatedly; lay in mid-tones first, then raise and lower, which is easier to control than black and white directly. Studio conditions matter more than technique: one lamp you can aim and a dark cloth turn a still life into a scene.
 
 **FAQ**
 
 - Shadows painted as dead black lose reflections and layers.
 - The light area is too large, leaving no true dark.
-- Inconsistent source direction.
+- Inconsistent source direction, so the lights and the shadows disagree.
 
 **Exercise**
 
-Light a white ball with a desk lamp and paint only light, middle tone, shadow and reflection.
+Light a white ball with a desk lamp and paint only light, middle tone, shadow and reflection, with no detail. Advance further: move the lamp twice as far away, repaint it, and compare what the change in light ratio did to the volume.
+
+**History**
+
+The seed of chiaroscuro lies in the Renaissance: in The Virgin of the Rocks (c. 1483–1508) Leonardo let light wrap the figures like haze, using light and shade consciously to unify the picture. In the seventeenth century it went to extremes. Caravaggio cut a hard beam of light diagonally into a dark ground, and works such as The Calling of Saint Matthew let darkness itself take part in the narrative. Rembrandt turned light into psychological description; in the late self-portraits the light touches only part of the face while the rest sinks into warm brown. After the eighteenth century the salon absorbed it into formula, and photography and film noir brought it back as "dramatic light".
+
+**Materials**
+
+Charcoal pencil and compressed charcoal suit quick practice; oil painting can work over a dark brown ground with transparent glazes; in drawing, plasticity and a kneaded eraser control the highlights. A single lamp is best, and a white ball or a clay jug is the best subject.
+
+**Examples**
+
+Caravaggio, The Calling of Saint Matthew (1599–1600); Rembrandt, The Night Watch (1642); Rembrandt's late self-portrait series.
+
+**Common mistakes**
+
+Shadows dead and black with no reflection; light scattered too widely to give a focus; the direction of the source contradicting itself from one passage to the next.
+
+**Exercise**
+
+Desk lamp on a white ball: paint only light, middle tone, shadow and reflection; then move the lamp twice as far away and repaint it.
+
+**Sources**
+
+- E. H. Gombrich, The Story of Art, on Baroque light and shade.
+- Caravaggio scholarship on the drama of light and dark.
+- High-resolution museum details of the originals.
+
+### Working detail
+
+When practising chiaroscuro, decide first which plane and which beam this pass serves, then choose tool and speed; after each step, step back two paces and check, so that local detail never eats the overall relations.

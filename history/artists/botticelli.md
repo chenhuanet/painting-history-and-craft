@@ -52,7 +52,27 @@ title_en: Sandro Botticelli
 
 
 ## English
+**Biography**
 
-**Summary**
+- Botticelli was a painter of the Medici circle in Florence. He painted myths, allegories and religious subjects; his line is fine and strong, his figures seem to stop in a wind. Primavera and The Birth of Venus bring pagan goddesses into a Renaissance hall, bodies elongated, contours like relief, colours like faded petals.
+- In his late years he passed through Savonarola's movement, and his painting turned religious and penitential. Botticelli's grace was never light: Venus leans to the right with a vacant gaze; the garden of spring has flowers and also shadow. Beauty with Botticelli always carries a little unease.
 
-Sandro Botticelli represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.
+**Context and influence**
+
+Botticelli (1445–1510) was a central painter of the Florentine Medici cultural circle, influenced by Lorenzo de' Medici, Poliziano, Ficino and the Neoplatonist philosophers. Savonarola's "burning of vanities" movement of the 1490s pushed him toward religious painting, and his late manner grew dark. The Pre-Raphaelites and the Symbolists rediscovered the beauty of his line in the nineteenth century; modern design made him the byword for elegance in the twentieth. Today he is seen as the most poetic painter of the Florentine school.
+
+**Representative works**
+
+- The Birth of Venus (c. 1485, Uffizi): Venus born from the sea standing on a shell, line and tone like faded petals.
+- Primavera (c. 1482, Uffizi): the Three Graces and Mercury in one garden; pagan myth painted as a moral allegory.
+- Calumny of Apelles (c. 1495, Uffizi): a political allegory from the Medici circle, the picture flat as relief.
+
+**Viewing notes**
+
+Watch the line: is it like relief or like wind? Watch the faces: why is beauty a little vacant? In The Birth of Venus note that Venus's weight leans right while her gaze is empty — grace was never lightness. Then look again at the garden of Primavera: the flowers are recognisable species, but the trees are so dense that light cannot pass, and pleasure is arranged at the edge of the shadow. Venus's feet hover above the shell, her weight off-centre, her gaze vacant — beauty with Botticelli always carries a little unease.
+
+**Sources**
+
+- Uffizi Gallery catalogue records and exhibition volumes
+- Vasari, Lives of the Artists, life of Botticelli
+- Twentieth-century Botticelli studies (e.g. the chronicle raisonné by Michael Levey)

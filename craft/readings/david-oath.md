@@ -45,23 +45,30 @@ work: david-oath-of-horatii-1784
 
 
 ## English
-
-**问题**
+**Question**
 
 Why does the oath need three hands raised at once?
 
-**论点**
+**Argument**
 
-David arranges the three brothers on a diagonal leaning toward their father; three hands separate in the air yet point to one sword. The oath is not a sentence but a frozen action, with muscle, hilt and the father's red cloak carrying state reason together.
+David arranges the three brothers on a diagonal leaning toward their father; three hands separate in the air yet point to one sword. The oath is not a sentence but a frozen action, with muscle, hilt and the father's red cloak carrying state reason together. Formally the painting carries David's whole understanding of Neoclassicism: bodies compressed into a clear wedge, the background arches in strict perspective recession, and colour controlled within the civic range of red, blue and white. It stands against the Rococo decoration then still mainstream in France, so David's choice carried factional meaning. The women are placed in shadow and profile: not actors of the narrative but the cost and consequence of the oath, an imaging of the gender order in eighteenth-century political painting.
 
-**背景**
+**Background**
 
 Oil on canvas, 1784, Musée du Louvre, Paris. David was a central Neoclassicist, using a Roman story to image public virtue before the French Revolution.
 
-**观看**
+**Viewing**
 
 Three hands: do they really hold the sword at the same moment? The women: why do their bodies collapse on the right? The arches: why do they separate the men from the women?
 
-**为什么**
+**Why**
 
-Swords and hands turn a private family into a public pledge; the painting's geometry is already a political argument.
+Swords and hands turn a private family into a public pledge; the painting's geometry is already a political argument. The three arches and three groups of figures correspond one to one: the geometry of the background is the skeleton of the composition.
+
+**Creative context**
+
+The subject comes from the brothers' oath in Roman history; David finished the painting as the old order faded and revolutionary feeling gathered, answering the times with a story of ancient virtue. At the 1785 Salon the audience could already read the picture as a call to civic sacrifice.
+
+**Significance and viewing**
+
+This painting is a representative work of Neoclassicism, and its rigorous linear composition long served as an academic teaching model. The three arches and three groups of figures map onto one another: the geometry of the background is the skeleton of the composition, and reason here is not a style but a mode of argument.

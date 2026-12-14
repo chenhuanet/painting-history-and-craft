@@ -96,7 +96,7 @@ title_en: Ink painting
 ## English
 **Summary**
 
-Ink painting uses brush, ink, water and paper or silk. Ink has five tones: burnt, dense, heavy, light, clear; water makes a single stroke infinitely variable. Ink does not seek coverage but 'leaving' and 'yielding': where to put the brush and where to leave blank are both judgments.
+Ink painting uses brush, ink, water and paper or silk. Ink has five tones: burnt, dense, heavy, light, clear; water makes a single stroke infinitely variable. It does not seek coverage but 'leaving' and 'yielding': where the brush goes and where blank is left are both judgments.
 
 **Steps**
 
@@ -104,13 +104,15 @@ Ink painting uses brush, ink, water and paper or silk. Ink has five tones: burnt
 - Use centered, side, dry and wet brush for texture.
 - Reserve blank: the unpainted area is also painting.
 
+Test the ink first: dip once, draw a single line on scrap paper from root to tip, and see how burnt, dense, heavy, light and clear queue up before the real work.
+
 **A further layer**
 
-The difficulty is not likeness but the ink-to-water ratio; one more drop of water in the brush, one more bloom at the edge.
+The difficulty is not likeness but the ink-to-water ratio; these five are not pigments but bands of one ink at different water content, and one more drop in the brush means one more bloom at the edge.
 
 **Materials and conditions**
 
-Ink stick or bottled ink, inkstone, mixed or weasel-hair brush, xuan paper or silk, clean water, trial paper.
+Ink stick or bottled ink, inkstone, mixed or weasel hair brush, xuan or silk, clean water, trial paper. Raw xuan bleeds quickly; sized xuan and silk are easier to control.
 
 **FAQ**
 
@@ -120,4 +122,46 @@ Ink stick or bottled ink, inkstone, mixed or weasel-hair brush, xuan paper or si
 
 **Exercise**
 
-Draw five lines on xuan with one brush: burnt, dense, heavy, light, clear, each with a single dip.
+Draw five lines on xuan with one brush: burnt, dense, heavy, light, clear, each with a single dip, and watch how the water travels from tip to paper.
+
+**History**
+
+Ink painting became an independent field in the Tang; the line of Wang Wei was later honoured as ancestor of the Southern School. Su Shi and Mi Fu pushed ink play into literati freehand painting in the Song, and "ink divides into five colours" settled in Song theory. Zhao Mengfu of the Yuan brought calligraphy into painting; Dong Qichang in the Ming and Qing made pale ink and reserved blank a family method; Zen ink painting in Japan pushed reserved blank to its extreme in the Muromachi period. The history of ink is a history of tuning ink with water and treating white as black.
+
+**Materials**
+
+Ink stick or bottled ink, inkstone, mixed or weasel hair brush, xuan or silk, clean water, trial paper.
+
+**Examples**
+
+Liang Kai, Immortal Walking Back from a Drunken Brawl (Southern Song); Xu Wei, Ink Grapes (Ming); Muqi, Gibbon (Southern Song, in Japan).
+
+**Common mistakes**
+
+Ink too dry, so the brush scratches into a frizzy line; the brush too wet, so the first stroke blooms; repeated retouching, which greys the tone and fills the blank.
+
+**Exercise**
+
+With one brush, draw burnt, dense, heavy, light and clear lines on raw xuan, dipping only once for each.
+
+**Sources**
+
+- Song painting-theory texts on the five tones of ink.
+- Museum catalogues of works by Liang Kai and Xu Wei.
+- Studies of Chinese ink technique.
+
+### Working detail
+
+When practising, decide which plane and which light each pass serves, then choose tool and speed; after each step, step back and check, so local detail never eats the whole.
+
+### What to look for
+
+Ask why the painter treated ink this way: do direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Break ink painting into three drills: one for direction only, one for tonal weight only, one for speed only; then make a complete picture and check which is weakest.
+
+### Method reminder
+
+Do not try to master it all at once: watch one variable at a time, and only add the next once that one is steady. Looking at the whole from a distance matters more than touching up an edge.

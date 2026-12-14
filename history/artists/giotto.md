@@ -51,7 +51,27 @@ title_en: Giotto di Bondone
 
 
 ## English
+**Biography**
 
-**Summary**
+- Giotto is regarded as the first man of the Renaissance. Before him, figures in Byzantine icons floated like signs; Giotto set them on the ground, with weight, expression and relations to one another. He worked not from anatomy but from observation: how a mother's shoulder tilts when she holds a child, how a person weeping turns the face away.
+- The Lamentation of Christ compresses everyone into a shallow stage, the rock cutting the picture diagonally and leading the eye toward Christ's face. The Virgin does not cry aloud; she only lowers her head and brings her face close to her son. Giotto's restraint is stronger than exaggeration: grief is not performance but the gravity of the body.
 
-Giotto represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.
+**Context and influence**
+
+Giotto (c. 1267–1337) was the starting point of Italian Renaissance painting; Dante and Boccaccio both praised him. The fresco cycle in the Arena Chapel, Padua, is his representative work. Dante wrote in the Divine Comedy that Giotto "surpassed all modern painters". He set figures on the ground with weight and expression, opening the Renaissance painting tradition and influencing Masaccio, Michelangelo and later painters. Between sign and flesh stands one lowering of the Virgin's head.
+
+**Representative works**
+
+- Lamentation of Christ (Arena Chapel frescoes, c. 1305, Padua): everyone compressed into a shallow stage, the rock cutting the picture diagonally.
+- St Francis Receiving the Rule (Arena Chapel frescoes, Padua): saints and crowd standing firmly on the rock, with weight.
+- Adoration of the Magi (Scrovegni Chapel frescoes, Padua): group figures with direction, expression and mutual relation.
+
+**Viewing notes**
+
+Watch the Virgin's face: why does she not cry aloud? Watch the rock: where does it push the eye? In the Lamentation note that the Virgin does not cry aloud; she only lowers her head and brings her face close to her son — grief is not performance but the gravity of the body. The rock's diagonal is composition and also the direction of the tragedy.
+
+**Sources**
+
+- On-site catalogue records of the Arena and Scrovegni Chapels, Padua
+- Giotto studies (e.g. the research of Jack Watson Brown)
+- General studies of the Italian Renaissance

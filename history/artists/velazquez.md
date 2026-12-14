@@ -50,13 +50,28 @@ title_en: Diego Velázquez
 
 
 ## English
-
 **Biography**
 
 - Velázquez was the chief painter of the Spanish court, yet his best pictures always dismantle the court's stage. 'Las Meninas' paints himself before a canvas, the king and queen appearing in a mirror, the Infanta at the centre, maids, dwarfs and a dog each busy.
 - The viewer's position is occupied by the mirror in the picture, power arranged as a scene being watched. His brushstrokes look like patches up close yet become silk, hair and air from afar. He lets painting admit it is a painting while still making you believe the space.
-- He travelled repeatedly to Italy to study Titian and classical painting, joining Spanish realism to Venetian colour. 'Las Meninas', for its handling of space, reflection and viewing, has been seen as a starting point of modern painting, influencing Manet and Cubism.
+- He travelled repeatedly to Italy to study Titian and classical painting, joining Spanish realism to Venetian colour. 'Las Meninas', for its handling of space, reflection and viewing, has been seen by twentieth-century scholars as a starting point of modern painting, directly influencing Manet and Cubism.
 
-**Note**
+**Context and influence**
 
-Find the mirror: who is in it? Find the painter: where is he looking?
+Velázquez was chief painter of the Spanish court. He travelled repeatedly to Italy to study Titian and classical painting and joined the Spanish realist tradition with Venetian colour. His best pictures always dismantle the court's stage: Las Meninas paints himself before a canvas, the king and queen appearing in a mirror, the little Infanta at the centre, maids, dwarfs and a dog each busy with their own business; the viewer's position is occupied by the mirror in the picture, and power is arranged as a scene being watched. For its handling of space, reflection and viewing, Las Meninas has been seen by twentieth-century scholars as one starting point of modern painting, directly inspiring Manet and Cubism.
+
+**Representative works**
+
+- Las Meninas (1656, Prado Museum): himself painted before a canvas; the king and queen in the mirror.
+- Portrait of Pope Innocent X (1650, Palazzo Doria Pamphilj, Rome): the fatigue and the majesty of power painted at once.
+- The Spinners (The Fable of Arachne, 1657, Prado Museum): myth and labour set together; light looking like patches up close.
+
+**Viewing notes**
+
+Find the mirror: who is in it? Find the painter: where is he looking? Read the brushwork: like patches up close, yet becoming silk, hair and air from afar — Velázquez lets painting admit it is a painting while still making you believe the space before you. This 'reflexivity' is the core of his position in the history of modern art.
+
+**Sources**
+
+- Prado Museum and Palazzo Doria Pamphilj catalogue records
+- Velázquez studies (e.g. the chronicle by Gianni Contessi)
+- General studies of the Spanish school

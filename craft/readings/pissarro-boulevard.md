@@ -51,7 +51,7 @@ When painting a boulevard from a window, what is the painter actually painting?
 
 **Argument**
 
-Pissarro paints Montmartre from a hotel window: carriage lights, crowds and gas lamps become moving dots of colour. The place is fixed while time and weather keep changing; the city is not a sum of buildings but a flow continually passing.
+Pissarro paints Montmartre from a hotel window: carriage lights, crowds and gas lamps become moving dots of colour. The place is fixed while time and weather keep changing; the city is not a sum of buildings but a flow continually passing. Pissarro was the oldest and steadiest member of the Impressionists, taking part in nearly all eight group exhibitions. This Montmartre boulevard series shows his late method: the place fixed, the variables only weather and hour. He stood at the hotel window and painted carriage lights, pedestrians and gas lamps with the same moving touch; the buildings recede into the background and the street becomes the protagonist. The series matters because it freed the city from landscape: early Impressionist plein air had nature as its subject; these paintings prove that the street itself is enough of an object of observation, and the modernity of the city lies in its flux.
 
 **Background**
 
@@ -69,6 +69,11 @@ The window turns the city into a time-lapse; architecture stays and everything e
 
 The series is the most systematic Impressionist study of the modern city: buildings recede, flux comes forward.
 
-**Viewing**
+**Notes on viewing**
 
-No object is recognisable; the window is fixed, the city moves.
+No object is recognisable; the window is fixed, the city moves. The series shows the Impressionist trajectory from landscape to the modern city, and later generations paid tribute to it repeatedly: carriage lights, pedestrians and gas lamps are all strokes in the same flow.
+
+**Significance and viewing**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+

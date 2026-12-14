@@ -137,7 +137,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Kahlo lived through a bus accident, surgeries and a turbulent marriage, and painted mostly self-portraits. She put organs, bones, flowers and Mexican dress together, neither hiding bodily damage nor turning pain into decoration.
 
 The last 5 plates are period references, not works by the subject of this page.
@@ -153,6 +152,26 @@ She almost always faces the viewer frontally, expression held. We cannot avoid h
 ### Mexico
 
 Her dress, monkeys and tropical plants are not exotic décor but a way to reconnect with nation and family. Private pain therefore always carries a country's colours.
+
+### Representative works
+
+- Two Fridas (1939, Museum of Modern Art): two self-portraits side by side, different dresses, veins joined.
+- The Broken Column and the self-portrait series of the 1940s (various collections): a broken spine, a column holding the body up.
+- What the Water Gave Me and related works (1938–40s, private and museum collections): the body as a map crossed by animals and plants.
+
+### Context and influence
+
+Kahlo was born in Mexico City, had polio at six and a severe bus accident at eighteen, and lived through many surgeries and a turbulent marriage. She painted almost nothing but self-portraits, turning pain into something that could be looked at. Her work was discovered and praised by the Surrealists — Breton — but she refused to be filed under Surrealism, saying she painted reality, not dreams. Today she is a core figure of feminist art, Latin American modernism and the aesthetics of pain.
+
+### Viewing notes
+
+Read the body: a broken spine, bleeding wounds, veins joining her to her husband — the body is not an object to be watched but her one reliable site. Read the frontal gaze: she almost always faces the viewer and we cannot avoid it. Read Mexico: her dress, monkeys and tropical plants reconnect nation and family.
+
+### Sources
+
+- Frida Kahlo Museum (Casa Azul, Mexico City) collections and archives
+- Kahlo correspondence and documents (e.g. the chronology edited by Hayden Herrera)
+- Studies of Latin American modernism
 
 {{figure:kandinsky-yellow-red-blue-1925}}
 

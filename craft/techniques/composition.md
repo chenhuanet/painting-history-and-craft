@@ -142,12 +142,11 @@ updated: '2026-12-01'
 - 各美术馆对德加、浮世绘构图的高清图版。
 
 ## English
-
 Composition is not just a diagonal or a rule of thirds. It arranges weight, blank, direction and overlap so a still picture produces a route. Ask what you see first and where you stop.
 
 ### Entry
 
-Every picture has an entry: the brightest face, the blackest hole, the steepest diagonal. Where the painter puts it decides from which side the viewer enters.
+Every picture has an entry: the brightest face, the blackest hole, the steepest diagonal. Where the painter puts it decides from which side the viewer enters. Choose the entry badly and all the work after it is wasted.
 
 ### Balance
 
@@ -156,6 +155,36 @@ Balance is not symmetry but weights pulling against each other. A small dark fig
 ### Route
 
 A good composition sends the eye around and back rather than stopping it at the centre. Corners, glances and repeated shapes are signposts the viewer rarely notices.
+
+### History
+
+Composition theory has a clear line of descent. In the Renaissance Alberti treated the picture as an open window in De Pictura (1435) and gave composition its geometric skeleton; Baroque painters built diagonals and spirals so that the picture filled with motion. After Impressionism, central symmetry gave way to cropping and obliques: Degas watched the dancers from behind and to the side, and the slanted bridges and cut corners of Japanese ukiyo-e entered Western modern painting directly. Chinese painting works from a different order altogether, organising the picture with scattered points of view, reserved blank space and the flow of breath rather than a fixed focal perspective.
+
+### Materials
+
+A pencil, a ruler and a small folding paper frame are enough. The paper frame is the cheapest compositional tool there is: crop through it and a single view can be cut into a dozen different relations.
+
+### Steps
+
+One: squint until the scene reduces to three or four big dark masses. Two: try two or three crops with the paper frame and draw a thumbnail of each. Three: once you have chosen, lay in the large lights and darks first and leave detail for last.
+
+### Examples
+
+The oblique cropping of Degas's dancer series (1874–1886); the diagonal and cut corner of Hokusai's The Great Wave off Kanagawa (c. 1831); Fan Kuan's Travelers among Mountains and Streams of the Northern Song, where the central peak holds the whole flow together.
+
+### Common mistakes
+
+Every element crowded to the centre; symmetry with no weight on either side to hold it; a line of sight that leaves the picture with no way back.
+
+### Exercise
+
+Cut five compositions from one view through the same paper frame, draw a thumbnail of each, and pick the one whose route is clearest.
+
+### Sources
+
+- Leon Battista Alberti, De Pictura.
+- E. H. Gombrich, The Story of Art, on composition.
+- High-resolution museum plates of Degas and of ukiyo-e composition.
 
 {{figure:cle-1927-197-1400}}
 

@@ -100,6 +100,8 @@ Tempera binds pigment with egg yolk or whole egg. It dries quickly, keeps colour
 - Paint thin layers on a gessoed panel.
 - Combine gold leaf with tempera to make the light of an icon.
 
+Mix only a little emulsion at a time, since it spoils as it dries; lay the hatching fast, layer on layer, giving it no chance to dry through.
+
 **A further layer**
 
 Egg emulsion fixes the pigment to the board and is water-fast once dry; fine hatching builds a transparent, solid effect.
@@ -117,3 +119,45 @@ Pigment powder, yolk, a little water or vinegar, gessoed panel, fine soft brush;
 **Exercise**
 
 Paint a sphere on a gessoed board with cross-hatching only, no flat wash, and watch density become tone.
+
+**History**
+
+Tempera was the dominant European medium from the Middle Ages to the fifteenth century: manuscript illumination, altarpieces and panel icons were all chiefly in tempera, and the Sienese school from Cimabue to Duccio combined it with gold ground. After oil matured in the North in the fifteenth century, tempera did not leave but divided the work with oil: fine panel painting stayed in tempera, large-scale pictures moved to oil. The Expressionism of the twentieth century and the tempera revival brought it back to the studio.
+
+**Materials**
+
+Pigment powder, yolk, water or vinegar, gessoed panel, fine soft brush; mix the emulsion fresh each time.
+
+**Examples**
+
+A detail of Duccio's Life of Christ panels; Fra Angelico, the Annunciation; Early Renaissance panel altarpieces.
+
+**Common mistakes**
+
+Coats too thick, cracking as they dry; oil-style wet blending, which drags the strokes; a ground that has not taken enough, letting colour float.
+
+**Exercise**
+
+Paint a sphere on a gessoed board with cross-hatching only, and watch line density become tone.
+
+**Sources**
+
+- Medieval studies of tempera technique and pigment analysis.
+- Museum catalogues of Fra Angelico's frescoes and panels.
+- Studies of Sienese technique.
+
+### Working detail
+
+When practising tempera, decide which plane and which light each pass serves, then choose tool and speed; after each step, step back two paces and check, so local detail never eats the whole.
+
+### What to look for
+
+Ask why the painter treated tempera this way: do direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Three drills: one for direction only, one for tonal weight only, one for speed only; then a complete picture, and check which is weakest.
+
+### Method reminder
+
+Do not try to master it all at once: watch one variable at a time, and only add the next once that one is steady. Looking at the whole from a distance matters more than touching up an edge.

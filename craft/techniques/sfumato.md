@@ -103,6 +103,8 @@ Sfumato treats colour and contour as smoke-like transitions, letting edges disap
 - Blend the boundary of light and dark with a very fine brush.
 - Avoid hard edges; let contour dissolve into the ground.
 
+Sfumato is not smoothing: it joins middle tones stroke by stroke with a very fine brush, thinner as it nears the edge, the last passes almost dry swept.
+
 **A further layer**
 
 The edges spread like smoke, but it is not simple blurring: many extremely fine middle tones are inserted between light and dark so the turn is invisible yet the volume holds.
@@ -120,3 +122,49 @@ Soft brush, transparent or semi-transparent colour, a slow medium; the ground mu
 **Exercise**
 
 Paint one eye across the socket-to-cheekbone area only: no visible stroke, yet the bone turn reads.
+
+**History**
+
+Sfumato is Leonardo's signature, and in his notebooks he wrote "without boundary" up as theory; the *Mona Lisa* (c. 1503) and the *Virgin of the Rocks* are its models. Followers in Florence and Milan normalised it in the sixteenth century; the academy of the nineteenth century turned it into a soft-focus formula for portraiture. Today's "feathering" and "Gaussian blur" in photo retouching still chase the same edge.
+
+**Materials**
+
+Soft brush, transparent or semi-transparent colour, a slow medium; the ground must be fully dry.
+
+**Examples**
+
+Leonardo, *Mona Lisa* (c. 1503); *Virgin of the Rocks* (c. 1483–1508); Leonardo's notebooks.
+
+**Common mistakes**
+
+Rubbing back and forth with finger or dry brush into dirty grey; too few middle tones, so it empties the more you blend; sfumato everywhere, losing the focus.
+
+**Exercise**
+
+Paint one eye from socket to cheekbone: no visible stroke, yet the bone turn reads.
+
+**Sources**
+
+- Leonardo, notebooks on painting.
+- Layer examination of the *Mona Lisa*.
+- Manuals of Renaissance sfumato technique.
+
+### Working detail
+
+When practising sfumato, decide which plane and which light each pass serves, then choose tool and speed; after each step, step back two paces and check, so local detail never eats the whole.
+
+### What to look for
+
+Ask why the painter treated edges this way: do direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Three drills: one for direction only, one for tonal weight only, one for speed only; then a complete picture, and check which is weakest.
+
+### Method reminder
+
+Do not try to master it all at once: watch one variable at a time, and only add the next once that one is steady. Looking at the whole from a distance matters more than touching up an edge.
+
+### Further reminder
+
+One more point: the condition of the tools matters more than skill — the brush must run true, the pigment be even, the ground be dry.

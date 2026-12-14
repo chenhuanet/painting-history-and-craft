@@ -49,13 +49,28 @@ title_en: Kazimir Malevich
 
 
 ## English
-
 **Biography**
 
 - Kazimir Malevich founded Suprematism. He sought to delete everything 'surplus' from painting: object, story, perspective, colour. What remained was a black square on a white ground, like closing an old world and opening a new space.
 - 'Black Square' is not 'painting less' but a declaration: painting can rely only on form and void. Malevich hung it in the corner of a room like an icon. The viewer is forced to face a picture without content, and thus to face one's own habits of seeing.
-- Suprematism held that pure feeling outranks the objective world, geometry and pure colour being the content themselves. His reduction to the most basic decisions later inspired Minimalism and conceptual art, turning 'what to paint' into 'how painting exists'.
+- Suprematism held that pure feeling outranks the objective world, geometry and pure colour being the content themselves. He first used colour blocks in stage design, then turned to pure abstraction, reducing painting to the most basic decisions. In 1915, at the '0,10' exhibition, he hung Black Square in the corner of the hall like an icon. This minimalism inspired Minimalism and conceptual art decades later and turned 'what to paint' into 'how painting exists' — deleting everything surplus until only looking itself remained.
 
-**Note**
+**Context and influence**
 
-Read the edge: is the black square a perfect square? Read the corner: why does it look like an icon?
+Malevich was the founder of Suprematism, holding that 'pure feeling' outranks the objective world and that geometry and pure colour are the content themselves. He first used colour blocks in stage design, then turned to pure abstraction, reducing painting to the most basic decisions. In 1915 he hung Black Square in the corner of the exhibition hall at the '0,10' exhibition, like an icon. This minimalism inspired Minimalism and conceptual art decades later and turned the question 'what to paint' into 'how painting exists' — he deleted everything surplus from painting until only looking itself remained.
+
+**Representative works**
+
+- Black Square (1915, various collections): a black square on a white ground, closing an old world and opening a new space.
+- Zero Form of the World of No-Thingness (c. 1915, museum collections): colour blocks floating in a gravityless space; painting pared to form alone.
+- Suprematist Compositions series (1915–17, various collections): geometry and pure colour as content itself.
+
+**Viewing notes**
+
+Read the edge: is the black square a perfect square? Read the corner: why does it look like an icon? Malevich hung it in the corner of the hall; the viewer is forced to face a picture without content, and thus to face one's own habits of seeing — Suprematism is not painting less but a declaration.
+
+**Sources**
+
+- Tretyakov Gallery and other catalogue records
+- Malevich studies (e.g. the chronicle by Angelica Zarnitsyna)
+- General studies of the Russian avant-garde

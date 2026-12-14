@@ -49,13 +49,28 @@ title_en: Gustav Klimt
 
 
 ## English
-
 **Biography**
 
 - Gustav Klimt was the leader of the Vienna Secession and the most ornate painter of the Art Nouveau movement. He wrapped bodies in gilded, mosaic, curving and floral surfaces; so beautiful it is almost excessive, and therefore unsettling.
 - In 'The Kiss', two bodies are enclosed in a golden cloak forming a diamond; the man and woman carry different patterns—black and white squares for him, coloured dots for her. Only the faces and hands are realistic, the rest become pattern. Klimt paints love as a reliquary and as a visual anaesthetic.
-- From a goldsmith's family, he had direct training in gilding and inlay. He left the official salon with others to found the Vienna Secession, arguing every art should be free. His murals caused controversy before he turned to lighter landscapes and flowers late in life.
+- From a goldsmith's family, he had direct training in gilding and inlay. He left the official salon with others to found the Vienna Secession, arguing every art should be free. His murals caused controversy before he turned to lighter landscapes and flowers late in life. He died of the Spanish flu in 1918; his work became the visual archive of fin-de-siècle Vienna.
 
-**Note**
+**Context and influence**
 
-Read the patterns: why are the man's and woman's patterns different? Read the faces: who is still awake?
+Klimt came from a goldsmith's family and received direct craft training in gilding and inlay. With other painters he left the official salon and founded the Vienna Secession, holding that every art should be free. His murals caused controversy; late in life he turned to lighter landscapes and flowers. His decorative language had far-reaching influence: Art Nouveau, fashion design, posters and illustration all borrowed from his golden patterns. He died of the Spanish flu in 1918, and his works became the visual archive of Vienna at the end of the century.
+
+**Representative works**
+
+- The Kiss (1907–08, Belvedere, Vienna): two bodies enclosed in a golden cloak forming a diamond; only faces and hands are realistic.
+- Judith (1901, Vienna): the woman's head on a gold ground, ornament and danger together.
+- Beethoven Frieze (Vienna): murals designed for the Beethoven exhibition, extremely controversial.
+
+**Viewing notes**
+
+Read the patterns: why are the man's and woman's patterns different? He carries black and white squares, she coloured dots — the difference itself is a gender narrative. Read the faces: who is still awake? Only the face and hands are realistic; the rest becomes pattern. Klimt paints love as a reliquary and as a visual anaesthetic.
+
+**Sources**
+
+- Belvedere and Vienna modern gallery catalogue records
+- Klimt studies (e.g. the chronicle by Alfred Weidhase)
+- General studies of Art Nouveau

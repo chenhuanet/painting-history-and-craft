@@ -102,6 +102,8 @@ Linear perspective uses a horizon and a vanishing point so parallel lines conver
 - Set the vanishing point: where parallels converge.
 - Use orthogonals to place architecture, figures and gaze.
 
+Measure the eye height with a pencil before you fix the horizon, and once the horizon is fixed, do not move it; check every receding line back to the same vanishing point with one straightedge.
+
 **A further layer**
 
 Horizon, vanishing point and proportion turn the plane into measurable space; it decides where the viewer stands and whether the picture is stable.
@@ -114,8 +116,50 @@ Ruler, long paper, erasable pencil; for architecture, set horizon and eye height
 
 - Two horizons in one line.
 - Distant objects not reduced proportionally.
-- All vanishing points crowded at the centre.
+- All vanishing points crowded at the centre, which stiffens the space.
 
 **Exercise**
 
 Draw a corridor with one vanishing point: floor tiles first, then doors and windows, then check that all receding lines converge.
+
+**History**
+
+Linear perspective was systematised in the early Renaissance: Brunelleschi made perspective experiments in Florence, Alberti set the method out as workable geometry in De Pictura in 1435, and Masaccio's Holy Trinity is an early model. By the end of the fifteenth century perspective had entered workshop training, and Dürer even carried perspective instruments into his print demonstrations. After the seventeenth century it became academy groundwork, until Cubism and the East Asian scattered point of view reopened the order of "a single viewpoint" in the twentieth century.
+
+**Materials**
+
+Ruler, long paper, erasable pencil; for architecture, set eye height and vanishing point first.
+
+**Examples**
+
+Masaccio, the Holy Trinity (c. 1427); the diagrams in Alberti's De Pictura; Dürer's perspective woodcut demonstrations.
+
+**Common mistakes**
+
+Two horizons in one picture; distant objects not reduced in proportion; every vanishing point crowded into the middle.
+
+**Exercise**
+
+Draw a corridor in one-point perspective: lay the floor tile lines, place doors and windows, and check that all receding lines converge.
+
+**Sources**
+
+- Leon Battista Alberti, De Pictura.
+- Studies of Brunelleschi's perspective experiments.
+- Perspective analyses of Masaccio's frescoes.
+
+### Working detail
+
+When practising linear perspective, decide first which plane and which light this pass serves, then choose tool and speed; after each step, step back two paces and check, so that local detail never eats the overall relations.
+
+### What to look for
+
+When you look at a picture, first ask why the painter treated linear perspective this way: do its direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Break linear perspective into three small drills and do each once: one for direction only, one for tonal weight only, one for speed only; then make a complete picture and check which part is weakest.
+
+### Method reminder
+
+Do not try to master linear perspective all at once: watch one variable at a time — direction, thickness or speed — and only add the next once that one is steady. Looking at the whole from a distance matters more than moving in to touch up an edge.

@@ -51,7 +51,7 @@ Why does pointillism make a Sunday park look like a ritual?
 
 **Argument**
 
-Seurat builds light and shadow from countless dots; figures are reduced to profile and frontal views, gestures stopped halfway. The leisure scene has no laughter, only arrangement; modern life becomes a plane that must be read slowly.
+Seurat builds light and shadow from countless dots; figures are reduced to profile and frontal views, gestures stopped halfway. The leisure scene has no laughter, only arrangement; modern life becomes a plane that must be read slowly. Seurat turned colour theory into a systematic method: complementary colours are not mixed but juxtaposed as dots, letting the viewer's eye complete the mixture; he called the method Divisionism. A Sunday on La Grande Jatte took about two years, with many drawings and composition studies before the oil. The figures are reduced to profile and frontal views, gestures stopped halfway; the leisure scene has no laughter, only arrangement.
 
 **Background**
 
@@ -69,6 +69,11 @@ The dots atomize colour, but the real subject is the social distance between peo
 
 He called the method Divisionism and worked on the canvas for about two years; complementary colours are juxtaposed, not mixed.
 
-**Viewing**
+**Notes on viewing**
 
-Step back for the mix, close for the dots; the method itself says separation.
+Step back for the mix, close for the dots; the method itself says separation. From a distance the colours mix in the eye into light; up close only independent dots remain. Every figure keeps a social distance: the method itself says separation. This is the most famous work of Pointillism and among the earliest cases of scientific method entering painting: the dots atomize colour, but the real subject is the social distance between people sharing one lawn.
+
+**Significance and viewing**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+

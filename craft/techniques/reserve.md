@@ -153,7 +153,6 @@ updated: '2026-12-01'
 把「留白」拆成三个小练习各做一遍：一遍只练方向，一遍只练浓淡，一遍只练速度；合起来再画一张完整的，检查哪一环最弱。
 
 ## English
-
 Reserve is not laziness but an invitation to the viewer's imagination. Chinese and Japanese painting use it heavily, and watercolour depends on it; the size, shape and place of the blank decide where the picture breathes.
 
 ### Blank as shape
@@ -168,6 +167,48 @@ In watercolour white is usually paper, not pigment. The painter reserves the bri
 
 Landscape painting uses cloud and mist to separate a mountain's base, letting height and depth coexist. The reserve is not nothing; it is air.
 
+### History
+
+Reserved blank became theory early in Chinese painting: the corner compositions of Ma Yuan and Xia Gui in the Southern Song handed large areas over to cloud and water, and the formula "count white as black" settled in Qing calligraphy and painting theory; the Japanese idea of ma and the cropped corners of ukiyo-e pushed blank into the leading role. The watercolour tradition of reserving white grew up alongside English landscape: Turner's watercolours make the white of the paper into light itself. Its history is a history of seeing with nothing as if it were something.
+
+### Materials
+
+Raw xuan and watercolour paper both rely on the white of the sheet; masking fluid and covering tape are the tools of watercolour reserve, and must be used while the paper is still wet, since dried fluid cracks at the edge.
+
+### Steps
+
+One: decide where the blank goes and how large. Two: begin from the brightest passage and deepen step by step. Three: check the edge and direction of the blank so that it carries weight.
+
+### Examples
+
+Ma Yuan, Angling on a Cold River; a detail of Xia Gui, Clear View of Streams and Mountains over Distant Mountains; Turner's watercolours, where the sky is paper white.
+
+### Common mistakes
+
+Blank too small, so the picture is blocked; edges frizzy and directionless; covering white with white paint in watercolour, losing the brightness of the sheet.
+
+### Exercise
+
+Draw one plum branch on a sheet with blank covering two thirds of it, and check whether the edge of the blank is clean.
+
+### Sources
+
+- Qing calligraphy and painting theory on "counting white as black".
+- Plate studies of Southern Song corner compositions.
+- Museum plates of Turner's watercolours.
+
+### Working detail
+
+When practising reserve, decide which plane and which light each pass serves, then choose tool and speed; after each step, step back two paces and check, so local detail never eats the whole.
+
+### What to look for
+
+Ask why the painter treated blank space this way: do its direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Three drills: one for direction only, one for tonal weight only, one for speed only; then a complete picture, and check which is weakest.
+
 {{figure:dwelling-in-the-longmian-sleeping-dragon-mountains-1100}}
 
 {{figure:one-hundred-children-at-play-1100}}
@@ -176,4 +217,4 @@ Landscape painting uses cloud and mist to separate a mountain's base, letting he
 
 {{figure:wang-ximeng-thousand-li-1113}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.

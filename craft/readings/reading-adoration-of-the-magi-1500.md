@@ -39,7 +39,26 @@ movement: high-renaissance
 
 
 ## English
+**Question**
 
-**Summary**
+Why does Venice use colour instead of contour?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Titian lets the procession of the Magi cut diagonally into the picture from the right; figures, horses, sky and buildings are linked into one field by colour. The contour no longer encloses the body; colour makes its own volume and air. The Venetian school, from Giorgione to Titian, always treated colour as the first means of pictorial structure, parting ways with the Florentine tradition of drawing. The composition is a bold experiment: the procession is not centred but cuts in from the right, horses and bearers crowd the foreground, and sky and architecture are compressed into a corner. Titian links people and animals in a family of warm browns, golds and deep reds; cool colours appear only in sky and distance, so space is organized by colour rather than perspective.
+
+**Background**
+
+Oil on canvas, c. 1500, Cleveland Museum of Art. Titian was the core of the Venetian school and pushed oil thickness and brushwork to the limit in late life. The humid climate of Venice made oil more suitable than tempera, and colour layers and light effects far surpassed the Florentine drawing tradition.
+
+**Viewing**
+
+The procession: where does it enter? Colour: which patch is warmest? The sky: is it background or subject?
+
+**Why**
+
+It proves Venice could build a picture without Florentine drawing. In this school the contour line almost disappears, replaced by transitions of warm and cool.
+
+**Significance and viewing**
+
+Colour is not filling here but a means of making volume and air. Note the haunches of the horses and the outline of the litter: their edges soak into the background and not one closed line remains. This is exactly the division between the Venetian school and the Florentine drawing tradition: form is built not by line but by thehandover of warm and cool.

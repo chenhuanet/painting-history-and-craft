@@ -55,13 +55,28 @@ title_en: Fachang Muqi
 
 
 ## English
-
 **Biography**
 
 - Muqi was a Chan monk of the late Southern Song, Dharma name Fachang, active around Hangzhou. His paintings were little valued in the Chinese literati system yet taken as a model of ink painting in Japan's Muromachi period; this reminds us that importance has never been single-centred.
 - 'Willow and Magpie' and 'Swallow and Lotus' use very little ink and very fast brushwork to leave bird, branch, flower and wind on paper; 'Dragon and Tiger' renders two beasts as two breathing masses of ink. Muqi seeks not likeness but the aura an object leaves in a moment.
-- He followed Liang Kai's abbreviated ink, using dry, flying-white strokes to catch instant impressions, a mode resonant with Chan insight into the present. His surviving works mostly entered Japan, treasured in tea and Zen circles, restoring his place in world ink history.
+- He followed Liang Kai's abbreviated ink, using dry, flying-white strokes to catch instant impressions, a mode resonant with Chan insight into the present. His surviving works mostly entered Japan, treasured in tea and Zen circles — honoured there as 'Muqi treasures' and kept by tea houses and Zen temples for generations, while being lost at home in China — and in modern times this restored his place in world ink history; he is honoured as one spiritual source of the 'father of Japanese ink painting'.
 
-**Note**
+**Context and influence**
 
-Read the ink's gradations: which stroke is the bird, and which is only wind?
+Muqi was a Chan monk of the late Southern Song, Dharma name Fachang, active around Hangzhou. He followed Liang Kai's abbreviated ink, using dry, pale, flying-white strokes to catch instant impressions. His paintings were little valued in the Chinese literati system, yet in Japan's Muromachi period they were taken as the model of ink painting. Most of his authentic works entered Japan and were treasured by the tea way and Zen temples; this in turn re-established his position in the modern world history of ink painting, and he is honoured as one spiritual source of the 'father of Japanese ink painting'. This reminds us that 'importance' has never been a single-centred history.
+
+**Representative works**
+
+- Willow and Magpie (Southern Song, Daitoku-ji, Kyoto): very little ink, very fast brushwork; bird, branch and wind left on paper.
+- Swallow and Lotus (Southern Song, Daitoku-ji): flower and bird pressed into extremely simple ink.
+- Dragon and Tiger (Southern Song, Daitoku-ji): two beasts rendered as two breathing masses of ink.
+
+**Viewing notes**
+
+Read the ink's gradations: which stroke is the bird, and which is only wind? Muqi does not seek likeness; he seeks the aura an object leaves in a moment. His dry, flying-white strokes share the Chan insight into the present moment; abbreviation is not omission but speed painted into the paper. After his paintings reached Japan they were honoured as 'Muqi treasures', kept by tea houses and Zen temples for generations, and were lost in China itself.
+
+**Sources**
+
+- Catalogue records of Muqi's authentic works at Daitoku-ji, Kyoto
+- Studies of the history of Japanese ink painting
+- General studies of Southern Song Chan painting

@@ -137,7 +137,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Dalí was the public face of Surrealism, using the paranoid-critical method to make double images: a landscape at a distance, a face up close. He also made films, designed windows and appeared on television, turning the artist into part of the work.
 
 The last 5 plates are period references, not works by the subject of this page.
@@ -153,6 +152,26 @@ Melting clocks sit beside hard rock and dead trees. Soft and hard together turn 
 ### Self
 
 He cultivated moustache, gaze and accent so the public met Dalí before the paintings. In late life the performance grew so loud that it obscured the work.
+
+### Representative works
+
+- The Persistence of Memory (1931, Museum of Modern Art, New York): melting clocks hang from a branch; time becomes a substance that can collapse.
+- Soft Construction (c. 1936, various collections): soft and hard juxtaposed; drawers open like mouths.
+- Christ of Saint John of the Cross (1951–54, various collections): a late turn to mysticism and geometry.
+
+### Context and influence
+
+Dalí was the public face of Surrealism, using the paranoid-critical method to make double images, and his film Un Chien Andalou with Buñuel is the starting point of Surrealist cinema. The Surrealist iconography of the mind remains the deep grammar of advertising, design and popular culture to this day.
+
+### Viewing notes
+
+Read the double: the cloud outline is also a face, and the image will not settle. Read soft against hard: melting clocks beside hard rock and dead trees. Read the self: he cultivated moustache, gaze and accent so the public met Dalí before the paintings.
+
+### Sources
+
+- Museum of Modern Art New York and Dalí Museum catalogue records
+- Dalí's memoirs and research literature
+- General studies of Surrealism
 
 {{figure:kandinsky-yellow-red-blue-1925}}
 

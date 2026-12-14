@@ -54,13 +54,28 @@ title_en: Tawaraya Sōtatsu
 
 
 ## English
-
 **Biography**
 
 - Tawaraya Sotatsu was an early-Edo painter and workshop head, seen as one source of the Rinpa school. He joined gold and silver foil, mineral pigment and the tarashikomi (dropped-water) technique, so ornament became not surface richness but a flowing material.
 - His poem cards for the 'Shin Chokusen Wakashu' compress the pattern of coastal pines into minimal line and plane; his 'Gods of Wind and Thunder' screens paint deities as curling cloud and wind on gold ground, almost abstract. Sotatsu's pages are often shared by calligraphy, paper and pattern; images breathe with text.
-- Tarashikomi drops one colour into wet ink to let edges bloom naturally, giving the flow of water and cloud. His origins are unknown and his surviving works few, yet through Ogata Korin he shaped all Rinpa.
+- Tarashikomi drops one colour into wet ink to let edges bloom naturally, giving the flow of water and cloud. His origins and life are unknown and his surviving works few, yet through Ogata Korin he shaped all Rinpa.
 
-**Note**
+**Context and influence**
 
-Read the paper: is the pattern on the paper, or is the paper itself a pattern?
+Sotatsu's life is unknown and his works few, but through Ogata Korin (1658–1716), who organised and carried the tradition forward, the Rinpa school formed: gold-foil grounds, patterned nature, and the same structure of poetry, calligraphy and painting. In the twentieth century Rinpa's decorative language was repeatedly quoted by European Art Nouveau and by Japanese modern design (from patterns to posters); his 'tarashikomi' technique remains one of the core techniques of Japanese painting.
+
+**Representative works**
+
+- Gods of Wind and Thunder, screens (c. 1600, Kyoto National Museum): deities painted as curling cloud and wind on gold ground, almost abstract.
+- Tales of Ise, screens (Kyoto National Museum): waka story combined with gold-foil clouds.
+- Screens of the Suzaku (Tokyo National Museum): the phoenix on a gold-foil ground; ornament and divinity in one body.
+
+**Viewing notes**
+
+Read the paper: is the pattern on the paper, or is the paper itself a pattern? Read the gold ground: it is not only a background but the medium that makes the pattern shine. Sotatsu's poem cards compress the pattern of coastal pines into minimal line and plane, proving that ornament can be closer to poetry than narrative.
+
+**Sources**
+
+- Kyoto National Museum and Tokyo National Museum catalogue records
+- Rinpa studies (e.g. studies of the Ogata Korin lineage)
+- General studies of Japanese decorative painting

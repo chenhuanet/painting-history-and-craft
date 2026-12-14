@@ -51,7 +51,7 @@ Why are the three questions of life arranged as a path from right to left?
 
 **Argument**
 
-Gauguin ranges infant, youth, old woman and deity across a tropical landscape, read from right to left like Tahitian script. The picture offers no answer, only stages; the question is handed to the viewer rather than explained by the painter.
+Gauguin ranges infant, youth, old woman and deity across a tropical landscape, read from right to left like Tahitian script. The picture offers no answer, only stages; the question is handed to the viewer rather than explained by the painter. The canvas is nearly mural in scale, yet Gauguin hung it in a Paris exhibition space and sold it to a Symbolist poet. From left to right come the infant, the youth, the lovers and the old woman; at the far left a blue idol opens its arms, as if marking the end of the journey. The tropical vegetation is dense and flat, the figures have no individual identity, only the gestures of types: by this depersonalisation Gauguin magnified the three questions of life into a decorative tapestry. The correct direction of viewing is opposite to reading order: from right to left, from birth toward death, ending in the silence of the idol.
 
 **Background**
 
@@ -69,6 +69,6 @@ The mural-scale hangs a philosophical question on a colonial fantasy; both the a
 
 Painted in the low point of his health and finances, the work answers the Europe he disappointed with an idealised tropical paradise.
 
-**Viewing**
+**Significance and viewing**
 
-Read right to left; the questions have no answer, only a path.
+Read right to left; the questions have no answer, only a path. This is the largest work of Gauguin in scale, the title itself three philosophical questions about existence, birth and destination: where do we come from, who are we, where are we going? The picture offers no answer, only a stretch of road, and that road hangs in a paradise of colonial fantasy.

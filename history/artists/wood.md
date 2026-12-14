@@ -48,13 +48,28 @@ title_en: Grant Wood
 
 
 ## English
-
 **Biography**
 
 - Grant Wood was a representative of American Regionalism. Born in Iowa, he painted countryside, farmhouses, farmers and land. He opposed the cosmopolitanism of Modernism, arguing that American painters should paint the America they knew.
 - 'American Gothic' sets a sister and her dentist before a carpenter-Gothic farmhouse, the man holding a pitchfork, the woman glancing sideways, neither smiling. The three prongs repeat in the clothing, the window point repeats in the background. Wood said he wanted to paint the sternness and repression of rural America, yet the picture became a national symbol.
-- He studied in Paris before returning to teach in Iowa. In the Depression of the 1930s his work was taken as a tribute to rural resilience, a core piece of American Regionalism. Its cool expressions and geometric composition have made it endlessly parodied and quoted.
+- He studied in Paris before returning to Iowa to teach and paint his home country. In the Depression of the 1930s his work was taken as a tribute to rural resilience and became a core piece of American Regionalism. With its cool expressions and geometric composition, American Gothic has been endlessly parodied and quoted and became one of the most recognisable images of twentieth-century America.
 
-**Note**
+**Context and influence**
 
-Read the repetition: do the pitchfork and window point echo? Read the faces: why is neither smiling?
+Wood was a representative of American Regionalism. Born in Iowa, he painted countryside, farmhouses, farmers and land; he opposed the cosmopolitanism of Modernism, holding that American painters should paint the America they knew. He studied in Paris and after returning to Iowa taught and painted his home country. In the Great Depression of the 1930s his pictures were taken as a tribute to rural resilience and became core works of the American Regionalist movement. American Gothic, with its cool expressions and geometric composition, has been repeatedly parodied and quoted and became one of the most easily recognised images of twentieth-century America.
+
+**Representative works**
+
+- American Gothic (1930, Art Institute of Chicago): a sister and her dentist before a carpenter-Gothic farmhouse; neither smiling.
+- Main Street (c. 1930, various collections): the order and loneliness of a small-town main street.
+- The Agricultural Committee (series, various collections): rural figures painted as monuments.
+
+**Viewing notes**
+
+Read the repetition: do the pitchfork and window point echo? Read the faces: why is neither smiling? Wood said he wanted to paint the sternness and repression of rural America, yet the picture became a national symbol — the three prongs of the pitchfork repeat in the clothing, the window point repeats in the background; geometric order makes the two figures like statues.
+
+**Sources**
+
+- Art Institute of Chicago catalogue records
+- Grant Wood biography and studies
+- General studies of American Regionalism

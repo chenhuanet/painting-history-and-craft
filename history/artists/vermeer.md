@@ -50,13 +50,28 @@ title_en: Johannes Vermeer
 
 
 ## English
-
 **Biography**
 
 - Vermeer lived his whole life in Delft and painted mostly interiors: a window, a table, a cloth, a woman. His figures do nothing grand, only read a letter, pour milk, put on an earring, stand by a window. Vermeer painted 'quiet' as something almost audible.
 - 'Girl with a Pearl Earring' is not a portrait but a moment: the girl turns, lips slightly parted, the pearl shining in the dark. He used very fine strokes and cool blue against warm yellow to make grains of light. He left few works, yet gave the everyday a sacred density.
-- His output was small—about thirty surviving paintings—with little biographical record, and scholars still debate whether he used optical devices. His soft light, precise composition and calm atmosphere earned him the name 'the Sphinx of Delft'.
+- His output was small — about thirty surviving paintings — with little biographical record, and scholars still debate whether he used optical devices. His soft light, precise composition and calm atmosphere earned him the name 'the Sphinx of Delft'. For more than three centuries his everyday interiors have been repeatedly re-evaluated as a precursor of modernity.
 
-**Note**
+**Context and influence**
 
-Read the window: where does the light come from? Read the pearl: why is it brighter than the face?
+Vermeer left roughly thirty surviving paintings, almost all in the Netherlands and major European museums; after the nineteenth century critics (such as Thoré) rediscovered him as 'the sacred of the everyday'. Since the twentieth century his light and composition have been repeatedly cited: Manet's interiors, the shallow depth of field of realist cinema, even the window-light settings of contemporary photography, all treat him as a precursor. The debate over whether he used the camera obscura remains a hot topic at the cross of technical history and iconology.
+
+**Representative works**
+
+- Girl with a Pearl Earring (c. 1665, Mauritshuis, The Hague): the girl turns, lips slightly parted, the pearl shining in the dark.
+- The Milkmaid (c. 1658–60, Louvre): bread, milk and window light; quiet enough to hear.
+- View of Delft (1660–61, Mauritshuis, The Hague): a city view; light falling through gaps in the clouds.
+
+**Viewing notes**
+
+Read the window: where does the light come from? Read the pearl: why is it brighter than the face? Girl with a Pearl Earring is not a portrait but a moment: the girl turns, lips slightly parted, the pearl shining in the dark. Vermeer used very fine strokes and cool blue against warm yellow to make grains of light, giving the everyday a sacred density.
+
+**Sources**
+
+- Mauritshuis and Louvre catalogue records
+- Vermeer studies (e.g. the research of Wayne Amestrochi Lloyd Goodman)
+- General studies of Dutch Golden Age painting

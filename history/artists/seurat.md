@@ -135,7 +135,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Seurat led Pointillism and Neo-Impressionism. His output was small, but before his death at thirty-one he changed how colour theory worked in painting. A Sunday on La Grande Jatte uses scientific dots, strict perspective and frozen figures to turn modern leisure into a ritual diagram.
 
 The last 4 plates are period references, not works by the subject of this page.
@@ -151,6 +150,26 @@ The figures in La Grande Jatte look paused: clear poses, quiet edges, almost no 
 ### Science
 
 He read colour theory and studied contrast and perception, yet the pictures do not turn cold. The tension is that the method is systematic while the people seem lost in thought.
+
+### Representative works
+
+- A Sunday on La Grande Jatte (1884–86, Art Institute of Chicago): scientific dots, strict perspective and frozen figures.
+- The Bathing series (1883–85, various collections): experiments with the Pointillist method on figures.
+- The Circus (1891, various collections): late work combining line and dots; nearly abstract.
+
+### Context and influence
+
+Seurat was the representative of Pointillism and Neo-Impressionism; his output was small, but before his death at thirty-one he changed how colour theory worked in painting. He read colour theory and studied contrast and visual perception, yet placed pure dots side by side for the eye to blend at a distance. After him, Seurat-style dots were absorbed by Fauvism and abstract art.
+
+### Viewing notes
+
+Read the dots: pure dots side by side, blended by the eye at a distance — close up grain, far off light and air. Read the frozen: the figures look paused — clear poses, quiet edges, almost no wind. Read the science: the method is systematic while the people seem lost in thought.
+
+### Sources
+
+- Art Institute of Chicago and Musée d'Orsay catalogue records
+- Seurat correspondence and colour-theory research documents
+- General studies of Neo-Impressionism
 
 {{figure:manet-bar-folies-bergere-1882}}
 

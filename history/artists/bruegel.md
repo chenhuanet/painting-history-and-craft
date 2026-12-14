@@ -164,7 +164,6 @@ updated: 2026-11-29
 ---
 
 ## English
-
 Bruegel was not a peasant. He lived in cities — Antwerp and Brussels — among printers, scholars and merchants; he dressed as a townsman and painted country people.
 
 Nor was he a painter who went "into the field" to record. His villages are assembled rather than observed: Flemish houses, Italian landscape, Alpine mountains and biblical stories placed in the same picture.

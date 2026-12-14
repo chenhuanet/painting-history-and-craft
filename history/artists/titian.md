@@ -50,13 +50,28 @@ title_en: Titian (Tiziano Vecellio)
 
 
 ## English
-
 **Biography**
 
 - Titian was the central figure of the Venetian school and the most in-demand portraitist of sixteenth-century Europe. He did not trust the Florentine priority of drawing; he trusted colour: skin, silk and armour built from translucent layers, edges melting into shadow, so figures gain warmth and weight.
 - He painted religious subjects like building a stage: light falls from clouds while figures wait in the dark; he also painted portraits, leaving the patron's power, fatigue and desire in the colour.
-- He lived long, working past eighty, with many pupils and imitators, and almost monopolised court portrait commissions across Europe. His late brushwork became loose, almost Impressionist, painting directly in large colours and scrapings, shaping the colour tradition from Rubens to the twentieth century.
+- He lived long, working past eighty, with many pupils and imitators, and almost monopolised court portrait commissions across Europe. His late brushwork became loose, almost Impressionist, painting directly in large colours and scrapings. His workshop model and the 'Venetian layering' tradition — translucent overlays, edges melting into shadow — passed from Tintoretto and Velázquez to Rubens and the nineteenth-century Impressionists; Manet and Monet both copied his Rape of Europa and Bacchanal. Colour-field painting of twentieth-century Abstract Expressionism also counted him among its sources; in the colour genealogy from classical to modern, Titian is the most frequently cited stop.
 
-**Note**
+**Context and influence**
 
-Read the colour: does it describe objects, or make warmth?
+Titian's workshop model and the tradition of 'Venetian layering' — translucent colour overlaid, edges melting into shadow — passed from Tintoretto and Velázquez all the way to Rubens and the nineteenth-century Impressionists. Manet and Monet both copied his Rape of Europa and Bacchanal. His late loose brushwork was called 'near to Impressionism' by nineteenth-century critics; the colour-field painting of twentieth-century Abstract Expressionism also treated him as one source. In the colour genealogy from classical to modern, Titian is the most-cited single stop, called 'master of colour' and standing against the Florentine tradition of drawing.
+
+**Representative works**
+
+- Venus of Urbino (1538, Uffizi): Venus reclining, the dog at her feet; colour and the warmth of skin.
+- The Bacchus and Ariadne (1520–23, National Gallery, London): the train of Bacchus running across the sea; light and colour interwoven.
+- The Martyrdom of Saint Mark (c. 1548, Venice): late brushwork loose, almost Impressionist.
+
+**Viewing notes**
+
+Read the colour: does it describe objects, or make warmth? He painted religious subjects like building a stage: light falls from clouds while figures wait in the dark; he painted portraits too, leaving the patron's power, fatigue and desire in the colour. Read the translucent layers: edges melting into shadow, so figures gain warmth.
+
+**Sources**
+
+- Uffizi, Louvre and National Gallery, London catalogue records
+- Titian studies (e.g. the chronicle by David Gafny)
+- General studies of the Venetian school

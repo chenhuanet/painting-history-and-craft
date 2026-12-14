@@ -52,13 +52,28 @@ title_en: Anders Zorn
 
 
 ## English
-
 **Biography**
 
 - Anders Zorn was a Swedish painter and printmaker known for portraits, nudes and rural life. He began with watercolour and later excelled in oil and etching; his brushwork is concise, and his handling of light falling on skin is especially precise.
 - 'Billy Mason' and 'Grandmother III' are both prints: the first a celebrity portrait, the second family memory. Zorn relies not on piled detail but on a few lines to fix facial structure and light. His realism is therefore not cold; it carries respect for ordinary people.
-- He studied in Stockholm and Paris, later joined the Royal Swedish Academy and taught late in life. His etchings were widely popular in the late nineteenth century, joining Nordic light and contour into a spare, modern language. His figures—peasants, bathers, local notables—are plain yet dignified.
+- He studied in Stockholm and Paris, later joined the Royal Swedish Academy and taught late in life. His etchings were widely popular in Europe and America at the end of the nineteenth century; his spare lines were widely imitated by advertising and magazine illustration. He joined Nordic light and contour into a spare, modern language, is called 'the bridge from Sweden to modernity', and influenced a generation of Nordic painters. His figures — peasants, bathers, local notables — are plain yet dignified; after the twentieth century his nudes and rural subjects were re-evaluated as the first images of Nordic modernism.
 
-**Note**
+**Context and influence**
 
-Read the line: which single line decides the structure of the face?
+Zorn's etchings were widely popular in Europe and America at the end of the nineteenth century, and his spare lines were much imitated by advertising and magazine illustration. Late in life he taught at the Swedish Royal Academy of Fine Arts and influenced a generation of Nordic painters. His watercolour and etching joined Nordic light — low angle, clear and transparent — with the contour of figures, and he is called 'the bridge from Sweden to modernity'. After the twentieth century his nudes and rural subjects were re-evaluated as the first images of Nordic modernism.
+
+**Representative works**
+
+- Billy Mason (1880s etching): a celebrity portrait; a few lines fixing the structure of the face.
+- Grandmother III (etching): family memory; light and contour kept simple.
+- Midsummer series (various collections): nudes and light of the Swedish countryside.
+
+**Viewing notes**
+
+Read the line: which single line decides the structure of the face? Zorn relies not on piled detail but on a few lines to fix facial structure and light; his realism is therefore not cold — it carries respect for ordinary people. Read the light: the way light falls on skin is his understanding of the Nordic noon and summer night.
+
+**Sources**
+
+- National Museum of Sweden and Zorn biography documents
+- Zorn studies (e.g. the research of Göran Kalf)
+- General studies of Nordic painting

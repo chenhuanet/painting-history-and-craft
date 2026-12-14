@@ -137,7 +137,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Degas called himself a realist yet exhibited with the Impressionists. He was drawn to the opera, racetracks and bathtubs, using pastel, print and asymmetric framing to cut into the wings; figures are often cropped in half, as if glimpsed.
 
 The last 4 plates are period references, not works by the subject of this page.
@@ -153,6 +152,26 @@ The frame cuts casually through dancers, musicians and audience. We seem to look
 ### Pastel
 
 Pastel lets him layer colour on paper without waiting for oil to dry. Line can be revised and still keep the hand's speed, suited to a body's instant.
+
+### Representative works
+
+- Dancer Adjusting Her Shoelace (c. 1890, Musée d'Orsay): a dancer bends to tie her shoe; the frame cuts half the picture away.
+- Two Dancers (the green dancer and the brown-haired dancer, c. 1890–92, Musée d'Orsay): dancers resting backstage, a glimpse as if stolen.
+- The Races (1860s–70s, versions in several collections): horses and riders compressed into a diagonally cut space.
+
+### Context and influence
+
+Degas came from a wealthy family and first studied classical painting in Italy. He later refused the Impressionists' open-air light and called himself a realist, yet exhibited with them. Pastel and print let him layer colour directly without waiting for oil to dry. His fascination with dancers lasted forty years, turning stage labour into slices of modern life. After the twentieth century his cropped compositions and asymmetric viewpoints were re-evaluated as core to modernity.
+
+### Viewing notes
+
+Read the cropping: the frame cuts casually through dancers, musicians and audience, so we seem to look through a doorway rather than sit in the stalls. Read the pastel: colour can be revised repeatedly and still keep the hand's speed, suited to a body's instant.
+
+### Sources
+
+- Musée d'Orsay catalogue records and Degas research literature
+- Editions of Degas's correspondence and notebooks
+- General studies of Impressionism and Post-Impressionism
 
 {{figure:courbet-attributes-music-1863}}
 

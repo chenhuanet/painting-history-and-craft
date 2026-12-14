@@ -39,7 +39,26 @@ movement: modern-chinese
 
 
 ## English
+**Question**
 
-**Summary**
+How does Chinese history become a monument?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Xu Beihong paints Tian Heng and the five hundred followers as people with volume and expression; the hero stands in the middle and the crowd retreats to either side. The picture uses Western realist bodies to retell Chinese history, giving loyalty and righteousness the weight of a public monument. Xu Beihong studied in France and brought back realist technique, letting Chinese history painting move from the literati handscroll to the public monument. The story of Tian Heng and his five hundred followers comes from the Records of the Grand Historian: at the end of the Qin, Tian Heng gathered five hundred followers on an island; after Liu Bang proclaimed himself emperor, Tian Heng killed himself and the five hundred died for loyalty with him. Xu Beihong retells this history with the central composition of a Western public monument: Tian Heng stands in the middle, the five hundred followers retreat to either side: not the scattered perspective of a handscroll but the hierarchy of a group portrait.
+
+**Background**
+
+Oil on canvas, 1930, held by the Xu Beihong Memorial Hall. Xu Beihong studied in France in his early years and promoted realist art education after returning. This painting is his realist declaration and his redefinition of Chinese history painting.
+
+**Viewing**
+
+The hero: why in the middle? The crowd: leaving or approaching? The posture: who stands straightest?
+
+**Why**
+
+It turns Chinese history painting from the literati handscroll into a public monument.
+
+**Significance and viewing**
+
+Note: Tian Heng stands in the middle, the five hundred followers retreat to either side: not the scattered perspective of a handscroll but the central composition of a Western public monument. Xu Beihong uses realist bodies to retell Chinese history, giving loyalty and righteousness public weight. This painting became a turning point of twentieth-century Chinese history painting: a traditional subject painted as a public monument for the first time.

@@ -49,7 +49,7 @@ Why are faces clearer than dance steps in the ballroom?
 
 **Argument**
 
-Toulouse-Lautrec views the Moulin Rouge from behind the crowd; mirrors deepen the hall and foreground figures turn their backs. Dancers' faces are lit while bodies are blocked by tables and hats; nightlife is not continuous action but a stack of illuminated instants.
+Toulouse-Lautrec views the Moulin Rouge from behind the crowd; mirrors deepen the hall and foreground figures turn their backs. Dancers' faces are lit while bodies are blocked by tables and hats; nightlife is not continuous action but a stack of illuminated instants. Lautrec was one of the liberators of lithography and brought that poster language into oil: large flat areas, strong side light, figures cut by the frame. The couple in the foreground have their backs to us, almost like a wall pressing us further away; the mirror stretches the depth of the hall into a diagonal, and the dancers far off are small as chess pieces. The signature and inscription at the bottom are Lautrec-style dry humour: he knew he was painting a spectacle being consumed and painted himself into the position of consumption. He also used the mirror as a compositional device: reflection gives depth in two dimensions, and the foreground backs hold the viewer's eye outside the crowd.
 
 **Background**
 
@@ -67,6 +67,6 @@ The painting stages looking as obstruction: we are in the crowd, not on the stag
 
 Excluded from the floor by illness and stature, he observed from the edge; his poster language shapes the flat colour and cropping.
 
-**Viewing**
+**Significance and viewing**
 
-Count the foreground backs: he is one of the crowd, not a viewer from the stage.
+Count the foreground backs: he is one of the crowd, not a viewer from the stage. Because of childhood illness he was short and could not enter the dance floor like other customers, only observe from the edge: that excluded position became the sharpest view in the picture. This painting is one of the best-known images of Parisian nightlife in the 1890s.

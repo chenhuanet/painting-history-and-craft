@@ -51,7 +51,7 @@ Why can a sunset be beautiful and cruel at once?
 
 **Argument**
 
-Turner paints a slave ship sailing away after a storm, the sea swallowing those thrown overboard, while the sky burns gold and red. The more magnificent the colour, the harder the violence is to ignore; the sublime is forced to face profit and corpses.
+Turner paints a slave ship sailing away after a storm, the sea swallowing those thrown overboard, while the sky burns gold and red. The more magnificent the colour, the harder the violence is to ignore; the sublime is forced to face profit and corpses. The full title of the painting is The Slave Ship, The Slavers throwing overboard the Dead and Dying: Typhoon coming on. The subject is generally taken to point to the historical event of slave ships throwing the sick and dying into the sea: The Temeraire of 1839 and this painting together form Turner's late historical pair. In the picture the sun sits exactly in the direction where people are swallowed; splendour and cruelty here are not a contrast but one event. Turner uses beauty as an accusation; the painting's splendour is inseparable from its guilt.
 
 **Background**
 
@@ -67,8 +67,8 @@ Turner uses beauty as an accusation; the painting's splendour is inseparable fro
 
 **Creative context**
 
-The full title states the scene outright: the slaver throws the sick and dying into the sea as a storm approaches.
+The full title states the scene outright: the slaver throws the sick and dying into the sea as a storm approaches. Title and picture interlock, leaving no ambiguity for the viewer.
 
-**Viewing**
+**Significance and viewing**
 
-The sun sits above the direction where people are swallowed; splendour and cruelty are one event.
+The sun sits above the direction where people are swallowed; splendour and cruelty are one event. The Temeraire of 1839 and this painting form Turner's late historical pair. The handling of light and colour later deeply influenced Impressionism: note the position of the sun: not decoration but the light source of testimony. The more magnificent the colour, the harder the violence is to ignore.

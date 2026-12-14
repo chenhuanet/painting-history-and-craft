@@ -51,7 +51,7 @@ Why does an abstract painting still need the word composition?
 
 **Argument**
 
-Kandinsky piles colour fields, lines and black masses into a conflict, yet borrows a musical form for the title. With no recognizable object, rhythm, weight and direction replace narrative; abstraction is not disorder but another kind of organization.
+Kandinsky piles colour fields, lines and black masses into a conflict, yet borrows a musical form for the title. With no recognizable object, rhythm, weight and direction replace narrative; abstraction is not disorder but another kind of organization. During the Munich years Kandinsky passed from the figurative to the abstract: he once kept recognisable traces of mountain, rider and ship's prow, then diluted them until only the conflict of colour and line remained. Suggestive shapes are still findable in this painting: the slanting long rods, the dark masses, the flame-like reds, but they are compressed into parts of a rhythm. The word Composition in the title shows he meant to hand painting over to inner necessity, not to an external object. The way it was made is also worth noting: he drew several sketches first, then repeatedly covered and scraped, until the colours interlocked into an airtight score.
 
 **Background**
 
@@ -67,8 +67,13 @@ The title asks us to hear the painting; composition is the score, not a descript
 
 **Creative context**
 
-Sketches show he weighed several structural schemes before finishing; the canvas is the densest of the period.
+Sketches show he weighed several structural schemes before finishing; the canvas is the densest of the period. Kandinsky titled works with musical names such as Impression, Improvisation and Composition, trying to free painting from the task of narrating objects.
 
-**Viewing**
+**Notes on viewing**
 
-Read it as a score: which colour enters, which line interrupts, where black quiets the picture?
+Read it as a score: which colour enters, which line interrupts, where black quiets the picture? This painting is regarded as one of the milestones of early abstract painting: with no recognizable object, rhythm, weight and direction replace narrative.
+
+**Significance and viewing**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+

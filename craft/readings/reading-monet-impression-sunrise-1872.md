@@ -39,7 +39,26 @@ movement: impressionism
 
 
 ## English
+**Question**
 
-**Summary**
+Why is a harbour called an impression?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Monet does not paint the clear contour of the harbour but a mixture of morning mist, orange sun, blue water and distant chimneys. The title Impression was originally pejorative and later became the name of the whole movement: painting began to admit that it was only a momentary view. Monet paints the process of seeing, not the result of seeing: the mist, the light and the reflections are all changing, and the picture records the visual experience of one instant. The painting was shown at the first Impressionist exhibition of 1874; the critic Leroy mocked the exhibition with its title, saying it was only a draft, and the word Impressionism was born from that mockery, turning from an insult into a banner. The harbour of Le Havre is wrapped in morning mist; the orange-red sun is the only clear object, the water a mixture of orange and blue, and the boats only silhouettes. Monet does not paint the harbour but the process of seeing.
+
+**Background**
+
+Oil on canvas, 1872, Musée Marmottan Monet, Paris. The work was shown at the first Impressionist exhibition of 1874. The critic Leroy mocked it there as only a draft, and the word impression comes from that.
+
+**Viewing**
+
+The sun: is it round? The water: which colours reflect in it? The boats: can you count them?
+
+**Why**
+
+It makes the unfinished look a legitimate language of modern painting.
+
+**Significance and viewing**
+
+Note: the sun is not round but a mass of orange light; the water is not blue but a mixture of the orange sun and blue; the boats are not clear but silhouettes in the mist. Monet does not paint a harbour but a moment of a harbour: this unfinished look is exactly the starting point of modern painting. The title impression was originally pejorative and later became the name of the whole movement.

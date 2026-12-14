@@ -69,7 +69,56 @@ title_en: Collage / Photomontage
 练习「拼贴/照相蒙太奇」时，先想清楚这一步要服务哪个面、哪束光，再决定工具与速度；每一步做完退远两步检查，别让局部细节吃掉整体关系。
 
 ## English
-
 **Summary**
 
-Collage/Photographic Montage is an important technique in painting practice, involving specific methods or approaches that artists use to create their work across different traditions. Understanding Collage/Photographic Montage requires examining both the practical steps involved and the historical or theoretical context that gives it meaning within the broader story of art making. Artists develop proficiency through sustained practice, careful observation and systematic refinement of their technique over many years of studio work. The approach connects to broader artistic traditions while allowing individual expression and personal discovery. When learning or teaching this concept, focus on both the technical execution and the underlying principles that guide decision-making at each stage. Study how master painters across different schools and periods have handled this technique, compare their solutions, and develop your own approach through sustained practice and critical reflection on the results achieved in each attempt.
+Collage pastes ready-made paper, newspaper, photographs and cloth onto the picture surface so that real material enters painting. It breaks the rule that a picture must be entirely hand-made, and it makes mass printing an artistic language. Photographic montage cuts photographs apart and reassembles them to build a new narrative.
+
+**Steps**
+
+- Collect ready-made material: newspaper, labels, photographs, coloured paper.
+- Cut and combine, setting up new relations and new contradictions.
+- Fix with adhesive and let the seams become part of the picture.
+
+Take one further step in practice: do not paste at once. Lay the candidates out on the surface and move them a dozen times until the edges interlock; put glue only at the key points, and weight any lifting paper overnight so the seams lie down.
+
+**Note**
+
+Gris's Portrait of Picasso is an oil painting, yet it imitates the faceted planes and seams of collage; it helps to show how Cubism carried a sense of material into painting.
+
+**History and practice**
+
+Collage was invented in 1912 by Picasso and Braque inside Cubicism, who first pasted newspaper and wallpaper onto the picture and broke the rule that painting must be entirely hand-made. Dada and Surrealism later extended the idea into photographic montage, cutting photographs up and recombining them to produce new narratives. In practice: collect ready-made material, cut and combine, fix with adhesive, and let the seam remain visible. The common misunderstanding is to treat collage as decoration; its real direction is material entering painting, so that mass-printed matter becomes an artistic language.
+
+**History**
+
+Around 1912 Picasso and Braque pasted wallpaper and oilcloth into Cubist still lifes, which is how collage got its name; in the same year Gris worked in the opposite direction, imitating collage facets in oil paint. After the First World War, the Zurich Dadaists made collages from newspaper and tram tickets, while the Berlin Dadaists — Heartfield above all — turned photomontage into a political weapon, cutting news photographs into sharp satire. The Surrealists used montage to produce the dislocation of dreams. From the later twentieth century Rauschenberg moved actual objects straight into the picture, and collage stepped completely off the paper to become one of the basic grammars of contemporary art.
+
+**Materials**
+
+Newspaper, magazines, tickets, cloth, metal foil, photographs; use neutral white glue or paste, since spray adhesive will wrinkle the paper. Scissors, tweezers and a heavy book for pressing are the basic tools.
+
+**Steps**
+
+One: collect before you conceive — get the material together before you talk about subject. Two: dry-lay it, without glue, moving things until the relations between edges hold. Three: begin with the largest planes and leave the small fragments for last. Four: once dry, protect with fixative or a thin layer of glue.
+
+**Examples**
+
+Picasso, Still Life with Chair Caning (c. 1912); the Höch portfolio of photomontages; Heartfield's montage posters.
+
+**Common mistakes**
+
+Pasting collage as decoration; letting the textures of different materials fight each other; glue laid on too thick, wrinkling the paper.
+
+**Exercise**
+
+With one sheet of newspaper and one sheet of coloured paper only, build three figure silhouettes whose edges must interlock.
+
+**Sources**
+
+- Tate's collection notes on collage and montage.
+- Cubist scholarship cataloguing the early collages of 1912.
+- Studies of the Dada movement.
+
+### Working detail
+
+When practising collage and photographic montage, decide first which plane and which light this pass serves, then choose tool and speed; after each step, step back two paces and check, so that local detail never eats the overall relations.

@@ -136,7 +136,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Warhol moved from commercial illustration into art, screen-printing ready-made images: Marilyn, Elvis, car crashes, the electric chair. Repetition drains shock and turns shock into product; he called his studio the Factory and made production collective.
 
 The last 5 plates are period references, not works by the subject of this page.
@@ -152,6 +151,26 @@ Assistants, photographers and musicians came and went, and work was produced by 
 ### Commodity
 
 Soup cans and Coke sit together, advertising and art in one layout. Warhol does not condemn consumer society; he admits he is inside it and likes its surface.
+
+### Representative works
+
+- Marilyn Diptych (1962, versions in several collections): one face printed thirty times; the first shock becomes pattern by the thirtieth.
+- Campbell's Soup Cans (1962–64, Museum of Modern Art): advertising and art in one layout.
+- Electric Chair series (1963–64, various collections): death repeated into image.
+
+### Context and influence
+
+Warhol came from commercial illustration into art and later made films and music, turning celebrity into part of the work. He died in 1987 of surgical complications. Pop and conceptual art both treat him as a starting point; he admits he is inside consumer society and likes its surface.
+
+### Viewing notes
+
+Read the repetition: one face printed thirty times; Warhol does not explain, he lets viewers watch themselves get used to disaster. Read the Factory: work produced by a team, authorship diluted. Read the commodity: soup cans and Coke side by side, advertising and art in one layout.
+
+### Sources
+
+- Museum of Modern Art New York and The Warhol Museum (Pittsburgh) catalogue records
+- Warhol research literature (e.g. the chronology by Blair French)
+- General studies of Pop art
 
 {{figure:auto-27bcc7d5}}
 

@@ -39,7 +39,31 @@ movement: northern-renaissance
 
 
 ## English
+**Question**
 
-**Summary**
+How does one tower paint human arrogance?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Bruegel paints the Tower of Babel as a huge building under construction: spiral ramps, scaffolding, stonemasons, cranes, every detail at work. The top is not finished and the sea and city already shrink beneath it. Bruegel turned the biblical story into a sixteenth-century Netherlandish construction site and made arrogance look like a project in the process of failing. The painting belongs to his Tower series, with another version in the Museum Boijmans Van Beuningen in Rotterdam. He drew on the visual experience of large worksites in Antwerp and Brussels and transplanted the biblical story into a sixteenth-century construction scene: spiral ramps, stacked scaffolding and pulleys for lifting stone are drawn like an engineering log. The top has not closed and the workers' busyness against the unfinished tower forms an irony: arrogance is not a moment punished by God but a project in progress, doomed to fail.
+
+**Background**
+
+Oil on panel, 1563, Kunsthistorisches Museum, Vienna. Bruegel was the most important genre and landscape painter of sixteenth-century Netherlandish art. This painting belongs to his Tower series; another version is in the Museum Boijmans Van Beuningen.
+
+**Viewing**
+
+The top: is it finished? The workers: building or repairing? The proportion: how small is the city?
+
+**Why**
+
+It turns myth into a worksite and makes arrogance look like a project that is failing.
+
+**Notes on viewing**
+
+The workers, stonemasons, cranes and scaffolding are all drawn concretely: the Tower of Babel is not a mythic imagination but a reproduction of sixteenth-century engineering. This concretisation makes arrogance credible and failure felt. The small figures at the bottom are pressed into punctual marks of scale, and the distant city reminds us of the project's size.
+
+**Significance and viewing**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+

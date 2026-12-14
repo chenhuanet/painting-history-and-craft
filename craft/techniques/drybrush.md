@@ -150,7 +150,6 @@ updated: '2026-12-01'
 看一幅画时，先问画家为什么这样处理「干笔」：它的方向、厚薄、速度是否符合形体与光线？观众第一眼会落在哪里，最后停在哪里？
 
 ## English
-
 Drybrush suits rough surfaces: bark, stone, dry grass, the highlight on a fold. It does not cover the ground but leaves it in the gaps, so the surface breathes.
 
 ### Rubbing
@@ -164,6 +163,44 @@ A dry light stroke along a shadow edge is more convincing than a white line, bec
 ### Limit
 
 Drybrush cannot build a large smooth form; too much and the surface turns restless. Painters save it for the end, touching only where the picture needs air.
+
+### History
+
+Drybrush is rooted in Chinese calligraphy: the "flying white" stroke shows threads of bare paper inside the line, and tradition credits Cai Yong of the Eastern Han with the insight after seeing a labourer form characters with a whitewashed broom. Calligraphy carried it into painting, and the dry pale ink of Ni Zan in the Yuan became a family method of literati painting. In Western painting the grain of dragging is already used with awareness in seventeenth-century Dutch fine painting; by the nineteenth century drawing and pastel had made dry rubbing a routine way to render air and cloth. The principle is the same in both: leave the ground in the crevices, and the surface keeps its air.
+
+### Materials
+
+A roughish paper, a coarse canvas or toothed printmaking paper is ideal; a stiff brush or a flat bristle brush works best; the paint should be stiff and the water minimal. In oils, drybrush is often paired with a transparent ground so the ground colour shows through the gaps.
+
+### Steps
+
+One: load as little paint as possible and wipe the excess off on scrap paper. Two: sweep with the belly of the brush, without poking or pressing. Three: build in layers, letting each dry, and err on the side of too little.
+
+### Examples
+
+The dry, pale ink of Ni Zan's Six Gentlemen (1345); the drybrush flying-white in Rembrandt's etched self-portraits; the dry rubbed highlights on drapery in Sargent's drawings.
+
+### Common mistakes
+
+Too much paint, which turns into impasto; pressing so hard that the ground lifts; rubbing the whole surface dry, which makes the picture fussy and dirty.
+
+### Exercise
+
+On rough paper, draw an old wall by dry rubbing alone, requiring the ground colour to show through, and keep the dry-rubbed area under one third of the wall.
+
+### Sources
+
+- Records of the Chinese calligraphic tradition of "flying white".
+- Studies of drybrush technique in literati painting.
+- Comparisons of drybrush traces across Rembrandt's etched plates.
+
+### Working detail
+
+When practising drybrush, decide first which plane and which light this pass serves, then choose tool and speed; after each step, step back two paces and check, so that local detail never eats the overall relations.
+
+### What to look for
+
+When you look at a picture, first ask why the painter treated drybrush this way: do its direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
 
 {{figure:cle-1927-197-1400}}
 

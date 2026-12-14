@@ -41,7 +41,26 @@ movement: post-impressionism
 
 
 ## English
+**Question**
 
-**Summary**
+Why is the night sky turning?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Van Gogh paints the stars as light with thickness, the sky as turning strokes and the cypress as an upward flame. The picture is not a record of the night but a projection of inner tension onto nature. Van Gogh painted this work while at the asylum in Saint-Rémy; the turning of the strokes is not madness but his attempt to turn feeling into visible motion. The nebulae are not astronomical records but the direction of the strokes. The painting is one of Van Gogh's most famous works but attracted no attention at the time. He painted it facing the night sky outside his window at Saint-Rémy; the swirling strokes are not madness but his attempt to make feeling into visible motion: follow the swirls and the picture turns, while the village becomes the anchor. The cypress is taller than the church, like an upward flame joining heaven and earth.
+
+**Background**
+
+Oil on canvas, 1889, Museum of Modern Art, New York. Painted while Van Gogh was at the asylum in Saint-Rémy. It is one of his most famous works but attracted no attention at the time.
+
+**Viewing**
+
+The strokes: which way do they turn? The cypress: why taller than the church? The village: is it quiet?
+
+**Why**
+
+It turns feeling into visible motion, not story.
+
+**Significance and viewing**
+
+Note: the swirling strokes are the core of the structure: follow the swirls and the picture turns; the village becomes the anchor. The cypress is taller than the church, like an upward flame joining heaven and earth. The village is quiet but the sky turns: this contrast fills the picture with tension. Recognised in the twentieth century as a representative work of modern painting, Van Gogh discussed it repeatedly in his letters: he knew he was painting inner tension, not a record of the night.

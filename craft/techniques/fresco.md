@@ -94,13 +94,15 @@ Fresco is painted onto wet lime plaster with mineral pigments; the colour sets w
 - Pigment penetrates the wall and becomes part of it when dry.
 - Only one 'giornata' can be painted per day; seams remain visible.
 
+One patch a day is the iron rule: lay the plaster smaller rather than larger, stop as soon as an edge begins to dry, and start a fresh patch the next day to join on. The seam stays in the picture; it is the growth ring of fresco.
+
 **A further layer**
 
 The colour becomes part of the wall as the lime carbonises; each giornata must be finished within one day, and the seams survive with the surface.
 
 **Materials and conditions**
 
-Slaked lime, fine sand, alkali-resistant mineral pigments, lime water, trowel, coarse cloth or straw.
+Slaked lime, fine sand, alkali-resistant mineral pigments, lime water, trowel, coarse cloth or straw. Pigments must resist alkali or the lime will eat them.
 
 **FAQ**
 
@@ -110,4 +112,38 @@ Slaked lime, fine sand, alkali-resistant mineral pigments, lime water, trowel, c
 
 **Exercise**
 
-Make a 20 cm lime board, paint a single-tone sphere, and record the working window.
+Make a 20 × 20 cm lime board, paint a single-tone sphere, and record the working window. Time yourself in three-to-five-minute units to find where your own speed matches the drying of the lime.
+
+**History**
+
+Fresco was already mature in the European ancient world: painted walls in Egyptian tombs and in the villas of Pompey survive, and this was the most important mural tradition in Europe before the Middle Ages. The Italian Renaissance took it to its peak — Giotto rewrote narrative space in fresco at the Scrovegni Chapel in Padua (c. 1303–1305), and Michelangelo painted the Genesis on the Sistine ceiling from 1508 to 1512, one giornata at a time, unrolling the work like a relay. After the seventeenth century the rise of easel painting pushed fresco back into decoration, and the Mexican muralists of the twentieth century brought it back to public walls.
+
+**Materials**
+
+Slaked lime, fine sand, alkali-resistant mineral pigments, lime water, trowel, coarse cloth or straw; pigments may only be mixed with lime water and must contain no oil.
+
+**Examples**
+
+Giotto, "And God Said Let There Be Light" (c. 1303–1305, Scrovegni Chapel); Michelangelo, the Genesis on the Sistine ceiling (1508–1512); the villa paintings of Pompeii.
+
+**Common mistakes**
+
+Painting on a dry wall so the pigment sits on the surface; spreading a patch too large for one day, so the edge dries before you can join it; using pigments that are not alkali-resistant, which discolour after a few months.
+
+**Exercise**
+
+On a 20 × 20 cm lime board, paint a single-tone sphere and record the window from laying the plaster to applying colour.
+
+**Sources**
+
+- Conservation research on fresco technique and the alkali resistance of pigments.
+- Museum catalogues of the murals by Giotto and Michelangelo.
+- Archaeological reports on the Pompeian paintings.
+
+### Working detail
+
+When practising fresco, decide first which plane and which light this pass serves, then choose tool and speed; after each step, step back two paces and check, so that local detail never eats the overall relations.
+
+### What to look for
+
+When you look at a fresco, first ask why the painter treated it this way: do its direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?

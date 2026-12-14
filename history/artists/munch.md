@@ -49,13 +49,28 @@ title_en: Edvard Munch
 
 
 ## English
-
 **Biography**
 
 - Edvard Munch was a precursor of Expressionism and a friend of Symbolism. He painted anxiety, illness, death and love, images often like a dream with no exit. 'The Scream' is not a person but a scream passing through nature.
 - In 'The Scream' the sky is red, the water blue-black, the railing cuts the picture diagonally, and the figure covers its ears. Munch paints sound as waves and colour as emotion. He does not explain; he lets you enter that dusk.
-- After losing family members to illness and suffering his own health, these experiences returned often in his work. The Scream exists in several versions, including pastel and lithograph; by his account it came from a dusk walk when he felt an 'infinite scream through nature'. He externalised inner states into line and colour.
+- After losing family members to illness and suffering his own health, these experiences returned often in his work. The Scream exists in several versions, including pastel and lithograph; by his account it came from a dusk walk when he felt an 'infinite scream through nature'. He externalised inner states directly into line and colour, becoming one source of twentieth-century psychological painting and influencing a whole generation of Expressionists.
 
-**Note**
+**Context and influence**
 
-Listen to the picture: where is the sound? Read the bridge: why is it slanted?
+Munch was a precursor of Expressionism and a friend of Symbolism. He painted anxiety, illness, death and love, his pictures often like a dream with no exit; The Scream is not a person but a scream passing through nature. In early life he lost family members to illness and suffered his own health; these experiences returned repeatedly in his work. The Scream exists in several versions, including pastel and lithograph; by his own account it came from a walk at dusk when he felt 'the infinite scream passing through nature'. He externalised inner state directly into line and colour, becoming one source of twentieth-century psychological painting and influencing a whole generation of Expressionist artists.
+
+**Representative works**
+
+- The Scream (1893, several versions: Munch Museum, National Gallery of Norway, etc.): the sky red, the water blue-black, the railing cutting diagonally, the figure covering its ears.
+- The Sick Child (1885–86, National Gallery of Norway): the daughter at her sickbed, the father keeping company in the picture.
+- Madonna (1894–95, Munch Museum): a self-portrait-like religious picture, the face like a mask.
+
+**Viewing notes**
+
+Listen to the picture: where is the sound? In The Scream he paints sound as waves and colour as emotion — the sky red, the water blue-black, the railing cutting the picture diagonally. Read the bridge: why is it slanted? The diagonal takes balance away and the viewer reels along with it; he does not explain, he only lets you enter that dusk.
+
+**Sources**
+
+- Munch Museum, Oslo and National Gallery of Norway catalogue records
+- Munch's diaries and letters (e.g. The Diary of Edvard Munch)
+- General studies of Expressionism

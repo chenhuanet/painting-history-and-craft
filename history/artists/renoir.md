@@ -137,7 +137,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A core Impressionist, Renoir painted Parisian dances, boating parties and cafés, using broken strokes to catch moving light. Severe arthritis later led him to strap brushes to his hand; colour grew warmer and forms rounder.
 
 The last 4 plates are period references, not works by the subject of this page.
@@ -153,6 +152,26 @@ Bal du moulin de la Galette turns the crowd into moving light and shadow; faces 
 ### Late work
 
 Arthritis stopped him gripping a brush, so he strapped it to his palm. The pictures grew redder and fleshier; some call it decline, others an honest answer to bodily limits.
+
+### Representative works
+
+- Bal du moulin de la Galette (1876, Musée d'Orsay): the crowd painted as moving light and shadow; faces matter no more than hats.
+- Lunch of the Boating Party (1881, Philadelphia Museum of Art): a gathering by the Seine; dappled light on figures and boat planks.
+- The Bathers series (1880s–90s, various collections): late forms rounder, colours warmer.
+
+### Context and influence
+
+Renoir was a core Impressionist who early on painted Parisian dances, boating parties and cafés with broken strokes catching moving light. His dappled-light theory — shadows are not grey but built from reflected colour — influenced Post-Impressionism and Fauvism. He exhibited with Monet, Degas and Pissarro and was the core chronicler of the Impressionist social picture.
+
+### Viewing notes
+
+Read the dappled light: light through leaves falls on the figures as blue-violet and orange patches. Read the dance: the crowd as moving light and shadow — the Impressionist social picture works through atmosphere, not individual portraits. Read the late work: arthritis stopped him gripping a brush; the redder, fleshier pictures were an honest answer to bodily limits.
+
+### Sources
+
+- Musée d'Orsay and Philadelphia Museum of Art catalogue records
+- Renoir correspondence and research literature
+- General studies of Impressionism
 
 {{figure:auto-9afb2e56}}
 

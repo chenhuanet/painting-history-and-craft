@@ -100,6 +100,8 @@ Oil painting binds pigment with oil. It dries slowly, allowing repeated glazing,
 - Build transparent glazes so light reflects from below.
 - Finish with thick highlights at the brightest points.
 
+Remember fat over lean: the layer with more oil goes on top, the layer with less stays below, so the drying rates do not fight each other.
+
 **A further layer**
 
 The long gift is slow drying and reworkability: colour can be mixed wet or covered dry, but fat-over-lean cannot be reversed or the surface wrinkles.
@@ -117,3 +119,41 @@ Oil paint, linseed or walnut oil, volatile solvent, hog or nylon brushes, a knif
 **Exercise**
 
 Paint the same still life on three boards: one pass, two layers, three layers, then compare depth and edge control.
+
+**History**
+
+Oil painting is usually credited to the van Eyck brothers, though Netherlandish painters before them already used oil-based media; in the fifteenth century it travelled south with northern craft and became the leading medium of the Italian Renaissance. Giorgione and Titian in Venice turned thickness and glazing into a drama of colour, standing against the Florentine line of drawing; Dutch small-scale painting of the seventeenth century pushed transparent layers to their limit. Tube paint and the Impressionists took it fully outdoors.
+
+**Materials**
+
+Oil paint, linseed or walnut oil, volatile solvent, hog or nylon brushes, a knife, primed canvas or panel.
+
+**Examples**
+
+The van Eycks, the Arnolfini Portrait (1434); Titian, the Venus of Urbino (1538); Vermeer, Girl with a Pearl Earring (c. 1665).
+
+**Common mistakes**
+
+A lower layer rich in oil under pigments that dry poorly; repeated dragging in wet paint into dirty grey; too thick at once, so the surface dries before the inside.
+
+**Exercise**
+
+The same still life on three boards: one pass, two layers, three layers, comparing depth.
+
+**Sources**
+
+- Examination literature on oil technique and materials.
+- Museum studies of van Eyck and Venetian technique.
+- Conservation cases on the fat-over-lean rule.
+
+### Working detail
+
+When practising oil painting, decide which plane and which light each pass serves, then choose tool and speed; after each step, step back two paces and check, so local detail never eats the whole.
+
+### What to look for
+
+Ask why the painter treated oil this way: do direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Three drills: one for direction only, one for tonal weight only, one for speed only; then a complete picture, and check which is weakest.

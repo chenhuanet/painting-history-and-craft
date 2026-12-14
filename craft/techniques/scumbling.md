@@ -152,7 +152,6 @@ updated: '2026-12-01'
 看一幅画时，先问画家为什么这样处理「薄涂」：它的方向、厚薄、速度是否符合形体与光线？观众第一眼会落在哪里，最后停在哪里？
 
 ## English
-
 Scumbling does not cover; it sieves. With little paint and a light touch, it leaves a translucent veil. Painters use it to lighten shadows, make air, or soften an edge that is too sharp.
 
 ### Veil
@@ -167,6 +166,44 @@ A thin warm grey over a shadow stops black from being a hole and gives it air an
 
 Scumbling muddies easily. A wet base, a wet brush or too cool a colour turns the surface to slurry. It tests patience, not force.
 
+### History
+
+Scumbling is one wing of the layered oil method, the one that lightens the dark: the underlayer is finished and left dry, a thin film of light colour is swept over it so that half of the underlayer comes through, and the shadow gains air. It is common both in the Venetian school and in the Dutch tradition of fine painting; the Impressionists made it a routine means of open-air atmosphere, since distant hills and morning mist in landscape are usually scumbling rather than thin pale paint. It is the opposite of glazing: glazing lets light pass down and come back, scumbling lets the pale layer stop part of it.
+
+### Materials
+
+A little white or opaque paint, a half-dry brush, a fully dry underlayer; load so little paint that it hardly moves, and leave the veil by sweeping.
+
+### Steps
+
+One: let the underlayer dry fully. Two: reduce the paint to the minimum and sweep lightly, never drag. Three: layer only in the shadows and the distance, waiting for each to dry.
+
+### Examples
+
+The airy shadows of Dutch small-scale painting; the distant mist in Turner's landscapes; scumbling in Impressionist open-air sketches.
+
+**Common mistakes**
+
+Sweeping over an underlayer that is not dry, lifting the colour; the brush too wet, which turns into flat paint; the colour too cool, which turns the surface to slurry.
+
+### Exercise
+
+Sweep a thin warm grey over a fully dry block of dark grey, and compare how much the shadow breathes before and after.
+
+### Sources
+
+- Technical literature on layered oil painting methods.
+- Studies of the Dutch tradition of fine painting.
+- Plate comparisons of Impressionist open-air sketches.
+
+### Working detail
+
+When practising scumbling, decide which plane and which light each pass serves, then choose tool and speed; after each step, step back two paces and check, so local detail never eats the whole.
+
+### What to look for
+
+Ask why the painter treated scumbling this way: do its direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
+
 {{figure:caravaggio-calling-of-matthew-1600}}
 
 {{figure:christ-on-the-cross-1600}}
@@ -175,4 +212,4 @@ Scumbling muddies easily. A wet base, a wet brush or too cool a colour turns the
 
 {{figure:cle-1915-680-1600}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.

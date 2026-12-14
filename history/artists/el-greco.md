@@ -52,7 +52,27 @@ title_en: El Greco
 
 
 ## English
+**Biography**
 
-**Summary**
+- El Greco was born in Crete, trained first in Venice and finally settled in Toledo. He brought together the frontality of Byzantine icons, Venetian colour and Spanish religious feeling; his figures are elongated and light seems split out of clouds.
+- View of Toledo is not a map but a city being pushed by a storm; Christ Dead on the Cross stretches the body into an upward flame. El Greco's proportions are not "correct", but the emotion is exact: he paints gravity within faith.
 
-El Greco represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.
+**Context and influence**
+
+El Greco (1541–1614) was born on Crete, trained first in Venice, then went to Rome and finally settled in Toledo, Spain. His manner fuses the frontality of Byzantine icons, Venetian colour and Spanish religious sentiment; figures are elongated, light split out of clouds. Twentieth-century Expressionism and Cubism rediscovered him; Picasso's Blue and Rose periods both paid him homage. Today he is regarded as the most spiritual painter of the Spanish school.
+
+**Representative works**
+
+- View of Toledo (c. 1596–1609, Toledo Cathedral Museum): the city pushed by a storm, the sky occupying most of the picture.
+- Christ Dead on the Cross (c. 1575–79, Church of San Tomé, Toledo): the body stretched into an upward flame.
+- The Burial of the Count of Orgaz (c. 1586, Toledo Cathedral Museum): the group arranged as a contrast of rising and falling.
+
+**Viewing notes**
+
+Watch the proportion of sky to ground: which side weighs more? In View of Toledo note that the sky takes most of the picture and the ground is small — this is not an error but a deliberate contrast. El Greco's proportions are not "correct", but the emotion is exact: he paints gravity within faith.
+
+**Sources**
+
+- Collection records of Toledo Cathedral Museum and the Toledo municipal museums
+- El Greco studies (e.g. the chronicle by José Camón Aznar)
+- General studies of the Spanish school

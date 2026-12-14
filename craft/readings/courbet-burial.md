@@ -51,7 +51,7 @@ Why does a village funeral need such a long canvas?
 
 **Argument**
 
-Courbet ranges the funeral at Ornans in a nearly life-size horizontal band; figures are dispersed and no one performs grief. The scale of history painting is used for ordinary people, and solemnity comes from their actually being there rather than from heroic pose.
+Courbet ranges the funeral at Ornans in a nearly life-size horizontal band; figures are dispersed and no one performs grief. The scale of history painting is used for ordinary people, and solemnity comes from their actually being there rather than from heroic pose. Notably, Courbet defended the painting by insisting on the scale itself: giving the grand scale reserved for history painting to a nameless village funeral declared the hierarchy of subjects void. The procession has no leader, no centre, and even the mourning walks each his own way; soil, shovels and plain black clothes replace emblems. This de-dramatisation was inherited by a generation of avant-garde painters, who saw in it that monumentality can come from real presence, not from heroic pose.
 
 **Background**
 
@@ -63,12 +63,12 @@ The line: is there a centre of attention? Faces: who weeps, who drifts? The dog 
 
 **Why**
 
-Realism's monumentality is not an ornament; it is a claim that these lives occupy full scale.
+Realism's monumentality is not an ornament; it is a claim that these lives occupy full scale. Courbet paints the funeral as a nearly life-size horizontal band; the figures are dispersed, no one performs grief and no one is singled out for a close-up.
 
 **Creative context**
 
-History painting reserved such scale for sacred subjects; giving it to a village funeral was read as an affront, and the Salon controversy fixed his place in realism.
+In the academic tradition only history and religious painting reserved such scale; giving it to a village funeral was read as a public affront to the hierarchy of subjects. The Salon controversy of 1850 fixed his place in the realist camp.
 
-**Viewing**
+**Significance and viewing**
 
-Step back for the solemn procession, then closer, where every face is ordinary.
+Step back for the solemn procession, then closer, where every face is ordinary and specific; the monumentality hides in that difference. Universally regarded as a milestone of nineteenth-century realism, it directly influenced Manet and a generation of avant-garde painters: monumentality can come from real presence.

@@ -39,7 +39,26 @@ movement: high-renaissance
 
 
 ## English
+**Question**
 
-**Summary**
+What happens between two fingers?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Michelangelo brings the fingers of God and Adam almost into contact without truly touching. The heaviest force in the whole picture stops in that one gap: creation is not yet complete and the body is already awake. With this one measure of difference Michelangelo painted creation as an unfinished moment rather than a fait accompli: more tension than God breathing into him. The Sistine ceiling was begun in 1508; Michelangelo worked alone for more than four years, and the Creation of Adam stands in the central sequence of the ceiling. The gap between the fingers is the most famous point of the picture: creation is not yet complete, the body is already awake, and the tension stops in that one measure of difference. God is painted as an old man surrounded by angels, drapery floating like wind, the red cloak attached to him leading the eye toward Adam; Adam's body lies at an angle, the finger relaxed but about to gain strength.
+
+**Background**
+
+Fresco on the Sistine Chapel ceiling, Vatican, c. 1511. The scene is one panel of the Genesis cycle. Michelangelo completed the ceiling alone, taking more than four years; the Creation of Adam is the most famous panel.
+
+**Viewing**
+
+The fingers: do they touch? Adam's body: just waking or still asleep? God's cloak: why does it move like wind?
+
+**Why**
+
+It paints creation as an unfinished moment, not a fact accomplished.
+
+**Significance and viewing**
+
+Michelangelo handled fresco with a sculptor's eye; the volume and weight of the figures are strong, and the painting became the synonym of the Michelangelesque: power, delay and incompleteness present at once. God is painted as an old man surrounded by angels, the drapery floating like wind; Adam's body lies at an angle, the finger relaxed but about to gain strength.

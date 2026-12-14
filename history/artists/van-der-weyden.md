@@ -49,13 +49,28 @@ title_en: Rogier van der Weyden
 
 
 ## English
-
 **Biography**
 
 - Rogier van der Weyden was the official painter of fifteenth-century Brussels, working mainly in religious altarpieces and portraits. Unlike Van Eyck he was less obsessed with the reflection of matter, more concerned with the direction of bodies' gestures and tears: figures are often pressed into a shallow space, like a group on a stage.
 - 'The Descent from the Cross' organises Christ's body, the Virgin's faint and the onlookers' grief into one downward curve; each hand does a different act, and none is superfluous. His religious painting is therefore not illustration but a precisely arranged grief.
 - A contemporary of Van Eyck, often paired with him as a representative of the Brussels school, his authorship has been debated by scholars. His silent, dignified groupings deeply influenced German and Netherlandish religious painting and mark a precursor of 'mourning composition'.
 
-**Note**
+**Context and influence**
 
-Read the hands: which hand receives, which pushes?
+Van der Weyden was the official painter of fifteenth-century Brussels, working mainly in religious altarpieces and portraits. A contemporary of Van Eyck, he is often paired with him as a representative of the Brussels school, though his authorship has been discussed by scholars. He arranged the figures of altarpieces into silent groupings, emotion restrained and dignified, with far-reaching influence on German and Netherlandish religious painting; he is regarded as one precursor of 'mourning composition'. Unlike Van Eyck he was less obsessed with the reflection of matter and more concerned with the direction of bodies' gestures and tears.
+
+**Representative works**
+
+- The Descent from the Cross (c. 1435, Prado Museum): Christ's body, the Virgin's faint and the onlookers' grief organised into one downward curve.
+- The Nativity (various versions): figures pressed into a shallow space, like a group on a stage.
+- The Mérode Altarpiece (various versions): triptych structure, figures arranged as a silent group.
+
+**Viewing notes**
+
+Read the hands: which hand receives, which pushes? In The Descent from the Cross every hand does a different act, and none is superfluous; his religious painting is therefore not illustration but a precisely arranged grief. The figures are pressed into a very shallow space like a group on a stage, emotion restrained and dignified.
+
+**Sources**
+
+- Prado Museum and Brussels royal collections catalogue records
+- Studies of Van Eyck and the Early Netherlandish painters
+- Studies of the Brussels school

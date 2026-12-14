@@ -131,7 +131,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Constable refused to seek an ideal landscape in Italy and stayed with his native Suffolk. Quick oil sketches recorded cloud and weather, turning landscape from backdrop into a damp presence; he was more admired in France than at home during his lifetime.
 
 The last 4 plates are period references, not works by the subject of this page.
@@ -147,6 +146,26 @@ He sketched clouds with notes on time, wind and light. Clouds are not backdrop b
 ### France
 
 The Hay Wain won at the Paris Salon and made Delacroix repaint his sky. English provincial landscape influenced French modern painting before it was fully celebrated at home.
+
+### Representative works
+
+- The Hay Wain (1821, National Gallery, London): a Suffolk hay cart fording the shallows; gold medal at the Paris Salon of 1824.
+- Flatford Mill (1819, National Gallery, London): mill, sluice and cloud shadow; a milestone of English landscape painting.
+- The View from the Windows series (c. 1802, Victoria and Albert Museum): early oil sketches; experiments with cloud and weather.
+
+### Context and influence
+
+Constable was born into the family of a rural parish clergyman in Suffolk and spent his life sketching among the fields, mills and hay carts of Essex and Suffolk. He later became a member of the Royal Academy, yet was held in higher esteem in France: after The Hay Wain won at the Paris Salon, Delacroix and the Barbizon school took his skies as liberation. His white-paint technique and sketch-like handling led directly to the Impressionists' pursuit of light and air.
+
+### Viewing notes
+
+Read the plates on this page in three steps: scan the captions for date and holding to judge what each photograph was for; read the text for how equipment and exposure limited the frame; then compare other authors in the same section to see how framing habits differ in one period.
+
+### Sources
+
+- National Gallery, London catalogue records
+- Editions of Constable's correspondence
+- General studies of English landscape painting (e.g. John Ruskin on Constable)
 
 {{figure:goya-third-of-may-1814}}
 

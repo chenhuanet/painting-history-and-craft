@@ -55,7 +55,7 @@ How does one pearl quiet a whole room?
 
 **Argument**
 
-Vermeer turns the girl's head toward us, lips slightly open, eyes on the viewer; the pearl is only two highlights, yet it gathers light, skin and air into one point. The background is almost empty, and silence takes shape.
+Vermeer turns the girl's head toward us, lips slightly open, eyes on the viewer; the pearl is only two highlights, yet it gathers light, skin and air into one point. The background is almost empty, and silence takes shape. Vermeer's surviving works are few and his pace slow; he often composed with very few figures and extremely restrained space. In this painting the background is almost all black; the girl turns her head, lips slightly open; the pearl is only two strokes, one white and one grey. The quiet here is an exact effect: the picture has no narrative, only a moment of turning. Vermeer may have used the camera obscura, and his handling of light has a lens-like quality: softened edges, enlarged highlights. The painting is often called the Mona Lisa of the north; its momentary feel and evenness of light are still discussed.
 
 **Background**
 
@@ -63,9 +63,7 @@ Oil on canvas, c. 1665, held by the Mauritshuis, The Hague. Vermeer is the maste
 
 **Viewing**
 
-- Read the eyes: is she looking at us?
-- Then read the lips: is she about to speak?
-- Finally read the pearl: is it really a pearl?
+The eyes: is she looking at us? The lips: is she about to speak? The pearl: is it really a pearl?
 
 **Why**
 
@@ -75,6 +73,6 @@ It proves a tiny action can produce enormous psychological tension.
 
 Vermeer's slow, few-figure canvases make the quiet an exact effect; the pearl is two touches, white and grey.
 
-**Viewing**
+**Significance and viewing**
 
-The tension rests between two unfinished actions: turning, about to speak.
+The tension rests between two unfinished actions: turning, about to speak. This Girl with a Pearl Earring is regarded as one of the most complete examples of his mature period; the quiet is an exact effect. The pearl has only two strokes: look first at her eyes, then at the pearl, then at the moment of her turning. The slightly open lips: she seems to have just turned, or to be about to speak.

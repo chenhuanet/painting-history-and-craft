@@ -41,7 +41,26 @@ movement: song-landscape
 
 
 ## English
+**Question**
 
-**Summary**
+How does the mountain make people small?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Fan Kuan places the main peak in the centre of the picture, filling almost the whole upper half; travellers, donkey trains and temples are as small as punctuation marks. This is not the harmony of man and nature but human smallness before the scale of the cosmos. Fan Kuan's raindrop texture brush gives the rocks volume and weight: the relationship between man and mountain is not harmony but awe. Fan Kuan ranks with Li Cheng and Guan Tong as one of the three great mountain-and-water masters of the early Northern Song; his mountains are known for frontal composition, dense texture brushwork and volume. In this Travelers among Mountains and Streams the main peak fills almost the upper half, and the travellers, donkey trains and temples at the foot are as small as punctuation marks: thevast disparity of proportion is the argument of the painting, human smallness before the cosmic scale.
+
+**Background**
+
+Northern Song hanging scroll, ink on silk, National Palace Museum, Taipei. Fan Kuan lived in seclusion on Zhongnan and Taihua mountains for a long time and advocated taking nature as master. His mountains were not copies of predecessors but rebuilt from direct observation with his own texture method.
+
+**Viewing**
+
+The main peak: why does it press on the centre? The texture strokes: a rock wall or an earth slope? The people: how many can you find?
+
+**Why**
+
+It defines the scale of Northern Song landscape: weight at the centre, breath at the edges.
+
+**Significance and viewing**
+
+The raindrop texture is Fan Kuan's signature: short ink dots built in layers, making the rocks heavy and volumed; the dense forest on the peak and the mist at the middle cut the picture open, and the stream in the foreground leads the eye in. Step back for the whole first, then look at how the mist at the foot cuts the foreground from the main peak: that mist is the boundary line of space.

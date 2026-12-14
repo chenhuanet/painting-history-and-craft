@@ -51,7 +51,7 @@ Why is the late self-portrait painted so roughly?
 
 **Argument**
 
-Rembrandt's late self-portrait faces us directly, the face divided by thick paint and shadow, hands barely described. Brushwork no longer smooths skin but records how light falls on slack flesh; introspection becomes material honesty.
+Rembrandt's late self-portrait faces us directly, the face divided by thick paint and shadow, hands barely described. Brushwork no longer smooths skin but records how light falls on slack flesh; introspection becomes material honesty. Rembrandt left dozens of self-portraits in his life, from age twenty to the year before his death, almost every year. This 1669 work is one of the last he left; the brushwork has moved fully to thick, loose application. In his late years he fell into bankruptcy and grief; the self-portrait became the most stable theme instead: like an autobiography written in paint, recording how a face is carved by time, light and poverty.
 
 **Background**
 
@@ -69,6 +69,15 @@ The late style does not beautify age; it makes paint carry the weight of a face.
 
 Decades of self-portraits form an autobiography; bankruptcy and bereavement left the face as the stable theme.
 
-**Viewing**
+**Notes on viewing**
 
-View the paint obliquely: thick where lit, thin in shadow; the face is built by thickness.
+View the paint obliquely: thick where lit, thin in shadow; the face is built by thickness. This 1669 painting is one of the last works he left before his death; the brushwork has moved fully to thick, loose application. The face is divided by thick paint and shadow into blocks and the hands are barely painted: introspection becomes material honesty, and the paint carries the weight of a face.
+
+**Notes on viewing 2**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+
+**Significance and viewing**
+
+Read the title against the picture: what the name promises, the touch delivers in a different key.
+

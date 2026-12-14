@@ -53,13 +53,28 @@ title_en: Shitao
 
 
 ## English
-
 **Biography**
 
 - Shitao was one of the four early Qing monks, a descendant of the Ming imperial house who became a monk after the dynastic fall, settling in Yangzhou in old age and painting for a living. He argued for 'searching all the strange peaks for drafts' and against mere copying of the ancients; his landscapes are often wet, dense and full, yet breathe.
 - 'The Thirty-Six Peaks of Huangshan' compresses peaks, clouds and pines into one moving mass of ink, with no clear boundary between peaks, only the breathing of ink tone. Shitao's individuality is not pride but refusal to write nature as someone else's template.
-- He left the treatise 'Comments on Painting', proposing the 'One Stroke' method and 'using my own method', insisting painters should found their own law rather than copy the ancients. His Ming-loyalist pathos and drive toward selfhood deeply influenced later painting.
+- He left the treatise 'Comments on Painting', proposing the 'One Stroke' method and 'using my own method', insisting painters should found their own law rather than copy the ancients. With Hongren, KunCan and Bada Shanren he is one of the Four Monks; he poured the lonely indignation of Ming loyalists and the drive toward selfhood into landscape, deeply influencing the Yangzhou school and modern painting, and is regarded as one of the most modern, most near to Expressionism, painters in the history of Chinese painting.
 
-**Note**
+**Context and influence**
 
-Read the peaks and clouds: where does the boundary dissolve?
+Shitao's 'Comments on Painting by the Bitter Melon Monk' is the most radical book of literati painting theory: the 'One Stroke' method presses cosmogony into a single stroke and ink, and 'using my own method' directly opposes the orthodoxy of copying the ancients. Since the twentieth century he has been cited on both sides — by European Expressionism (the German Blue Rider circle) and by Chinese modern art (Huang Binhong, Zhang Daqian) — and is regarded as the precedent in Eastern painting closest to modern Expressionism. His Huangshan subjects also opened the early note of 'living-sketching' in modern landscape painting.
+
+**Representative works**
+
+- The Thirty-Six Peaks of Huangshan (various collections): peaks, clouds and pines compressed into one moving mass of ink; no clear boundary between peaks.
+- Comments on Painting by the Bitter Melon Monk (1690s, various collections): proposing the 'One Stroke' method and 'using my own method'.
+- Searching All the Strange Peaks for Drafts (Shanghai Museum): the inscribed phrase is his declaration, against mere copying of the ancients.
+
+**Viewing notes**
+
+Read the peaks and clouds: where does the boundary dissolve? Shitao's individuality is not pride but refusal to write nature as someone else's template. Look at his Huangshan: peaks, clouds and pines compressed into one moving mass of ink; the breathing of ink tone matters more than shape — the precedent of painting landscape as emotion.
+
+**Sources**
+
+- Shanghai Museum and other catalogue records
+- Shitao studies (e.g. research by Yu Jianhua and Wen Fong)
+- General studies of the four monks of the early Qing

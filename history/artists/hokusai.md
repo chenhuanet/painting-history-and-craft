@@ -50,13 +50,28 @@ title_en: Katsushika Hokusai
 
 
 ## English
-
 **Biography**
 
 - Katsushika Hokusai is the most famous ukiyo-e painter, and the longest-lived and most prolific. He painted Mount Fuji, waves, bridges, waterfalls and ghosts, and in old age called himself the 'old man mad about painting'. He said he only understood the principles of art at seventy, and could truly paint at ninety.
-- The Great Wave off Kanagawa renders the wave as a clawed beast, three boats in the trough, Mount Fuji tiny like a footnote. Hokusai used Western perspective and Dutch-print Prussian blue, yet organised the picture in Japanese decorative fashion.
-- The wave belongs to the series Thirty-Six Views of Mount Fuji, which repeated Fuji in many scenes. Imported Prussian blue allowed deep blue in large quantities, and his manga sketches are seen as a precursor of modern comics.
+- The Great Wave off Kanagawa renders the wave as a clawed beast, three boats in the trough, Mount Fuji tiny like a footnote. Hokusai used Western perspective and Dutch-print Prussian blue, yet organised the picture in Japanese decorative fashion: the arc of the wave, the diagonal of the boats and the triangle of the mountain interlock.
+- The wave belongs to the series Thirty-Six Views of Mount Fuji, which repeated Fuji in many scenes and became his most famous late series. Imported Prussian blue allowed deep blue in large quantities, and his Hokusai Manga sketches are seen as a precursor of modern comics, with influence reaching far into Europe.
 
-**Note**
+**Context and influence**
 
-Read the wave: is it water or claws? Read Fuji: why is it so small?
+Hokusai was the most famous ukiyo-e painter, the longest-lived and the most prolific; in old age he called himself the 'old man mad about painting'. He said he only began to understand the principles of art at seventy and could dare to say he truly knew how to paint at ninety. The import of Prussian blue allowed deep blue to be used in quantity; his Hokusai Manga recorded countless sketches and reached far into Europe — Monet, Degas and the Impressionists all collected and imitated his prints, and Japonisme thereby became a visual event of nineteenth-century Europe.
+
+**Representative works**
+
+- The Great Wave off Kanagawa (from Thirty-Six Views of Mount Fuji, c. 1830–32, various collections): the wave as a clawed beast, three boats in the trough.
+- Fine Wind, Clear Morning (from the series, c. 1831, various collections): Fuji in red clouds, called 'Red Fuji'.
+- Hokusai Manga (published from 1814, various collections): a collection of countless sketches, seen as a precursor of modern comics.
+
+**Viewing notes**
+
+Read the wave: is it water or claws? Read Fuji: why is it so small? The arc of the wave, the diagonal of the boats and the triangle of the mountain interlock — Hokusai used Western perspective and the deep blue of Dutch prints, yet organised the picture in Japanese decorative fashion; the small Fuji is no mistake but a deliberate choice that makes the wave the protagonist.
+
+**Sources**
+
+- Catalogue records of the various editions of Thirty-Six Views of Mount Fuji (Tokyo National Museum, etc.)
+- Hokusai biography and literature (e.g. the chronicle by Miyagi Gosaburo)
+- General studies of Japonisme and ukiyo-e

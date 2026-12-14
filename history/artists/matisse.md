@@ -136,7 +136,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Matisse led Fauvism, then turned to quieter interiors, windows, dance and cut-outs. He built space by placing colour patches rather than modelling volume; when illness stopped him painting, he cut coloured paper and turned drawing into direct spatial arrangement.
 
 The last 4 plates are period references, not works by the subject of this page.
@@ -152,6 +151,26 @@ The window recurs: inside and outside, looking and being looked at, pressed into
 ### Cut-outs
 
 Late in life he cut shapes and had assistants place them at specified positions. Scissors replaced the brush and colour became movable planes, making composition closer to choreography.
+
+### Representative works
+
+- Dance (1910, Hermitage Museum, St Petersburg): five figures joined in a ring; only three colours remain.
+- The Red Studio / Le Rouge (c. 1908, various collections): large colour masses colliding.
+- The Blue Nudes series and cut-outs (1900s–40s, various collections): late in life, scissors replace the brush.
+
+### Context and influence
+
+Matisse was core to Fauvism and was named the twin star with Derain. He moved to the south of France in the 1940s; his late murals and cut-outs influenced postwar abstraction and pattern design. The window is his recurring motif: inside and outside, looking and being looked at, pressed into one rectangle.
+
+### Viewing notes
+
+Read the colour: red, blue and green each hold a patch without being mixed to grey; colour decides whether the picture is cool, distant or bright. Read the window: the frame is both an exit and the picture's own edge. Read the cut-outs: shapes cut and placed by assistants at specified positions; the composition approaches choreography.
+
+### Sources
+
+- Hermitage Museum and Centre Pompidou catalogue records
+- Matisse correspondence and research literature
+- General studies of Fauvism
 
 {{figure:auto-e80436fe}}
 

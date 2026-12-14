@@ -39,7 +39,26 @@ movement: high-renaissance
 
 
 ## English
+**Question**
 
-**Summary**
+Why does the smile have no boundary?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Leonardo uses sfumato to make the contour disappear; light, air and skin soak into one another. The smile has no definite line: it changes with the angle of viewing, so she seems at once to look at us and not to look at us. Sfumato is not soft blending but twenty to thirty layers of extremely thin transparent glaze, letting the edges dissolve like smoke. The painting is a turning point in Renaissance portraiture: from describing a face to describing seeing. Sfumato is the technique Leonardo described repeatedly in his notebooks: twenty or thirty layers of extremely thin transparent colour let the outline dissolve like smoke, without one definite line. The painting was begun around 1503; Leonardo carried it intermittently to France and never finished it. The landscape in the background recedes into an extremely distant blue-grey with no spatial junction to the figure, and the smile therefore has no boundary: looking at the mouth it smiles, looking at the eyes it does not.
+
+**Background**
+
+Oil on panel, c. 1503–1519, Louvre. The sitter is usually taken to be Lisa, wife of the Florentine merchant Francesco del Giocondo. Leonardo worked on it intermittently for over a decade and never finished it.
+
+**Viewing**
+
+The mouth: is it really smiling? The background: why does the landscape recede so far? The hands: why are they folded?
+
+**Why**
+
+It makes uncertainty the core of the portrait, not a defect.
+
+**Significance and viewing**
+
+Note the smile without a boundary: look at the mouth and it smiles, look at the eyes and it does not. Sfumato makes the contour disappear; light, air and skin soak into one another; the viewer's eye is drawn into the picture and finds no footing. Protected behind permanent glass at the Louvre, attacked with acid, copied countless times, its reception history is itself part of the modern myth of art.

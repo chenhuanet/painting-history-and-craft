@@ -145,12 +145,11 @@ updated: '2026-12-01'
 练习「贴金」时，先想清楚这一步要服务哪个面、哪束光，再决定工具与速度；每一步做完退远两步检查，别让局部细节吃掉整体关系。
 
 ## English
-
 Gilding served icons, altarpieces and manuscripts: gold is not a colour but a stand-in for light. Leaf is so thin that glue, breath or wind can tear it, which makes gilding a high-precision craft.
 
 ### The ground
 
-A red or yellow bole is laid first so the leaf can bond. An uneven ground cracks the gold; too dry a ground refuses it.
+A red or yellow bole is laid first so the leaf can bond. An uneven ground cracks the gold; too dry a ground refuses it. The temperature of the undercolour sets the temperament of the gold: a red bole gives warm gold, a yellow one cool.
 
 ### Light
 
@@ -159,6 +158,40 @@ Gold brightens or darkens with the viewing angle, so an icon's face seems to bre
 ### Loss
 
 Leaf fears damp and touch. Many old grounds are worn to the red bole, and these losses become clues to dating and restoration.
+
+### History
+
+Gilding is one of the oldest optical technologies. Gold appears in Egyptian tombs and in Greek and Roman portrait panels; medieval Byzantine icons fixed the gold ground as "light that does not belong to this world", so that gold is no longer modelled in shadow but only flickers with the angle of view. In fourteenth-century Italy the altarpieces of Duccio and Simone Martini are known for gold burnished over a red bole; Gothic gilding and punched tooling made the surface behave like metalwork. At the end of the nineteenth century a new generation of painters called it back into modern pictures — not for the sake of revival, but for the material presence of light.
+
+### Materials
+
+Gold leaf, either genuine or imitation alloy; bole, the red earth; animal glue or garlic juice; an agate burnisher; knife and tweezers. Hand sweat and breath must be kept off the work throughout.
+
+### Steps
+
+One: polish the gesso ground to a mirror and lay the bole, letting it dry in shade. Two: wipe the surface lightly with garlic juice or glue and lay the leaf on while it is tacky. Three: clear the air with a soft brush and press the pattern lightly with the agate.
+
+### Examples
+
+Duccio, the Suite of the Life of Christ with its frames (1302–1311, Siena); Byzantine icons at Ravenna; punched gold tooling on Gothic manuscript covers.
+
+**Common mistakes**
+
+Touching the leaf by hand, which kills the gloss; bole too dry or too wet, so the leaf will not hold; over-burnishing, which wrinkles and splits the layer.
+
+### Exercise
+
+Make a 10 × 10 cm gold ground on a small board: lay bole, apply three leaves, and burnish one corner only with the agate, then compare the difference in gloss.
+
+### Sources
+
+- Medieval manuscript studies on gilding practice.
+- Conservation reports on Sienese and Avignon altarpieces.
+- Handbooks of the goldsmithing tradition.
+
+### Working detail
+
+When practising gilding, decide first which plane and which light this pass serves, then choose tool and speed; after each step, step back two paces and check, so that local detail never eats the overall relations.
 
 {{figure:cle-1974-35-1200}}
 

@@ -45,23 +45,30 @@ work: delacroix-liberty-1830
 
 
 ## English
-
-**问题**
+**Question**
 
 Why is liberty painted as a half-nude woman?
 
-**论点**
+**Argument**
 
-Delacroix's Liberty raises the flag, holds a gun and steps over bodies; her body belongs to allegory and the street at once. She is not a portrait but a sign gathering different classes into one pyramid: the ideal at the apex, particular corpses at the base.
+Delacroix's Liberty raises the flag, holds a gun and steps over bodies; her body belongs to allegory and the street at once. She is not a portrait but a sign gathering different classes into one pyramid: the ideal at the apex, particular corpses at the base. Delacroix supported the post-July monarchy for life; this painting was his first large attempt to turn a political event into an image. The pyramid is built from real people: the flag-bearer is allegory, while the student, the bourgeois and the worker beside her each carry a social identity of the time, and the dead and weapons give the base its weight. The red, white and blue of the tricolour collide with the warm brown of the foreground corpses, and the smoke pushes the distance back. This painting has since been imitated by countless revolutionary images; the pose of the flag-bearer became almost a universal grammar of liberty, and its power of mobilization comes from that readability.
 
-**背景**
+**Background**
 
 Oil on canvas, 1830, commemorating the July Revolution, Musée du Louvre. The barricade, Notre-Dame and corpses point to a specific event.
 
-**观看**
+**Viewing**
 
 The pyramid: who is at the top, who at the bottom? The feet: whom does Liberty step over? Colour: how do the red flag and blue-grey smoke separate?
 
-**为什么**
+**Why**
 
 Allegory can mobilize a crowd, but it also hides which bodies are doing the dying.
+
+**Creative context**
+
+According to the standard account, Delacroix first wanted to paint portraits of the fallen and later replaced them with an allegorical goddess; the work was bought by the royal family and placed in the Louvre. The barricade, smoke and dead all draw on specific memories of the July Revolution of 1830.
+
+**Significance and viewing**
+
+This painting became the best-known visual symbol of the July Revolution, and the image of the flag-bearing woman has been repeatedly reused in later posters and banners. Separate first the real people from the allegorical figure: only then can you read where the tension of the painting lies. The ideal is at the apex, particular corpses at the base; allegory can mobilize a crowd, but it also hides who is doing the dying, and the painting's tension lives in that crack.

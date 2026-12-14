@@ -51,7 +51,7 @@ Why do the card players never look at us?
 
 **Argument**
 
-Cézanne seats two or three men around a table, bodies stable as columns, their gaze on the cards. The composition is nearly symmetrical, colour repeating across sleeves, cloth and wall; silence is not atmosphere but structure.
+Cézanne seats two or three men around a table, bodies stable as columns, their gaze on the cards. The composition is nearly symmetrical, colour repeating across sleeves, cloth and wall; silence is not atmosphere but structure. This lowering of narrative matches the general turn of later nineteenth-century painting: literariness and plot are deliberately excluded, leaving only relations of shape, colour and weight. Cézanne presses the heads down, brims over the eyes, and the faces become patches of shadow; the face is no longer the source of information, while the blue of the sleeves, the red of the cloth and the warm grey of the wall interlock like a chord recalibrated again and again. The versions differ so little that he was not chasing finish but a stable structural balance: every repainting reconfirms it.
 
 **Background**
 
@@ -63,12 +63,12 @@ The arms: how do they enclose the table? Hats and shoulders: why repeat the same
 
 **Why**
 
-The painting withholds the cards and the faces alike; attention is redirected to the architecture of the group.
+The painting withholds the cards and the faces alike; attention is redirected to the architecture of the group. He paints the card table like an altar: shoulders, arms and hat brims form an arch, the table is a horizontal base, and colours are carried back and forth between sleeves and cloth like a recalibrated chord. He gives us neither the cards nor the expressions, only the structure: that is why he is called the father of modern painting.
 
 **Background**
 
-In his late years Cézanne returned to Provence and repeatedly revisited a few motifs; the Card Players series shows he sought recalibration, not a single finished state.
+In his late years Cézanne returned to Provence and repeatedly revisited a few motifs; the Card Players series shows he sought recalibration, not a single finished state. He is often called the father of modern painting, an assessment that became established early in the twentieth century.
 
-**Viewing**
+**Significance and viewing**
 
-Step back, see the stable triangle first, then the repeated colours between sleeves and cloth.
+Step back, see the stable triangle first, then the repeated colours between sleeves and cloth. In his late years Cézanne returned alone to the hills of Provence, painting the players, the bathers and still lifes again and again. The players are therefore not a subject but an instrument for calibrating the distance between eye and object. Cézanne treats silence as structure: the figures neither look at us nor speak, and the silence itself becomes part of the order of the picture.

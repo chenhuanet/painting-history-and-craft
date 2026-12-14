@@ -52,7 +52,27 @@ title_en: Albrecht Dürer
 
 
 ## English
+**Biography**
 
-**Summary**
+- Dürer was the "all-rounder" of the Northern Renaissance: painter, printmaker and theorist. He brought Italian perspective and human proportion back to Nuremberg while keeping the sharpness of northern detail. His self-portraits show him frontal, direct, dressed as a gentleman in fur, signing name and year — like a declaration of the dignity of the painter.
+- Dürer's prints travelled further than his paintings: the Apocalypse woodcuts and Knight, Death and the Devil, with lines as fine as nerves. He believed the artist is not a craftsman but someone who can measure the world and also interpret it.
 
-Albrecht Durer represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.
+**Context and influence**
+
+Dürer (1471–1528) was a Nuremberg painter. He travelled to Italy twice to study perspective and human proportion and brought the Italian technique back north. His woodcuts and engravings travelled further than his oils and shaped the image tradition of all Europe. His self-portraits present him in the image of Christ, declaring that the artist is not a craftsman but a person who can measure and interpret the world. Born into a goldsmith's family, he trained in the workshop of Michael Wolgemut, and he also wrote theoretical books, arguing that painting is a learned science.
+
+**Representative works**
+
+- Apocalypse woodcut series (1498, various Nuremberg collections): fourteen woodcuts turning Revelation into scenes of disaster, lines fine as nerves.
+- Knight, Death and the Devil (1513, Albertina, Vienna): an engraving; the knight rides on with head lowered, an allegory of constancy in faith.
+- Self-Portrait of 1500 (1500, Old Picture Gallery, Vienna): frontal, symmetric, long hair, holding a fur-lined collar; a declaration of the painter's dignity.
+
+**Viewing notes**
+
+Watch the frontality: why does he look straight at us? Watch the signature: what does the painter declare? In the Self-Portrait of 1500 note the frontality, symmetry, long hair and fur collar — the standard equipment of a Saviour's image, which Dürer applied to himself, signing "1500" and "I, Dürer".
+
+**Sources**
+
+- Collection records of the Albertina and the Old Picture Gallery, Vienna
+- Dürer biography and literature (e.g. the research of Evan Walker)
+- General studies of the Northern Renaissance

@@ -149,7 +149,6 @@ updated: '2026-12-01'
 看一幅画时，先问画家为什么这样处理「刮刀」：它的方向、厚薄、速度是否符合形体与光线？观众第一眼会落在哪里，最后停在哪里？
 
 ## English
-
 A palette knife lays out a large area at once and can scrape paint away. Its marks lack the softness of bristles and cut like a blade, suited to rock, road, snow and the hardness of modern life.
 
 ### One pass
@@ -164,6 +163,44 @@ Where the blade lifts, paint piles into a ridge that catches light when dry. The
 
 Late nineteenth-century city painters used the knife for streets, trains and snow because its speed and hard edges matched urban experience. Choosing a tool is already a stance.
 
+### History
+
+The palette knife and the mixing knife were only tools for blending paint until the later nineteenth century, when they were called up onto the picture: Impressionists and Post-Impressionists used the knife for skies and road surfaces, a speed that matched the rhythm of the city. In the twentieth century Expressionism and Tachisme took it as a language of "the knife in place of the brush", and thick planes with hard edges became a handwriting of modernity. Acrylics and oil paints today are stiffer in body, so knife technique is more common now than it was in the nineteenth century.
+
+### Materials
+
+A metal or plastic knife, stiff paint, a solid ground; the angle of the blade decides how hard the edge reads, and its relation to the canvas weave decides the grain.
+
+### Steps
+
+One: decide plane and angle first and lay the block in a single pass. Two: let the blade push a ridge of paint and keep it as the highlight. Three: if it is wrong, scrape back and start again rather than dragging.
+
+### Examples
+
+The knife strokes in Van Gogh's Olive Tree series; the thick planes of Rauschenberg's Combos; the piled colour in Monet's Haystacks series.
+
+### Common mistakes
+
+Cutting once and then dragging over it; a ridge so thick that it covers the form; the knife everywhere, which loses light and shade.
+
+### Exercise
+
+Paint a snow scene with the knife: one pass per plane, allowing only one hardest edge and softening the rest.
+
+### Sources
+
+- Studies of Impressionist impasto and knife technique.
+- Material analysis of twentieth-century Tachisme.
+- Museum plates of works with visible knife strokes.
+
+### Working detail
+
+When practising the knife, decide which plane and which light each pass serves, then choose angle and speed; after each step, step back two paces and check, so local detail never eats the whole.
+
+### What to look for
+
+Ask why the painter treated the knife this way: do its direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
+
 {{figure:auto-d713ad77}}
 
 {{figure:courbet-burial-ornans-1850}}
@@ -172,4 +209,4 @@ Late nineteenth-century city painters used the knife for streets, trains and sno
 
 {{figure:hiroshige-moon-viewing-promontory-1857}}
 
-All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.

@@ -39,7 +39,26 @@ movement: song-genre
 
 
 ## English
+**Question**
 
-**Summary**
+How is the city painted as a machine?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Zhang Zeduan makes space not by perspective but by overlap, density and the direction of gaze. The closer to the rainbow bridge, the denser the figures and the more urgent the motion: the people on the bridge watch the boats, the people on the boats watch the bridge, and we outside the picture watch everyone. Zhang Zeduan paints the city as a machine at work; every figure is a part of the machine, every boat, bridge and stretch of wall at work. Zhang Zeduan was a Northern Song court painter; this handscroll is the only complete visual record of Bianjing. The picture runs from the suburbs and the Bian River and the rainbow bridge to the city gate and market. Zhang Zeduan does not use linear perspective but makes space by overlap, density and gaze direction: the closer to the rainbow bridge, the denser the figures.
+
+**Background**
+
+Northern Song genre handscroll, colour on silk, Palace Museum, Beijing. The picture runs from the suburbs, the Bian River and the rainbow bridge to the city gate and market. Zhang Zeduan was a Northern Song court painter; this painting is the only complete visual record of Bianjing in the Northern Song.
+
+**Viewing**
+
+Find the rainbow bridge first: who watches the boats? Then the boats: who poles, who directs? Finally the gate: where does the city end?
+
+**Why**
+
+It turns the city from background into protagonist and society into an object painting can handle.
+
+**Significance and viewing**
+
+Note: Zhang Zeduan does not use linear perspective but makes space by overlap, density and gaze direction: the closer to the rainbow bridge, the denser the figures and the more urgent the motion. The people on the bridge watch the boats, the people on the boats watch the bridge, and we outside the picture watch everyone: multi-layered looking. After the fall of the Northern Song this painting became the visual archive of Bianjing; its value lies not in aesthetics but in record: the city became the protagonist of painting for the first time, and society became an object painting could handle.

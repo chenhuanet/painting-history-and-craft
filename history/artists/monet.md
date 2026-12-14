@@ -191,7 +191,6 @@ updated: 2026-11-28
 ---
 
 ## English
-
 Monet was not a painter of everything. He returned to a handful of things: water, sky, stone, hay, lilies. In another painter that would be a narrow subject. In his case it was a method — reduce the variables and what remains is light.
 
 He was born in Paris in 1840 and moved with his family to Le Havre at five. His father ran a grocery and expected him to take it over. As a teenager Monet earned money drawing caricatures, sometimes a dozen francs a sheet. In 1858 the seascape painter Eugène Boudin took him outdoors and told him to paint what he saw instead of inventing it in a studio. He kept that advice for the rest of his life.

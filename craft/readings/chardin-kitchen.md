@@ -51,7 +51,7 @@ Why does an empty kitchen still feel occupied?
 
 **Argument**
 
-Chardin paints copper pans, earthenware, bread and cloth, light resting on metal and glaze. Objects are placed casually yet support one another; the everyday is not a humble subject but an order deserving attention.
+Chardin paints copper pans, earthenware, bread and cloth, light resting on metal and glaze. Objects are placed casually yet support one another; the everyday is not a humble subject but an order deserving attention. Eighteenth-century French painting still ranked history painting highest, yet Chardin painted kitchens, sideboards and taps with gravity; his work was collected at the time and highly praised by Diderot in his Salon reviews. His touch is even and restrained, leaving almost no showy trace: edges melt into the background in the darks and only the lit surfaces are carefully described. This vanished brushwork keeps attention on the objects themselves: the coldness of copper, the coarseness of clay, the looseness of bread are each translated into a different surface.
 
 **Background**
 
@@ -63,12 +63,12 @@ The copper: which side catches light? The jar: which is heavier, jar or pan? The
 
 **Why**
 
-The painting gives objects the attention usually reserved for faces, and the room becomes a mind.
+The painting gives objects the attention usually reserved for faces, and the room becomes a mind. Diderot called Chardin's paintings true and simple, a phrase that became the key to understanding him: he lifted still life from decoration to morality.
 
 **Background**
 
-Chardin's kitchens stand apart in the still-life tradition and are seen as giving everyday objects dignity.
+Chardin is the representative French painter of still life and genre in the eighteenth century; his kitchens and tableware stand apart in the still-life tradition and are seen as giving everyday objects dignity.
 
-**Viewing**
+**Significance and viewing**
 
-First find where light rests, then feel the weight and spacing between objects.
+In the still-life tradition Chardin raised the observed object to the status of the human figure. Find first where light rests, then feel the weight and spacing between objects: the room feels occupied because every thing has been placed and used. Look for no protagonist: the subject of this painting is the act of looking itself. This is the quietest humanism in still life.

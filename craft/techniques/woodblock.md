@@ -106,6 +106,8 @@ Woodblock printing divides design, carving and printing: the artist draws, the c
 - The carver cuts away the blank areas, leaving the line.
 - One block per colour, registered to build flat colour.
 
+For colour work, cut the key block with the contours first and the colour blocks after; registration relies on kento marks at the block edges, and misregistration can itself become a language.
+
 **A Further Layer**
 
 Woodblock is a relief process: the parts cut away take no ink, and the raised surface transfers to paper. Its lines carry the knife's flavour; edges can never be as fine as copperplate. In multicolour work every block must register on the same sheet, and misregistration itself becomes a language.
@@ -123,3 +125,45 @@ Pear wood or plywood, carving knives, oil-based or water-based ink, a brayer, a 
 **Exercise**
 
 Carve a small 10x10 cm block in black and white only, pull three prints, and compare how pressure and ink load change the line.
+
+**History**
+
+Woodblock printing originated in China: the Tang already had two-colour blocks, as in the frontispiece of the Diamond Sutra, and the earliest complete printed book to survive carries that illustration dated to the ninth year of Xiantong (868); vermilion and black colour blocks were mature in the Song. Japan took it into society: monk illustrations and ukiyo-e nishiki-e became an urban image industry in the Edo period, and Katsushika Hokusai and Utagawa Hiroshige turned landscape prints into a world language. German Expressionism of the twentieth century used the woodcut to recover the knife's flavour.
+
+**Examples**
+
+The Diamond Sutra frontispiece (868); Hokusai, The Great Wave off Kanagawa; Hiroshige, One Hundred Famous Views of Edo.
+
+**Common mistakes**
+
+Failing to reverse the image, so the print reads backwards; too much ink, clogging the lines; blocks that do not register, producing ghosted edges.
+
+**Exercise**
+
+Carve a 10x10 cm block in black and white, pull three prints, and compare how pressure and ink load change the line.
+
+**Sources**
+
+- Catalogue records of the Diamond Sutra frontispiece.
+- Studies of multicolour block technique in nishiki-e.
+- Collection notes from the Department of Prints and Drawings at the British Museum.
+
+### Working detail
+
+When practising woodblock, decide which part of the block each pass serves, then choose tool and speed; after each step, step back two paces and check, so local detail never eats the whole.
+
+### What to look for
+
+Ask why the print was made this way: do direction, weight and registration answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Three drills: one for direction only, one for tonal weight only, one for speed only; then a complete print, and check which is weakest.
+
+### Method reminder
+
+Do not try to master it all at once: watch one variable at a time, and only add the next once that one is steady. Looking at the whole from a distance matters more than touching up an edge.
+
+### Further reminder
+
+One more point: the condition of the tools matters more than skill — brush true, pigment even, ground dry.

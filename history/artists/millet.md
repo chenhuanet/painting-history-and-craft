@@ -135,7 +135,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A member of the Barbizon school, Millet lived near the Forest of Fontainebleau and painted peasants' daily labour. The Gleaners caused argument at the 1857 Salon: three bending women read as politics and as monument.
 
 The last 3 plates are period references, not works by the subject of this page.
@@ -151,6 +150,26 @@ Evening light comes from behind and figures become silhouettes. The end of work 
 ### Politics
 
 Bourgeois viewers read gleaning as a threat to property. Millet denied political intent, yet the poverty in the picture could not be ignored.
+
+### Representative works
+
+- The Gleaners (1857, Musée d'Orsay): three bending peasant women; evening light from behind and figures as silhouettes.
+- The Angelus (1857–59, Musée d'Orsay): a peasant woman pauses in the field to pray; the end of work is stretched.
+- The Sower (1850, Museum of Fine Arts, Boston): the sowing gesture painted as a seasonal rite.
+
+### Context and influence
+
+Millet was a member of the Barbizon school, settled in the village of Barbizon at the edge of the Forest of Fontainebleau, and painted the daily labour of peasants. The Gleaners caused argument at the 1857 Salon: three bending women were read as a political signal and as a solemn monument. His monuments of labour later influenced Rodin and twentieth-century social realism.
+
+### Viewing notes
+
+Read the bending: gleaning is repeated and low, faces hidden; Millet makes the posture monumental without turning the women into heroes. Read the light: evening light from behind, figures as silhouettes, exhaustion given dignity. Read the politics: gleaning was a legal right of the poor to pick up leftover ears; to paint it was to paint the legitimacy of poverty.
+
+### Sources
+
+- Musée d'Orsay and Museum of Fine Arts Boston catalogue records
+- Millet biography and documents (e.g. the chronology by Adrien Henri)
+- General studies of the Barbizon school
 
 {{figure:millet-angelus-1859}}
 

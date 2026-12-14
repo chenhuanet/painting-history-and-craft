@@ -60,13 +60,29 @@ title_en: Hua Yan
 
 
 ## English
-
 **Biography**
 
 - Hua Yan was an important painter of the Qing Yangzhou school, from Shanghang in Fujian, who painted for a living. His albums break 'poetic feeling' into small everyday actions: sitting under a tree, leaning on a staff at chrysanthemums, listening to a stream, embroidering in a garden. Figures are no longer worshipped recluses but ordinary people one can approach.
 - This set of 'Poetic Subjects after the Ancients' uses thin, clear colour; figures occupy only a small part while landscape, trees and blank space carry most of the mood. Hua Yan joined the elegance of literati painting to the skill of a professional: sellable, yet not sweet.
-- Yangzhou was a commercial city of salt merchants and literati, so selling paintings required balancing market taste and personal style, making him a model of work pleasing to both refined and common viewers.
+- Yangzhou was a commercial city of salt merchants and literati, so selling paintings required balancing market taste and personal style. Hua Yan's flowers and figures draw on Song, Yuan and Ming masters; his loose, elegant brushwork made him an example of 'pleasing to both refined and common viewers' within the Yangzhou school, and he also influenced later Shanghai-school painting.
 
-**Note**
+**Context and influence**
 
-Find the figures' actions: are they watching something, or waiting?
+Hua Yan was an important painter of the Qing Yangzhou school, from Shanghang in Fujian, painting for a living all his life. Yangzhou was then a commercial city gathering salt merchants and literati, so selling paintings required balancing market taste and personal style. His flowers, birds and figures drew on Song, Yuan and Ming masters, his brushwork loose and elegant; he is called an example of 'refined and common alike delighting' in the Yangzhou school, and influenced later Shanghai-school painting. He joined the elegance of literati painting to the skill of a professional: the pictures sell well, but are not sweet.
+
+**Representative works**
+
+- Poetic Subjects after the Ancients, album (c. 1740s, various museums): sitting under a tree, leaning on a staff at chrysanthemums, listening to a stream, embroidering in a garden.
+- Album of Flowers, Birds and Insects (c. 1750s, museum collections): thin, clear colour; figures occupy only a small part of the picture.
+- Figure-story paintings such as Su Wu Tending Sheep at the North Sea (c. 1740s–60s, museum collections): history painted as ordinary people one can approach.
+
+**Viewing notes**
+
+Find the figures' actions: are they watching something, or waiting? Read the blank space of the albums: landscape, trees, rocks and blank carry most of the mood while the figures occupy only a small part — poetic feeling broken into small everyday actions, Hua Yan's greatest transformation of literati painting. His pictures sell well without being vulgar; elegance and commonness are not opposed in him.
+
+**Sources**
+
+- Shanghai Museum, Palace Museum and other catalogue records
+- Studies of the Yangzhou school (e.g. the research of Wang Xiaodun)
+- General studies of Qing flower-and-bird painting
+- Biography studies of Hua Yan (e.g. materials on the Yangzhou eccentrics)

@@ -51,7 +51,7 @@ Why are the gleaners painted as three repeated bends?
 
 **Argument**
 
-Millet places three peasant women in a harvested field, each bending lower than the last, the gesture repeated without conversation. The distant harvest is stacked high; the leftovers nearby must be reached by bending. Repetition turns labour into rhythm and makes poverty visible.
+Millet places three peasant women in a harvested field, each bending lower than the last, the gesture repeated without conversation. The distant harvest is stacked high; the leftovers nearby must be reached by bending. Repetition turns labour into rhythm and makes poverty visible. At the 1857 Salon the painting was called aidealization of the countryside, yet read today its politics is contained: gleaning was a real right in French rural life and a symbol of strained land relations. The three figures repeat almost the same angle of bending, like a settled beat; the distant harvest piles into hills yet sits far from them. The light is handled as even dusk diffusion, the edges of the figures soft, the faces mostly hidden: this depersonalisation makes them a type of labour rather than one specific poor person.
 
 **Background**
 
@@ -69,6 +69,11 @@ The painting does not speak for the women; it makes us measure the distance betw
 
 Millet painted peasants all his life; recognition came after his death, and Van Gogh later translated many of his works.
 
-**Viewing**
+**Notes on viewing**
 
-The three occupy the foreground; proportion itself is the argument.
+The three occupy the foreground; proportion itself is the argument. The Gleaners later influenced Van Gogh and other makers attentive to the lower classes; Van Gogh revered Millet and translated many of his works: repetition turns labour into rhythm and makes poverty visible.
+
+**Significance and viewing**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+

@@ -41,7 +41,26 @@ movement: yuan-literati
 
 
 ## English
+**Question**
 
-**Summary**
+Who is the empty pavilion waiting for?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Ni Zan paints a few trees, one empty pavilion, a stretch of water and a length of distant mountain. He paints no people and no clouds; the blank is water and sky. The empty pavilion is like an invitation and also like a refusal. Ni Zan's one-river-two-banks composition simplifies the picture to the limit, but the blank is not empty: it is the reflection of the water, the air and the distance, and it lets the viewer's imagination enter the picture. Ni Zan ranks with Huang Gongwang, Wang Meng and Wu Zhen as the Four Masters of the Yuan; his style is extremely simple, yet every stroke has a strict position and weight. This hanging scroll is aclassic example of one-river-two-banks: near, a few trees and one empty pavilion; middle, a large blank; far, a low mountain. He paints no people and no clouds; the blank is water and sky; the pavilion has no door, like an invitation and also a refusal.
+
+**Background**
+
+Yuan dynasty ink on paper hanging scroll, Metropolitan Museum of Art. Ni Zan dispersed his family fortune in his late years and drifted by boat on Lake Tai. His style is extremely simple, yet every stroke has a strict position and weight; he is a model of Yuan literati painting.
+
+**Viewing**
+
+The pavilion: does it have a door? The trees: why so thin? The distant mountain: does it really exist?
+
+**Why**
+
+It paints refusal as a space one can enter.
+
+**Significance and viewing**
+
+The door of the empty pavilion faces the water, not the viewer: it waits for someone who will not come, or refuses all comers. Ni Zan's blank is not empty but the reflection of the water; lower your gaze, look close to the water's surface, and only then does the pavilion seem truly to wait. His late-life dispersal of fortune and drift on Lake Tai made his method read as a projection of character: the simplicity is not emptiness but space given over to the viewer's imagination.

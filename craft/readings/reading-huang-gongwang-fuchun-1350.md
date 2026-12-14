@@ -41,7 +41,26 @@ movement: yuan-literati
 
 
 ## English
+**Question**
 
-**Summary**
+How does a long handscroll paint time one can dwell in?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Huang Gongwang uses hemp-fiber texture to paint earth slopes, the lines loose and thick, the ink built in layers. The picture does not chase strange peaks but the flat distance: the mountains are not high, the water not fast, and man can breathe among them. Huang Gongwang's Fuchun River is not a view but a place where one can live: the way the handscroll unfolds lets time flow with the scroll, the ink from dense to light, distance is time. The handscroll was divided in two in the Ming and is now split between the Zhejiang Provincial Museum and the National Palace Museum in Taipei. Huang Gongwang lived in seclusion on the Fuchun River in his late years and supported himself by selling paintings; this work is his late representative and a model of Yuan literati painting. The hemp-fiber texture is his signature: loose, thick lines and layered ink, the mountain ranges flat and distant rather than strange and precipitous. A handscroll cannot be seen in one go: it unfolds with the hand, the ink from dense to light, distance is time.
+
+**Background**
+
+Yuan dynasty ink on paper handscroll, now divided between the Zhejiang Provincial Museum and the National Palace Museum, Taipei. Huang Gongwang lived in seclusion on the Fuchun River in his late years. This is his late representative work and a model of Yuan literati painting.
+
+**Viewing**
+
+The mountain range: where does it rise and stop? The trees: signposts or residents? The blank: water or mist?
+
+**Why**
+
+It turns landscape from a view into a place where one can live.
+
+**Significance and viewing**
+
+The houses, fishing boats and travellers are painted at a scale one can live at, so landscape is not a view but a place where one can live. Colophons and seals accumulate along the scroll, making the work a history of collection. First look at the bank at the opening, then retreat slowly: distance is time, and the scroll is an axis of time in space.

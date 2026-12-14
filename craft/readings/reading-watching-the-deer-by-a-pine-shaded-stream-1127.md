@@ -41,7 +41,26 @@ movement: song-landscape
 
 
 ## English
+**Question**
 
-**Summary**
+How does blankness become water and mist?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+Ma Yuan lets the pine tree slant out from the upper left, the deer drink below, and the water surface in between is almost empty. The blank is not unpainted: it lets time, air and distance enter together. Ma Yuan's corner composition pushes the picture to one side and leaves a large blank, making the blank become water and mist: a revolutionary change of Southern Song academy painting. Ma Yuan ranks with Xia Gui as Ma-Xia, known for corner compositions; this painting is an example of his one-corner Ma composition. The pine slants out from the upper left, the deer drinks below, and the water in between is almost empty: the blank is not unpainted but lets time, air and distance enter. His painting less is not laziness but an active design of viewing: making the blank part of the picture. After the Jingkang incident the Southern Song academy moved from full landscape to corner framing.
+
+**Background**
+
+Southern Song academy painting, colour on silk, Cleveland Museum of Art. Ma Yuan ranks with Xia Gui as Ma-Xia, known for corner compositions. This painting is one of his representative works, showing his one-corner Ma composition.
+
+**Viewing**
+
+The blank: water, mist or sky? The deer: drinking or listening? The pine: which side does it press the picture toward?
+
+**Why**
+
+It makes painting less an active design of viewing.
+
+**Significance and viewing**
+
+Note: the blank is not unpainted but lets time, air and distance enter together. Ma Yuan's painting less is not laziness but an active design of viewing: making the blank part of the picture. First look at the blank, then at whether the deer is really looking at you: the slant of the pine and the lowered head of the deer form a diagonal, and the blank connects the two. The blank makes the picture light and empty, but air and distance both enter.

@@ -175,7 +175,6 @@ updated: 2026-11-29
 ---
 
 ## English
-
 Start with the bear in Admonitions of the Instructress to the Court Ladies. It lunges from the lower left, front paws off the ground, the fur on its neck standing up. Lady Feng, in red, throws her arms wide to shield the emperor; two guards are already thrusting their halberds in from either side. Every sash lifts as if pulled by the same wind.
 
 The painting is not Gu Kaizhi's original. It is a Tang-dynasty copy, and no work can be securely attributed to him. Yet his name carries further than most painters with a secure body of work.

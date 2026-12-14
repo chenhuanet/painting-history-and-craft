@@ -49,13 +49,28 @@ title_en: Ernst Ludwig Kirchner
 
 
 ## English
-
 **Biography**
 
 - Ernst Ludwig Kirchner was a core member of the German Expressionist group Die Brücke. He painted pedestrians, shop windows, prostitutes and men in suits on Berlin streets, with sharp lines, raw colour and space pressed into slanting planes.
-- 'Berlin Street Scene' renders the city as a neurotic rhythm: faces like masks, clothes like blades, the street pressing in from both sides. Kirchner does not record Berlin; he paints the pressure the city exerts.
-- Die Brücke was founded around 1905 in Dresden, calling to break academic tradition and return to raw, direct expression, with members sketching on the streets. Kirchner trained in architecture before turning to painting; his angular edges and strong complementary colours became one of Expressionism's most recognisable languages.
+- 'Berlin Street Scene' renders the city as a neurotic rhythm: faces like masks, clothes like blades, the street pressing in from both sides. Kirchner does not record Berlin; he paints the pressure the city exerts — its alienation and urban tension.
+- Die Brücke was founded around 1905 in Dresden, calling to break academic tradition and return to raw, direct expression, with members sketching on the streets. Kirchner trained in architecture in Dresden before turning to painting; in 1937 the Nazis listed his work as 'degenerate', and in 1938 he killed himself in exile. His angular edges and strong complementary colours became one of Expressionism's most recognisable languages.
 
-**Note**
+**Context and influence**
 
-Read the street's diagonals: where do they push the figures?
+Die Brücke was founded around 1905 in Dresden, holding that academic tradition should be broken and raw, direct expression restored; its members mostly sketched on the streets. Kirchner studied architecture in Dresden in his early years before turning to painting. He painted pedestrians, shop windows, prostitutes and men in suits on Berlin streets — sharp lines, raw colour, space pressed into slanting planes. He does not record Berlin; he paints the pressure, alienation and nervous tension the city exerts on people. In 1937 the Nazis listed his works as 'degenerate art'; in 1938 he killed himself in exile. His work later became one of the most recognisable languages of Expressionism.
+
+**Representative works**
+
+- Berlin Street Scene (various collections): the city as neurotic rhythm, faces like masks, the street pressing in.
+- Street scenes with sharp complementary colours (various collections): angular edges and raw colour.
+- Dresden-era early work (various collections): the group's return to raw, direct expression.
+
+**Viewing notes**
+
+Read the street's diagonals: where do they push the figures? Read the faces: like masks, like blades — the city has turned people into types. Read the colour: strong complementary juxtapositions make the picture neurotic. Kirchner's sharp angles and strong complementary colours prefigure later urban anxiety and the nervousness of modern life.
+
+**Sources**
+
+- Catalogue records of Die Brücke-related museums (National Gallery, Berlin, etc.)
+- Kirchner biography and literature
+- General studies of German Expressionism

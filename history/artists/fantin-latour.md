@@ -138,7 +138,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Fantin-Latour was friends with the Impressionists but stayed with the Salon. Known for flower still lifes and group portraits, his Studio at Les Batignolles records people who would enter art history yet looks like an ordinary gathering.
 
 The last 5 plates are period references, not works by the subject of this page.
@@ -154,6 +153,26 @@ Studio at Les Batignolles gathers Manet, Bazille, Renoir and others around an ea
 ### Edge
 
 He belonged neither to the academy nor fully to the Impressionists. That middle position preserved Salon polish and cost him avant-garde fame.
+
+### Representative works
+
+- A Studio in the Batignolles (1867–78, Musée d'Orsay): Manet, Bazille, Renoir and others around an easel; an ordinary gathering.
+- Flower still lifes (1860s–70s, museums in various collections): petal thickness, table reflection, damp air.
+- Lunch at the Boating Party / Déjeuner sur l'herbe circle works (c. 1862, private collection / later Chicago): another arrangement of a group of literati.
+
+### Context and influence
+
+Fantin-Latour was friends with the Impressionists but held to the Salon line, and his works were selected for the official Salon repeatedly. That middle position preserved Salon polish and cost him avant-garde fame. His students and friends spread through the Impressionist core, and his studio became an early meeting place for Manet, Monet and Renoir. After the twentieth century he was rediscovered as the forgotten contact.
+
+### Viewing notes
+
+Read the flowers: they stand for nothing but flowers — still life becomes exercise and meditation. Read the group portrait: no dramatic action, only who stands where and who looks at whom. Read the edge: he belonged to neither the academy nor the Impressionists; that middle position is his style.
+
+### Sources
+
+- Musée d'Orsay catalogue records and Impressionist research literature
+- Fantin-Latour correspondence and exhibition records
+- General studies of nineteenth-century French painting
 
 {{figure:manet-dejeuner-sur-herbe-1863}}
 

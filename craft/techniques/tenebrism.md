@@ -100,13 +100,15 @@ Tenebrism presses most of the picture into darkness and uses a single strong lig
 - Light from one side to fix the boundary of figures and gestures.
 - Use sparse impasto at the brightest points, keeping large dark areas.
 
+What separates tenebrism from chiaroscuro is proportion: the dark is not a background but most of the picture; the less light there is, the more concentrated the story.
+
 **A further layer**
 
 The difference from chiaroscuro is proportion: the dark is most of the picture; the less light, the more the story concentrates.
 
 **Materials and conditions**
 
-Dark ground, covering oil colours, a single source; lay mid-tones first, then darken step by step.
+Dark ground, covering oil colours, a single source; lay mid-tones first, then darken step by step, which is easier to control than black straight away.
 
 **FAQ**
 
@@ -117,3 +119,45 @@ Dark ground, covering oil colours, a single source; lay mid-tones first, then da
 **Exercise**
 
 In a dark room light a cup with a torch and paint only light, shadow and one reflection; keep the background deep grey, not black.
+
+**History**
+
+Caravaggio pushed tenebrism to its extreme around 1600: in the *Calling of Saint Matthew* a beam cuts diagonally into a Roman cellar, and the darkness itself takes part in the story. Ribera and Velázquez in Spain and Georges de La Tour in France took it up — La Tour painted candlelight as the only source, making his pictures quieter than Caravaggio's — and the Netherlands and Flanders absorbed it widely in the seventeenth century. After the eighteenth century it was salonised; film noir and contemporary photography of the twentieth century brought it back.
+
+**Materials**
+
+Dark ground, covering oil colours, a single source; lay mid-tones first, then darken step by step.
+
+**Examples**
+
+Caravaggio, *The Calling of Saint Matthew* (1599–1600); La Tour's series on the workshop of Saint Joseph; Ribera, *The Gamblers*.
+
+**Common mistakes**
+
+Shadows dead black with no reflection; light too scattered, leaving no focus; every object in one beam, which loses the sense of before and behind.
+
+**Exercise**
+
+A torch on a cup in a dark room: paint only light, shadow and one reflection, keeping the background deep grey.
+
+**Sources**
+
+- Caravaggio scholarship on the drama of light and dark.
+- Museum catalogues of La Tour's candlelit works.
+- Plate comparisons of Baroque tenebrist technique.
+
+### Working detail
+
+When practising tenebrism, decide which plane and which light each pass serves, then choose tool and speed; after each step, step back two paces and check, so local detail never eats the whole.
+
+### What to look for
+
+Ask why the painter treated darkness this way: do direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Three drills: one for direction only, one for tonal weight only, one for speed only; then a complete picture, and check which is weakest.
+
+### Method reminder
+
+Do not try to master it all at once: watch one variable at a time, and only add the next once that one is steady. Looking at the whole from a distance matters more than touching up an edge.

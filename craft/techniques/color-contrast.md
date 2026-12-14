@@ -141,20 +141,49 @@ updated: '2026-12-01'
 - 色彩科学教材中关于同时对比的章节。
 
 ## English
-
 Simultaneous contrast pushes neighbouring colours apart: grey looks green beside red, warm yellow brightens beside cool blue. Impressionism and Post-Impressionism painted this effect rather than mixing it away on the palette.
 
 ### Neighbours
 
-The same grey looks like two colours on red and on blue. Painters use this to make an edge glow or recede without changing pigment.
+The same grey looks like two colours on red and on blue. Painters use this to make an edge glow or recede without changing pigment. Step back from a picture and squint: the colour masses reach your eye before the shapes do.
 
 ### Warm and cool
 
-Warm advances and cool recedes as a rule, but value can overturn it: a very light cool still jumps forward. Space is the sum of temperature and value.
+Warm advances and cool recedes as a rule, but value can overturn it: a very light cool still jumps forward. Judgement of space depends on the combined effect of temperature and value.
 
 ### Saturation
 
-Saturation contrast is quieter than hue contrast: one pure note in a grey field sounds louder than a whole pure surface. Painters lower surrounding saturation to raise the point.
+Saturation contrast is quieter than hue contrast: one pure note in a grey field sounds louder than a whole pure surface. Painters lower the saturation around a passage in order to raise the emphasis.
+
+### History
+
+Colour contrast took centuries to move from intuition, through science, into working method. Painters before the seventeenth century used complementary pairs by experience alone. After Newton resolved the spectrum, Chevreul set out the laws of simultaneous contrast systematically in the early nineteenth century: a colour pushes its neighbour towards its own complement. Seurat and the Neo-Impressionists turned those laws straight into method, setting small dots side by side and letting the eye mix them; Van Gogh set complements against each other for feeling, so that red and green, blue and orange collide under his hand. Today's display gamuts and printing separations still rest on the same theory.
+
+### Materials
+
+A standard hue circle, a neutral grey card and a limited palette are enough to practise. On paper use pastels or watercolour; in oils, lay transparent glazes to observe optical mixing. The key move is to set the same grey on the same sheet against different grounds and watch the shift with your own eyes.
+
+### Steps
+
+One: mix a neutral grey, place it on a red ground and on a blue ground, and record which way it shifts. Two: find the loudest complementary pair in the picture and reduce the area of one side. Three: check the combined effect of value and saturation to decide what comes forward and what goes back.
+
+### Examples
+
+Seurat, A Sunday on La Grande Jatte (1884–1886) and its pointillist dots; Van Gogh, The Night Café (1888) with red against green; Monet's Haystacks series (1890–1891), which separates morning from dusk by temperature.
+
+### Common mistakes
+
+Complements given equal areas, so they fight; a whole surface at full saturation, so nothing is an emphasis; changing hue without changing value, which blurs every edge together.
+
+### Exercise
+
+Mix one neutral grey, place it on a red ground and on a blue ground, record the direction of the shift, and write one sentence of observation for each.
+
+### Sources
+
+- Michel Eugène Chevreul, The Principles of Harmony and Contrast of Colours.
+- Studies of Neo-Impressionist pointillist technique.
+- Textbooks on colour science, chapters on simultaneous contrast.
 
 {{figure:manet-dejeuner-sur-herbe-1863}}
 

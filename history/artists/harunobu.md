@@ -50,13 +50,28 @@ title_en: Suzuki Harunobu
 
 
 ## English
-
 **Biography**
 
 - Suzuki Harunobu is a representative figure of mid-Edo ukiyo-e and drove the maturation of nishiki-e (polychrome woodblock prints). He painted mostly young women, housewives and domestic interiors, with slender figures, clear colours and backgrounds flattened into simple walls or curtains.
 - Lady and Maid and Courtesan with Sleeping Attendant render hierarchy lightly: who stands, who sits, who adjusts a hem, all legible at a glance without exaggerated expression. Harunobu's charm lies in turning ukiyo-e from famous places and actors to a moment indoors.
-- Nishiki-e required many blocks printed colour by colour; Harunobu was famed for fine registration of over ten colours. He worked with carvers and printers, the workshop system that made prints an urban commodity.
+- Nishiki-e required many blocks printed colour by colour; Harunobu was famed for fine registration of over ten colours. He worked with carvers and printers, the workshop system that made prints an urban commodity. His short life left a large body of bijin-ga that became an important expression of Edo townspeople's taste; his turn of ukiyo-e from 'famous places' and 'actors' to a moment indoors decided the basic shape of later beauty painting.
 
-**Note**
+**Context and influence**
 
-Read who stands and who sits: on whose body does power rest?
+Harunobu was a representative of mid-Edo ukiyo-e and drove the maturation of nishiki-e — polychrome woodblock prints — letting one picture carry gradation and layering at once. He worked in division of labour with painters, carvers and printers; this workshop system was precisely how ukiyo-e functioned as an urban commodity. His short life left many beauty pictures that became an important representative of mid-Edo urban taste; by turning ukiyo-e from famous places and actors to a moment indoors he decided the basic configuration of later bijin-ga.
+
+**Representative works**
+
+- Lady and Maid (various collections): hierarchy rendered lightly — who stands, who sits.
+- Courtesan with Sleeping Attendant (various collections): an interior moment without exaggerated expression.
+- Beauty series with flattened walls and curtains (various collections): slender figures, colours flowing like water.
+
+**Viewing notes**
+
+Read who stands and who sits: on whose body does power rest? Read the background: flattened into a plain wall or curtain, it says the interior matters more than the landscape. Read the colour: clear layered printing lets the drapery flow like water; the slender figure is the fashion of mid-Edo and Harunobu's personal mark.
+
+**Sources**
+
+- Tokyo National Museum catalogue records and the Hashimoto Rinsen old collection
+- Studies of Edo ukiyo-e (e.g. the research of Yasuo Ichikawa)
+- General studies of nishiki-e technique

@@ -132,7 +132,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A friend and patron of the Impressionists, Caillebotte also painted. He used strict perspective for Haussmann's Paris: floor scrapers, rainy streets, nudes at windows; the tone is cool and the viewpoint often from a balcony or above.
 
 The last 4 plates are period references, not works by the subject of this page.
@@ -148,6 +147,26 @@ The Floor Scrapers shows three half-naked men scraping an apartment floor as sun
 ### Balcony
 
 He often looks down from a balcony, figures with their backs to us and the city unfolding. The viewer stands between interior and street, involved and separated.
+
+### Representative works
+
+- The Floor Scrapers (1875, Art Institute of Chicago): three workers bending over a floor, sunlight cutting diagonally into the room; labour painted as geometry.
+- Paris Street; Rainy Day (1877, Musée d'Orsay): under a high-angle perspective, umbrellas and frock coats arrange themselves into a grid on the wet street.
+- Two Sisters on the Balcony (1881, Musée d'Orsay): the view from indoors; the sisters turn away from us and the city is framed as landscape.
+
+### Context and influence
+
+Caillebotte came from a wealthy family and was an important patron of the Impressionists; after his death in 1894 he bequeathed a large collection of works to the French state, a key step in the Impressionists' entry into public collections. His painting is cooler than Impressionism: perspective strict, figures arranged geometrically, the city like a measurable machine. After the 1970s his contribution was re-evaluated, and he is often called the surveyor of urban modernity.
+
+### Viewing notes
+
+Read the plates on this page in three steps: scan the captions for date and holding to judge what each photograph was for; read the text for how equipment and exposure limited the frame; then compare other authors in the same section to see how framing habits differ in one period.
+
+### Sources
+
+- Musée d'Orsay catalogue records and Impressionist exhibition catalogues
+- The Caillebotte bequest inventory (French national collection archives)
+- General studies of nineteenth-century Impressionism
 
 {{figure:monet-red-kerchief-1870}}
 

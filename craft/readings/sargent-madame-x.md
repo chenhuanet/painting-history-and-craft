@@ -51,7 +51,7 @@ Why did a slipping strap cause a scandal?
 
 **Argument**
 
-Sargent poses Madame X in profile, chin high, one strap slipping from her shoulder. The stance is both arrogant and fragile, skin glowing against black satin; the Paris Salon read not fashion but insubordination.
+Sargent poses Madame X in profile, chin high, one strap slipping from her shoulder. The stance is both arrogant and fragile, skin glowing against black satin; the Paris Salon read not fashion but insubordination. Sargent was at the time the most in-demand portrait painter across European and American high society; this painting was refused at the 1884 Paris Salon, and the model Virginie Gautreau was afterwards drawn into the vortex of public opinion; her marriage did not last. Sargent pressed all the weight onto her with black and grey: the skin is the only large area of light, and the chin is held very high. The stance is both arrogant and fragile; the slipping strap makes looking a kind of offence.
 
 **Background**
 
@@ -69,6 +69,15 @@ The scandal was about a woman who refused to be looked at safely; the strap made
 
 Refused at the 1884 Salon, the portrait became a textbook of colour; the model was drawn into public dispute.
 
-**Viewing**
+**Notes on viewing**
 
-The only bright note is the skin; all weight is pressed on her, and she holds her chin high.
+The only bright note is the skin; all weight is pressed on her, and she holds her chin high. Now one of the most famous portraits of the nineteenth century, the black dress and the slipping strap have been repeatedly quoted in later photography and film. Its scandal history is itself an archive of high-society gender politics.
+
+**Notes on viewing 2**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+
+**Significance and viewing**
+
+Read the title against the picture: what the name promises, the touch delivers in a different key.
+

@@ -39,7 +39,26 @@ movement: northern-renaissance
 
 
 ## English
+**Question**
 
-**Summary**
+Why does the painter paint himself as Christ?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+In 1500 Dürer painted himself frontal, symmetrical, long-haired, in a fur-lined cloak, like an icon. This is not vanity but placing the artist's creative power inside a religious frame: the painter too makes men. Dürer used the painting to declare the dignity of the artist: not a craftsman but a man who can measure the world and interpret it. When it was finished Dürer was twenty-five, just back from his second Italian journey. The frontal symmetrical composition, the long face and the hand at the chest are standard equipment of Christ images; he transferred that equipment onto himself and inscribed I, Dürer, with words of an everlasting light, effectively declaring that the artist can also make men. The northern drawing tradition and Italian perspective meet in this picture: the geometry of the face is precisely calculated, the background a flat dark blue plane with no spatial depth.
+
+**Background**
+
+Oil on panel, 1500, Alte Pinakothek, Munich. Dürer was one of the most important printmakers and painters of the Northern Renaissance. The painting belongs to the Nuremberg icon tradition but gives the frontality of the icon to the painter himself.
+
+**Viewing**
+
+The frontality: why does he look straight at us? The hand: does it point at himself or at the painting? The inscription: what does he write?
+
+**Why**
+
+It raises the artist from craftsman to a man who can deify himself.
+
+**Significance and viewing**
+
+Note the frontality, symmetry, long hair and gesture: all standard equipment of Christ images. Dürer applied that equipment to himself and signed 1500 and I, Dürer, like declaring the artist's divinity: the painter too makes men. This is one of the earliest images of the artist's self-deification and a turning point from portrait as record to portrait as declaration.

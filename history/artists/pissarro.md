@@ -55,13 +55,28 @@ title_en: Camille Pissarro
 
 
 ## English
-
 **Biography**
 
 - Camille Pissarro was a core figure of Impressionism and the only painter to show in all eight Impressionist exhibitions. He painted countryside, orchards, markets, city boulevards and lit windows, with short, broken brushwork yet consistent structure in colour.
 - 'Boulevard Montmartre, Night Effect' paints the city's lights, carriages, pedestrians and wet road as moving light; 'The Boulevard Saint-Lazare, Paris' is a lithograph turning the same city into black-and-white line; 'The Coffee Pot' gathers Impressionist colour onto a table. His democracy lies not in subject but in how he looks: everyone gets the same brushstroke.
-- From a wealthy Antilles family, he chose to live by painting in Paris, often poor. He was the glue of the group and a teacher to younger painters, turning to rural scenes late in life.
+- From a wealthy Antilles family, he chose to live by painting in Paris and was often poor. He was the glue of the group and taught younger painters including Gauguin and Cézanne; late in life he turned to pastoral and farm subjects, leaving the modern eye to the countryside.
 
-**Note**
+**Context and influence**
 
-Read the lights and wet road: where does the city's light reflect from?
+Pissarro was a core figure of Impressionism and the only painter to take part in all eight Impressionist exhibitions. He came from a wealthy family in the Antilles yet chose to live by painting in Paris, and was several times financially strapped in his life. He was both the glue that held the Impressionist group together and a teacher of younger painters such as Gauguin and Cézanne; late in life he concentrated on pastoral and farm subjects, leaving the modern eye to the countryside. His democracy lies not in subject matter but in the way of looking: every person gets the same brushstroke.
+
+**Representative works**
+
+- Boulevard Montmartre, Night Effect (1897, various versions): the city's lights, carriages, pedestrians and wet road painted as moving light.
+- The Boulevard Saint-Lazare, Paris (c. 1877, lithograph): the same city turned into black-and-white line.
+- Red Roofs series (c. 1877, various collections): the roofs and chimneys of Haussmann's Paris.
+
+**Viewing notes**
+
+Read the lights and the wet road: where does the city's light reflect from? In Boulevard Montmartre, Night Effect the strokes are short and broken yet the colour always holds structure. Read the lithographs: the same city turned into black-and-white line shows that what he cared about was not the rank of subjects but the universality of light and structure. His country paintings turn farm work into the ritual of the seasons, complementing the Impressionist picture of the city.
+
+**Sources**
+
+- Impressionist exhibition records and museum catalogue entries
+- Pissarro correspondence and studies
+- General studies of Impressionism

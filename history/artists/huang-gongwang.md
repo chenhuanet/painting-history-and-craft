@@ -50,13 +50,28 @@ title_en: Huang Gongwang
 
 
 ## English
-
 **Biography**
 
 - Huang Gongwang is ranked first among the Four Masters of the Yuan. He served as a minor clerk in youth, joined the Daoist fold in middle age, and retired in old age to the Fuchun River. He painted landscape as a livable time: slopes, woods, fishing villages and mist unfold slowly in long scrolls, and the wetness, dryness and tonal gradations of the brush record how long the painter walked in the mountains, not distance on a map.
 - 'Dwelling in the Fuchun Mountains' uses hemp-fibre texture strokes for earthen slopes, loose and thick lines, layered ink. It seeks the 'level distance' rather than towering peaks. The scroll was later burned into two parts, one in the Zhejiang Provincial Museum and one in the National Palace Museum in Taipei.
-- He combined the Southern School tradition of Dong Yuan and Juran with his own feeling, fixing the literati standard that brushwork reveals character, and shaping landscape painting for the Ming and Qing.
+- He observed the scenery of the Fuchun River region all his life; tradition says he sat on the bank with paper and brush, writing down whatever he saw. He joined the Southern School tradition of Dong Yuan and Juran with his own feeling, fixing the literati standard that brushwork reveals character, and shaping landscape painting for the Ming and Qing.
 
-**Note**
+**Context and influence**
 
-Watch the scroll slowly: where does the mountain begin, and where does it stop?
+He is ranked first among the Four Masters of the Yuan. In youth he served as a minor clerk, in middle age he joined the Daoist fold, and in old age he retired to the Fuchun River, observing the scenery of the region all his life; tradition says he sat on the bank with paper and brush and painted whatever scene met his eye. He combined the Southern School tradition of Dong Yuan and Juran with his own feeling and fixed the literati standard of judging character by brushwork. His influence on Ming and Qing landscape painting was immense: Dong Qichang's theory of the Northern and Southern Schools placed him in the orthodox line of the Southern School, and for the next three hundred years no student of landscape could bypass him.
+
+**Representative works**
+
+- Dwelling in the Fuchun Mountains (c. 1350, Zhejiang Provincial Museum and National Palace Museum, Taipei): hemp-fibre texture strokes for earthen slopes, loose and thick lines, layered ink.
+- Nine Peaks and Three Marshes (c. 1340s, museum collections): level-distance composition; mountains not high, water not rapid.
+- Cliffs of Tianchi (Shanghai Museum): layered rocky slopes and pines, recording the wetness, dryness and tonal gradations of the brush.
+
+**Viewing notes**
+
+Watch the scroll slowly: where does the mountain begin, and where does it stop? Read the hemp-fibre strokes: loose and thick lines recording how long the painter walked in the mountains, not distance on a map. Read the level distance: mountains not high, water not rapid, a person can breathe among them — Dwelling in the Fuchun seeks not strange peaks but a time one can live in.
+
+**Sources**
+
+- Zhejiang Provincial Museum and National Palace Museum catalogue records (studies of the joined Fuchun scroll)
+- Huang Gongwang studies (e.g. relevant chapters by James Cahill)
+- General studies of Yuan landscape painting

@@ -136,7 +136,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 A stockbroker turned full-time painter, Gauguin developed Synthetism with Bernard at Pont-Aven: heavy contour, flat colour, compressed space. He went to Tahiti in 1891 and painted local women, myth and his own fantasies. His work is both a turning point in modern painting and a specimen of colonial looking.
 
 The last 3 plates are period references, not works by the subject of this page.
@@ -152,6 +151,26 @@ Tahiti was less an object of research than a screen for desire and myth. His tro
 ### Colonial
 
 He relied on colonial structures to travel, live and find models; the 'primitive' in his work was a European invention. To see Gauguin now is to see both the power of the pictures and the power behind them.
+
+### Representative works
+
+- Where Do We Come From? What Are We? Where Are We Going? (1897, Museum of Fine Arts, Boston): a three-part answer to a Tahitian myth, painted as one picture.
+- The Yellow Christ (1889, Louvre): a Breton landscape set beside Christ; flat colour like stained glass.
+- The Conversation (c. 1891, versions in several collections): a dialogue scene between Tahitian women and colonisers.
+
+### Context and influence
+
+Gauguin's flat colour and compressed space influenced the Fauves and Expressionism. But the 'primitive' in his work was a European invention; to see Gauguin now is to see both the power of the pictures and the colonial power behind them.
+
+### Viewing notes
+
+Read the flat colour: he no longer models volume with light and shade but sets one colour directly beside another, flattening space until the picture resembles stained glass or a poster. Read the imagination: Tahiti was a screen for desire and myth. Read the colonial frame: he relied on colonial structures to travel, live and find models, and the viewer is left in the scene of power.
+
+### Sources
+
+- Museum of Fine Arts Boston, Louvre and Musée d'Orsay catalogue records
+- Gauguin correspondence and documents (e.g. the Tahiti letters)
+- General studies of Post-Impressionism and colonial research
 
 {{figure:gauguin-where-do-we-come-from-1898}}
 

@@ -39,7 +39,26 @@ movement: song-bluegreen
 
 
 ## English
+**Question**
 
-**Summary**
+How does an eighteen-year-old painter draw an empire he never walked?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+A Thousand Li of Rivers and Mountains turns the ridges into glowing minerals with azurite and malachite. It is not a map but an imagined realm: the brighter the colour, the more like a portable empire the dynasty becomes. Wang Ximeng used thick application of mineral pigment and layered washing to make the ridges shine like gems: this glowing is not naturalism but dynastic imagination. According to Cai Jing's colophon at the end of the scroll, Wang Ximeng completed the scroll around the age of eighteen, supported by the court of Emperor Huizong; it is the summit of Northern Song court blue-and-green landscape and Wang Ximeng's only surviving work. The thick application of azurite and malachite makes the ridges shine like gems: not imitation of nature but imagination of the realm. The way the handscroll unfolds lets the realm flow with the scroll, like touring an imagined empire.
+
+**Background**
+
+Northern Song blue-and-green landscape handscroll, colour on silk, Palace Museum, Beijing. Wang Ximeng completed the scroll around the age of eighteen, supported by the court of Emperor Huizong. It is the summit of Northern Song court blue-and-green landscape and his only surviving work.
+
+**Viewing**
+
+The azurite: where is it brightest? The ridges: contour or architecture? The scroll: where can people live?
+
+**Why**
+
+It proves colour can carry an imagination of the realm, not merely look pretty.
+
+**Significance and viewing**
+
+The waters, bridges, villages and fishing hamlets are drawn in extreme detail; the layered mineral pigment still glows after a thousand years. This is the last great victory of the blue-and-green landscape tradition. The way the handscroll unfolds lets the realm flow with the scroll, like touring an imagined empire: the brighter the colour, the more like a portable empire the dynasty becomes.

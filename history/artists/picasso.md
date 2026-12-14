@@ -136,7 +136,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Picasso moved from the Blue and Rose periods to Cubism, then back to classicism, Surrealism and a late freedom of paint. With Braque he broke objects into multiple viewpoints, turning the canvas from a window into a map of simultaneous views.
 
 The last 5 plates are period references, not works by the subject of this page.
@@ -152,6 +151,26 @@ He later used newspaper, wallpaper and found objects in collage, replacing what 
 ### Politics
 
 Guernica shows no bomb, only a screaming mother, a dead horse and a light bulb. Black, white and grey lift the event out of news and make it available to every war.
+
+### Representative works
+
+- Les Demoiselles d'Avignon (1907, Museum of Modern Art): faces painted as masks; the start of Cubism.
+- Guernica (1937, Museo Reina Sofía): no bomb painted directly — only a screaming mother, a dead horse and a light bulb.
+- The Three Musicians (1921, various collections): the return to classicism; volume pressed back into sculpture.
+
+### Context and influence
+
+Picasso is one of the most influential artists of the twentieth century. From sculpture and print to ceramics, he pushed the word 'artist' to its farthest limit.
+
+### Viewing notes
+
+Read the breaking: Cubism paints a face front and profile at once, letting time enter a still picture; the viewer moves between viewpoints. Read the assembly: art need not start from a blank surface; it can be cut from the ready-made world. Read the politics: Guernica paints no bomb, only a screaming mother, a dead horse and a light bulb, so every war can be quoted through it.
+
+### Sources
+
+- Museum of Modern Art New York and Museo Reina Sofía catalogue records
+- Chronological studies of Picasso (e.g. John Richardson's chronology)
+- General studies of modern art
 
 {{figure:auto-27bcc7d5}}
 

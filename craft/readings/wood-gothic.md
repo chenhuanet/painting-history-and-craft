@@ -51,7 +51,7 @@ Why do two farmers stand before a Gothic window?
 
 **Argument**
 
-Wood places a man and woman before an Iowa farmhouse, he with a pitchfork, she in an apron, a pointed Gothic window behind. Their expressions are stiff, shaped by local morality; the Gothic window transplants a European architectural sign into rural America.
+Wood places a man and woman before an Iowa farmhouse, he with a pitchfork, she in an apron, a pointed Gothic window behind. Their expressions are stiff, shaped by local morality; the Gothic window transplants a European architectural sign into rural America. Grant Wood grew up in the American Midwest; the Great Depression silenced the city, and he turned to the people around him and a familiar farmhouse as his setting, painting this work about his home town. The models are said to have been his sister and his dentist, and the picture later became the best-known emblem of American regionalism. The Gothic pointed window transplants a European architectural sign into rural America; the stiff expressions and the three parallel verticals: pitchfork, window frame and figure: answer each other.
 
 **Background**
 
@@ -69,6 +69,11 @@ The painting is less a portrait of farmers than a portrait of a myth about rural
 
 In the Depression Wood painted neighbours against a familiar farmhouse; the name became the label for this rural image.
 
-**Viewing**
+**Notes on viewing**
 
-Three parallel verticals - fork, window frame, figure - turn the people into architecture.
+Three parallel verticals: fork, window frame, figure: turn the people into architecture; the stiff expressions and the straight lines answer each other. American Gothic has become the general name for this kind of rural image; endlessly parodied and quoted, it has itself become a myth about the American self. The painting is more about a myth of rural America than about farmers: the Gothic window transplants a European architectural sign into the countryside.
+
+**Significance and viewing**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+

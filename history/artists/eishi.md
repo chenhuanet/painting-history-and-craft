@@ -53,7 +53,27 @@ title_en: Chōbunsai Eishi
 
 
 ## English
+**Biography**
 
-**Summary**
+- Eishi came from a samurai family and became an ukiyo-e painter known for bijin-ga. His women have elongated figures, drapery that flows like water, and backgrounds of temples, riverbanks, pleasure boats and bridges — figures placed in an Edo space one can move through.
+- Women Resting at the Asagayama Hall and Boat Excursion on the New Sumidagawa Bridge both paint "rest" as a social scene: who is on the boat, who on the shore, who is seen, who is only background. Eishi's line is thinner than Harunobu's and his space more open.
 
-Eishi represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.
+**Context and influence**
+
+Utagawa Eishi (1839–1895) was a late-Edo ukiyo-e painter from a samurai family, a pupil of Utagawa Kuniyoshi. His beauty pictures kept the Edo tradition into the Meiji era, with more open space and thinner line. Ukiyo-e reached Europe in the later nineteenth century and influenced Impressionism and Japonisme; Eishi's work was part of that transmission. His spaces are navigable: the boat moves, the shore recedes, and the figure is placed in moving scenery.
+
+**Representative works**
+
+- Women Resting at the Asayama Hall (c. 1880s, various Tokyo collections): rest painted as a social scene — who is on the boat, who on the shore, clear at a glance.
+- Boat Excursion on the New Sumidagawa Bridge (1890s, various Tokyo collections): the new bridge and the excursion boats; Edo space extending into the modern city.
+- Bijin-ga series (c. 1870s–80s, museums and private collections): elongated figures and flowing drapery, thinner line than Harunobu's.
+
+**Viewing notes**
+
+Watch the shore and the boat: who moves and who is fixed? In Boat Excursion on the New Sumidagawa Bridge note that the figures are placed in a navigable Edo space — who is on the boat, who on the shore, who is seen, who is only background. "Rest" is painted as a social scene. Watch the drapery: lines flowing like water join the body to the landscape.
+
+**Sources**
+
+- Tokyo ukiyo-e collections (the Hashimoto Rinsen old collection, etc.) and catalogue records
+- Studies of late-Edo and early-Meiji ukiyo-e
+- General studies of Japonisme and ukiyo-e

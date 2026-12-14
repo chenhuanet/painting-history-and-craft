@@ -177,7 +177,6 @@ updated: 2026-11-28
 ---
 
 ## English
-
 Van Eyck's name is tied to one sentence: "he invented oil painting." The sentence is inaccurate, but not baseless.
 
 Oil had been used as a binder before him. His contribution was not invention but extremity: pigment ground in oil, applied in thin translucent layers, left to dry, then glazed again. The surface shows almost no brushwork, and light seems to come from inside the colour, as if skin had blood beneath it.

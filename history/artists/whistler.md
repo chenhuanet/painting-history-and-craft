@@ -50,13 +50,28 @@ title_en: James McNeill Whistler
 
 
 ## English
-
 **Biography**
 
 - Whistler was American who worked long in London. He opposed treating painting as story or moral lesson, arguing for 'art for art's sake' and naming pictures with musical terms: concertos, nocturnes, arrangements.
 - 'Arrangement in Grey and Black: The Painter's Mother' paints the mother in profile, grey, black and white arranged like a bass piece; 'Charing Cross Bridge' uses lithographic fine line to cut bridge, river and mist into planes. Whistler's abstraction is not removing the object but making the object obey tone.
-- He became famous when the 'Arrangement' was shown in rooms hung with black borders, and won a celebrated lawsuit against critic Ruskin. He brought Japanese print flatness and Oriental decoration into European painting; his tonal priority led directly to twentieth-century abstraction, holding that a picture should act on the senses like music.
+- He became famous when the 'Arrangement' was shown in rooms hung with black borders, and won a celebrated lawsuit against the critic Ruskin. He brought Japanese print flatness and Oriental decoration into European painting; his tonal priority led directly to twentieth-century abstraction. He held that a picture should act on the senses like music rather than tell a story.
 
-**Note**
+**Context and influence**
 
-Read the wall and curtain: why are they as important as the face?
+Whistler was American and worked long in London. He opposed treating painting as story or moral lesson and argued for 'art for art's sake', naming his pictures with musical terms: concertos, nocturnes, arrangements. The Arrangement in Grey and Black became famous when it was exhibited in a room hung with black borders, and he also fought a celebrated lawsuit with the critic Ruskin and won. He brought the flat composition of Japanese ukiyo-e and Oriental decoration into European painting; his tonal-priority argument led directly to twentieth-century abstraction — he held that a picture should act on the senses like music first, rather than tell a story.
+
+**Representative works**
+
+- Arrangement in Grey and Black: The Painter's Mother (1871, Detroit Institute of Arts): the mother in profile; grey, black and white arranged like a bass piece.
+- Charing Cross Bridge (lithograph, c. 1871, various collections): fine line cutting bridge, river and mist into planes.
+- The Studio of the Artist (c. 1872, Musée d'Orsay): room and window painted as a tonal structure.
+
+**Viewing notes**
+
+Read the wall and curtain: why are they as important as the face? Whistler's abstraction is not removing the object but making the object obey tone. Read the lithographs: Charing Cross Bridge uses fine line to cut bridge, river and mist into planes; the object is pressed into an exercise in tone.
+
+**Sources**
+
+- Detroit Institute of Arts and Musée d'Orsay catalogue records
+- Whistler correspondence and studies (e.g. the 'Apple Orchard' letters)
+- General studies of nineteenth-century painting

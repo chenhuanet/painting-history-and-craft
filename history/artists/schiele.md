@@ -49,13 +49,28 @@ title_en: Egon Schiele
 
 
 ## English
-
 **Biography**
 
 - Egon Schiele was a Viennese Expressionist painter and a pupil of Gustav Klimt. He painted self-portraits, nudes and portraits, bodies elongated and twisted, lines as if scraped across the paper; his pictures were often prosecuted for morality, and seem fragile for being so direct.
 - 'Self-Portrait with Chinese Lantern Plants' sets face, hands and plants in a very narrow frame, eyes staring at the viewer while the shoulders shrink. Schiele is not showing the 'self'; he is exposing a body that is trembling.
-- He studied at the Vienna Academy, early under Klimt and Art Nouveau before turning more neurotic and direct. His life was short; he died of the Spanish flu at twenty-nine, and was repeatedly tried for obscenity. He painted lust, illness and anxiety directly into the nude.
+- He studied at the Vienna Academy, early under Klimt and Art Nouveau before turning more neurotic and direct. His life was short; he died of the Spanish flu at twenty-nine, and was repeatedly tried for obscenity. He painted lust, illness and anxiety directly into the nude, becoming a representative of twentieth-century psychological portraiture; the tension of his line remains a signature of Expressionism.
 
-**Note**
+**Context and influence**
 
-Read the hands and shoulders: is the body defending, or approaching?
+Schiele was a Viennese Expressionist painter and a pupil of Gustav Klimt. He studied at the Vienna Academy of Fine Arts, early under Klimt and the Art Nouveau movement, before turning to a more neurotic and direct expression. He painted self-portraits, nudes and portraits — bodies elongated and twisted, lines as if scraped across the paper; his pictures were often prosecuted by the moral police, and seem fragile for being so direct. His life was short: he died of the Spanish flu at twenty-nine and was tried repeatedly during his life for 'outraging public decency'. He painted lust, illness and anxiety directly into the nude and became a representative of twentieth-century psychological portraiture; the tension of his line remains a mark of Expressionism to this day.
+
+**Representative works**
+
+- Self-Portrait with Chinese Lantern Plants (c. 1910, various collections): face, hands and plants in a very narrow frame; the eyes stare at the viewer.
+- Two Women (c. 1915, Belvedere): two bodies entangled, lines as if scraped across the paper.
+- The Family (1917–18, Belvedere): a self-portrait-like family group; anxiety painted as structure.
+
+**Viewing notes**
+
+Read the hands and shoulders: is the body defending, or approaching? In Self-Portrait with Chinese Lantern Plants the eyes stare directly at the viewer while the shoulders shrink — Schiele is not showing the 'self'; he is exposing a body that is trembling. Read the line: the tension as if scraped across the paper is his direct translation of anxiety.
+
+**Sources**
+
+- Belvedere, Vienna and Leopold Museum catalogue records
+- Schiele biography and literature (e.g. the chronicle by Jane Kallir)
+- General studies of Viennese Expressionism

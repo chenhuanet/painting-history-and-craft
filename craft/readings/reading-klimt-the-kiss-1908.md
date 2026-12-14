@@ -55,7 +55,7 @@ Why do two people become one pattern?
 
 **Argument**
 
-Klimt wraps an embracing couple in gold, flower carpet and geometric pattern until the body almost disappears into decoration. Decoration does not hide the body; it turns the body into a surface one could touch.
+Klimt wraps an embracing couple in gold, flower carpet and geometric pattern until the body almost disappears into decoration. Decoration does not hide the body; it turns the body into a surface one could touch. Klimt's gold came from the Byzantine mosaics he saw on an early visit to Ravenna: hetransplanted that church craft into portrait and allegory and made it his signature. The composition of the Kiss is a relief covered in gold leaf: the man's straight lines and hard angles enclose the woman's circles and flowers, and gender and protection are translated into pattern. The flower carpet and the ground behind are simplified into decorative planes; the two figures are wrapped into one piece of fabric, face and hands the only exposed skin. The painting was completed around 1908, at the peak of the Vienna Secession and fin-de-siècle mood, and later became one of the most reproduced, imitated and commercialised works of art.
 
 **Background**
 
@@ -63,9 +63,7 @@ Oil on canvas, 1908, held by the Belvedere, Vienna. Klimt was central to the Vie
 
 **Viewing**
 
-- Read the faces: who kisses whom?
-- Then read gold: does it bring the body closer or push it away?
-- Finally read pattern: what is cloth, what is ground?
+The faces: who kisses whom? The gold: does it bring the body closer or push it away? The pattern: what is cloth, what is ground?
 
 **Why**
 
@@ -75,6 +73,6 @@ It makes decoration a language of feeling rather than simple glitter.
 
 Byzantine mosaics seen in Ravenna became his source for gold leaf, ported into portrait and allegory as his signature.
 
-**Viewing**
+**Significance and viewing**
 
-Distinguish the patterns: his straight lines and hard angles, her circles and flowers.
+Distinguish the patterns: his straight lines and hard angles, her circles and flowers: the decoration itself speaks of gender and protection. The Kiss is the best-known image of the Vienna Secession, much copied and imitated at the time and entering decoration and everyday objects. Gold leaf wraps the two into one block; face and hands are the only exposed skin: look first at the hands, then at her closed eyes.

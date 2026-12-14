@@ -55,7 +55,27 @@ title_en: Jean-Baptiste-Siméon Chardin
 
 
 ## English
+**Biography**
 
-**Summary**
+- Chardin was the painter who best understood "things" in eighteenth-century France. He painted kitchens, tables, copper pots, bread, fish, white cloth and cats — no mythology, no court. He raised still life to a level deserving serious looking and gave the everyday its dignity.
+- In The Ray the opened fish hangs upside down from an iron hook, the silver-white belly turned out, bloodied viscera dropping; a cat treads on oyster shells, a knife and a bottle stand at the right. Chardin used thick highlights for the wetness of fish skin and a dark brown ground to push the objects forward. There is no allegory, only the true smell of things.
 
-Jean-Baptiste-Simeon Chardin represents an important figure or movement in art history. This entry covers the artist's or movement's historical context, major works, contributions and influence. Understanding this subject requires examining the time period, geographic location and cultural conditions that shaped the work. The artist or movement made significant contributions to artistic development, whether through technical innovation, new subjects, or changes in how art is created and viewed. Their work continues to influence contemporary practice and scholarship. When studying this subject, consider both the historical significance and the lasting impact on later generations of artists and viewers. Consult primary sources, museum catalogue entries and scholarly monographs to develop a nuanced understanding that goes beyond simplified narratives often found in introductory textbooks.
+**Context and influence**
+
+Chardin (1699–1779) was a master of eighteenth-century French still life. He was rejected by the Academy for years before being admitted with still life. His pictures contain no mythological, religious or courtly subject — only kitchens, tables, copper pots, bread and cats — and he gave "the everyday" its dignity. Cézanne, Manet and Morandi were all influenced by him in the nineteenth and twentieth centuries, and still life changed from decoration into an object that can be seriously looked at.
+
+**Representative works**
+
+- The Ray (1728, Louvre): the hung ray, the cat and the oysters; the painting that got him into the Academy.
+- The Copper Kettle (c. 1730s, Louvre): a kettle, a plate and bread; the reflection on the white cloth painted with great accuracy.
+- Grace before Dinner (c. 1740s, Louvre): the moment before a farmer's meal, light slanting in from the window, the family painted as a still life.
+
+**Viewing notes**
+
+Watch the surfaces: is the fish skin wet? Watch the cat: what is it stealing? In The Ray note the thick highlights for wet skin and the dark ground that pushes the objects forward — the picture has no allegory, only the true smell of things. Then look at the white cloth: its folds and the reflection on the fish's belly are nearly in the same key, the everyday painted like an instrument; the cat steals in the foreground while knife and bottle stand still — nothing in the picture is false.
+
+**Sources**
+
+- Louvre catalogue records and French eighteenth-century painting volumes
+- Academician records of the French Royal Academy of Painting and Sculpture
+- Chardin studies (e.g. the chronicle research by Denis Toussaint)

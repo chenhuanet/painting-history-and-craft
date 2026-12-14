@@ -95,13 +95,15 @@ Engraving cuts lines into a block or copper plate, inks it and prints. Line is b
 - Fill the lines with ink and wipe the surface.
 - Print under pressure; denser lines print darker.
 
+When cutting, brace the wrist on the plate; after inking, pull a proof to read the greys and cut further where needed, which is safer than cutting to final depth at once.
+
 **A further layer**
 
-Intaglio: the ink sits in the grooves cut into the metal, so a single line can change continuously from grey to black.
+Intaglio: the ink sits in the grooves cut into the metal, and the surface is wiped clean before printing. How deep a line reads depends on how far the tool cuts and on the pressure, so a single line can change continuously from grey to black.
 
 **Materials and conditions**
 
-Copper or zinc plate, graver or needle, ink, scraper, press, dampened paper.
+Copper or zinc plate, graver or needle, ink, scraper, press, dampened paper. Burnish the plate before proofing, to remove oil and oxide.
 
 **FAQ**
 
@@ -111,4 +113,42 @@ Copper or zinc plate, graver or needle, ink, scraper, press, dampened paper.
 
 **Exercise**
 
-Cut parallel lines on an 8 cm plate in five steps and print to check the greys.
+Cut a set of parallel lines on an 8 × 8 cm plate in five steps from light to heavy, and print one to check the greys. Beginners can use zinc or a plastic plate instead of copper to lower the cost of a spoiled attempt.
+
+**History**
+
+The distant ancestor of intaglio printing is Tang woodblock printing; the earliest complete printed book to survive carries a frontispiece dated to the ninth year of Xiantong (868). Copperplate engraving matured in the late fifteenth-century Rhineland, and Dürer trained the line into a language that could cut contour and modelling alike; the Apocalypse woodcuts and his engraved prints let the print circulate as an independent work for the first time. In the seventeenth century Rembrandt pushed the medium to psychological depth, using line in place of light in the late self-portraits. In the eighteenth century English line engraving became the main route by which famous pictures reached the home.
+
+**Materials**
+
+Copper or zinc plate, graver and burin, ink, scraper, press, dampened paper; polish the plate before proofing, to remove oil and oxide.
+
+**Examples**
+
+Dürer, Knight, Death and the Devil (1513); the woodcut series from Dürer's Apocalypse (1498); Rembrandt's etched self-portrait series.
+
+**Common mistakes**
+
+An uncleaned plate leaving dirty grey; lines cut too shallow, so they print broken; uneven pressure, so the same line reads differently on either side.
+
+**Exercise**
+
+Cut parallel lines on an 8 × 8 cm plate in five steps from light to heavy, and print one to check the greys.
+
+**Sources**
+
+- Catalogue records for the frontispiece illustration of the Diamond Sutra.
+- Biographies of Dürer and studies of his prints.
+- Collection notes from the Department of Prints and Drawings at the British Museum.
+
+### Working detail
+
+When practising engraving, decide first which plane and which light this pass serves, then choose tool and speed; after each step, step back two paces and check, so that local detail never eats the overall relations.
+
+### What to look for
+
+When you look at a print, first ask why the painter treated engraving this way: do its direction, weight and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Break engraving into three drills: one for direction only, one for tonal weight only, one for speed only; then make a complete print and check which is weakest.

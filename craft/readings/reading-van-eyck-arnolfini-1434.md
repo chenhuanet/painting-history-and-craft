@@ -41,7 +41,26 @@ movement: northern-renaissance
 
 
 ## English
+**Question**
 
-**Summary**
+How does a wedding portrait become a contract?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+The mirror reflects the room and two invisible witnesses; the dog stands for fidelity, the candle for divine presence, the shoes taken off for holy ground. Van Eyck paints a wedding as a document: the material details are not decoration but double evidence of law and faith. The painting is a representative of the sanctification of the everyday: every object testifies and every ray of light bears witness. The formal name is the Arnolfini Portrait; the figures are usually taken to be the Italian merchant Giovanni Arnolfini and his wife. The mirror reflects the room and two invisible witnesses: the dog for fidelity, the candle for divine presence, the removed shoes for holy ground. Van Eyck was the perfecter of oil technique; he painted material detail as double evidence of law and faith: every object testifies and every ray of light bears witness.
+
+**Background**
+
+Oil on panel, 1434, National Gallery, London. The figures are usually taken to be the Italian merchant Giovanni Arnolfini and his wife. Van Eyck was the core of the Netherlandish school and the perfecter of oil technique.
+
+**Viewing**
+
+Find the mirror first: whom does it reflect? Then the shoes: why taken off? Finally the hands: shaking hands or swearing an oath?
+
+**Why**
+
+It turns material detail into double evidence of law and faith.
+
+**Significance and viewing**
+
+Note: the mirror reflects the room and two invisible witnesses, perhaps Van Eyck himself and another; the dog for fidelity, the candle for divine presence, the removed shoes for holy ground: you are standing on holy ground. Van Eyck painted a wedding as a contract; every detail is evidence. The signature and date at the lower right are also painted into the context of the mirror. Are the hands shaking hands or swearing an oath? The question has no single answer to this day.

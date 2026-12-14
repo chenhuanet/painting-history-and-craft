@@ -51,13 +51,28 @@ title_en: José Guadalupe Posada
 
 
 ## English
-
 **Biography**
 
 - José Guadalupe Posada was Mexico's most important modern printmaker and illustrator, working for cheap prints, newspapers, broadsides and children's books. He painted skeletons, politicians, criminals, disasters and daily news, with rough line and strong black-and-white, images legible at a glance on the street.
 - 'Calavera Catrina' turns death into a fashionable woman in a hat and feathers; 'Jesús Negrete' renders real crime as a sensation serial; 'The Frivolous Frogs' uses animals to satirise humans. Posada's modernity lies not in avant-gardism but in how images are reproduced, spread and consumed.
-- His career peaked around the Mexican Revolution of the 1910s, when printing let cheap images flood the market. He joined European satirical tradition with local skull cults, shaping the national figure of La Catrina.
+- His career peaked around the Mexican Revolution of the 1910s, when printing let cheap images flood the market. He joined European satirical tradition with local skull cults, shaping the national figure of La Catrina. His images are the visual language of the early mass-media age and the pictorial basis of Mexican national identity.
 
-**Note**
+**Context and influence**
 
-Read the blacks: which block is blackest? What does it want you to see first?
+Posada was Mexico's most important modern printmaker and illustrator, working for cheap prints, newspapers, broadsides and children's books. He painted skeletons, politicians, criminals, disasters and daily news, with rough lines and strong black and white, his images readable at a glance on the street. His career peaked around the Mexican Revolution of the 1910s, when printing technology let cheap images flood the market. He joined the European satirical print tradition with local skull worship and shaped the national figure of La Catrina. His images are the visual language of the early mass-media era and also the pictorial foundation of Mexican national identity.
+
+**Representative works**
+
+- Calavera Catrina (c. 1910s, various Mexico City collections): death turned into a fashionable woman in a hat and feathers.
+- Jesús Negrete (c. 1910, broadside): real crime painted as a sensation serial.
+- The Frivolous Frogs (1910s, museum collections): news illustration satirising humans with animals.
+
+**Viewing notes**
+
+Read the blacks: which block is blackest? What does it want you to see first? Posada's modernity lies not in avant-gardism but in how images are reproduced, spread and consumed — the skeleton is not decoration but the sign of death being democratised.
+
+**Sources**
+
+- Mexico City print and illustration collection records
+- Posada studies (e.g. the biography by Andrés Henestrosa)
+- Image history of the Mexican Revolution

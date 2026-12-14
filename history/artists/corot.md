@@ -135,7 +135,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Corot travelled between France and Italy, painting Roman ruins, French woods and Venice. His silver-grey tones and soft touch influenced the Impressionists; late in life he also painted young women reading or playing music, quiet to the point of absence.
 
 The last 5 plates are period references, not works by the subject of this page.
@@ -151,6 +150,26 @@ He did not always finish on site but took sketches back to the studio. Memory re
 ### Figures
 
 The late figure paintings have no story, only reading, reverie, hands on an instrument. They are not portraits but the state of quiet itself.
+
+### Representative works
+
+- Souvenir de Mortefontaine (1864, Musée d'Orsay, Paris): a lakeside morning; tree shadows and light painted as a silver-grey breath.
+- The Bridge at Narni (c. 1826, Louvre): Italian ruins and bridge arches; a typical example of composition organised by memory.
+- Venice: The Giudecca (c. 1880, Louvre): a late waterscape where light matters more than colour.
+
+### Context and influence
+
+Corot first studied painting in Paris and made two long sketching trips to Italy, turning ancient ruins and the Alban Hills into landscape as remembered. He earned his living during his lifetime with drawings and watercolours, while his oils stayed quiet. His silver-grey tones and soft touch were inherited by the Impressionists — Monet and Pissarro both learned his mist — and his late figure paintings were later prized again by the Symbolists.
+
+### Viewing notes
+
+Read his trees: the edges stay soft, wrapped in air; the distant hills are not backdrop but a layer of breath. Landscape therefore seems to breathe rather than be cut out by a lens.
+
+### Sources
+
+- Musée d'Orsay and Louvre catalogue records
+- Editions of Corot's correspondence and notebooks
+- General studies of nineteenth-century French landscape painting
 
 {{figure:goya-saturn-1820}}
 

@@ -50,13 +50,28 @@ title_en: Leonardo da Vinci
 
 
 ## English
-
 **Biography**
 
 - Leonardo da Vinci was a painter, anatomist, engineer and obsessive notebook-keeper. He believed painting was a method of studying nature: how light falls on a face, how water flows, how muscles pull the fingers. His sfumato lets outlines vanish into the air, so figures seem to emerge from the background.
 - 'The Last Supper' divides the twelve apostles into four groups, each gesture rippling outward from Christ's words; in the 'Mona Lisa' the horizon lines differ left and right, so the smile stays forever halfway. Leonardo gives not answers but a puzzle to view repeatedly.
 - His thousands of notebook pages record anatomy, optics and mechanics in mirror-writing, treating observation and drawing as a way of knowing the world. Sfumato abandons sharp edges for thin translucent layers, reshaping the Renaissance face.
 
-**Note**
+**Context and influence**
 
-Read the edges: are they dissolving? Read the smile: why can it never settle?
+Leonardo was a painter, anatomist, engineer and notebook-keeper who believed painting was a method of studying nature: how light falls on a face, how water flows, how muscles pull the fingers. His thousands of surviving notebook pages record a great deal of research into anatomy, optics and mechanics in mirror-writing, treating observation and drawing as a way of knowing the world. Sfumato made him abandon sharp edges and transition through extremely thin translucent layers; this 'contour in the air' reshaped the face of Renaissance portraiture, with influence reaching from Raphael down to later portrait traditions.
+
+**Representative works**
+
+- Mona Lisa (c. 1503–19, Louvre): the horizon lines of the background differ left and right, so the smile stays forever halfway.
+- The Last Supper (1495–98, Santa Maria delle Grazie, Milan): the twelve apostles divided into four groups, gestures rippling outward from Christ's words.
+- Virgin of the Rocks (c. 1483–86, Louvre): sfumato lets contours vanish into the air; figures seem to emerge from the background.
+
+**Viewing notes**
+
+Read the edges: are they dissolving? Read the smile: why can it never settle? In The Last Supper every group's gestures spread from the centre like ripples; in the Mona Lisa the horizon lines of the background differ left and right — Leonardo wanted not precision but a puzzle that can be looked at again and again.
+
+**Sources**
+
+- Louvre and Santa Maria delle Grazie, Milan catalogue records
+- Editions of Leonardo's notebooks (e.g. the manuscripts collections of Leonardo da Vinci)
+- General studies of the Renaissance

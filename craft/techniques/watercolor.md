@@ -102,13 +102,15 @@ Watercolour uses transparent pigment and water; the white of the paper is the br
 - Work from light to dark, layer by layer.
 - Join colours wet-in-wet so edges fuse naturally.
 
+Start from the brightest passage: the first pass is nearly water alone, colour comes in the second, and with each pass less water and more pigment.
+
 **Notes**
 
 No Turner watercolour is in this collection; the thin colour layers of *The Fighting Temeraire* can serve as a 'watercolour way of seeing'.
 
 **A further layer**
 
-The white comes from the paper, not pigment; the more transparent the colour, the more the paper's reflection passes through.
+The white comes from the paper, not pigment; the more transparent the colour, the more the paper's reflection passes through. Once you keep covering, the surface fills up and the picture loses its glow.
 
 **Materials and conditions**
 
@@ -123,3 +125,45 @@ Watercolour, soft brush, cotton paper, clean water, palette; the paper's weight 
 **Exercise**
 
 Paint a gradient from dark to light using only dilution, no white, and watch the paper white become the brightest layer.
+
+**History**
+
+Watercolour began in tinting manuscripts and making topographical maps, and late eighteenth-century Britain raised it to an independent medium: Turner and Gainsborough painted light and air into the reflection of the paper, and in the nineteenth century the English watercolour societies sent it into the salon. Japanese hansetsu watercolour and American watercolour of the twentieth century each grew a local tradition. It has always been the medium of open air and of the moment.
+
+**Materials**
+
+Watercolour, soft brush, cotton paper, clean water, palette; the paper's weight and absorbency decide how often it can be revised.
+
+**Examples**
+
+Turner, *The Fighting Temeraire*; Gainsborough's watercolour landscapes; Japanese hansetsu watercolour.
+
+**Common mistakes**
+
+Repeated rubbing, which raises the surface and greys the colour; whitening with pigment instead of reserving paper; too much water in wet work, losing the shape.
+
+**Exercise**
+
+Paint a gradient from dark to light with dilution only, no white, and watch paper white become the brightest layer.
+
+**Sources**
+
+- Museum plates of Turner's watercolours.
+- Historical records of the English watercolour societies.
+- Material analysis of watercolour paper and paint.
+
+### Working detail
+
+When practising watercolour, decide which passage and which light each pass serves, then choose brush and speed; after each step, step back two paces and check, so local detail never eats the whole.
+
+### What to look for
+
+Ask why the painter treated watercolour this way: do direction, weight and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Three drills: one for direction only, one for tonal weight only, one for speed only; then a complete picture, and check which is weakest.
+
+### Method reminder
+
+Do not try to master it all at once: watch one variable at a time, and only add the next once that one is steady. Looking at the whole from a distance matters more than touching up an edge.

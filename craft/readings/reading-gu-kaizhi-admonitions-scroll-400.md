@@ -39,7 +39,26 @@ movement: song-landscape
 
 
 ## English
+**Question**
 
-**Summary**
+How does one line make an ethical judgement for the text?
 
-This reading page provides detailed analysis and practical guidance for viewing a specific artwork in depth. The content includes the central question, main argument, historical background, viewing suggestions and broader significance within art history. Understanding the work requires examining both its formal qualities and its historical context, including the conditions of its making and original reception. The analysis helps viewers develop their own observation skills and critical thinking about visual art. When approaching the artwork, follow the suggested viewing sequence and consider the questions posed at each stage. The goal is to develop a deeper appreciation of the work and its place in art history. Engage with the analysis critically, testing its claims against what you see with your own eyes, and remain open to interpretations that may differ from the one presented here as you build your own visual judgment over time.
+**Argument**
+
+The Admonitions Scroll is not illustration: it breaks Zhang Hua's admonitions into twelve segments of bodily action. Who lowers the head, who turns sideways, who hides a hand in the sleeve: the line executes the rules for the text. Gu Kaizhi's high-ancient gossamer thread drawing is fine and even, making every stroke like an ethical judgement: not drawing a story but drawing the rules. The text of the Admonitions Scroll was written by Zhang Hua of the Western Jin for court women, and the painting translates each segment into a group of bodily actions. What survives is a Tang copy, in colour on silk. Its line is described as high-ancient gossamer thread: fine and even, almost without variation in thickness, yet carrying moral weight. Picture and text alternate like a bound table of virtues.
+
+**Background**
+
+The surviving work is a Tang copy, colour on silk, British Museum. The original is attributed to Gu Kaizhi of the Eastern Jin; the text is Zhang Hua's admonition for court women. This painting is a representative of early Chinese narrative painting and an important image for the study of ancient female ethics.
+
+**Viewing**
+
+The eyes: who looks at whom, who dares not look? The sleeves: is the hand hidden inside or outside? The line: where does it break and where rejoin?
+
+**Why**
+
+It turns morality into visible bodily posture instead of abstract dogma.
+
+**Significance and viewing**
+
+Note the eyes: in early narrative painting the gaze is the coordinate of relations, and the line itself is the executor of ethical judgement. Gu Kaizhi's line is not describing form but executing rules: every stroke is an ethical judgement. The line in the picture is not neutral: fine and even, it carries moral weight.

@@ -50,13 +50,28 @@ title_en: Vincent van Gogh
 
 
 ## English
-
 **Biography**
 
 - Van Gogh painted for only ten years yet changed the direction of painting. He used impasto, swirling strokes and pure colour to paint emotion directly into the picture: wheat fields burn, night skies flow, and the yellow of sunflowers is thick enough to cast shadow.
 - In 'The Starry Night' the stars have burning haloes, the cypress like black flame, the village sleeping quietly below. Van Gogh does not paint the night sky but 'the me who sees the night sky'. His letters matter as much as his paintings: they show every stroke was thought through.
-- He first painted peasants in the Netherlands, then Impressionism and pointillism in Paris, finally finding his style in Arles in the south of France. He sold little in life, supported by his brother Theo, and after conflict with Gauguin took his own life in his thirties, yet profoundly influenced Expressionism after death.
+- He first painted peasants in the Netherlands (The Potato Eaters), then Impressionism and pointillism in Paris, finally finding his style in Arles in the south of France. He sold only one or two paintings in his life and lived on his brother Theo's support. His cohabitation with Gauguin at Arles ended in conflict; he took his own life by the Oise and died in his thirties, yet profoundly influenced Expressionism after death — the Fauves and German Expressionism both borrowed fire from his impasto and pure colour.
 
-**Note**
+**Context and influence**
 
-Read the strokes: are they swirling? Read the yellow: why does it seem to glow?
+Van Gogh first painted peasants in the Netherlands (The Potato Eaters), then encountered Impressionism and pointillism in Paris, and finally formed his own style at Arles in the south of France. He sold only one or two paintings in his lifetime and relied on the financial support of his brother Theo. His cohabitation with Gauguin at Arles ended in conflict; he finally took his own life by the Oise and died in his thirties, yet profoundly influenced Expressionism after death — the Fauves and German Expressionism both borrowed fire from his impasto and pure colour. His letters matter as much as his paintings: they let us know that every stroke was thought through.
+
+**Representative works**
+
+- The Starry Night (1889, Museum of Modern Art, New York): stars with burning haloes, the cypress like black flame.
+- Sunflowers series (1888–89, National Gallery, London, Museum of Modern Art and others): yellow thick enough to cast shadow.
+- The Night Café (1888, Yale University Art Gallery): lamp light painting the room into a clash of blood-red and lemon-yellow.
+
+**Viewing notes**
+
+Read the strokes: are they swirling? Read the yellow: why does it seem to glow? In The Starry Night Van Gogh does not paint the night sky but 'the me who sees the night sky'. Read the impasto: paint piled thick enough to cast shadow, emotion painted directly into the picture — wheat fields burn, night skies flow; this is the starting point of Expressionism.
+
+**Sources**
+
+- Museum of Modern Art, New York and National Gallery, London catalogue records
+- Van Gogh's letters (e.g. 'Dear Theo')
+- General studies of Expressionism

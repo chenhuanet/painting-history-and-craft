@@ -51,7 +51,7 @@ Why are the sunflowers painted almost entirely in yellow?
 
 **Argument**
 
-Van Gogh keeps petals, centres, table and background within yellow-orange, separating them through impasto and touches of green-blue. Some flowers open, some seed, some droop; yellow is not simple joy but the brightest state before decay.
+Van Gogh keeps petals, centres, table and background within yellow-orange, separating them through impasto and touches of green-blue. Some flowers open, some seed, some droop; yellow is not simple joy but the brightest state before decay. The Sunflowers series was painted for Gauguin's arrival and to decorate the Yellow House at Arles: the same batch of yellow expresses welcome and unease. He discussed the flowers repeatedly in his letters; for him yellow was at once the southern sun and an almost scorching promise. In the picture some flowers are at full bloom, some have seeded, some keep only drooping heads: the whole vase is a complete life cycle, not a decoration. The thick paint makes the petals as if scorched by sunlight; the yellows of the table and background interlock, separated only by touches of green and blue.
 
 **Background**
 
@@ -69,6 +69,11 @@ The painting uses a single hue to measure time, not to celebrate a colour.
 
 The series decorated the Yellow House for Gauguin; letters call yellow the southern sun and an almost scorching promise.
 
-**Viewing**
+**Notes on viewing**
 
-Count the states: open, seeded, drooping - a whole life cycle, not decoration.
+Count the states: open, seeded, drooping: a whole life cycle, not decoration. The Sunflowers is one of the most recognisable still lifes in the world. The thick paint makes the petals as if scorched by sunlight; yellow for him was both the southern sun and an almost scorching promise. Yellow here is not simple joy but the brightest state before decay.
+
+**Significance and viewing**
+
+Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
+

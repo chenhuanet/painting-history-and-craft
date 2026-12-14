@@ -51,7 +51,7 @@ Why is a nude looking back more offensive than nudity itself?
 
 **Argument**
 
-Manet's Olympia lies flat but turns her face to the viewer without lowering her eyes. Flowers, a black cat and a Black maid turn the picture into a transaction: the body is displayed and priced, and the viewer is no longer a safe voyeur but a party to the exchange.
+Manet's Olympia lies flat but turns her face to the viewer without lowering her eyes. Flowers, a black cat and a Black maid turn the picture into a transaction: the body is displayed and priced, and the viewer is no longer a safe voyeur but a party to the exchange. The composition borrows directly from Titian's Venus of Urbino, but Manet replaces Venus's languor with a direct gaze: she looks out of the painting as if she knew someone was paying. The arched-back cat, the flowers brought by the maid and the dark figure in the background together organize the picture as a scene of exchange. Flat blacks against large whites flatten the modelling deliberately: that is the technical root of academic anger. The Salon showed it in 1865 and massive mockery followed; in the controversy Manet completed his turn from classical training to modern language.
 
 **Background**
 
@@ -67,8 +67,8 @@ The scandal is not the body but the refusal to pretend that looking is disintere
 
 **Creative context**
 
-The Titian composition is moved into a modern Paris bedroom; the 1865 Salon scandal fixed its fame.
+The Titian composition is moved into a modern Paris bedroom; the maid, the Black attendant and the flower-bringer make the picture a visible transaction. The 1865 Salon scandal fixed its fame.
 
-**Viewing**
+**Significance and viewing**
 
-The maid is the only one who receives the gift; her presence pulls the body from myth back to price.
+The maid is the only one who receives the gift; her presence pulls the body from myth back to price. Regarded today as one of the representative works of modern painting: the scandal lies not in the body but in the refusal to pretend that looking is disinterested.

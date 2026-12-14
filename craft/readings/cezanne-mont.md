@@ -51,7 +51,7 @@ Why paint the same mountain dozens of times?
 
 **Argument**
 
-Cézanne presses mountain, sky and foreground onto one plane with parallel strokes; contour no longer closes, and the mountain seems built from many small facets. Repetition is not copying but recalibrating the distance between eye and object each time.
+Cézanne presses mountain, sky and foreground onto one plane with parallel strokes; contour no longer closes, and the mountain seems built from many small facets. Repetition is not copying but recalibrating the distance between eye and object each time. In his reception history, the series was almost entirely misunderstood at the time: critics read the colour patches as unfinished and dealers could barely place them. Yet the twentieth-century avant-garde read their way out of exactly these "unfaithful" works: if the body can be decomposed into facets, representation need not obey imitation. In his late years, with failing health and finances, Cézanne kept working at a fixed position; this near-scientific patience made Mont Sainte-Victoire the most important motif sample of modern painting: repetition is not laziness but approach.
 
 **Background**
 
@@ -63,12 +63,12 @@ The strokes: description or construction? The sky: why the same touch as the mou
 
 **Why**
 
-The series does not accumulate a final likeness; it exposes how seeing is built stroke by stroke.
+The series does not accumulate a final likeness; it exposes how seeing is built stroke by stroke. Set the mountains side by side and the direction of the strokes hardly changes: slanting, flat, layer on layer, with mountain and sky in the same touch, pressing both onto one plane.
 
 **Background**
 
-Dozens of versions span his later career; repetition approaches the structure, not a single moment.
+Cézanne painted Mont Sainte-Victoire from his youth; dozens of versions span his later career. He approached the structure of the object through repetition, not a single moment of the landscape.
 
-**Viewing**
+**Significance and viewing**
 
-Ask what each stroke builds, not whether it resembles.
+These mountains are seen as one important source of twentieth-century painting: the body decomposed into facets directly influenced later Cubism. Ask what each stroke builds, not whether it resembles. The series is not copying but an experiment lasting decades, proving that seeing itself can be built stroke by stroke.

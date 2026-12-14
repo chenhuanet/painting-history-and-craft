@@ -136,7 +136,6 @@ updated: '2026-12-01'
 
 
 ## English
-
 Eakins taught in Philadelphia, insisting on anatomy, perspective and life drawing. He painted rowers, doctors and city workers and used photography as research; disputes over mixed life classes cost him his teaching post.
 
 The last 5 plates are period references, not works by the subject of this page.
@@ -152,6 +151,26 @@ He insisted on nudes and dissection because muscle under clothes does not lie. T
 ### Photography
 
 He used photographs to study horses, poses and perspective, then translated them into oil. Photography was a tool, not an end; the picture was still finished by hand and measurement.
+
+### Representative works
+
+- The Gross Clinic (1875, Jefferson Medical College, Philadelphia / Penn collection): blood, instruments and onlookers on the operating stage together.
+- The Champion (Max Schmitt in a Single Scull) (1871, Metropolitan Museum of Art): a rower and his mirror image on the water; a composition near geometry.
+- The Plaza (1890s–1900s, versions in several collections): a crowd before the church, perspective like a street survey.
+
+### Context and influence
+
+Eakins taught in Philadelphia, insisting on anatomy, perspective and life drawing, and he kept mixed-gender life classes and corpse dissection; he was dismissed from Penn as immoral. His scientific realism influenced American realism, and it left a long argument about who is qualified to teach and whether the body may be looked at.
+
+### Viewing notes
+
+Read the surgery: no heroic light, only the coolness of professional looking. Read the body: muscle under clothes does not lie; the body is evidence of structure and function. Read the photographs: a tool, not an end; the picture was still finished by hand and measurement.
+
+### Sources
+
+- Philadelphia Museum of Art and University of Pennsylvania catalogue records
+- Eakins biography and archives (e.g. the research of Lloyd Goodrich)
+- Relevant chapters in general studies of American realism
 
 {{figure:whistler-arrangement-grey-black-1871}}
 

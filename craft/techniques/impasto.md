@@ -97,20 +97,60 @@ Impasto piles paint on the canvas, leaving the thickness and shadow of the strok
 - Apply quickly and keep the edge.
 - Do not smooth it out; let the thickness speak.
 
+Before you start, decide which passage will be thickest: save the maximum thickness for the highlights and the emotional points, and keep the rest thin, since it is the contrast between thick and thin that makes rhythm.
+
 **A further layer**
 
 Ridges, valleys and piles cast small shadows under side light; Rembrandt and Van Gogh concentrate impasto at the highlights or the heaviest emotion, never across the whole surface.
 
 **Materials and conditions**
 
-Shape-holding oil or acrylic, stiff brushes, a knife, and a ground strong enough to carry heavy layers.
+Shape-holding oil or acrylic, stiff brushes, a knife, and a ground strong enough to carry heavy layers. If the underlayer is too thin and the upper too thick, the paint will crack or lift as it dries.
 
 **FAQ**
 
 - Thick everywhere loses weight and cracks.
-- Pressing thick paint onto an un dry layer drags colour into sludge.
+- Pressing thick paint onto a layer that is not dry drags colour into sludge.
 - Texture without form or light.
 
 **Exercise**
 
-Paint a monochrome apple: thin at the light, medium at the shadow, thickest at the highlight.
+Paint a monochrome apple: thin at the light, medium at the shadow, thickest at the highlight, and watch how the three thicknesses change the volume under side light.
+
+**History**
+
+Awareness of impasto came together with the paint industry. Tube paint in the nineteenth century made it possible, freeing the painter from the limits of the palette; the Impressionists used impasto for highlights so that points of light stood up from the surface; Van Gogh pushed thickness into expression, and in The Starry Night (1889) the paint piles itself into vortices. By the Expressionism of the twentieth century and by the twentieth century impasto had become relief on the surface, and the thickness of the stroke carried the feeling by itself.
+
+**Materials**
+
+Oil or acrylic that holds its shape, stiff brushes, a knife, and a ground that will carry the load; the underlayer must be dry before impasto goes on.
+
+**Examples**
+
+Van Gogh, The Starry Night (1889); the thickened highlights in Rembrandt's late self-portraits; the impasto dots of Impressionist open-air painting.
+
+**Common mistakes**
+
+Piling thickness evenly over the whole surface, which loses light and shade; pressing thick paint onto an underlayer that is not dry, which turns into sludge; texture for texture's sake, serving neither form nor light.
+
+**Exercise**
+
+A monochrome apple: thin in the light, medium in the shadow, thickest at the highlight; read the three thicknesses in side light.
+
+**Sources**
+
+- High-resolution comparisons of Van Gogh's impasto surfaces.
+- Studies of tube paint and Impressionist technique.
+- Case studies of cracking in thick paint layers from oil conservation practice.
+
+### Working detail
+
+When practising impasto, decide first which plane and which light this pass serves, then choose tool and speed; after each step, step back two paces and check, so that local detail never eats the overall relations.
+
+### What to look for
+
+When you look at a picture, first ask why the painter treated impasto this way: do its direction, thickness and speed answer to form and light? Where does the eye land first, and where does it stop?
+
+### Exercise reminder
+
+Break impasto into three small drills and do each once: one for direction only, one for tonal weight only, one for speed only; then make a complete picture and check which part is weakest.
