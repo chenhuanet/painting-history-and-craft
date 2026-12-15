@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 费城艺术博物馆著录为布面油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《大浴女》
+image_alt_zh: 《大浴女》，保罗·塞尚，1906
+image_alt_en: The Large Bathers, Paul Cézanne
 title_en: The Large Bathers
 title_original: Les Grandes Baigneuses
 title_note: 中文题名按通行译名；费城藏本为塞尚浴女系列中最大、最后的一幅。

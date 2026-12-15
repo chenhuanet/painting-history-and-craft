@@ -5,6 +5,8 @@ content_type: print
 type_evidence: 源站描述：Etching on wove paper
 review_status: clean
 title: Portrait of an old woman LACMA 83.1.13
+image_alt_zh: 老妇肖像
+image_alt_en: Portrait of an Old Woman
 title_zh: 老妇肖像
 title_en: Portrait of an Old Woman
 year: 1865

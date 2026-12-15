@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 卢浮宫著录为木板油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《罗兰大臣的圣母》
+image_alt_zh: 《罗兰大臣的圣母》，扬·凡·艾克，1435
+image_alt_en: The Madonna of Chancellor Rolin, Jan van Eyck
 title_en: The Madonna of Chancellor Rolin
 title_original: La Vierge du chancelier Rolin
 title_note: 中文题名按通行译名；画中人是勃艮第大臣尼古拉·罗兰。

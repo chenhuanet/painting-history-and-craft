@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 画面为油画；题名/作者
 review_status: clean
 title: Lesser Ury - Nächtliche Strassenszene, Berlin (1920)
+image_alt_zh: 柏林夜间街景
+image_alt_en: Night Street Scene, Berlin
 title_zh: 柏林夜间街景
 title_en: Night Street Scene, Berlin
 year: 1920

@@ -5,6 +5,8 @@ content_type: print
 type_evidence: 画面有蚀刻线条与签名；Zorn 版画
 review_status: clean
 title: Anders Zorn - Billy Mason (1900)
+image_alt_zh: 比利·梅森
+image_alt_en: Billy Mason
 title_zh: 比利·梅森
 title_en: Billy Mason
 year: 1900

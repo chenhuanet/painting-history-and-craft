@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 卡波迪蒙特博物馆著录为布面油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《盲人的寓言》
+image_alt_zh: 《盲人的寓言》，老彼得·勃鲁盖尔，1568
+image_alt_en: The Blind Leading the Blind, Pieter Bruegel the Elder
 title_en: The Blind Leading the Blind
 title_original: De parabel der blinden
 title_note: 中文题名按通行译名；又译《盲人引路》。

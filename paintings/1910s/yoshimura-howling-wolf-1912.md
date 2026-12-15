@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆开放数据著录为绘画（Hanging scroll; ink and color on silk）
 review_status: clean
 title: 《深山啸狼》
+image_alt_zh: 《深山啸狼》
+image_alt_en: Howling Wolf in a Deep Mountain Valley
 year: 1912
 date_label: '1912'
 era: 20世纪

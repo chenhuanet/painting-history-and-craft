@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《被拖去解体的无畏号》；作者约瑟夫·马洛德·威廉·特纳；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《被拖去解体的无畏号》
+image_alt_zh: 《被拖去解体的无畏号》
 year: 1839
 date_label: '1839'
 era: 19世纪

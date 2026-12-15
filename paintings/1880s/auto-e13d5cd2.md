@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 画面为油画；题名/作者
 review_status: clean
 title: Giovanni Battista Castagneto - Porto do Rio de Janeiro, 1884
+image_alt_zh: 里约港
+image_alt_en: Port of Rio de Janeiro
 title_zh: 里约港
 title_en: Port of Rio de Janeiro
 year: 1884

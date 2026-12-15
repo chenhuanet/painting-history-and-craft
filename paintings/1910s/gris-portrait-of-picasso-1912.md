@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名、作者、年代、材质、尺寸与馆藏依 Wikimedia Commons 文件页及馆藏著录核对
 review_status: clean
 title: 《毕加索肖像》
+image_alt_zh: 《毕加索肖像》
 year: 1912
 date_label: '1912'
 era: 20世纪

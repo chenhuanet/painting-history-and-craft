@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《圣维克多山》；作者保罗·塞尚；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《圣维克多山》
+image_alt_zh: 《圣维克多山》
 year: 1904
 date_label: "1902–1904"
 era: 20世纪

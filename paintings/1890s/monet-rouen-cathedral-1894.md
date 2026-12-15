@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 美国国家美术馆著录为布面油画（oil on canvas），并提供公版图像。
 review_status: clean
 title: 《鲁昂大教堂，西立面，阳光》
+image_alt_zh: 《鲁昂大教堂，西立面，阳光》，克劳德·莫奈，1894
+image_alt_en: Rouen Cathedral, West Façade, Sunlight, Claude Monet
 title_en: Rouen Cathedral, West Façade, Sunlight
 title_original: Rouen Cathedral, West Façade, Sunlight
 title_note: 中文题名按馆藏英文题名直译；属鲁昂大教堂系列三十余幅之一。

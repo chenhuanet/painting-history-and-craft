@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《奥林匹亚》；作者爱德华·马奈；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《奥林匹亚》
+image_alt_zh: 《奥林匹亚》
 year: 1863
 date_label: '1863'
 era: 19世纪

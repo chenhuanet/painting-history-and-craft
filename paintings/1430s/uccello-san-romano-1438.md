@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 乌菲齐美术馆著录为木板蛋彩；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《圣罗马诺之战》
+image_alt_zh: 《圣罗马诺之战》，保罗·乌切洛，1438
+image_alt_en: The Battle of San Romano, Paolo Uccello
 title_en: The Battle of San Romano
 title_original: Battaglia di San Romano
 title_note: 中文题名按通行译名；乌菲齐藏本为三幅组画之一。

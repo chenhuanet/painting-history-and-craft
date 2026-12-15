@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《神奈川冲浪里》；作者葛饰北斋；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《神奈川冲浪里》
+image_alt_zh: 《神奈川冲浪里》
 year: 1831
 date_label: "约1831"
 era: 19世纪

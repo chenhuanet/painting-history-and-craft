@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《1808年5月3日》；作者弗朗西斯科·戈雅；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《1808年5月3日》
+image_alt_zh: 《1808年5月3日》
 year: 1814
 date_label: '1814'
 era: 19世纪

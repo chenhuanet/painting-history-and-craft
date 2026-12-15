@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 题名 Still Life；作者 Camille Pissarro 为画家；源站文件页
 review_status: clean
 title: Camille Pissarro, Still Life with a Coffeepot
+image_alt_zh: 咖啡壶静物
+image_alt_en: Still Life with a Coffeepot
 title_zh: 咖啡壶静物
 title_en: Still Life with a Coffeepot
 year: 1900

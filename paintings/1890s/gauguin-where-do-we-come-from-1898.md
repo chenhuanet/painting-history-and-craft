@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《我们从何处来？我们是谁？我们向何处去？》；作者保罗·高更；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《我们从何处来？我们是谁？我们向何处去？》
+image_alt_zh: 《我们从何处来？我们是谁？我们向何处去？》
 year: 1898
 date_label: "1897–1898"
 era: 19世纪

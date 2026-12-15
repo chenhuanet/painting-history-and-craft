@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆开放数据著录为绘画（oil on canvas）
 review_status: clean
 title: 《马戏团里的摔跤手》
+image_alt_zh: 《马戏团里的摔跤手》
+image_alt_en: Wrestlers in a Circus
 year: 1909
 date_label: "1909"
 era: 20世纪

@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《农神吞噬其子》；作者弗朗西斯科·戈雅；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《农神吞噬其子》
+image_alt_zh: 《农神吞噬其子》
 year: 1820
 date_label: "1819–1823"
 era: 19世纪

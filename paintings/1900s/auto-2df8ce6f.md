@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 画面为厚涂油画；题名/作者 George Benjamin Luks
 review_status: clean
 title: Portrait of a Boy, by George Benjamin Luks
+image_alt_zh: 男孩肖像
+image_alt_en: Portrait of a Boy
 title_zh: 男孩肖像
 title_en: Portrait of a Boy
 year: 1900

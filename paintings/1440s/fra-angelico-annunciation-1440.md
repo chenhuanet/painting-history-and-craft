@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 圣马可博物馆著录为湿壁画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《天使报喜》
+image_alt_zh: 《天使报喜》，弗拉·安杰利科，1440
+image_alt_en: The Annunciation, Fra Angelico
 title_en: The Annunciation
 title_original: Annunciazione
 title_note: 中文题名按通行译名；画在佛罗伦萨圣马可修道院北走廊。

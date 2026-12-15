@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《雾海上的漫游者》；作者卡斯帕·大卫·弗里德里希；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《雾海上的漫游者》
+image_alt_zh: 《雾海上的漫游者》
 year: 1818
 date_label: "约1818"
 era: 19世纪

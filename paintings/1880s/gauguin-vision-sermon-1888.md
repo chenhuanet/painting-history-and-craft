@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 苏格兰国家美术馆著录为布面油画（oil on canvas）。
 review_status: clean
 title: 《布道后的幻象（雅各与天使搏斗）》
+image_alt_zh: 《布道后的幻象（雅各与天使搏斗）》，保罗·高更，1888
+image_alt_en: Vision after the Sermon (Jacob Wrestling with the Angel), Paul Gauguin
 title_en: Vision after the Sermon (Jacob Wrestling with the Angel)
 title_original: La Vision après le sermon
 title_note: 中文题名按馆藏英文题名意译；画的是布列塔尼农妇在布道后看见的幻象。

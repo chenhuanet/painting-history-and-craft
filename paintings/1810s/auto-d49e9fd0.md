@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 题名 Still Life；作者 Raphaelle Peale 为画家；源站文件页
 review_status: clean
 title: Still life with orange and book
+image_alt_zh: 《橙与书》静物
+image_alt_en: Still Life with Orange and Book
 title_zh: 《橙与书》静物
 title_en: Still Life with Orange and Book
 year: 1815

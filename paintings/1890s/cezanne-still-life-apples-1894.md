@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 盖蒂博物馆著录为布面油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《静物：苹果》
+image_alt_zh: 《静物：苹果》，保罗·塞尚，1894
+image_alt_en: Still Life with Apples, Paul Cézanne
 title_en: Still Life with Apples
 title_original: Nature morte avec pommes
 title_note: 中文题名按馆藏英文题名直译；盖蒂藏本，编号 96.PB.8。

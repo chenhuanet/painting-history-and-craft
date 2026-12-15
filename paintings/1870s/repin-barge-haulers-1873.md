@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《伏尔加河上的纤夫》；作者伊利亚·列宾；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《伏尔加河上的纤夫》
+image_alt_zh: 《伏尔加河上的纤夫》
 year: 1873
 date_label: "1870–1873"
 era: 19世纪

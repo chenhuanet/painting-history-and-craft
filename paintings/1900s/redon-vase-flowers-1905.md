@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆开放数据著录为绘画（oil on fabric）
 review_status: clean
 title: 《瓶花》
+image_alt_zh: 《瓶花》
+image_alt_en: Vase of Flowers
 year: 1905
 date_label: 'c. 1905'
 era: 20世纪

@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《印象·日出》；作者克劳德·莫奈；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《印象·日出》
+image_alt_zh: 《印象·日出》
 year: 1872
 date_label: '1872'
 era: 19世纪

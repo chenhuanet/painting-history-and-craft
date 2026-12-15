@@ -5,6 +5,8 @@ content_type: print
 type_evidence: 维基共享资源文件页著录为石版画海报；图像为公版。
 review_status: clean
 title: 《用红色楔子击溃白军》
+image_alt_zh: 《用红色楔子击溃白军》，埃尔·利西茨基，1919
+image_alt_en: Beat the Whites with the Red Wedge, El Lissitzky
 title_en: Beat the Whites with the Red Wedge
 title_original: Клином красным бей белых
 title_note: 中文题名按通行译名；俄文原题意为“用红色楔子击打白人”。

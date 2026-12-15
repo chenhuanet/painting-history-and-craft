@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 乌菲齐美术馆著录为布面油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《乌尔比诺的维纳斯》
+image_alt_zh: 《乌尔比诺的维纳斯》，提香，1538
+image_alt_en: Venus of Urbino, Titian
 title_en: Venus of Urbino
 title_original: Venere di Urbino
 title_note: 中文题名按通行译名；画为乌尔比诺公爵圭多巴尔多·德拉·罗维雷而作。

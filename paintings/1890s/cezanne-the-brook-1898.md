@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆开放数据著录为绘画（oil on fabric）
 review_status: clean
 title: 《溪流》
+image_alt_zh: 《溪流》
+image_alt_en: The Brook
 year: 1898
 date_label: 'c. 1895–1900'
 era: 19世纪

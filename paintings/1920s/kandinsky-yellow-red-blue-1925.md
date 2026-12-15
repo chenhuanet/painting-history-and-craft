@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 蓬皮杜中心著录为布面油画。
 review_status: clean
 title: 《黄·红·蓝》
+image_alt_zh: 《黄·红·蓝》，瓦西里·康定斯基，1925
+image_alt_en: Yellow-Red-Blue, Vasily Kandinsky
 title_en: Yellow-Red-Blue
 title_original: Gelb-Rot-Blau
 title_note: 中文题名按通行译名；画于包豪斯德绍时期。

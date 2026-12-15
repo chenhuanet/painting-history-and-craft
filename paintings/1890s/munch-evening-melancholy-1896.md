@@ -5,6 +5,8 @@ content_type: print
 type_evidence: 克利夫兰艺术博物馆开放数据著录为版画（Hand-colored woodcut）
 review_status: clean
 title: 《傍晚的忧郁 I》
+image_alt_zh: 《傍晚的忧郁 I》
+image_alt_en: Evening, Melancholy I
 year: 1896
 date_label: "1896"
 era: 19世纪

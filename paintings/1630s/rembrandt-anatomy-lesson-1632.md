@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 莫瑞泰斯皇家美术馆著录为布面油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《尼古拉斯·杜尔普医生的解剖课》
+image_alt_zh: 《尼古拉斯·杜尔普医生的解剖课》，伦勃朗，1632
+image_alt_en: The Anatomy Lesson of Dr Nicolaes Tulp, Rembrandt van Rijn
 title_en: The Anatomy Lesson of Dr Nicolaes Tulp
 title_original: De anatomische les van Dr Nicolaes Tulp
 title_note: 中文题名按馆藏英文题名直译；画中人物为阿姆斯特丹外科医生行会成员。

@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆开放数据著录为布面油画（oil on canvas）。
 review_status: clean
 title: 《女子肖像》
+image_alt_zh: 《女子肖像》，阿梅代奥·莫迪利亚尼，1917
+image_alt_en: Portrait of a Woman, Amedeo Modigliani
 title_en: Portrait of a Woman
 title_original: Portrait of a Woman
 title_note: 中文题名按馆藏英文题名意译；馆藏年代著录为约 1917–1918 年。

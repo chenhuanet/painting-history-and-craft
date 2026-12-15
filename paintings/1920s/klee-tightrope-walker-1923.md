@@ -5,6 +5,8 @@ content_type: print
 type_evidence: 克利夫兰艺术博物馆开放数据著录为彩色石版画（color lithograph）。
 review_status: clean
 title: 《走钢丝的人》
+image_alt_zh: 《走钢丝的人》，保罗·克利，1923
+image_alt_en: Tightrope Walker, Paul Klee
 title_en: Tightrope Walker
 title_original: Seiltänzer
 title_note: 中文题名按馆藏英文题名意译；德文原题意为“走钢丝者”。

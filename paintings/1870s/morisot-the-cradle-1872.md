@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《摇篮》；作者贝尔特·莫里索；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《摇篮》
+image_alt_zh: 《摇篮》
 year: 1872
 date_label: '1872'
 era: 19世纪

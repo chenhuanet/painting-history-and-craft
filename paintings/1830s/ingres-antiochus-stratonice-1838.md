@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆开放数据著录为绘画（oil on linen）
 review_status: clean
 title: 《安条克与斯特拉托妮可》
+image_alt_zh: 《安条克与斯特拉托妮可》
+image_alt_en: Antiochus and Stratonice
 year: 1838
 date_label: "c. 1838"
 era: 19世纪

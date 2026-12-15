@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 苏黎世美术馆著录为布面油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《红、蓝、黄构成 II》
+image_alt_zh: 《红、蓝、黄构成 II》，皮特·蒙德里安，1930
+image_alt_en: Composition II in Red, Blue, and Yellow, Piet Mondrian
 title_en: Composition II in Red, Blue, and Yellow
 title_original: Compositie II
 title_note: 中文题名按通行译名；蒙德里安新造型主义时期的代表作。

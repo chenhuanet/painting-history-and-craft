@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《构成第七号》；作者瓦西里·康定斯基；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《构成第七号》
+image_alt_zh: 《构成第七号》
 year: 1913
 date_label: '1913'
 era: 20世纪

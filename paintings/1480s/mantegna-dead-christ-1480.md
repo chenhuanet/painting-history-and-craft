@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 布雷拉美术馆著录为布面蛋彩；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《死去的基督》
+image_alt_zh: 《死去的基督》，安德烈亚·曼特尼亚，1480
+image_alt_en: The Lamentation over the Dead Christ, Andrea Mantegna
 title_en: The Lamentation over the Dead Christ
 title_original: Lamento sul Cristo morto
 title_note: 中文题名按通行译名；又译《哀悼基督》。

@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 芝加哥艺术博物馆著录为布面油画（oil on canvas）。
 review_status: clean
 title: 《巴黎街道；雨天》
+image_alt_zh: 《巴黎街道；雨天》，居斯塔夫·卡耶博特，1877
+image_alt_en: Paris Street; Rainy Day, Gustave Caillebotte
 title_en: Paris Street; Rainy Day
 title_original: Paris Street; Rainy Day
 title_note: 中文题名按馆藏英文题名直译；画的是都柏林广场一带。

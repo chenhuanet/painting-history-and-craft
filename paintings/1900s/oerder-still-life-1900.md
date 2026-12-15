@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 维基共享资源文件页著录为绘画（Oil on canvas）
 review_status: clean
 title: 《静物》
+image_alt_zh: 《静物》
+image_alt_en: Still-life
 year: 1900
 date_label: '1900'
 era: 20世纪

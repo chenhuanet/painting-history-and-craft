@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《草地上的午餐》；作者爱德华·马奈；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《草地上的午餐》
+image_alt_zh: 《草地上的午餐》
 year: 1863
 date_label: '1863'
 era: 19世纪

@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 维基共享资源文件页著录为木板油画，藏蓬皮杜中心；图像为公版。
 review_status: clean
 title: 《风景》
+image_alt_zh: 《风景》，阿希尔·戈尔基，1945
+image_alt_en: Paesaggio, Arshile Gorky
 title_en: Paesaggio
 title_original: Paesaggio
 title_note: 中文题名按意大利文原题意译；馆藏与年代据共享资源文件页。

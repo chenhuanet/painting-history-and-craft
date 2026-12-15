@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 挪威国家博物馆著录为蛋彩与粉彩绘于纸板。
 review_status: clean
 title: 《呐喊》
+image_alt_zh: 《呐喊》，爱德华·蒙克，1893
+image_alt_en: The Scream, Edvard Munch
 title_en: The Scream
 title_original: Skrik
 title_note: 中文题名按通行译名；挪威国家博物馆藏 1893 年版本，另有粉彩、石版与油画版本。

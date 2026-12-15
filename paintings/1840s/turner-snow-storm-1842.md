@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 泰特美术馆著录为布面油画（oil on canvas）。
 review_status: clean
 title: 《暴风雪——港口外的汽船》
+image_alt_zh: 《暴风雪——港口外的汽船》，约瑟夫·马洛德·威廉·透纳，1842
+image_alt_en: Snow Storm — Steam-Boat off a Harbour's Mouth, J. M. W. Turner
 title_en: Snow Storm — Steam-Boat off a Harbour's Mouth
 title_original: "Snow Storm: Steam-Boat off a Harbour's Mouth making Signals in Shallow Water, and going by the Lead"
 title_note: 中文题名按通行译名；原题记录了汽船在浅水测深、发信号的时刻。

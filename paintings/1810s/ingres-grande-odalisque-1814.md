@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《大宫女》；作者让-奥古斯特-多米尼克·安格尔；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《大宫女》
+image_alt_zh: 《大宫女》
 year: 1814
 date_label: '1814'
 era: 19世纪

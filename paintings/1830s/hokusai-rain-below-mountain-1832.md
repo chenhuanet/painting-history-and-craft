@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆著录为彩色木版画，并提供 CC0 图像。
 review_status: clean
 title: 《山下的雨》
+image_alt_zh: 《山下的雨》，葛饰北斋，1832
+image_alt_en: Rain Below the Mountain, Katsushika Hokusai
 title_en: Rain Below the Mountain
 title_original: 山下白雨
 title_note: 中文题名按馆藏英文题名直译；属《富岳三十六景》系列。

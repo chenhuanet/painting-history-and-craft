@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 纽约现代艺术博物馆著录为布面油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《百老汇爵士乐》
+image_alt_zh: 《百老汇爵士乐》，皮特·蒙德里安，1943
+image_alt_en: Broadway Boogie Woogie, Piet Mondrian
 title_en: Broadway Boogie Woogie
 title_original: Broadway Boogie Woogie
 title_note: 中文题名按通行译名；蒙德里安移居纽约后的最后完成作品之一。

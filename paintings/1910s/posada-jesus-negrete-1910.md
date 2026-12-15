@@ -5,6 +5,8 @@ content_type: print
 type_evidence: 维基共享资源文件页著录为版画（Zinc etching）
 review_status: clean
 title: 《赫苏斯·内格雷特（“圣胡利娅之虎”）的轰动阴谋》
+image_alt_zh: 《赫苏斯·内格雷特（“圣胡利娅之虎”）的轰动阴谋》
+image_alt_en: The Very Sensational Plot of Jesús Negrete, a.k.a. The Tiger of Santa Julia
 year: 1910
 date_label: 'c. 1910'
 era: 20世纪

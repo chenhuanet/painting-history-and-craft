@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《灰与黑的协奏曲：画家母亲肖像》；作者詹姆斯·麦克尼尔·惠斯勒；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《灰与黑的协奏曲：画家母亲肖像》
+image_alt_zh: 《灰与黑的协奏曲：画家母亲肖像》
 year: 1871
 date_label: '1871'
 era: 19世纪

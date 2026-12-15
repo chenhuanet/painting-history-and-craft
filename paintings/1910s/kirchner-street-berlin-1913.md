@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《柏林街景》；作者恩斯特·路德维希·基尔希纳；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《柏林街景》
+image_alt_zh: 《柏林街景》
 year: 1913
 date_label: '1913'
 era: 20世纪

@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《自由引导人民》；作者欧仁·德拉克罗瓦；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《自由引导人民》
+image_alt_zh: 《自由引导人民》
 year: 1830
 date_label: '1830'
 era: 19世纪

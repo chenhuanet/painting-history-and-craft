@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《拾穗者》；作者让-弗朗索瓦·米勒；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《拾穗者》
+image_alt_zh: 《拾穗者》
 year: 1857
 date_label: '1857'
 era: 19世纪

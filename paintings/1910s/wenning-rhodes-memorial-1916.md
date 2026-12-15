@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 维基共享资源文件页著录为绘画（Oil on canvas）
 review_status: clean
 title: 《罗得斯纪念堂》
+image_alt_zh: 《罗得斯纪念堂》
+image_alt_en: Rhodes Memorial
 year: 1916
 date_label: '1916'
 era: 20世纪

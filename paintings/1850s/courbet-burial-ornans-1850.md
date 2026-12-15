@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 奥赛博物馆著录为布面油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《奥尔南的葬礼》
+image_alt_zh: 《奥尔南的葬礼》，居斯塔夫·库尔贝，1850
+image_alt_en: A Burial at Ornans, Gustave Courbet
 title_en: A Burial at Ornans
 title_original: Un enterrement à Ornans
 title_note: 中文题名按通行译名；画的是库尔贝家乡奥尔南的一次真实葬礼。

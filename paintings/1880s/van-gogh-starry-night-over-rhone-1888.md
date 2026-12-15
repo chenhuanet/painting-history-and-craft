@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 题名《罗讷河上的星夜》；作者文森特·梵高；奥赛博物馆与维基共享资源著录
 review_status: clean
 title: 《罗讷河上的星夜》
+image_alt_zh: 《罗讷河上的星夜》
+image_alt_en: Starry Night Over the Rhône
 title_en: Starry Night Over the Rhône
 year: 1888
 date_label: '1888'

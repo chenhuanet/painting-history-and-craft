@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆开放数据著录为绘画（oil on fabric）
 review_status: clean
 title: 《红围巾》
+image_alt_zh: 《红围巾》
+image_alt_en: The Red Kerchief
 year: 1870
 date_label: "c. 1868–73"
 era: 19世纪

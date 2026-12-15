@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《大桥骤雨》；作者歌川广重；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《大桥骤雨》
+image_alt_zh: 《大桥骤雨》
 year: 1857
 date_label: '1857'
 era: 19世纪

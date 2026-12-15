@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 纽约现代艺术博物馆著录为水彩与墨绘于纸上；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《叽叽喳喳的机器》
+image_alt_zh: 《叽叽喳喳的机器》，保罗·克利，1922
+image_alt_en: Twittering Machine, Paul Klee
 title_en: Twittering Machine
 title_original: Die Zwitscher-Maschine
 title_note: 中文题名按通行译名；又译《鸣叫机器》。

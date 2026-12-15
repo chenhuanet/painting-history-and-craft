@@ -5,6 +5,8 @@ content_type: drawing
 type_evidence: 克利夫兰艺术博物馆开放数据著录为素描（graphite and brush and black ink）
 review_status: clean
 title: 《冷杉山景》
+image_alt_zh: 《冷杉山景》
+image_alt_en: Mountain Landscape with Fir Trees
 year: 1918
 date_label: "1918/19"
 era: 20世纪

@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 威尼斯美术学院美术馆著录为布面油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《暴风雨》
+image_alt_zh: 《暴风雨》，乔尔乔内，1508
+image_alt_en: The Tempest, Giorgione
 title_en: The Tempest
 title_original: La Tempesta
 title_note: 中文题名按通行译名；画中人物身份与情节至今没有定论。

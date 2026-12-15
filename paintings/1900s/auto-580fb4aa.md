@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 画面为肖像绘画；题名/作者
 review_status: clean
 title: Leo Tolstoy by I.S. Kazakov (1900, Odessa)
+image_alt_zh: 列夫·托尔斯泰肖像
+image_alt_en: Leo Tolstoy
 title_zh: 列夫·托尔斯泰肖像
 title_en: Leo Tolstoy
 year: 1900

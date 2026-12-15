@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 维也纳艺术史博物馆著录为木板油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《农民的婚礼》
+image_alt_zh: 《农民的婚礼》，老彼得·勃鲁盖尔，1567
+image_alt_en: The Peasant Wedding, Pieter Bruegel the Elder
 title_en: The Peasant Wedding
 title_original: De boerenbruiloft
 title_note: 中文题名按通行译名；画的是佛兰德斯乡村的婚宴。

@@ -5,6 +5,8 @@ content_type: print
 type_evidence: 克利夫兰艺术博物馆开放数据著录为版画（color woodblock print）
 review_status: clean
 title: 《南风晴空》（赤富士）
+image_alt_zh: 《南风晴空》（赤富士）
+image_alt_en: South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji
 year: 1831
 date_label: "early 1830s"
 era: 19世纪

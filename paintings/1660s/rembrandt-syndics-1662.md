@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 荷兰国立博物馆著录为布面油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《呢绒商行会的理事们》
+image_alt_zh: 《呢绒商行会的理事们》，伦勃朗，1662
+image_alt_en: The Syndics of the Drapers' Guild, Rembrandt van Rijn
 title_en: The Syndics of the Drapers' Guild
 title_original: De Staalmeesters
 title_note: 中文题名按馆藏英文题名意译；荷兰语原题 De Staalmeesters，英文亦作 The Sampling Officials。

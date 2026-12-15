@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 画面为油画；题名/作者
 review_status: clean
 title: Ivan Konstantinovich Aivazovsky - Shipwreck off the Black Sea Coast
+image_alt_zh: 黑海海岸沉船
+image_alt_en: Shipwreck off the Black Sea Coast
 title_zh: 黑海海岸沉船
 title_en: Shipwreck off the Black Sea Coast
 year: 1887

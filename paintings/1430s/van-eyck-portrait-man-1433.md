@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 伦敦国家美术馆著录为木板油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《戴红头巾的男子（自画像？）》
+image_alt_zh: 《戴红头巾的男子（自画像？）》，扬·凡·艾克，1433
+image_alt_en: Portrait of a Man (Self Portrait?), Jan van Eyck
 title_en: Portrait of a Man (Self Portrait?)
 title_original: Portret van een man met rode tulband
 title_note: 中文题名按馆藏英文题名意译；画中人是否为凡·艾克本人仍有争议。

@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《大碗岛的星期天下午》；作者乔治·修拉；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《大碗岛的星期天下午》
+image_alt_zh: 《大碗岛的星期天下午》
 year: 1886
 date_label: "1884–1886"
 era: 19世纪

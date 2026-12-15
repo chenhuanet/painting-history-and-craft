@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《画室》；作者居斯塔夫·库尔贝；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《画室》
+image_alt_zh: 《画室》
 year: 1855
 date_label: '1855'
 era: 19世纪

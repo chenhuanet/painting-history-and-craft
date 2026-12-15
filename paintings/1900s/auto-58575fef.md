@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 画面为油画；题名/作者
 review_status: clean
 title: Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon - 1900
+image_alt_zh: 湄公河上的“安南号”
+image_alt_en: The Steamer Annam on the Mekong near Saigon
 title_zh: 湄公河上的“安南号”
 title_en: The Steamer Annam on the Mekong near Saigon
 year: 1900

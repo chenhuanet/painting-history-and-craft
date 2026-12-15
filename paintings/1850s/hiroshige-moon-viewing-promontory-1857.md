@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆著录为彩色木版画，并提供 CC0 图像。
 review_status: clean
 title: 《月见台》
+image_alt_zh: 《月见台》，歌川广重，1857
+image_alt_en: The Moon-Viewing Promontory, Utagawa Hiroshige
 title_en: The Moon-Viewing Promontory
 title_original: 月の岬
 title_note: 中文题名按馆藏英文题名直译；属《江户名所百景》系列。

@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 蓬皮杜中心著录为布面油画。
 review_status: clean
 title: 《在白之上 II》
+image_alt_zh: 《在白之上 II》，瓦西里·康定斯基，1923
+image_alt_en: On White II, Vasily Kandinsky
 title_en: On White II
 title_original: Auf Weiss II
 title_note: 中文题名按馆藏英文题名直译；又译《白色之上 II》。

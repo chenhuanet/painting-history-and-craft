@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 蓬皮杜中心著录为油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《奢华、宁静与愉悦》
+image_alt_zh: 《奢华、宁静与愉悦》，亨利·马蒂斯，1904
+image_alt_en: Luxe, calme et volupté, Henri Matisse
 title_en: Luxe, calme et volupté
 title_original: Luxe, calme et volupté
 title_note: 中文题名按通行译名；标题出自波德莱尔《邀游》。

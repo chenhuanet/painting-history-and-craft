@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《朱庇特与塞墨勒》；作者居斯塔夫·莫罗；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《朱庇特与塞墨勒》
+image_alt_zh: 《朱庇特与塞墨勒》
 year: 1895
 date_label: '1895'
 era: 19世纪

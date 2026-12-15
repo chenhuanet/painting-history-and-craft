@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 柏林绘画陈列馆著录为木板油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《教堂中的圣母》
+image_alt_zh: 《教堂中的圣母》，扬·凡·艾克，1437
+image_alt_en: The Madonna in the Church, Jan van Eyck
 title_en: The Madonna in the Church
 title_original: Madonna in der Kirche
 title_note: 中文题名按馆藏英文题名直译；画于约 1437 年，尺寸很小。

@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《女神游乐厅的吧台》；作者爱德华·马奈；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《女神游乐厅的吧台》
+image_alt_zh: 《女神游乐厅的吧台》
 year: 1882
 date_label: '1882'
 era: 19世纪

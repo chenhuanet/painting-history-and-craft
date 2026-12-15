@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 画面为油画；题名/作者
 review_status: clean
 title: Ivan Žabota - Portret starca
+image_alt_zh: 老人肖像
+image_alt_en: Portrait of an Old Man
 title_zh: 老人肖像
 title_en: Portrait of an Old Man
 year: 1920

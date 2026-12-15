@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《向日葵》；作者文森特·梵高；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《向日葵》
+image_alt_zh: 《向日葵》
 year: 1888
 date_label: '1888'
 era: 19世纪

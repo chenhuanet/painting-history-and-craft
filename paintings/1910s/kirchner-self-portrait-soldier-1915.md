@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 奥伯林学院艾伦纪念美术馆著录为布面油画。
 review_status: clean
 title: 《作为士兵的自画像》
+image_alt_zh: 《作为士兵的自画像》，恩斯特·路德维希·基尔希纳，1915
+image_alt_en: Self-Portrait as a Soldier, Ernst Ludwig Kirchner
 title_en: Self-Portrait as a Soldier
 title_original: Selbstbildnis als Soldat
 title_note: 中文题名按馆藏英文题名直译；画于基尔希纳 1915 年服役期间。

@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《舞蹈课》；作者埃德加·德加；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《舞蹈课》
+image_alt_zh: 《舞蹈课》
 year: 1874
 date_label: "1873–1876"
 era: 19世纪

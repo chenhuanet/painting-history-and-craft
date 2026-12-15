@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 维基共享资源文件页著录为绘画（Oil on canvas）
 review_status: clean
 title: 《田横五百士》
+image_alt_zh: 《田横五百士》
+image_alt_en: Tianheng and His Five Hundred Followers
 year: 1930
 date_label: '1930'
 era: 20世纪

@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 芝加哥艺术博物馆著录为布面油画（oil on canvas）。
 review_status: clean
 title: 《诺曼底列车进站，圣拉扎尔车站》
+image_alt_zh: 《诺曼底列车进站，圣拉扎尔车站》，克劳德·莫奈，1877
+image_alt_en: Arrival of the Normandy Train, Gare Saint-Lazare, Claude Monet
 title_en: Arrival of the Normandy Train, Gare Saint-Lazare
 title_original: Arrival of the Normandy Train, Gare Saint-Lazare
 title_note: 中文题名按馆藏英文题名意译；属 1877 年圣拉扎尔车站系列之一。

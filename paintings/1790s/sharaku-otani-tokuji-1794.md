@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆著录为彩色木版画，并提供 CC0 图像。
 review_status: clean
 title: 《大谷德次饰演苍助》
+image_alt_zh: 《大谷德次饰演苍助》，东洲斋写乐，1794
+image_alt_en: Otani Tokuji I as the Retainer Sodesuke, Toshusai Sharaku
 title_en: Otani Tokuji I as the Retainer Sodesuke
 title_original: 大谷徳次
 title_note: 中文题名按馆藏英文题名意译；属写乐 1794 年演员头像系列。

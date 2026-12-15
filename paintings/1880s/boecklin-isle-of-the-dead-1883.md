@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《死之岛》；作者阿诺德·勃克林；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《死之岛》
+image_alt_zh: 《死之岛》
 year: 1883
 date_label: '1883'
 era: 19世纪

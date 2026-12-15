@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 卢浮宫著录为木板油画（transposé sur toile）；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《岩间圣母》（卢浮宫本）
+image_alt_zh: 《岩间圣母》（卢浮宫本），列奥纳多·达·芬奇，1486
+image_alt_en: The Virgin of the Rocks (Louvre), Leonardo da Vinci
 title_en: The Virgin of the Rocks (Louvre)
 title_original: La Vierge aux rochers
 title_note: 中文题名按通行译名；达·芬奇有两幅同题作品，此为卢浮宫藏本。

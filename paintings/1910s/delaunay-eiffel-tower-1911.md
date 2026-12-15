@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名、作者、年代、材质、尺寸与馆藏依 Wikimedia Commons 文件页及馆藏著录核对
 review_status: clean
 title: 《埃菲尔铁塔》
+image_alt_zh: 《埃菲尔铁塔》
 year: 1911
 date_label: '1911'
 era: 20世纪

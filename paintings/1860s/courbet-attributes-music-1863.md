@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆著录为布面油画，并提供 CC0 图像。
 review_status: clean
 title: 《音乐的属性》
+image_alt_zh: 《音乐的属性》，居斯塔夫·库尔贝，1863
+image_alt_en: Attributes of Music, Gustave Courbet
 title_en: Attributes of Music
 title_original: Attributs de musique
 title_note: 中文题名按馆藏英文题名直译；属库尔贝晚期的静物画。

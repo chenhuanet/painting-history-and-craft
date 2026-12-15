@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《干草车》；作者约翰·康斯太勃尔；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《干草车》
+image_alt_zh: 《干草车》
 year: 1821
 date_label: '1821'
 era: 19世纪

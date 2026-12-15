@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 古根海姆博物馆著录为布面油画。
 review_status: clean
 title: 《构成第八号》
+image_alt_zh: 《构成第八号》，瓦西里·康定斯基，1923
+image_alt_en: Composition 8, Vasily Kandinsky
 title_en: Composition 8
 title_original: Komposition 8
 title_note: 中文题名按通行译名；画于包豪斯魏玛时期。

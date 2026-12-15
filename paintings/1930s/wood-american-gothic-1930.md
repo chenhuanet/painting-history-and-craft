@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《美国哥特式》；作者格兰特·伍德；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《美国哥特式》
+image_alt_zh: 《美国哥特式》
 year: 1930
 date_label: '1930'
 era: 20世纪

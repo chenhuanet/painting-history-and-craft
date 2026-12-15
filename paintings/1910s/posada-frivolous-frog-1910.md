@@ -5,6 +5,8 @@ content_type: print
 type_evidence: 维基共享资源文件页著录为版画（Woodcut）
 review_status: clean
 title: 《轻浮的青蛙》
+image_alt_zh: 《轻浮的青蛙》
+image_alt_en: The Frivolous Frog
 year: 1910
 date_label: 'before 1913'
 era: 20世纪

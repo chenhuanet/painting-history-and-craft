@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《与中国灯笼花自画像》；作者埃贡·席勒；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《与中国灯笼花自画像》
+image_alt_zh: 《与中国灯笼花自画像》
 year: 1912
 date_label: '1912'
 era: 20世纪

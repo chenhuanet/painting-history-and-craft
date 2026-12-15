@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 奥赛博物馆著录为布面油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《晚祷》
+image_alt_zh: 《晚祷》，让-弗朗索瓦·米勒，1859
+image_alt_en: The Angelus, Jean-François Millet
 title_en: The Angelus
 title_original: L'Angélus
 title_note: 中文题名按通行译名；画的是傍晚教堂钟声响起时停下农活祈祷的农民。

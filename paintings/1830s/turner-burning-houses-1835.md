@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆开放数据著录为绘画（oil on canvas）
 review_status: clean
 title: 《上下议院大火》
+image_alt_zh: 《上下议院大火》
+image_alt_en: The Burning of the Houses of Lords and Commons, 16 October 1834
 year: 1835
 date_label: "1835"
 era: 19世纪

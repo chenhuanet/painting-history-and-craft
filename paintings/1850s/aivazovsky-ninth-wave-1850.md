@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《九级浪》；作者伊凡·艾瓦佐夫斯基；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《九级浪》
+image_alt_zh: 《九级浪》
 year: 1850
 date_label: '1850'
 era: 19世纪

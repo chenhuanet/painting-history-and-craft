@@ -5,6 +5,8 @@ content_type: collage
 type_evidence: 克利夫兰艺术博物馆开放数据著录为拼贴（collage）。
 review_status: clean
 title: 《小舞蹈》
+image_alt_zh: 《小舞蹈》，库尔特·施维特斯，1920
+image_alt_en: Little Dance, Kurt Schwitters
 title_en: Little Dance
 title_original: Kleiner Tanz
 title_note: 中文题名按馆藏英文题名意译；德文原题意为“小舞蹈”。

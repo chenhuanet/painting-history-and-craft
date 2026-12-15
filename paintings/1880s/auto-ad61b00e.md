@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 画面为油画；题名/作者
 review_status: clean
 title: Victor Meirelles - Estudo para Panorama do Rio de Janeiro e Morro de Santo Antônio, c. 1885
+image_alt_zh: 里约全景习作：蛇岛
+image_alt_en: "Study for Panorama of Rio de Janeiro: Ilha das Cobras and Morro de Santo Antônio"
 title_zh: 里约全景习作：蛇岛
 title_en: "Study for Panorama of Rio de Janeiro: Ilha das Cobras and Morro de Santo Antônio"
 year: 1885

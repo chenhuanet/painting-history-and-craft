@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《吻》；作者古斯塔夫·克里姆特；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《吻》
+image_alt_zh: 《吻》
 year: 1908
 date_label: "1907–1908"
 era: 20世纪

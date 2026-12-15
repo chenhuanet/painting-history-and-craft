@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《煎饼磨坊的舞会》；作者皮埃尔-奥古斯特·雷诺阿；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《煎饼磨坊的舞会》
+image_alt_zh: 《煎饼磨坊的舞会》
 year: 1876
 date_label: '1876'
 era: 19世纪

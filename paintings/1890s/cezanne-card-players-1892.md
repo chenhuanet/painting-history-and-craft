@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 大都会艺术博物馆著录为布面油画，并提供 CC0 图像。
 review_status: clean
 title: 《玩牌者》
+image_alt_zh: 《玩牌者》，保罗·塞尚，1892
+image_alt_en: The Card Players, Paul Cézanne
 title_en: The Card Players
 title_original: Les Joueurs de cartes
 title_note: 中文题名按通行译名；塞尚共画了五张同题材作品，此为其中一张。

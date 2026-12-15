@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆著录为布面油画，并提供 CC0 图像。
 review_status: clean
 title: 《埃特勒塔的悬崖》
+image_alt_zh: 《埃特勒塔的悬崖》，居斯塔夫·库尔贝，1872
+image_alt_en: The Cliff at Étretat, Gustave Courbet
 title_en: The Cliff at Étretat
 title_original: La Falaise d'Étretat
 title_note: 中文题名按馆藏英文题名直译；画的是诺曼底海岸的白色石灰岩悬崖。

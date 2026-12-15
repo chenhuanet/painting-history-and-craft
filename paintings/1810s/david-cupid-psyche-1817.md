@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆开放数据著录为绘画（oil on canvas）
 review_status: clean
 title: 《丘比特与普绪克》
+image_alt_zh: 《丘比特与普绪克》
+image_alt_en: Cupid and Psyche
 year: 1817
 date_label: "1817"
 era: 19世纪

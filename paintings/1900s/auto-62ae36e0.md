@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 画面为水彩；题名/作者
 review_status: clean
 title: Heinrich Hermann - Cape Town from the Top of Kloof Street
+image_alt_zh: 从克洛夫街高处看开普敦
+image_alt_en: Cape Town from the Top of Kloof Street
 title_zh: 从克洛夫街高处看开普敦
 title_en: Cape Town from the Top of Kloof Street
 year: 1900

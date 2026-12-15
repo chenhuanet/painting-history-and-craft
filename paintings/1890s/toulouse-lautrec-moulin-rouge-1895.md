@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 芝加哥艺术博物馆著录为布面油画（oil on canvas）。
 review_status: clean
 title: 《在红磨坊》
+image_alt_zh: 《在红磨坊》，亨利·德·图卢兹-洛特雷克，1895
+image_alt_en: At the Moulin Rouge, Henri de Toulouse-Lautrec
 title_en: At the Moulin Rouge
 title_original: Au Moulin Rouge
 title_note: 中文题名按馆藏英文题名直译；画的是巴黎红磨坊舞厅的夜间常客。

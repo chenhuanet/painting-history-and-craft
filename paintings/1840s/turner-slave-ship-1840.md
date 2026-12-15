@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 波士顿美术馆著录为布面油画（oil on canvas）。
 review_status: clean
 title: 《奴隶船》
+image_alt_zh: 《奴隶船》，约瑟夫·马洛德·威廉·透纳，1840
+image_alt_en: Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Coming On), J. M. W. Turner
 title_en: Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Coming On)
 title_original: Slavers Throwing overboard the Dead and Dying—Typhon coming on
 title_note: 中文题名按通行译名；原题直译为“奴隶贩子把死者和将死者抛入海中——台风将至”。

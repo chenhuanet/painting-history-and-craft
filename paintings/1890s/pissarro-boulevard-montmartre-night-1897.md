@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《蒙马特大道·夜色》；作者卡米耶·毕沙罗；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《蒙马特大道·夜色》
+image_alt_zh: 《蒙马特大道·夜色》
 year: 1897
 date_label: '1897'
 era: 19世纪

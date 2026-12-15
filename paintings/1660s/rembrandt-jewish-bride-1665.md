@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 荷兰国立博物馆著录为布面油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《犹太新娘》
+image_alt_zh: 《犹太新娘》，伦勃朗，1665
+image_alt_en: The Jewish Bride, Rembrandt van Rijn
 title_en: The Jewish Bride
 title_original: Het Joodse bruidje
 title_note: 中文题名按通行译名；画中人物身份未有定论，馆方用旧题。

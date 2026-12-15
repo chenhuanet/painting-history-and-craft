@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《X夫人》；作者约翰·辛格·萨金特；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《X夫人》
+image_alt_zh: 《X夫人》
 year: 1884
 date_label: "1883–1884"
 era: 19世纪

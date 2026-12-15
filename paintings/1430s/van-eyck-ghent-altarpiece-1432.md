@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 圣巴沃大教堂与根特博物馆著录为木板油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《根特祭坛画（打开状态）》
+image_alt_zh: 《根特祭坛画（打开状态）》，扬·凡·艾克，1432
+image_alt_en: The Ghent Altarpiece (open), Jan van Eyck
 title_en: The Ghent Altarpiece (open)
 title_original: Het Lam Gods
 title_note: 中文题名按通行译名；画于 1432 年，归在扬·凡·艾克名下，胡伯特·凡·艾克可能参与。

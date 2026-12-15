@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆著录为布面油画，并提供 CC0 图像。
 review_status: clean
 title: 《阿尔卑斯全景：南齿峰》
+image_alt_zh: 《阿尔卑斯全景：南齿峰》，居斯塔夫·库尔贝，1877
+image_alt_en: Panoramic View of the Alps, Les Dents du Midi, Gustave Courbet
 title_en: Panoramic View of the Alps, Les Dents du Midi
 title_original: Vue panoramique des Alpes, Les Dents du Midi
 title_note: 中文题名按馆藏英文题名直译；画的是瑞士与法国交界处的南齿峰。

@@ -5,6 +5,8 @@ content_type: print
 type_evidence: 克利夫兰艺术博物馆开放数据著录为石版画（lithograph）。
 review_status: clean
 title: 《运动》
+image_alt_zh: 《运动》，翁贝托·波丘尼，1900
+image_alt_en: Movement, Umberto Boccioni
 title_en: Movement
 title_original: Movement
 title_note: 中文题名按馆藏英文题名意译；创作年代馆藏著录为 20 世纪初。

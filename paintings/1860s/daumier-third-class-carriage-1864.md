@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 大都会艺术博物馆著录为布面油画，并提供 CC0 图像。
 review_status: clean
 title: 《三等车厢》
+image_alt_zh: 《三等车厢》，奥诺雷·杜米埃，1864
+image_alt_en: The Third-Class Carriage, Honoré Daumier
 title_en: The Third-Class Carriage
 title_original: Le Wagon de troisième classe
 title_note: 中文题名按通行译名；大都会藏本为同类题材的油画版本之一。

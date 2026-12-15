@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 特列季亚科夫画廊著录为布面油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《黑方块》
+image_alt_zh: 《黑方块》，卡济米尔·马列维奇，1915
+image_alt_en: Black Square, Kazimir Malevich
 title_en: Black Square
 title_original: Чёрный квадрат
 title_note: 中文题名按通行译名；1915 年“0.10”展览上挂在墙角。

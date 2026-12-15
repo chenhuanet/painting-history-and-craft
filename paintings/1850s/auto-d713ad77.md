@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 源站描述：Oil on canvas
 review_status: clean
 title: Classroom 19th century English School
+image_alt_zh: 十九世纪英国学校教室
+image_alt_en: A Nineteenth-Century English Classroom
 title_zh: 十九世纪英国学校教室
 title_en: A Nineteenth-Century English Classroom
 year: 1850

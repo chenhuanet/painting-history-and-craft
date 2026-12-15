@@ -5,6 +5,8 @@ content_type: print
 type_evidence: 源站描述：Etching on paper
 review_status: clean
 title: Marius Bauer - A Street in Cairo (etching)
+image_alt_zh: 开罗街景（蚀刻版画）
+image_alt_en: A Street in Cairo (etching)
 title_zh: 开罗街景（蚀刻版画）
 title_en: A Street in Cairo (etching)
 year: 1890

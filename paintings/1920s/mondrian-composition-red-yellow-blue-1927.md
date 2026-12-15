@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 克利夫兰艺术博物馆开放数据著录为绘画（oil on canvas）
 review_status: clean
 title: 《红、黄、蓝构成》
+image_alt_zh: 《红、黄、蓝构成》
+image_alt_en: Composition with Red, Yellow, and Blue
 year: 1927
 date_label: '1927'
 era: 20世纪

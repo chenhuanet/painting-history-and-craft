@@ -5,6 +5,8 @@ content_type: print
 type_evidence: 维基共享资源文件页著录为版画（Zinc etching）
 review_status: clean
 title: 《卡特里娜骷髅头》
+image_alt_zh: 《卡特里娜骷髅头》
+image_alt_en: Calavera de la Catrina (Skull of the Female Dandy)
 year: 1910
 date_label: 'c. 1910'
 era: 20世纪

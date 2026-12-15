@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 比利时皇家美术博物馆著录为木板油画；维基共享资源文件页提供公版图像。
 review_status: clean
 title: 《叛逆天使的堕落》
+image_alt_zh: 《叛逆天使的堕落》，老彼得·勃鲁盖尔，1562
+image_alt_en: The Fall of the Rebel Angels, Pieter Bruegel the Elder
 title_en: The Fall of the Rebel Angels
 title_original: De val der opstandige engelen
 title_note: 中文题名按通行译名；画的是《启示录》中天使长米迦勒驱逐叛逆天使的场面。

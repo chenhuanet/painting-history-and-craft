@@ -5,6 +5,8 @@ content_type: drawing
 type_evidence: 克利夫兰艺术博物馆开放数据著录为素描（ink and color on paper）
 review_status: clean
 title: 《百世界之花：菊童》
+image_alt_zh: 《百世界之花：菊童》
+image_alt_en: "Flowers of a Hundred Worlds (Momoyogusa): Chrysanthemum Boy (Kikujidō)"
 year: 1909
 date_label: '1909'
 era: 20世纪

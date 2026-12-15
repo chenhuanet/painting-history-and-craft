@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 梵高博物馆著录为布面油画（olieverf op doek）。
 review_status: clean
 title: 《阿尔勒的卧室》
+image_alt_zh: 《阿尔勒的卧室》，文森特·梵高，1888
+image_alt_en: The Bedroom, Vincent van Gogh
 title_en: The Bedroom
 title_original: De slaapkamer
 title_note: 中文题名按馆藏英文题名直译；画的是梵高在阿尔勒“黄房子”里的房间。

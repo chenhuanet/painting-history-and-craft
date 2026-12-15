@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《呐喊》；作者爱德华·蒙克；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《呐喊》
+image_alt_zh: 《呐喊》
 year: 1893
 date_label: '1893'
 era: 19世纪

@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 芝加哥艺术博物馆著录为布面油画（oil on canvas）。
 review_status: clean
 title: 《睡莲》
+image_alt_zh: 《睡莲》，克劳德·莫奈，1906
+image_alt_en: Water Lilies, Claude Monet
 title_en: Water Lilies
 title_original: Water Lilies
 title_note: 中文题名按通行译名；馆藏著录为 1906 年，属睡莲系列早期作品。

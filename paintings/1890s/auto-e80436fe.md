@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 画面为油画；题名/作者
 review_status: clean
 title: Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning, 1895
+image_alt_zh: 暴风雨早晨的沉船
+image_alt_en: Shipwreck on a Stormy Morning
 title_zh: 暴风雨早晨的沉船
 title_en: Shipwreck on a Stormy Morning
 year: 1895

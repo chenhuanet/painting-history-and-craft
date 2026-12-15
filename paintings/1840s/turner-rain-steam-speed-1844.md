@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 伦敦国家美术馆著录为布面油画（oil on canvas）。
 review_status: clean
 title: 《雨、蒸汽和速度——大西部铁路》
+image_alt_zh: 《雨、蒸汽和速度——大西部铁路》，约瑟夫·马洛德·威廉·透纳，1844
+image_alt_en: Rain, Steam, and Speed — The Great Western Railway, J. M. W. Turner
 title_en: Rain, Steam, and Speed — The Great Western Railway
 title_original: Rain, Steam, and Speed — The Great Western Railway
 title_note: 中文题名按馆藏英文题名直译；画的是泰晤士河上的梅登黑德铁路桥。

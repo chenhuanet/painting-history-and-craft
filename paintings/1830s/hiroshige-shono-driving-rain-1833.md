@@ -5,6 +5,8 @@ content_type: print
 type_evidence: 克利夫兰艺术博物馆开放数据著录为版画（color woodblock print）
 review_status: clean
 title: 《庄野骤雨》
+image_alt_zh: 《庄野骤雨》
+image_alt_en: Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō
 year: 1833
 date_label: "1833"
 era: 19世纪

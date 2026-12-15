@@ -5,6 +5,8 @@ content_type: painting
 type_evidence: 画面为油画；题名/作者
 review_status: clean
 title: Vilhelm Arnesen - Under Ceylon - 1900
+image_alt_zh: 锡兰海域
+image_alt_en: Under Ceylon
 title_zh: 锡兰海域
 title_en: Under Ceylon
 year: 1900

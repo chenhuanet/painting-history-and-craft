@@ -5,6 +5,7 @@ content_type: painting
 type_evidence: 题名《星月夜》；作者文森特·梵高；维基共享资源文件页与馆藏著录
 review_status: clean
 title: 《星月夜》
+image_alt_zh: 《星月夜》
 year: 1889
 date_label: '1889'
 era: 19世纪
