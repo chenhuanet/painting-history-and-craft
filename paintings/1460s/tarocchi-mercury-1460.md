@@ -85,6 +85,16 @@ image_alt_zh: 《墨丘利（水星），天球系列第42号》，E 系列塔�
 image_alt_en: 'Mercury (from the Tarocchi, series A: Firmaments of the Universe, #42), Master of the E-Series Tarocchi, before 1467'
 evidence:
   catalog_id: 1924.432.42
+audit:
+  run_id: taro-20261125
+  reviewer: AI 辅助核对馆方开放数据
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   墨丘利以赫尔墨斯形象出现：翼帽、翼鞋、蛇杖与公鸡，把水星放进可辨认的神话叙事。
   在「山水与自然」的「太空」线索里，行星不是抽象点，而是带着信使身份、动物与器物的完整人物。

@@ -85,6 +85,16 @@ image_alt_zh: 《维纳斯（金星），天球系列第43号》，E 系列塔�
 image_alt_en: 'Venus (from the Tarocchi, series A: Firmaments of the Universe, #43), Master of the E-Series Tarocchi, before 1467'
 evidence:
   catalog_id: 1924.432.43
+audit:
+  run_id: taro-20261125
+  reviewer: AI 辅助核对馆方开放数据
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   维纳斯在河水中沐浴，丘比特与三美神围绕；天文学图像同时承担道德与神话解释。
   在「山水与自然」的「太空」线索里，金星被写成沐浴的女神，行星与爱欲、自然和神话绑在一起。

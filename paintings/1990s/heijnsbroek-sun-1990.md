@@ -89,6 +89,16 @@ image_alt_en: Abstract Landscape with Sun, Fons Heijnsbroek, 1990
 evidence:
   commons_file: https://commons.wikimedia.org/wiki/File:%27Abstract_landscape_with_sun%27_-_large_acrylic_painting_on_canvas,_painted_in_1990_by_Dutch_artist_Fons_Heijnsbroek,_free_image_of_art_in_high_resolutions.jpg
   license: CC0 1.0
+audit:
+  run_id: heij-20261125
+  reviewer: AI 辅助核对共享资源著录
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: CC0 开放图像；题名、年代、许可与文件页著录核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   丰斯·海恩斯布鲁克 1990 年的布面丙烯，题为《有太阳的抽象风景》，由艺术家自行发布，以 CC0 开放。绿色和黄色为主。标题仍叫“风景”，但画面没有可辨认的山、树或路；太阳变成一块色域，地景被压缩成颜色之间的关系。
   

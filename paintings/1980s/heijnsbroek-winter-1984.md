@@ -89,6 +89,16 @@ image_alt_en: Winter Landscape in the East of the Netherlands, Fons Heijnsbroek,
 evidence:
   commons_file: https://commons.wikimedia.org/wiki/File:Winter_landscape_in_East_of_The_Netherlands,_painting_by_Dutch_artist_Fons_Heijnsbroek,_1984.png
   license: CC0 1.0
+audit:
+  run_id: heij-20261125
+  reviewer: AI 辅助核对共享资源著录
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: CC0 开放图像；题名、年代、许可与文件页著录核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   丰斯·海恩斯布鲁克 1984 年的作品，媒材未载，题为《荷兰东部冬景》，由艺术家自行发布，以 CC0 开放。
   

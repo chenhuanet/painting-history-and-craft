@@ -85,6 +85,16 @@ image_alt_zh: 《查令十字铁路桥》，詹姆斯·麦克尼尔·惠斯勒�
 image_alt_en: Charing Cross Railway Bridge, James McNeill Whistler, 1896
 evidence:
   catalog_id: '1924.5'
+audit:
+  run_id: whis-20261125
+  reviewer: AI 辅助核对馆方开放数据
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   詹姆斯·麦克尼尔·惠斯勒 1896 年的石版画，题为《查令十字铁路桥》，藏克利夫兰艺术博物馆，由 Mr. and Mrs. Ralph King 捐赠，以 CC0 开放。
   

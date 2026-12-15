@@ -89,6 +89,16 @@ image_alt_en: A Sunday Afternoon, Fons Heijnsbroek, 1987
 evidence:
   commons_file: https://commons.wikimedia.org/wiki/File:1987_-_A_Sunday_afternoon_-_acrylic_painting_on_canvas_by_artist_Fons_Heijnsbroek.tif
   license: CC0 1.0
+audit:
+  run_id: heij-20261125
+  reviewer: AI 辅助核对共享资源著录
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: CC0 开放图像；题名、年代、许可与文件页著录核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   丰斯·海恩斯布鲁克 1987 年的布面丙烯，约 66 × 50 厘米，题为《一个星期日下午》，由艺术家自行发布，以 CC0 开放。画面是艺术家在冯德尔公园散步时的自画像式记录；颜色比形体更先到达，人物被留在公园的光线和人群中。
   

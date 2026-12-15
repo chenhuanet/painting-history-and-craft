@@ -85,6 +85,16 @@ image_alt_zh: 《火车站》，西昂·朗利·温班，1883
 image_alt_en: Railroad Station, Sion Longley Wenban, 1883
 evidence:
   catalog_id: '1920.154'
+audit:
+  run_id: wenb-20261125
+  reviewer: AI 辅助核对馆方开放数据
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   一幅 1883 年的蚀刻版画，题为《火车站》，作者是北美艺术家西昂·朗利·温班，归入现实主义一路，现藏克利夫兰艺术博物馆，由 George P. Bradley 捐赠，以 CC0 开放。画面记录火车站内部：蒸汽、行李、等待的人和建筑结构共同构成工业时代的入口。
   

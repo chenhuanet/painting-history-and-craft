@@ -85,6 +85,16 @@ image_alt_zh: 《威茅斯湾，胜利日庆典》，缪尔黑德·博恩，1946
 image_alt_en: Weymouth Bay, Victory Day Celebrations, Muirhead Bone, 1946
 evidence:
   catalog_id: '1954.772'
+audit:
+  run_id: bone-20261125
+  reviewer: AI 辅助核对馆方开放数据
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   缪尔黑德·博恩 1946 年的作品，用水彩、石墨、钢笔与墨水画成，题为《威茅斯湾，胜利日庆典》，藏克利夫兰艺术博物馆，由 John L. Severance Fund 资助购藏，以 CC0 开放。
   

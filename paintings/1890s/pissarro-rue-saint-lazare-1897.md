@@ -85,6 +85,16 @@ image_alt_zh: 《巴黎圣拉扎尔街》，卡米耶·毕沙罗，1897
 image_alt_en: Rue Saint-Lazare, Paris, Camille Pissarro, 1897
 evidence:
   catalog_id: '1987.80'
+audit:
+  run_id: piss-20261125
+  reviewer: AI 辅助核对馆方开放数据
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   卡米耶·毕沙罗 1897 年的石版画，图像 21 × 14.2 厘米，题为《巴黎圣拉扎尔街》，藏克利夫兰艺术博物馆，由 John L. Severance Fund 资助购藏，以 CC0 开放。
   

@@ -85,6 +85,16 @@ image_alt_zh: 《朱庇特（木星），天球系列第46号》，E 系列塔�
 image_alt_en: 'Jupiter (from the Tarocchi, series A: Firmaments of the Universe, #46), Master of the E-Series Tarocchi, before 1467'
 evidence:
   catalog_id: 1924.432.46
+audit:
+  run_id: taro-20261125
+  reviewer: AI 辅助核对馆方开放数据
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   朱庇特戴冠、坐在双彩虹上，鹰与孩童分列上下；周围地景躺倒的士兵提示行星之下的命运。
   在「山水与自然」的「太空」线索里，木星坐在双彩虹与杏仁形光环里，权力、天空与死亡同处一图。

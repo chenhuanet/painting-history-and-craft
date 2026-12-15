@@ -89,6 +89,16 @@ image_alt_zh: 《阿波罗与乌剌尼亚》，夏尔·梅尼耶，1798
 image_alt_en: Apollo, God of Light, Eloquence, Poetry, and the Fine Arts with Urania, Muse of Astronomy, Charles Meynier, 1798
 evidence:
   catalog_id: 2003.6.3
+audit:
+  run_id: meyn-20261125
+  reviewer: AI 辅助核对馆方开放数据
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   一幅1798年的布面油画：阿波罗与乌剌尼亚，两米余高的神话题材。记录署名夏尔·梅尼耶——法国新古典主义画家、大卫的追随者——现藏克利夫兰艺术博物馆，画幅275×235厘米，Severance 与 Greta Millikin 购藏基金入藏，CC0 1.0 开放。
   

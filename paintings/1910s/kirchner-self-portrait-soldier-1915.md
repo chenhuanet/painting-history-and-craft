@@ -61,7 +61,7 @@ evidence:
   basis: 馆藏著录（题名、年代、尺寸、藏地）与共享资源文件页（许可、图像）
   reference_url: https://commons.wikimedia.org/wiki/File:Kirchner_-_Self_Portrait_as_a_Soldier_(1915).jpg
   checked_at: '2026-11-28'
-  status: 已核对源著录
+  status: 已核对源站著录
 audit:
   run_id: modern-20261128
   reviewer: AI 辅助核对馆藏与共享资源

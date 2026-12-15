@@ -85,6 +85,16 @@ image_alt_zh: 《高架铁路的建造：万塞讷大道桥》，保罗·德西�
 image_alt_en: 'Construction of an Elevated Railway: Bridge over the Cours de Vincennes, Paul Désiré Trouillebert, 1888'
 evidence:
   catalog_id: '1980.289'
+audit:
+  run_id: trou-20261125
+  reviewer: AI 辅助核对馆方开放数据
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   一幅1888年的布面油画：《高架铁路的建造：万塞讷大道桥》——铁架与工人在建设中，桥拱横跨画面。记录署名保罗·德西雷·特鲁耶贝尔（1813–1900）——法国风俗与风景画家——现藏克利夫兰艺术博物馆，画幅38.2×56厘米，Noah L. Butkin 遗赠，CC0 1.0 开放。
   

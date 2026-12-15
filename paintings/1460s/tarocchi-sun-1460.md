@@ -85,6 +85,16 @@ image_alt_zh: 《索尔（太阳），天球系列第44号》，E 系列塔罗�
 image_alt_en: 'Sun (from the Tarocchi, series A: Firmaments of the Universe, #44), Master of the E-Series Tarocchi, before 1467'
 evidence:
   catalog_id: 1924.432.44
+audit:
+  run_id: taro-20261125
+  reviewer: AI 辅助核对馆方开放数据
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   塔罗奇《天球》系列把古典天文学的七颗行星人格化；太阳乘四马战车，越过想象的地景。
   在「山水与自然」的「太空」线索里，把太阳人格化为驾车的神，天球因此成为一张可读的图像。

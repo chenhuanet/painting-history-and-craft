@@ -89,6 +89,16 @@ image_alt_en: Horizontal Landscape, Fons Heijnsbroek, 1993
 evidence:
   commons_file: https://commons.wikimedia.org/wiki/File:%27Horizontal_landscape%27_-_abstract_painting_with_strong_contrast_on_canvas,_painted_in_1993_in_acrylic_paint_by_Dutch_artist_Fons_Heijnsbroek.tif
   license: CC0 1.0
+audit:
+  run_id: heij-20261125
+  reviewer: AI 辅助核对共享资源著录
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: CC0 开放图像；题名、年代、许可与文件页著录核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   丰斯·海恩斯布鲁克 1993 年的布面丙烯，编号 5.075，题为《水平风景》，由艺术家自行发布，以 CC0 开放。强对比的横向笔触把画面压成几条带子；没有山，没有路，只有颜料移动留下的水平方向。
   

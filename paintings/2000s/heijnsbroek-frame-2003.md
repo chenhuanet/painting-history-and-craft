@@ -89,6 +89,16 @@ image_alt_en: Frame, Fons Heijnsbroek, 2003
 evidence:
   commons_file: https://commons.wikimedia.org/wiki/File:Abstract_gouache_painting_%27Frame%27_-_watercolor_art_on_paper_in_red%2C_purple_and_black_shapes%2C_made_in_2003_by_Dutch_artist_Fons_Heijnsbroek.tif
   license: CC0 1.0
+audit:
+  run_id: heij-20261125
+  reviewer: AI 辅助核对共享资源著录
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: CC0 开放图像；题名、年代、许可与文件页著录核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   丰斯·海恩斯布鲁克 2003 年的纸本水粉，36.4 × 29.5 厘米，题为《Frame（框）》，由艺术家自行发布，以 CC0 开放。黑、灰、绿、黄被组织成一块倾斜的框，画面既不指向具体风景，也不完全脱离地景。
   

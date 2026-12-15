@@ -85,6 +85,16 @@ image_alt_zh: 《玛尔斯（火星），天球系列第45号》，E 系列塔�
 image_alt_en: 'Mars (from the Tarocchi, series A: Firmaments of the Universe, #45), Master of the E-Series Tarocchi, before 1467'
 evidence:
   catalog_id: 1924.432.45
+audit:
+  run_id: taro-20261125
+  reviewer: AI 辅助核对馆方开放数据
+  human_review: false
+  checked_at: '2026-11-25'
+  status: accepted
+  rules_version: chenhua-audit-rules/1.3
+  reason: 开放数据 CC0 图像；题名、年代、材质、馆藏逐项核对
+  checks_passed: 6
+  checks_applicable: 6
 note: |-
   玛尔斯坐在战车式宝座上，盔甲、剑与狼把火星固定为战争与冲突的化身。
   在「山水与自然」的「太空」线索里，火星是披甲、持剑、带着狼的战士，行星被写成性格。
