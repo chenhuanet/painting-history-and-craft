@@ -1,5 +1,5 @@
 ---
-id: underpainting（底层画）
+id: underpainting
 collection: glossary
 site: paint
 title_zh: 底色层

@@ -1,5 +1,5 @@
 ---
-id: triad（三色组）
+id: triad
 collection: glossary
 site: paint
 title_zh: 三色组
