@@ -1,0 +1,72 @@
+{
+  "title_zh": "学画画课程",
+  "title_en": "Learn to Paint Curriculum",
+  "intro_zh": "23 门课、8 个阶段、163 课：从造型基础到创作与职业路径。",
+  "intro_en": "23 courses, 8 stages and 163 lessons: from drawing fundamentals to creation and career paths.",
+  "stages": [
+    {
+      "n": 1,
+      "title_zh": "第 1 阶段",
+      "title_en": "Stage 1",
+      "goal_zh": "完成本阶段课程与练习并达到自检要求。",
+      "goal_en": "Complete the stage lessons and exercises with self-checks.",
+      "lessons": 8
+    },
+    {
+      "n": 2,
+      "title_zh": "第 2 阶段",
+      "title_en": "Stage 2",
+      "goal_zh": "完成本阶段课程与练习并达到自检要求。",
+      "goal_en": "Complete the stage lessons and exercises with self-checks.",
+      "lessons": 36
+    },
+    {
+      "n": 3,
+      "title_zh": "第 3 阶段",
+      "title_en": "Stage 3",
+      "goal_zh": "完成本阶段课程与练习并达到自检要求。",
+      "goal_en": "Complete the stage lessons and exercises with self-checks.",
+      "lessons": 28
+    },
+    {
+      "n": 4,
+      "title_zh": "第 4 阶段",
+      "title_en": "Stage 4",
+      "goal_zh": "完成本阶段课程与练习并达到自检要求。",
+      "goal_en": "Complete the stage lessons and exercises with self-checks.",
+      "lessons": 18
+    },
+    {
+      "n": 5,
+      "title_zh": "第 5 阶段",
+      "title_en": "Stage 5",
+      "goal_zh": "完成本阶段课程与练习并达到自检要求。",
+      "goal_en": "Complete the stage lessons and exercises with self-checks.",
+      "lessons": 12
+    },
+    {
+      "n": 6,
+      "title_zh": "第 6 阶段",
+      "title_en": "Stage 6",
+      "goal_zh": "完成本阶段课程与练习并达到自检要求。",
+      "goal_en": "Complete the stage lessons and exercises with self-checks.",
+      "lessons": 22
+    },
+    {
+      "n": 7,
+      "title_zh": "第 7 阶段",
+      "title_en": "Stage 7",
+      "goal_zh": "完成本阶段课程与练习并达到自检要求。",
+      "goal_en": "Complete the stage lessons and exercises with self-checks.",
+      "lessons": 25
+    },
+    {
+      "n": 8,
+      "title_zh": "第 8 阶段",
+      "title_en": "Stage 8",
+      "goal_zh": "完成本阶段课程与练习并达到自检要求。",
+      "goal_en": "Complete the stage lessons and exercises with self-checks.",
+      "lessons": 14
+    }
+  ]
+}
