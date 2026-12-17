@@ -79,13 +79,13 @@ title_en: Glazing
 
 ### 延伸讲解
 
-「罩染」是学画画课程中的材料、术语或技法条目（glazing）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-### 延伸讲解
+「罩染」（glazing）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 在实际操作中，围绕「罩染」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
 
 ## English
+
+
 **Summary**
 
 Glazing applies a transparent colour over a dry layer so light passes through and reflects from below. It is like placing coloured glass over the picture: skin glows, shadows deepen, colour becomes more complex than direct mixing.
@@ -153,22 +153,5 @@ When you look at a picture, first ask why the painter treated glazing this way: 
 ### Exercise reminder
 
 Break glazing into three small drills and do each once: one for direction only, one for tonal weight only, one for speed only; then make a complete picture and check which part is weakest.
-
-### Extended note
-
-glazing is a painting course entry on "罩染" as material, term or technique: its definition, conditions of use and limits.
-
-### Extended note
-
-For "罩染", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
-
-### Extended note
-
-Common mistakes in "罩染": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
-
-### Extended note
-
-Read "罩染" within technique, visual language and conservation, alongside related lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

@@ -91,13 +91,13 @@ title_en: Scroll Mounting
 
 ### 延伸讲解
 
-「卷轴装裱」是学画画课程中的材料、术语或技法条目（scroll-mounting）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-### 延伸讲解
+「卷轴装裱」（scroll-mounting）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 在实际操作中，围绕「卷轴装裱」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
 
 ## English
+
+
 **Summary**
 
 A scroll is not finished when the painting is finished: silk or paper is mounted with brocade, paper, top and bottom borders, spacers and rollers so it can be rolled, unrolled, stored and inscribed. Mounting determines viewing rhythm: a handscroll is opened section by section, a hanging scroll is seen at once. Material and time enter the picture.
@@ -173,22 +173,5 @@ Do not try to master it all at once: watch one variable at a time, and only add 
 ### Further reminder
 
 One more point: the condition of the tools matters more than skill — brush true, paste even, work dry; with everything in order the task takes half the effort.
-
-### Extended note
-
-scroll-mounting is a painting course entry on "卷轴装裱" as material, term or technique: its definition, conditions of use and limits.
-
-### Extended note
-
-For "卷轴装裱", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
-
-### Extended note
-
-Common mistakes in "卷轴装裱": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
-
-### Extended note
-
-Read "卷轴装裱" within technique, visual language and conservation, alongside related lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

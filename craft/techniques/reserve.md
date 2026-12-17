@@ -154,9 +154,11 @@ updated: '2026-12-01'
 
 ### 延伸讲解
 
-「留白」是学画画课程中的材料、术语或技法条目（reserve）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+「留白」（reserve）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 ## English
+
+
 Reserve is not laziness but an invitation to the viewer's imagination. Chinese and Japanese painting use it heavily, and watercolour depends on it; the size, shape and place of the blank decide where the picture breathes.
 
 ### Blank as shape
@@ -222,22 +224,5 @@ Three drills: one for direction only, one for tonal weight only, one for speed o
 {{figure:wang-ximeng-thousand-li-1113}}
 
 All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
-
-### Extended note
-
-reserve is a painting course entry on "留白" as material, term or technique: its definition, conditions of use and limits.
-
-### Extended note
-
-For "留白", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
-
-### Extended note
-
-Common mistakes in "留白": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
-
-### Extended note
-
-Read "留白" within technique, visual language and conservation, alongside related lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

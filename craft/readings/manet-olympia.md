@@ -45,9 +45,11 @@ work: manet-olympia-1863
 
 ### 延伸讲解
 
-「reading-manet-olympia-1863」是学画画课程中的材料、术语或技法条目（reading-manet-olympia-1863）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+「reading-manet-olympia-1863」（reading-manet-olympia-1863）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 ## English
+
+
 **Question**
 
 Why is a nude looking back more offensive than nudity itself?
@@ -75,22 +77,5 @@ The Titian composition is moved into a modern Paris bedroom; the maid, the Black
 **Significance and viewing**
 
 The maid is the only one who receives the gift; her presence pulls the body from myth back to price. Regarded today as one of the representative works of modern painting: the scandal lies not in the body but in the refusal to pretend that looking is disinterested.
-
-### Extended note
-
-reading-manet-olympia-1863 is a painting course entry on "reading-manet-olympia-1863" as material, term or technique: its definition, conditions of use and limits.
-
-### Extended note
-
-For "reading-manet-olympia-1863", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
-
-### Extended note
-
-Common mistakes in "reading-manet-olympia-1863": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
-
-### Extended note
-
-Read "reading-manet-olympia-1863" within technique, visual language and conservation, alongside related lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

@@ -36,21 +36,17 @@ movement: ukiyo-e
 
 ### 延伸讲解
 
-「reading-hokusai-great-wave-1831」是学画画课程中的材料、术语或技法条目（reading-hokusai-great-wave-1831）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-### 延伸讲解
+「reading-hokusai-great-wave-1831」（reading-hokusai-great-wave-1831）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 在实际操作中，围绕「reading-hokusai-great-wave-1831」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
 
-### 延伸讲解
+常见错误包括使用「reading-hokusai-great-wave-1831」时材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查它与纸张、底层和后续步骤的兼容性。
 
-常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「reading-hokusai-great-wave-1831」与纸张、底层和后续步骤的兼容性。
-
-### 延伸讲解
-
-把「reading-hokusai-great-wave-1831」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。
+把「reading-hokusai-great-wave-1831」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次，理解材料选择如何影响作品面貌。
 
 ## English
+
+
 **Question**
 
 Why is the wave bigger than the boats and men?
@@ -74,22 +70,5 @@ It paints landscape as a contrast of forces between people and nature, not a pos
 **Significance and viewing**
 
 The crest is like an open hand or claw, the boats in the trough, Fuji small in the distance: this proportion is not an error but a deliberate contrast. The vastness of nature and smallness of man, the eternity of Fuji and the instantaneity of the wave are placed in the same diagonal composition. The boats' direction is opposite to the motion of the wave; that collision gives the picture both motion and eternity.
-
-### Extended note
-
-reading-hokusai-great-wave-1831 is a painting course entry on "reading-hokusai-great-wave-1831" as material, term or technique: its definition, conditions of use and limits.
-
-### Extended note
-
-For "reading-hokusai-great-wave-1831", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
-
-### Extended note
-
-Common mistakes in "reading-hokusai-great-wave-1831": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
-
-### Extended note
-
-Read "reading-hokusai-great-wave-1831" within technique, visual language and conservation, alongside related lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

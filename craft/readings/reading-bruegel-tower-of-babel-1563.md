@@ -38,17 +38,15 @@ movement: northern-renaissance
 
 ### 延伸讲解
 
-「reading-bruegel-tower-of-babel-1563」是学画画课程中的材料、术语或技法条目（reading-bruegel-tower-of-babel-1563）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-### 延伸讲解
+「reading-bruegel-tower-of-babel-1563」（reading-bruegel-tower-of-babel-1563）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 在实际操作中，围绕「reading-bruegel-tower-of-babel-1563」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
 
-### 延伸讲解
-
-常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「reading-bruegel-tower-of-babel-1563」与纸张、底层和后续步骤的兼容性。
+常见错误包括使用「reading-bruegel-tower-of-babel-1563」时材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查它与纸张、底层和后续步骤的兼容性。
 
 ## English
+
+
 **Question**
 
 How does one tower paint human arrogance?
@@ -76,22 +74,5 @@ The workers, stonemasons, cranes and scaffolding are all drawn concretely: the T
 **Significance and viewing**
 
 Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
-
-### Extended note
-
-reading-bruegel-tower-of-babel-1563 is a painting course entry on "reading-bruegel-tower-of-babel-1563" as material, term or technique: its definition, conditions of use and limits.
-
-### Extended note
-
-For "reading-bruegel-tower-of-babel-1563", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
-
-### Extended note
-
-Common mistakes in "reading-bruegel-tower-of-babel-1563": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
-
-### Extended note
-
-Read "reading-bruegel-tower-of-babel-1563" within technique, visual language and conservation, alongside related lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

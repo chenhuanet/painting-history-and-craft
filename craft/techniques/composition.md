@@ -143,9 +143,13 @@ updated: '2026-12-01'
 
 ### 延伸讲解
 
-「构图」是学画画课程中的材料、术语或技法条目（composition）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+「构图」（composition）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+在实际操作中，围绕「构图」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
 
 ## English
+
+
 Composition is not just a diagonal or a rule of thirds. It arranges weight, blank, direction and overlap so a still picture produces a route. Ask what you see first and where you stop.
 
 ### Entry
@@ -199,22 +203,5 @@ Cut five compositions from one view through the same paper frame, draw a thumbna
 {{figure:cle-2001-76-1420}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
-
-### Extended note
-
-composition is a painting course entry on "构图" as material, term or technique: its definition, conditions of use and limits.
-
-### Extended note
-
-For "构图", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
-
-### Extended note
-
-Common mistakes in "构图": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
-
-### Extended note
-
-Read "构图" within technique, visual language and conservation, alongside related lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

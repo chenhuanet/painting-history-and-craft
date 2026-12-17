@@ -83,13 +83,13 @@ title_en: Tempera
 
 ### 延伸讲解
 
-「蛋彩」是学画画课程中的材料、术语或技法条目（tempera）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-### 延伸讲解
+「蛋彩」（tempera）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 在实际操作中，围绕「蛋彩」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
 
 ## English
+
+
 **Summary**
 
 Tempera binds pigment with egg yolk or whole egg. It dries quickly, keeps colour clear, and suits fine layered work on panel. Medieval and Early Renaissance altarpieces mostly use tempera; its surface is not thick like oil but like luminous skin.
@@ -161,22 +161,5 @@ Three drills: one for direction only, one for tonal weight only, one for speed o
 ### Method reminder
 
 Do not try to master it all at once: watch one variable at a time, and only add the next once that one is steady. Looking at the whole from a distance matters more than touching up an edge.
-
-### Extended note
-
-tempera is a painting course entry on "蛋彩" as material, term or technique: its definition, conditions of use and limits.
-
-### Extended note
-
-For "蛋彩", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
-
-### Extended note
-
-Common mistakes in "蛋彩": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
-
-### Extended note
-
-Read "蛋彩" within technique, visual language and conservation, alongside related lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

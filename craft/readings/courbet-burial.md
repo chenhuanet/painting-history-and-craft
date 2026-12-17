@@ -43,13 +43,13 @@ work: courbet-burial-ornans-1850
 
 ### 延伸讲解
 
-「reading-courbet-burial-ornans-1850」是学画画课程中的材料、术语或技法条目（reading-courbet-burial-ornans-1850）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-### 延伸讲解
+「reading-courbet-burial-ornans-1850」（reading-courbet-burial-ornans-1850）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 在实际操作中，围绕「reading-courbet-burial-ornans-1850」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
 
 ## English
+
+
 **Question**
 
 Why does a village funeral need such a long canvas?
@@ -77,22 +77,5 @@ In the academic tradition only history and religious painting reserved such scal
 **Significance and viewing**
 
 Step back for the solemn procession, then closer, where every face is ordinary and specific; the monumentality hides in that difference. Universally regarded as a milestone of nineteenth-century realism, it directly influenced Manet and a generation of avant-garde painters: monumentality can come from real presence.
-
-### Extended note
-
-reading-courbet-burial-ornans-1850 is a painting course entry on "reading-courbet-burial-ornans-1850" as material, term or technique: its definition, conditions of use and limits.
-
-### Extended note
-
-For "reading-courbet-burial-ornans-1850", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
-
-### Extended note
-
-Common mistakes in "reading-courbet-burial-ornans-1850": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
-
-### Extended note
-
-Read "reading-courbet-burial-ornans-1850" within technique, visual language and conservation, alongside related lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

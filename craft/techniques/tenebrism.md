@@ -83,13 +83,13 @@ title_en: Tenebrism
 
 ### 延伸讲解
 
-「暗绘」是学画画课程中的材料、术语或技法条目（tenebrism）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-### 延伸讲解
+「暗绘」（tenebrism）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 在实际操作中，围绕「暗绘」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
 
 ## English
+
+
 **Summary**
 
 Tenebrism presses most of the picture into darkness and uses a single strong light to cut figures, gestures and expressions out of black. Caravaggio does not simply 'paint dark'; darkness becomes part of the narrative: where light comes from, who is lit, who stays in shadow are questions of power and faith.
@@ -161,22 +161,5 @@ Three drills: one for direction only, one for tonal weight only, one for speed o
 ### Method reminder
 
 Do not try to master it all at once: watch one variable at a time, and only add the next once that one is steady. Looking at the whole from a distance matters more than touching up an edge.
-
-### Extended note
-
-tenebrism is a painting course entry on "暗绘" as material, term or technique: its definition, conditions of use and limits.
-
-### Extended note
-
-For "暗绘", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
-
-### Extended note
-
-Common mistakes in "暗绘": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
-
-### Extended note
-
-Read "暗绘" within technique, visual language and conservation, alongside related lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

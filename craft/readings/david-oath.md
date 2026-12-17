@@ -43,13 +43,13 @@ work: david-oath-of-horatii-1784
 
 ### 延伸讲解
 
-「reading-david-oath-of-horatii-1784」是学画画课程中的材料、术语或技法条目（reading-david-oath-of-horatii-1784）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-### 延伸讲解
+「reading-david-oath-of-horatii-1784」（reading-david-oath-of-horatii-1784）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 在实际操作中，围绕「reading-david-oath-of-horatii-1784」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
 
 ## English
+
+
 **Question**
 
 Why does the oath need three hands raised at once?
@@ -77,22 +77,5 @@ The subject comes from the brothers' oath in Roman history; David finished the p
 **Significance and viewing**
 
 This painting is a representative work of Neoclassicism, and its rigorous linear composition long served as an academic teaching model. The three arches and three groups of figures map onto one another: the geometry of the background is the skeleton of the composition, and reason here is not a style but a mode of argument.
-
-### Extended note
-
-reading-david-oath-of-horatii-1784 is a painting course entry on "reading-david-oath-of-horatii-1784" as material, term or technique: its definition, conditions of use and limits.
-
-### Extended note
-
-For "reading-david-oath-of-horatii-1784", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
-
-### Extended note
-
-Common mistakes in "reading-david-oath-of-horatii-1784": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
-
-### Extended note
-
-Read "reading-david-oath-of-horatii-1784" within technique, visual language and conservation, alongside related lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

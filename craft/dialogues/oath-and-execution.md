@@ -33,33 +33,23 @@ title_en: 'Oath and Execution: David and Goya'
 
 ### 延伸讲解
 
-「誓言与行刑：大卫与戈雅」是学画画课程中的材料、术语或技法条目（oath-and-execution）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-### 延伸讲解
+「誓言与行刑：大卫与戈雅」（oath-and-execution）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 在实际操作中，围绕「誓言与行刑：大卫与戈雅」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
 
-### 延伸讲解
+常见错误包括使用「誓言与行刑：大卫与戈雅」时材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查它与纸张、底层和后续步骤的兼容性。
 
-常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「誓言与行刑：大卫与戈雅」与纸张、底层和后续步骤的兼容性。
+把「誓言与行刑：大卫与戈雅」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次，理解材料选择如何影响作品面貌。
 
-### 延伸讲解
+准备「誓言与行刑：大卫与戈雅」之前要检查工作台与工具：纸张或画布是否平整、画笔是否干净、水或溶剂是否更换、颜料是否结块、光线是否稳定。材料与工具的状态会直接改变笔触、透明度和干燥速度，先排除这些干扰再开始练习。
 
-把「誓言与行刑：大卫与戈雅」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。
+使用「誓言与行刑：大卫与戈雅」时可用小样测试其遮盖力、透明度、干燥时间、表面光泽与混色效果。在同一块废纸上做薄涂、厚涂、湿接湿与干后覆盖四组对照，把结果记入笔记，比只看说明书更容易掌握真实表现。
 
-### 延伸讲解
-
-「誓言与行刑：大卫与戈雅」是学画画课程中的材料、术语或技法条目（oath-and-execution）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。（oath-and-execution）
-
-### 延伸讲解
-
-在实际操作中，围绕「誓言与行刑：大卫与戈雅」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。（oath-and-execution）
-
-### 延伸讲解
-
-常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「誓言与行刑：大卫与戈雅」与纸张、底层和后续步骤的兼容性。（oath-and-execution）
+围绕「誓言与行刑：大卫与戈雅」控制水分或稀释比例是关键：过稀容易流散、起皱或削弱附着，过稠会留下僵硬笔触、裂纹或覆盖不均。根据基底吸收性逐步调整，并在每一层干燥后再继续，能减少返工和局部发灰。
 
 ## English
+
+
 
 ### 1. david-oath-of-horatii-1784 / goya-third-of-may-1814
 
@@ -78,22 +68,5 @@ Both paintings concern state and death, but one serves a revolutionary self-imag
 **结语**
 
 An oath can beautify violence; an execution cannot.
-
-### Extended note
-
-oath-and-execution is a painting course entry on "誓言与行刑：大卫与戈雅" as material, term or technique: its definition, conditions of use and limits.
-
-### Extended note
-
-For "誓言与行刑：大卫与戈雅", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
-
-### Extended note
-
-Common mistakes in "誓言与行刑：大卫与戈雅": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
-
-### Extended note
-
-Read "誓言与行刑：大卫与戈雅" within technique, visual language and conservation, alongside related lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

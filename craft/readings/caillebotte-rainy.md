@@ -45,9 +45,11 @@ work: caillebotte-paris-rainy-day-1877
 
 ### 延伸讲解
 
-「reading-caillebotte-paris-rainy-day-1877」是学画画课程中的材料、术语或技法条目（reading-caillebotte-paris-rainy-day-1877）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+「reading-caillebotte-paris-rainy-day-1877」（reading-caillebotte-paris-rainy-day-1877）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 ## English
+
+
 **Question**
 
 Why does rainy Paris look like a perspective diagram?
@@ -75,22 +77,5 @@ Caillebotte was a key member and collector of the Impressionist group, and this 
 **Significance and viewing**
 
 This painting is often read as an early image of modernity: the order of perspective and the distance between people hold at once. Place it beside prints of the same Haussmann works: the prints record the shape of the street, the oil records its temperature. The two diagonals vanish at their meeting point, the faces are hidden by umbrellas and hats, and the city gains a measurable completeness while the people lose their faces: the first complete development of modernity on canvas.
-
-### Extended note
-
-reading-caillebotte-paris-rainy-day-1877 is a painting course entry on "reading-caillebotte-paris-rainy-day-1877" as material, term or technique: its definition, conditions of use and limits.
-
-### Extended note
-
-For "reading-caillebotte-paris-rainy-day-1877", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
-
-### Extended note
-
-Common mistakes in "reading-caillebotte-paris-rainy-day-1877": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
-
-### Extended note
-
-Read "reading-caillebotte-paris-rainy-day-1877" within technique, visual language and conservation, alongside related lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->

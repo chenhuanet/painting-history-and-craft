@@ -39,29 +39,21 @@ work: turner-slave-ship-1840
 
 ### 延伸讲解
 
-「reading-turner-slave-ship-1840」是学画画课程中的材料、术语或技法条目（reading-turner-slave-ship-1840）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
-
-### 延伸讲解
+「reading-turner-slave-ship-1840」（reading-turner-slave-ship-1840）是学画画课程中的材料、术语或技法条目。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 在实际操作中，围绕「reading-turner-slave-ship-1840」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
 
-### 延伸讲解
+常见错误包括使用「reading-turner-slave-ship-1840」时材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查它与纸张、底层和后续步骤的兼容性。
 
-常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「reading-turner-slave-ship-1840」与纸张、底层和后续步骤的兼容性。
+把「reading-turner-slave-ship-1840」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次，理解材料选择如何影响作品面貌。
 
-### 延伸讲解
+准备「reading-turner-slave-ship-1840」之前要检查工作台与工具：纸张或画布是否平整、画笔是否干净、水或溶剂是否更换、颜料是否结块、光线是否稳定。材料与工具的状态会直接改变笔触、透明度和干燥速度，先排除这些干扰再开始练习。
 
-把「reading-turner-slave-ship-1840」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。
-
-### 延伸讲解
-
-「reading-turner-slave-ship-1840」是学画画课程中的材料、术语或技法条目（reading-turner-slave-ship-1840）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。（reading-turner-slave-ship-1840）
-
-### 延伸讲解
-
-在实际操作中，围绕「reading-turner-slave-ship-1840」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。（reading-turner-slave-ship-1840）
+使用「reading-turner-slave-ship-1840」时可用小样测试其遮盖力、透明度、干燥时间、表面光泽与混色效果。在同一块废纸上做薄涂、厚涂、湿接湿与干后覆盖四组对照，把结果记入笔记，比只看说明书更容易掌握真实表现。
 
 ## English
+
+
 **Question**
 
 Why can a sunset be beautiful and cruel at once?
@@ -89,22 +81,5 @@ The full title states the scene outright: the slaver throws the sick and dying i
 **Significance and viewing**
 
 The sun sits above the direction where people are swallowed; splendour and cruelty are one event. The Temeraire of 1839 and this painting form Turner's late historical pair. The handling of light and colour later deeply influenced Impressionism: note the position of the sun: not decoration but the light source of testimony. The more magnificent the colour, the harder the violence is to ignore.
-
-### Extended note
-
-reading-turner-slave-ship-1840 is a painting course entry on "reading-turner-slave-ship-1840" as material, term or technique: its definition, conditions of use and limits.
-
-### Extended note
-
-For "reading-turner-slave-ship-1840", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
-
-### Extended note
-
-Common mistakes in "reading-turner-slave-ship-1840": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
-
-### Extended note
-
-Read "reading-turner-slave-ship-1840" within technique, visual language and conservation, alongside related lessons and exercises.
-
 
 <!-- auto-expanded-20261217 -->
