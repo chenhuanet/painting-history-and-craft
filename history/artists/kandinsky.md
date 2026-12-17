@@ -182,6 +182,7 @@ updated: 2026-11-28
 ---
 
 ## English
+
 Kandinsky began formal art training at thirty. Before that he studied law and economics at Moscow University, did fieldwork and wrote a dissertation. In 1895, at a French Impressionist exhibition in Moscow, Monet's Haystacks stopped him: the subject was a stack of hay, but the stack was almost invisible, and colour and light filled the picture.
 
 He later wrote that this was the first moment he doubted whether the object was necessary. The next year he resigned his teaching post and left for Munich to paint.

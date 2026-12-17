@@ -163,7 +163,14 @@ updated: 2026-11-29
 
 ---
 
+把老彼得·勃鲁盖尔放回其时代，需要同时看训练、赞助、市场与同代人的评价。画家的风格不是凭空出现的个人天赋，而是在材料条件、画室传统、委托要求与观看习惯中形成的选择；理解这些关系，才能解释其作品为何在当时被认可，或为何长期被忽视后又被重新发现。
+
+作品流传与归属问题也不可忽略。早期绘画常经工坊合作、后代修补、重裱、裁切与重新命名；存世作品与文献记载之间可能存在差距。研究老彼得·勃鲁盖尔应参考博物馆目录、技术检测、题跋印章与同时代文献，对“传”“归属存疑”等表述保持敏感，不把单一线索当作最终结论。
+
+对读者而言，接近老彼得·勃鲁盖尔可以从一件具体作品开始：先描述看到的色彩、线条、空间与人物，再追问它在什么语境中被制作与观看，最后与其他作品比较。把作品、材料与历史关系放在一起，艺术家的名字才会成为理解绘画史的入口，而不是空洞的标签。
+
 ## English
+
 Bruegel was not a peasant. He lived in cities — Antwerp and Brussels — among printers, scholars and merchants; he dressed as a townsman and painted country people.
 
 Nor was he a painter who went "into the field" to record. His villages are assembled rather than observed: Flemish houses, Italian landscape, Alpine mountains and biblical stories placed in the same picture.
@@ -221,3 +228,9 @@ The painting turns a verse into a diagonal: disaster travels from the left. The 
 **"He is a follower of Bosch."** He was influenced by Bosch early on, but his later work grows quieter and more natural; there are no monsters in The Hunters in the Snow, only weather.
 
 **"His paintings record reality."** He paints an assembled world, not the archive of one village; the details are true, the whole is constructed.
+
+Place the artist within training, patronage, market and contemporary reception; style is a choice formed among materials, workshop traditions and commissions.
+
+Transmission and attribution require museum catalogues, technical study, inscriptions and documents, with sensitivity to attributed or doubtful formulas.
+
+Begin with one work: describe colour, line, space and figures, then ask how and where it was made and seen, and compare with others.

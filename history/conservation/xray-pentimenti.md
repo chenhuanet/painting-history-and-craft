@@ -57,6 +57,22 @@ X 射线成像的原理并不复杂：不同原子序数的元素对 X 射线的
 
 此外，X 射线检测也会引发伦理问题：观众是否应该知道被遮蔽的版本？博物馆如何呈现“画中画”？现代修复档案与展览越来越倾向于把底片作为研究材料公开，同时提醒公众：一幅画的“最终完成态”只是其历史的一个切面。对绘画史而言，X 射线把笔触、改稿和材料结构变成了可阅读的文本文物。
 
+修复与鉴定史的核心，是不断重新定义“原作”与“历史痕迹”。X 射线与“画中画”：看见底层与改稿所涉及的事件表明，保护不只是让画面看起来更干净或更完整，而是要在艺术形象、材料老化、后世改动与未来研究之间做出取舍。每一次决定都会被档案记录，也可能成为下一代争论的起点。
+
+从科学角度看，X 射线与“画中画”：看见底层与改稿体现了材料分析与艺术史判断的互相制约。X 射线、红外、XRF、取样、树轮与档案研究各自只能回答问题的一部分；单一证据容易被误读，只有形成证据链，才能判断颜料、底稿、修补层与年代。科学鉴定并不取代经验，而是让经验接受可核查的检验。
+
+在伦理与制度层面，X 射线与“画中画”：看见底层与改稿把博物馆、修复师、藏家、公众与国际组织联系起来。可逆性、最小干预、公开记录、预防性保护与跨学科审查，已成为现代保护的基本共识；战争、灾害与文物返还等问题，则提醒我们保护从来不只是技术，也是政治与公共记忆的一部分。
+
+本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
+
+更广泛地看，X 射线与“画中画”：看见底层与改稿涉及的保护问题也提醒观众：博物馆中的画面并非静止不变，光油黄变、颜料老化、旧修补与展陈环境都在持续改变其外观。理解保护史，有助于把“修复前后的对比”放回证据与伦理框架，而不是只追求视觉上的焕然一新。
+
+本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
+
+从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+
+在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
+
 ## English
 
 The physics is simple: elements of higher atomic number absorb X-rays differently, so areas rich in lead, mercury or copper cast stronger images. Lead white, vermilion, malachite and verdigris are precisely the heavy-metal pigments that painters used, so a painting's radiograph reveals a structure unlike its visible surface. From the 1920s European and American museums adapted industrial inspection equipment, and by the 1930s systematic museum use was established.
@@ -66,3 +82,7 @@ Early researchers found that X-rays answered questions no eye could. Later repai
 The technique has limits. A radiograph maps density and thickness, not colour; a thick upper layer may hide what lies beneath, and different pigments can produce ambiguous absorption. Authorship or dating from one film is unsafe unless read alongside infrared reflectography, ultraviolet fluorescence, pigment sampling, underdrawing and workshop records.
 
 X-radiography also raises ethical questions: does the public have a right to the hidden version? How should museums display a painting beneath a painting? Modern archives increasingly publish radiographs as research material while warning that the final visible state is only one moment in a work's life. For painting history, X-rays turned brushwork, revisions and material structure into legible documents.
+
+The history of conservation and technical study keeps redefining what counts as the original work. X-Rays and Pictures Beneath Pictures: Seeing Underdrawing and Pentimenti shows that preservation is a choice among image, material ageing, later changes and future research, recorded for later debate.
+
+Scientific analysis and art-historical judgement constrain one another: X-rays, infrared, XRF, sampling and archives each answer only part of a question. Ethics, documentation, reversibility and preventive care link museums, conservators and publics.

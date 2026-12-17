@@ -229,6 +229,7 @@ updated: 2026-11-29
 ---
 
 ## English
+
 In 1907 Picasso was painting Les Demoiselles d'Avignon in the Bateau-Lavoir in Paris; Braque, in another street, was pressing the houses of L'Estaque into geometric blocks. The two began looking at each other's canvases and taking each other apart. Cubism grew out of that private conversation.
 
 But it soon ceased to be a conversation between two men. Room 41 at the 1911 Salon des Indépendants and the 1912 Section d'Or exhibition pushed Gleizes, Metzinger, Léger, Delaunay, Picabia and La Fresnaye into public view. They wrote books, organised exhibitions and argued, turning Cubism into a public movement.

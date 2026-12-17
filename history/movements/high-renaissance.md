@@ -212,6 +212,7 @@ updated: 2026-11-29
 ---
 
 ## English
+
 "High Renaissance" was invented by nineteenth-century art historians. Nobody in the sixteenth century called themselves "High"; they called themselves Florentine, Roman or Venetian.
 
 The term covers roughly thirty years, 1490 to 1520, when several groups of painters pushed space, body and light to an extreme almost at once: Leonardo in Milan and Florence, Michelangelo and Raphael in Rome, Giorgione and Titian in Venice.

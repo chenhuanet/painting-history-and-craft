@@ -183,6 +183,7 @@ updated: 2026-11-28
 ---
 
 ## English
+
 Turner painted a fire, a snowstorm, a warship being towed to the breaker's yard and a train bursting out of rain. What interested him was not the objects but the air around them: smoke, fog, steam, light.
 
 Before him, landscape was background. After him, landscape could be the protagonist, and people could disappear from it.

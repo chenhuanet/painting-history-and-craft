@@ -255,6 +255,7 @@ updated: 2026-11-28
 ---
 
 ## English
+
 In April 1874, thirty artists hung 165 works in the former studio of the photographer Nadar on the boulevard des Capucines. There was no jury at the door and no medals. Ten days later the critic Louis Leroy published a dialogue calling them "impressionists". The name outlived the exhibition and flattened a complicated argument into a single word.
 
 This page does not retell the exhibition; chapter 8 does that. It asks three narrower questions: what makes a painting recognisably Impressionist, where exactly the break with the Academy occurred, and which claims about light and speed actually hold.

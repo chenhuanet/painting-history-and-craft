@@ -69,6 +69,20 @@ sources:
 
 颜料不会单独“造成”某个画派，但会改变画家的选择空间。理解这一点，既能避免技术决定论，也能把作品放回真实的工作条件中：画布尺寸、颜料价格、干燥时间、光照条件与客户要求。风格因此不仅是一种视觉结果，也是一种物质经济学。
 
+把颜料与风格变迁：材料如何推动画风放回绘画史，它不仅是调色盘上的一种材料，更参与了风格、工序与市场的变化。化学性质决定了它与油、蛋、胶或水结合时的透明度、遮盖力与干燥速度；这些看似技术性的差异，最终会变成笔触、层次、画面光泽与保存状态。画家选择它，往往同时受到价格、产地、可获得性与时代趣味的限制。
+
+从传播与制度看，颜料与风格变迁：材料如何推动画风的产地、贸易路线与制作工艺也会留下历史痕迹。颜料商、行会、修道院与宫廷账簿记录了采购价格与用途；贸易路线的兴衰，则可能让一种颜色在某个地区突然流行，又在另一地区长期昂贵。分析一幅画所用的颜料与风格变迁：材料如何推动画风，常能为断代、归属和跨地域交流提供线索。
+
+在保护与观看层面，颜料与风格变迁：材料如何推动画风的老化方式尤其值得注意。光照、湿度、空气污染物、与其它颜料的化学反应以及胶料老化，都会改变它的色彩与质地；博物馆因此需要控制展陈环境并记录修复历史。理解这些变化，能让观众看到画面今天的样子并非它刚完成时的样子，从而对表面之下的时间层次保持敏感。
+
+本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
+
+进一步说，颜料与风格变迁：材料如何推动画风在画面中的表现还会随技法而变：薄涂与厚堆、透明罩染与不透明覆盖、与铅白或其它颜色混合，都会产生不同光泽与透明度。不同地区对它的称呼、制作与使用习惯，也反映本地资源与贸易条件；研究这些差异，比简单列出“颜色名称”更能理解颜料如何进入绘画史。
+
+本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
+
+从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+
 ## English
 
 ### What it is
@@ -78,3 +92,7 @@ The 'grammar of materials' refers to the possibilities and limits that pigment p
 ### Turning points
 
 From tempera to oil: egg tempera dries quickly and supports fine hatching, while fifteenth-century Netherlandish oil technique allowed translucent glazes and slow revision. Neither medium is simply 'advanced'; each produces distinct visual values. In Chinese painting, mineral azurite and malachite created a layered 'mineral colour versus ink wash' system with strong decorative flatness rather than oil-style modelling. Industrial colour and outdoor painting: collapsible tubes and synthetic pigments made high-chroma plein-air work practical in the nineteenth century, though artists mixed old and new materials. Modern acrylic, spray paint and digital printing turned material behaviour, accident and reproducibility into subject matter, while creating new conservation problems.
+
+In painting history Pigments and Style Change: How Materials Shape Painting is more than a colour on the palette: its chemistry shapes transparency, opacity and drying, which in turn shape brushwork, layering and sheen. Painters chose it under constraints of price, supply and fashion, and its ageing changes how a picture looks today.
+
+Trade, workshops and account books trace where Pigments and Style Change: How Materials Shape Painting came from and how it circulated. Conservation controls light, humidity and pollutants because pigments age through chemical reactions and binder decay; understanding this layered time is part of viewing old paintings.

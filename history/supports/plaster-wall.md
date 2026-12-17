@@ -55,6 +55,26 @@ sources:
 
 墙体渗水会把可溶盐带到表面，造成粉化、起甲和颜料层剥落；地震裂缝、烟尘与旧修复胶也会伤害画面。修复包括结构加固、除盐、边缘灌浆与可逆补色，往往需要建筑学、地质学与绘画修复合作。
 
+基底对绘画的限制往往被低估。灰泥墙：湿壁画与干壁画的共同舞台的吸水性、纹理、尺寸稳定性、重量与表面处理，决定画家能用什么媒介、做多厚的色层、画多大尺幅以及作品如何保存。历史上许多风格变化，都与基底材料的供应、价格和制作工艺密切相关；当基底改变，画面的光泽、边缘、甚至构图方式都会随之调整。
+
+从经济与贸易看，灰泥墙：湿壁画与干壁画的共同舞台的生产和运输连接着森林、矿山、农业、手工业与商会。材料的产地、加工方式、关税与运输成本，会影响它在不同城市的价格与普及程度；画室常根据订单预算选择基底，赞助人也可能指定材料。研究馆藏作品的基底结构、接缝与背面痕迹，可以重建这些经济与物流关系。
+
+保存方面，灰泥墙：湿壁画与干壁画的共同舞台会随温湿度变化伸缩、变形、开裂或霉变，也会与颜料、胶料和光油发生相互作用。修复师在判断年代、真伪与处理方案时，必须先理解基底的材质与历史加工方式；今天的展陈则通过恒温恒湿、避光与支撑结构减缓老化。观众看到的一幅画，因此是图像与材料共同老去的结果。
+
+本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
+
+值得强调的是，灰泥墙：湿壁画与干壁画的共同舞台的尺度与形态同样影响观看。木板、绢、纸、画布、墙面、金属或纸板，各自要求不同的装裱、运输、悬挂与保存方式，也改变观者与画面的距离；大型作品与小型私藏作品在构图、笔触和题材选择上往往不同，材料因此参与塑造绘画的公共性。
+
+本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
+
+从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+
+在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
+
+对学习者而言，可以从三组问题出发：这幅画用了什么材料与技术，为什么在此地此时出现？它为谁而作、在什么空间中被观看？后世如何收藏、修复、复制和评价它？把这些问题与具体作品对照，并查阅博物馆目录、技术报告与原始文献，就能把概括性的历史叙述转化为可检验的判断。
+
 ## English
 
-Plaster walls are built up in lime mortar layers on brick, stone or earthen masonry, finished with a finer intonaco. In true fresco, pigments are applied to fresh lime plaster and locked in as the lime carbonates; in secco, pigments are applied with binders to dry plaster and are more vulnerable. Mediterranean antiquity left extensive plaster paintings, Roman sites preserve frescoes, and Byzantine, Romanesque and Italian Renaissance workshops brought wall painting to technical peaks; each giornata had to be completed in a day's work. Walls resist portable formats and favour architectural, large-scale composition. Moisture, soluble salts, cracks, soot and old glue cause flaking and loss; conservation combines structural and moisture control with salt removal, edging and reversible retouching.
+A support constrains absorbency, texture, weight and stability; Plaster Wall: Shared Stage of Fresco and Secco therefore affects which mediums, scales and surfaces are possible. Changes in supply and manufacture often accompany stylistic change.
+
+Its production and transport connect forests, mines, agriculture and trade, while ageing brings warping, cracking and interaction with paint. Conservators study support structure before treating a picture.

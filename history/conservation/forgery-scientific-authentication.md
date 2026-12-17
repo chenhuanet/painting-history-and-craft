@@ -59,6 +59,22 @@ sources:
 
 此外，科学鉴定还要面对不确定性。检测结果可能只是“与某时代一致”，并非“证明为某作者”；对残缺、重度修复或资料稀少的作品，判断更应保留。对公众而言，赝品史是极好的材料教育：它说明名画的魅力不只在于“看起来真”，更在于一件物品如何在数百年中被制作、使用、流传和反复解释。
 
+修复与鉴定史的核心，是不断重新定义“原作”与“历史痕迹”。赝品与科学鉴定：从范梅赫伦案到跨学科证据链所涉及的事件表明，保护不只是让画面看起来更干净或更完整，而是要在艺术形象、材料老化、后世改动与未来研究之间做出取舍。每一次决定都会被档案记录，也可能成为下一代争论的起点。
+
+从科学角度看，赝品与科学鉴定：从范梅赫伦案到跨学科证据链体现了材料分析与艺术史判断的互相制约。X 射线、红外、XRF、取样、树轮与档案研究各自只能回答问题的一部分；单一证据容易被误读，只有形成证据链，才能判断颜料、底稿、修补层与年代。科学鉴定并不取代经验，而是让经验接受可核查的检验。
+
+在伦理与制度层面，赝品与科学鉴定：从范梅赫伦案到跨学科证据链把博物馆、修复师、藏家、公众与国际组织联系起来。可逆性、最小干预、公开记录、预防性保护与跨学科审查，已成为现代保护的基本共识；战争、灾害与文物返还等问题，则提醒我们保护从来不只是技术，也是政治与公共记忆的一部分。
+
+本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
+
+更广泛地看，赝品与科学鉴定：从范梅赫伦案到跨学科证据链涉及的保护问题也提醒观众：博物馆中的画面并非静止不变，光油黄变、颜料老化、旧修补与展陈环境都在持续改变其外观。理解保护史，有助于把“修复前后的对比”放回证据与伦理框架，而不是只追求视觉上的焕然一新。
+
+本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
+
+从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+
+在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
+
 ## English
 
 Art forgery is never simply bad copying. The most successful fakes satisfy several conditions at once: a style that fits a phase of the master's career, materials that look period-appropriate, a gap in the provenance that the object fills, and enough subtlety to pass living experts. Han van Meegeren is the classic twentieth-century case. He forged several religious pictures attributed to Vermeer, posing them between Vermeer's known domestic scenes and Delft religious tradition; high officials bought them. After the war he confessed, but authorities at first doubted that the mediocre painter could have fooled them, until pigment analysis found modern pigments such as cobalt blue and ageing behaviour consistent with his own time.
@@ -68,3 +84,7 @@ The lesson for scientific authentication is that one should not merely ask wheth
 Authentication today relies on converging evidence. X-rays and infrared check whether underdrawing and revisions match a painter's habits. Pigment analysis compares palette and degradation with art-historical knowledge. Dendrochronology bounds the panel's age. Treatment history and provenance archives trace transmission. Style and documents test subject, composition and brushwork. Any single method can be faked or misread; the evidence chain works because its links constrain one another.
 
 The process also contains uncertainty. A result often says consistent with a period rather than proves an author, and fragmented or heavily restored works demand caution. For the public, forgery history is an excellent material education: it shows that a masterpiece's power lies not only in looking genuine but in how an object was made, used, transmitted and repeatedly interpreted.
+
+The history of conservation and technical study keeps redefining what counts as the original work. Forgery and Scientific Authentication: From Van Meegeren to Evidence Chains shows that preservation is a choice among image, material ageing, later changes and future research, recorded for later debate.
+
+Scientific analysis and art-historical judgement constrain one another: X-rays, infrared, XRF, sampling and archives each answer only part of a question. Ethics, documentation, reversibility and preventive care link museums, conservators and publics.

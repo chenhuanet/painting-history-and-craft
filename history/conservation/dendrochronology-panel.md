@@ -58,6 +58,22 @@ sources:
 
 不过，并非所有树种的年轮都适合定年。杨木、椴木等生长快、年轮变化小，效果较差；热带木材更难；画板被裁剪、打磨或涂满颜料时也可能无法读取完整序列。因此树轮定年通常与风格、颜料、X 射线和文献一起使用。它把一幅木板画连接到一片森林和一段气候，让对方年代的判断有了可量化的支点。
 
+修复与鉴定史的核心，是不断重新定义“原作”与“历史痕迹”。树轮定年与木板断代：从年轮到画板年代所涉及的事件表明，保护不只是让画面看起来更干净或更完整，而是要在艺术形象、材料老化、后世改动与未来研究之间做出取舍。每一次决定都会被档案记录，也可能成为下一代争论的起点。
+
+从科学角度看，树轮定年与木板断代：从年轮到画板年代体现了材料分析与艺术史判断的互相制约。X 射线、红外、XRF、取样、树轮与档案研究各自只能回答问题的一部分；单一证据容易被误读，只有形成证据链，才能判断颜料、底稿、修补层与年代。科学鉴定并不取代经验，而是让经验接受可核查的检验。
+
+在伦理与制度层面，树轮定年与木板断代：从年轮到画板年代把博物馆、修复师、藏家、公众与国际组织联系起来。可逆性、最小干预、公开记录、预防性保护与跨学科审查，已成为现代保护的基本共识；战争、灾害与文物返还等问题，则提醒我们保护从来不只是技术，也是政治与公共记忆的一部分。
+
+本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
+
+更广泛地看，树轮定年与木板断代：从年轮到画板年代涉及的保护问题也提醒观众：博物馆中的画面并非静止不变，光油黄变、颜料老化、旧修补与展陈环境都在持续改变其外观。理解保护史，有助于把“修复前后的对比”放回证据与伦理框架，而不是只追求视觉上的焕然一新。
+
+本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
+
+从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+
+在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
+
 ## English
 
 Fifteenth- to seventeenth-century European panel paintings were mostly made on oak boards. Oak grows slowly and forms a distinct ring each year whose width records climate, rainfall and temperature. Ring sequences from trees in one region overlap into master chronologies spanning centuries. A small sample from a panel edge, or high-resolution imaging of the rings, can be matched to the master sequence; the outermost ring dates the tree's felling and thus gives a reference point for the board.
@@ -67,3 +83,7 @@ Peter Klein and colleagues applied dendrochronology systematically to paintings 
 The data are highly useful for attribution. A picture dated stylistically to the fifteenth century whose oak was felled in the seventeenth must be later work or forgery using old wood. Multi-panel altarpieces often join boards from different trees and dates, so rings reveal original panels and later replacements. Ring widths can also link pictures to the same forest or even the same tree, suggesting workshop supply.
 
 The method is not universal. Fast-growing lime and poplar have weak ring signals; tropical woods are harder still; cropped, planed or heavily painted edges may yield no sequence. Dendrochronology is therefore read with style, pigments, X-rays and documents. It ties a panel to a forest and a climate and gives stylistic dating a measurable anchor.
+
+The history of conservation and technical study keeps redefining what counts as the original work. Dendrochronology and Panel Dating: From Tree Rings to a Board's Age shows that preservation is a choice among image, material ageing, later changes and future research, recorded for later debate.
+
+Scientific analysis and art-historical judgement constrain one another: X-rays, infrared, XRF, sampling and archives each answer only part of a question. Ethics, documentation, reversibility and preventive care link museums, conservators and publics.

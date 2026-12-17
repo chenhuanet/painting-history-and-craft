@@ -228,6 +228,7 @@ updated: 2026-11-28
 ---
 
 ## English
+
 In 1855 the Paris World's Fair opened. Courbet's submissions were rejected, so he rented a plot beside the official grounds, put up a wooden shed and hung a sign: Pavilion of Realism. Inside were more than forty of his own paintings, including The Painter's Studio, with its long subtitle — "a real allegory summing up seven years of my artistic and moral life".
 
 This was not a tantrum. The shed made an argument about who decides what is worth painting, how large it may be and where it may hang. From that moment Realism was not only a way of painting but a claim about power in art.

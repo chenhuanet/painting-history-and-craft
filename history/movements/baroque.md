@@ -240,6 +240,7 @@ updated: 2026-11-28
 ---
 
 ## English
+
 The word "baroque" began as an insult. Eighteenth-century critics used it — from a Portuguese term for an irregular pearl — for art they found odd, excessive and disobedient. Only in the nineteenth century did art history adopt it as the name of a period, and the insult faded.
 
 A second misunderstanding took its place: that Baroque means gold, ornament and angels on ceilings. That is only part of it. What makes Baroque a period is a way of making the viewer unsteady.

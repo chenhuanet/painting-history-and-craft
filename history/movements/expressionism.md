@@ -216,6 +216,7 @@ updated: 2026-11-28
 ---
 
 ## English
+
 In 1905 four architecture students founded a group in Dresden called Die Brücke, the Bridge. They had no manifesto, only a woodcut leaflet: we will leave behind everything old that is rotting.
 
 That same year Munch exhibited in Germany. Twelve years earlier he had already painted The Scream. Expressionism did not begin on a single day; it was more like a pressure drop felt at once in Norway, Germany and Austria.

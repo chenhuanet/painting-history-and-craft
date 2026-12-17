@@ -186,6 +186,7 @@ updated: 2026-11-28
 ---
 
 ## English
+
 Cézanne was rejected more often than most painters submitted work in a lifetime. From 1864 to 1882 he sent paintings to the Salon almost every year and was almost always refused. He showed at the first Impressionist exhibition in 1874, where critics called his work the product of a madman, and was mocked again at the third exhibition in 1877.
 
 He did not change his manner. He changed the grammar of painting.

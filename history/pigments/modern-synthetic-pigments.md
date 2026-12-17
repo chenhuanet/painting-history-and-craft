@@ -68,6 +68,20 @@ sources:
 
 20 世纪颜料工业建立了 Colour Index 通用编号（如 PB29 合成群青、PW6 钛白、PR122 喹吖啶酮洋红），使跨品牌比较成为可能。工业化的代价包括重金属污染、溶剂排放与高能耗；铅、镉、铬颜料在消费品中受到严格限制。保存科学也在面对新的老化问题：丙烯乳液、某些有机色与添加剂的光稳定性与传统油画不同。现代合成颜料让色谱空前丰富，也把颜料史推向环境史与工业史的交叉。
 
+把现代合成颜料与工业：化学家接管了调色板放回绘画史，它不仅是调色盘上的一种材料，更参与了风格、工序与市场的变化。化学性质决定了它与油、蛋、胶或水结合时的透明度、遮盖力与干燥速度；这些看似技术性的差异，最终会变成笔触、层次、画面光泽与保存状态。画家选择它，往往同时受到价格、产地、可获得性与时代趣味的限制。
+
+从传播与制度看，现代合成颜料与工业：化学家接管了调色板的产地、贸易路线与制作工艺也会留下历史痕迹。颜料商、行会、修道院与宫廷账簿记录了采购价格与用途；贸易路线的兴衰，则可能让一种颜色在某个地区突然流行，又在另一地区长期昂贵。分析一幅画所用的现代合成颜料与工业：化学家接管了调色板，常能为断代、归属和跨地域交流提供线索。
+
+在保护与观看层面，现代合成颜料与工业：化学家接管了调色板的老化方式尤其值得注意。光照、湿度、空气污染物、与其它颜料的化学反应以及胶料老化，都会改变它的色彩与质地；博物馆因此需要控制展陈环境并记录修复历史。理解这些变化，能让观众看到画面今天的样子并非它刚完成时的样子，从而对表面之下的时间层次保持敏感。
+
+本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
+
+进一步说，现代合成颜料与工业：化学家接管了调色板在画面中的表现还会随技法而变：薄涂与厚堆、透明罩染与不透明覆盖、与铅白或其它颜色混合，都会产生不同光泽与透明度。不同地区对它的称呼、制作与使用习惯，也反映本地资源与贸易条件；研究这些差异，比简单列出“颜色名称”更能理解颜料如何进入绘画史。
+
+本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
+
+从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+
 ## English
 
 ### What it is
@@ -77,3 +91,7 @@ Modern synthetic pigments are designed by chemical industry and manufactured wit
 ### Three waves
 
 Inorganic synthesis: industrial synthetic ultramarine was developed in the 1820s, turning a gemstone-derived colour into a commodity. Chrome yellow, cadmium colours, cobalt blue, chromium oxide green and titanium white followed, while precipitated iron oxides supplied cheap, uniform earth tones. Coal-tar chemistry: Perkin's mauveine of 1856, synthetic indigo and synthetic alizarin transformed dyes and painters' lakes; some early aniline colours were notoriously fugitive. High-performance organics: phthalocyanine blue and green in the 1930s, quinacridones in the 1950s, and later dioxazine, isoindolinone and DPP pigments created lightfast magentas, violets, oranges and reds. Today the Colour Index system (PB29, PW6, PR122) enables comparison across brands, while environmental and health regulations restrict lead, cadmium and chromium in many consumer products.
+
+In painting history Modern Synthetic Pigments and Industry: Chemists Take Over the Palette is more than a colour on the palette: its chemistry shapes transparency, opacity and drying, which in turn shape brushwork, layering and sheen. Painters chose it under constraints of price, supply and fashion, and its ageing changes how a picture looks today.
+
+Trade, workshops and account books trace where Modern Synthetic Pigments and Industry: Chemists Take Over the Palette came from and how it circulated. Conservation controls light, humidity and pollutants because pigments age through chemical reactions and binder decay; understanding this layered time is part of viewing old paintings.

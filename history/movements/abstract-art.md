@@ -205,6 +205,7 @@ updated: 2026-11-29
 ---
 
 ## English
+
 Around 1910 several painters decided, almost at once, to stop painting anything recognisable.
 
 Kandinsky painted colour in Munich, Delaunay painted the Eiffel Tower in Paris, Malevich painted a black square in Petrograd, Mondrian painted grids in Paris. They knew one another and disagreed with one another; what they shared was a canvas without "things", holding only colour, line, shape and their relations.

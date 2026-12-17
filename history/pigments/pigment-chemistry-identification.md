@@ -69,6 +69,18 @@ sources:
 
 科学分析有边界。取样可能不具代表性，表面污层或清漆会干扰读数，现代修复材料会与原始材料混淆。更重要的是，颜料鉴定的结论只在统计和概率意义上支持年代或归属判断。一幅画出现某年代的颜料，说明它不早于该年代；但不能单凭这一点断定作者。承认这些边界，才是严谨的艺术史与保护科学。
 
+把颜料的化学与鉴定：让材料开口说话放回绘画史，它不仅是调色盘上的一种材料，更参与了风格、工序与市场的变化。化学性质决定了它与油、蛋、胶或水结合时的透明度、遮盖力与干燥速度；这些看似技术性的差异，最终会变成笔触、层次、画面光泽与保存状态。画家选择它，往往同时受到价格、产地、可获得性与时代趣味的限制。
+
+从传播与制度看，颜料的化学与鉴定：让材料开口说话的产地、贸易路线与制作工艺也会留下历史痕迹。颜料商、行会、修道院与宫廷账簿记录了采购价格与用途；贸易路线的兴衰，则可能让一种颜色在某个地区突然流行，又在另一地区长期昂贵。分析一幅画所用的颜料的化学与鉴定：让材料开口说话，常能为断代、归属和跨地域交流提供线索。
+
+在保护与观看层面，颜料的化学与鉴定：让材料开口说话的老化方式尤其值得注意。光照、湿度、空气污染物、与其它颜料的化学反应以及胶料老化，都会改变它的色彩与质地；博物馆因此需要控制展陈环境并记录修复历史。理解这些变化，能让观众看到画面今天的样子并非它刚完成时的样子，从而对表面之下的时间层次保持敏感。
+
+本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
+
+进一步说，颜料的化学与鉴定：让材料开口说话在画面中的表现还会随技法而变：薄涂与厚堆、透明罩染与不透明覆盖、与铅白或其它颜色混合，都会产生不同光泽与透明度。不同地区对它的称呼、制作与使用习惯，也反映本地资源与贸易条件；研究这些差异，比简单列出“颜色名称”更能理解颜料如何进入绘画史。
+
+从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+
 ## English
 
 ### What it is
@@ -86,3 +98,7 @@ First, chronology and technology. Synthetic ultramarine, chrome yellow, cadmium 
 ### Limits and debates
 
 Science has limits. Samples may be unrepresentative; dirt, varnish and conservation materials interfere with readings. Most importantly, pigment evidence is probabilistic. A material found in a painting gives a date boundary, not an author. Careful scholars therefore read analysis together with documents, style, provenance and the history of restoration.
+
+In painting history Pigment Chemistry and Identification: Making Materials Speak is more than a colour on the palette: its chemistry shapes transparency, opacity and drying, which in turn shape brushwork, layering and sheen. Painters chose it under constraints of price, supply and fashion, and its ageing changes how a picture looks today.
+
+Trade, workshops and account books trace where Pigment Chemistry and Identification: Making Materials Speak came from and how it circulated. Conservation controls light, humidity and pollutants because pigments age through chemical reactions and binder decay; understanding this layered time is part of viewing old paintings.

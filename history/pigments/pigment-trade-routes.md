@@ -74,6 +74,14 @@ sources:
 
 商路使绘画跨越地方材料限制，也让风格传播带有贸易的方向性。新色料到来往往会刺激新的题材和技法：美洲红进入欧洲后，红色织物和红色祭袍的描绘更自由；东亚贸易把藤黄、龙脑与异域蓝带入日本画坛，形成独特的用色传统。反过来，欧洲与后来的全球市场对颜料的巨大需求，也改变了矿区和种植区的劳动与社会结构。颜料贸易史提醒我们：画面上的每一块颜色，都与远方的矿洞、船只、税关和账簿相连。
 
+把颜料贸易与商路：颜色如何翻山越海放回绘画史，它不仅是调色盘上的一种材料，更参与了风格、工序与市场的变化。化学性质决定了它与油、蛋、胶或水结合时的透明度、遮盖力与干燥速度；这些看似技术性的差异，最终会变成笔触、层次、画面光泽与保存状态。画家选择它，往往同时受到价格、产地、可获得性与时代趣味的限制。
+
+从传播与制度看，颜料贸易与商路：颜色如何翻山越海的产地、贸易路线与制作工艺也会留下历史痕迹。颜料商、行会、修道院与宫廷账簿记录了采购价格与用途；贸易路线的兴衰，则可能让一种颜色在某个地区突然流行，又在另一地区长期昂贵。分析一幅画所用的颜料贸易与商路：颜色如何翻山越海，常能为断代、归属和跨地域交流提供线索。
+
+在保护与观看层面，颜料贸易与商路：颜色如何翻山越海的老化方式尤其值得注意。光照、湿度、空气污染物、与其它颜料的化学反应以及胶料老化，都会改变它的色彩与质地；博物馆因此需要控制展陈环境并记录修复历史。理解这些变化，能让观众看到画面今天的样子并非它刚完成时的样子，从而对表面之下的时间层次保持敏感。
+
+从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+
 ## English
 
 ### What it is
@@ -93,3 +101,7 @@ Account books, customs records and purchase lists are central sources. Florentin
 ### What it changed
 
 Long-distance routes expanded what painters could use and carried stylistic possibilities with them. New colours often prompted new subjects, textiles and techniques, while Asian pigments and papers circulated through maritime trade. Demand in distant markets also reshaped mining and plantation labour. In this sense, every patch of colour on a canvas or scroll connects the studio to mines, ships, customs posts and ledgers far away.
+
+In painting history Pigment Trade Routes: Colour Across Deserts and Seas is more than a colour on the palette: its chemistry shapes transparency, opacity and drying, which in turn shape brushwork, layering and sheen. Painters chose it under constraints of price, supply and fashion, and its ageing changes how a picture looks today.
+
+Trade, workshops and account books trace where Pigment Trade Routes: Colour Across Deserts and Seas came from and how it circulated. Conservation controls light, humidity and pollutants because pigments age through chemical reactions and binder decay; understanding this layered time is part of viewing old paintings.

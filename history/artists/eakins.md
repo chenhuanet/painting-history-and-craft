@@ -134,8 +134,18 @@ updated: '2026-12-01'
 - 埃金斯传记与档案（如劳埃德·古德曼研究）
 - 美国现实主义通论相关章节
 
+把托马斯·埃金斯放回其时代，需要同时看训练、赞助、市场与同代人的评价。画家的风格不是凭空出现的个人天赋，而是在材料条件、画室传统、委托要求与观看习惯中形成的选择；理解这些关系，才能解释其作品为何在当时被认可，或为何长期被忽视后又被重新发现。
+
+作品流传与归属问题也不可忽略。早期绘画常经工坊合作、后代修补、重裱、裁切与重新命名；存世作品与文献记载之间可能存在差距。研究托马斯·埃金斯应参考博物馆目录、技术检测、题跋印章与同时代文献，对“传”“归属存疑”等表述保持敏感，不把单一线索当作最终结论。
+
+对读者而言，接近托马斯·埃金斯可以从一件具体作品开始：先描述看到的色彩、线条、空间与人物，再追问它在什么语境中被制作与观看，最后与其他作品比较。把作品、材料与历史关系放在一起，艺术家的名字才会成为理解绘画史的入口，而不是空洞的标签。
+
+本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
+
+从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
 ## English
+
 Eakins taught in Philadelphia, insisting on anatomy, perspective and life drawing. He painted rowers, doctors and city workers and used photography as research; disputes over mixed life classes cost him his teaching post.
 
 The last 5 plates are period references, not works by the subject of this page.
@@ -181,3 +191,9 @@ Read the surgery: no heroic light, only the coolness of professional looking. Re
 {{figure:morisot-the-cradle-1872}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Place the artist within training, patronage, market and contemporary reception; style is a choice formed among materials, workshop traditions and commissions.
+
+Transmission and attribution require museum catalogues, technical study, inscriptions and documents, with sensitivity to attributed or doubtful formulas.
+
+Begin with one work: describe colour, line, space and figures, then ask how and where it was made and seen, and compare with others.

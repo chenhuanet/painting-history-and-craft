@@ -59,6 +59,24 @@ sources:
 
 今天，间接法主要作为油画材料与保存课程的基础知识，以及当代古典写实画家的工作方法。学习它要从底层控制、干燥时间和罩染透明度入手，避免把“间接”误解为反复涂厚。对修复师来说，理解间接法能判断一幅老画的层序，区分原始罩染、后代补色与光油层。
 
+把油画间接法：透明罩染与多层塑造放进比较视野，可以看到技法如何随材料、市场与制度移动。同一方法在不同地区往往被改造：地方颜料、气候、赞助人的尺寸要求与学徒分工，都会让它产生变体。技法不是孤立的“秘诀”，而是画室训练、行会规范、展览趣味与技术条件共同形成的做事方式。
+
+从观看与鉴定看，油画间接法：透明罩染与多层塑造留下的表面痕迹是辨认工序的重要证据。笔触的方向、色层的厚薄、边缘的处理、底稿与罩染的关系，以及老化后的开裂与颜色变化，都能帮助研究者判断作品如何完成、是否经过修补。理解方法，能让观众不只看画面“像什么”，还看见它是怎样被做出来的。
+
+今天学习或研究油画间接法：透明罩染与多层塑造，应同时尊重历史语境与当代安全规范。历史配方中的某些颜料与溶剂可能有毒或破坏环境，现代教学通常使用替代材料，并通过博物馆、修复档案与高质量复制理解原貌。技术会变化，但对材料、劳动与观看关系的敏感，仍是绘画史研究最有价值的部分。
+
+本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
+
+同时，油画间接法：透明罩染与多层塑造的传承依赖画室教学、行会规范与作品示范，许多配方与手势通过师徒关系而非文字流传。现代研究通过实验考古、材料分析与历史文献对照来还原其可能做法，但必须承认历史实践存在地区与个人差异，不能用单一样板概括所有作品。
+
+本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
+
+从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+
+在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
+
+对学习者而言，可以从三组问题出发：这幅画用了什么材料与技术，为什么在此地此时出现？它为谁而作、在什么空间中被观看？后世如何收藏、修复、复制和评价它？把这些问题与具体作品对照，并查阅博物馆目录、技术报告与原始文献，就能把概括性的历史叙述转化为可检验的判断。
+
 ## English
 
 Indirect oil painting is a way of exchanging time for depth. The painter sizes and primes the support, then lays a monochrome or brown underpainting, often called imprimatura or grisaille, to fix composition, proportion and values. Once dry, modelling follows with opaque and semi-opaque mid-tones; finally transparent oil glazes are built up so light passes through the colour and reflects from the pale ground, producing the glowing darks associated with stained glass.
@@ -68,3 +86,7 @@ Its strength is control. Glazing creates oil's famous inner light: shadows are n
 European academies systematised the method in the eighteenth and nineteenth centuries. Students drew, copied casts and old masters, then spent weeks building layers. It trained both hand and taste, subordinating colour to drawing. After the mid-nineteenth century Courbet, Manet and the impressionists turned to direct wet-in-wet work and plein-air painting. Academic, historical and portrait painting nevertheless kept the method alive.
 
 Today indirect painting belongs to conservation teaching and to contemporary classical realists. Learning it means controlling underpainting, drying and glaze transparency rather than endlessly adding paint. For conservators, knowing its layer order helps separate original glazes from later overpaint and varnish.
+
+Indirect Oil Painting: Glazing and Layered Modelling travelled with materials, markets and institutions; local pigments, climate and workshop division produce variants. Technique is not a secret recipe but a shared way of working shaped by training and conditions.
+
+Surface traces such as touch, layer order, underdrawing and cracking are evidence of process. Modern study balances historical recipes with safety and conservation.

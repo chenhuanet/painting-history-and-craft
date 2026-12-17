@@ -249,6 +249,7 @@ updated: 2026-11-28
 ---
 
 ## English
+
 In 1886 the Impressionists held their eighth exhibition, and their last. Seurat's A Sunday on La Grande Jatte hung in it like a panel carried in from another century: figures still, edges clear, colour made of dots. The group fell out on the spot. Impressionism ended and "Post-Impressionism" began.
 
 The name itself waited until 1910. The British critic Roger Fry needed a title for an exhibition in London and invented it. The paintings came first, the word later — and the word is lazy: it says these artists came after Impressionism, not how little they resemble one another.

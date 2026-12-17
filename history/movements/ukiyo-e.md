@@ -209,6 +209,7 @@ updated: 2026-11-28
 ---
 
 ## English
+
 Ukiyo-e is often treated as the face of "Japanese painting", hung on museum walls with a paragraph about Zen. That picture is not quite right.
 
 In Edo, ukiyo-e was printed matter. A publisher paid, an artist drew the design, a carver cut it into woodblocks, a printer inked each block; several hundred sheets were pulled and sold by the sheet. A print cost about as much as a bowl of noodles, perhaps a little more. It went on townspeople's walls, around gifts, onto shop signs, and was thrown away when it wore out.

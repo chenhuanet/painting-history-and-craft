@@ -135,8 +135,16 @@ updated: '2026-12-01'
 - 莫罗研究文献（如让-路易·科恩研究）
 - 象征主义通论
 
+把居斯塔夫·莫罗放回其时代，需要同时看训练、赞助、市场与同代人的评价。画家的风格不是凭空出现的个人天赋，而是在材料条件、画室传统、委托要求与观看习惯中形成的选择；理解这些关系，才能解释其作品为何在当时被认可，或为何长期被忽视后又被重新发现。
+
+作品流传与归属问题也不可忽略。早期绘画常经工坊合作、后代修补、重裱、裁切与重新命名；存世作品与文献记载之间可能存在差距。研究居斯塔夫·莫罗应参考博物馆目录、技术检测、题跋印章与同时代文献，对“传”“归属存疑”等表述保持敏感，不把单一线索当作最终结论。
+
+对读者而言，接近居斯塔夫·莫罗可以从一件具体作品开始：先描述看到的色彩、线条、空间与人物，再追问它在什么语境中被制作与观看，最后与其他作品比较。把作品、材料与历史关系放在一起，艺术家的名字才会成为理解绘画史的入口，而不是空洞的标签。
+
+本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
 
 ## English
+
 Moreau was a French Symbolist who returned to Salome, Oedipus, Zeus and Semele. He did not seek a realistic scene but piled colour, pattern and detail to the edge of suffocation; late in life he taught at the École des Beaux-Arts, where Matisse and Rouault studied.
 
 The last 4 plates are period references, not works by the subject of this page.
@@ -182,3 +190,9 @@ Read the myth: his Salome is not a historical person but an image wrapped in jew
 {{figure:daumier-third-class-carriage-1864}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+Place the artist within training, patronage, market and contemporary reception; style is a choice formed among materials, workshop traditions and commissions.
+
+Transmission and attribution require museum catalogues, technical study, inscriptions and documents, with sensitivity to attributed or doubtful formulas.
+
+Begin with one work: describe colour, line, space and figures, then ask how and where it was made and seen, and compare with others.

@@ -203,6 +203,7 @@ updated: 2026-11-29
 ---
 
 ## English
+
 "Early Renaissance" sounds like a Renaissance that has not learned to draw yet. It is better described as a two-hundred-year experiment: how people stand in space, how space can be measured, how a body can have weight.
 
 The experiment had no single centre. Florence, Siena, Padua, Venice and Urbino each gave different answers. What they shared was a belief that what the eye sees can be measured, compared and painted.

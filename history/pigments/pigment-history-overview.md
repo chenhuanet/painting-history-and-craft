@@ -78,6 +78,12 @@ sources:
 
 今天，颜料史与文物保护、材料学、全球史交汇。研究者不再只问“这是什么颜色”，而会问：矿料从哪里来？谁在运输？画家的账本怎么写？某一新色料何时进入某地？一张画上哪些颜色先褪、哪些先变暗？这些问题让绘画史从流派年表变成一部可视的物质文明史。
 
+把颜料史通论：从矿物到合成放回绘画史，它不仅是调色盘上的一种材料，更参与了风格、工序与市场的变化。化学性质决定了它与油、蛋、胶或水结合时的透明度、遮盖力与干燥速度；这些看似技术性的差异，最终会变成笔触、层次、画面光泽与保存状态。画家选择它，往往同时受到价格、产地、可获得性与时代趣味的限制。
+
+从传播与制度看，颜料史通论：从矿物到合成的产地、贸易路线与制作工艺也会留下历史痕迹。颜料商、行会、修道院与宫廷账簿记录了采购价格与用途；贸易路线的兴衰，则可能让一种颜色在某个地区突然流行，又在另一地区长期昂贵。分析一幅画所用的颜料史通论：从矿物到合成，常能为断代、归属和跨地域交流提供线索。
+
+在保护与观看层面，颜料史通论：从矿物到合成的老化方式尤其值得注意。光照、湿度、空气污染物、与其它颜料的化学反应以及胶料老化，都会改变它的色彩与质地；博物馆因此需要控制展陈环境并记录修复历史。理解这些变化，能让观众看到画面今天的样子并非它刚完成时的样子，从而对表面之下的时间层次保持敏感。
+
 ## English
 
 ### What it is
@@ -99,3 +105,7 @@ The nineteenth century broke the old economy of colour. Portable metal tubes, co
 ### What pigments changed
 
 Pigments shaped what could be painted, who could paint it and how painting was organised. In medieval and Renaissance workshops, apprentices ground and tempered colours; by the end of the nineteenth century, painters bought manufactured paint in tubes and pre-stretched canvas. Pigments also rewrote evidence: analysis of a paint layer can reveal chronology, provenance, trade routes and restoration. Today pigment history is a meeting point of art history, conservation science, material culture and global exchange.
+
+In painting history A History of Pigments: From Minerals to Synthetics is more than a colour on the palette: its chemistry shapes transparency, opacity and drying, which in turn shape brushwork, layering and sheen. Painters chose it under constraints of price, supply and fashion, and its ageing changes how a picture looks today.
+
+Trade, workshops and account books trace where A History of Pigments: From Minerals to Synthetics came from and how it circulated. Conservation controls light, humidity and pollutants because pigments age through chemical reactions and binder decay; understanding this layered time is part of viewing old paintings.

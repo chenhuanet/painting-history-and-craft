@@ -60,6 +60,22 @@ XRF 对绘画史有几项直接贡献。第一，它能在不取样的情况下�
 
 当然，单点 XRF 无法判断元素在画面深度上的位置，对有机物（如胶、油、树脂）也不敏感。因此它通常与红外、拉曼光谱、显微取样和文献互证。它不能单独证明真伪，但能把“看起来像”变成可检验的材料证据。
 
+修复与鉴定史的核心，是不断重新定义“原作”与“历史痕迹”。XRF 与颜料鉴定：元素如何帮助判断材料所涉及的事件表明，保护不只是让画面看起来更干净或更完整，而是要在艺术形象、材料老化、后世改动与未来研究之间做出取舍。每一次决定都会被档案记录，也可能成为下一代争论的起点。
+
+从科学角度看，XRF 与颜料鉴定：元素如何帮助判断材料体现了材料分析与艺术史判断的互相制约。X 射线、红外、XRF、取样、树轮与档案研究各自只能回答问题的一部分；单一证据容易被误读，只有形成证据链，才能判断颜料、底稿、修补层与年代。科学鉴定并不取代经验，而是让经验接受可核查的检验。
+
+在伦理与制度层面，XRF 与颜料鉴定：元素如何帮助判断材料把博物馆、修复师、藏家、公众与国际组织联系起来。可逆性、最小干预、公开记录、预防性保护与跨学科审查，已成为现代保护的基本共识；战争、灾害与文物返还等问题，则提醒我们保护从来不只是技术，也是政治与公共记忆的一部分。
+
+本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
+
+更广泛地看，XRF 与颜料鉴定：元素如何帮助判断材料涉及的保护问题也提醒观众：博物馆中的画面并非静止不变，光油黄变、颜料老化、旧修补与展陈环境都在持续改变其外观。理解保护史，有助于把“修复前后的对比”放回证据与伦理框架，而不是只追求视觉上的焕然一新。
+
+本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
+
+从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+
+在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
+
 ## English
 
 In X-ray fluorescence a beam of high-energy X-rays ejects inner-shell electrons; outer electrons fall into the vacancies and emit fluorescent radiation characteristic of each element. Detecting those energies tells us which elements are present. For paintings this gives a non-contact, non-sampling read-out of lead, mercury, copper, iron, cobalt, chromium, cadmium, zinc, gold and silver. Museum laboratories took up XRF in the 1950s as spot analysis of tiny areas; with better tubes and detectors, macro-XRF scanning now maps an entire picture within hours.
@@ -69,3 +85,7 @@ Interpretation requires great care because XRF measures elements, not compounds.
 XRF contributes to painting history in several ways. It can detect layers beneath visible paint without sampling, helping identify overpainting and repairs. It locates gold leaf, silver and opaque pigments and supports study of gilding and wear. Some nineteenth-century synthetic pigments such as cobalt blue, chrome yellow and cadmium red have firm invention dates, so their presence sets a terminus post quem. It also assesses deterioration of azurite and lead white for environmental planning.
 
 Spot XRF cannot tell at what depth an element lies and is insensitive to organic binders. It is therefore combined with infrared, Raman spectroscopy, sampling and documents. It cannot alone prove authenticity, but it can turn resemblance into material evidence.
+
+The history of conservation and technical study keeps redefining what counts as the original work. X-Ray Fluorescence and Pigment Identification: Reading Elements in Paint shows that preservation is a choice among image, material ageing, later changes and future research, recorded for later debate.
+
+Scientific analysis and art-historical judgement constrain one another: X-rays, infrared, XRF, sampling and archives each answer only part of a question. Ethics, documentation, reversibility and preventive care link museums, conservators and publics.

@@ -59,8 +59,20 @@ title_en: Mughal Miniature
 
 细密画的波斯—印度—欧洲混合语言影响了 18 世纪的地方画派，也为今天理解「跨文化图像」提供了最早样本：同一张纸上的三种传统，可以互相翻译而不失去自己。
 
+评价莫卧儿细密画应避免把流派标签当成固定本质。同一标签下的画家可能共享展览、画商或反学院立场，却在题材与技法上差异明显；邻近流派也可能使用相似色彩或笔触。流派是后世为了方便讨论而建立的谱系，需要不断用具体作品、展览与文献检验。
+
+流派的传播依赖城市、市场与迁徙。莫卧儿细密画在特定地区兴起，随着画家流动、作品复制、展览巡展与画商推销扩散到其他城市和国家，并在当地被改造。把流派放回地理与制度网络，可以解释它为何在某一时期成为焦点，又为何在世代更替后衰落或被重新命名。
+
+今天回看莫卧儿细密画，更重要的是理解它留下的策略：如何组织色彩与空间，如何面对大众图像、政治权力或媒介变化。后来艺术家可能反对它、引用它或把它商品化；这些再利用说明流派并非过去式，而是持续参与当代创作与批评的资源。
+
+本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
+
+进一步看，莫卧儿细密画的兴衰还与世代更替和媒介环境有关：新一代画家在展览、画商、摄影、电影与数字图像中成长，会重新评价前辈的风格。流派因此不是封闭的过去，而是不断被回忆、模仿、反对与改写的传统。
+
+从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
 ## English
+
 **summary**
 
 Mughal miniature joins Persian book layout, Indian figure traditions and European perspective on one page. It paints court, hunt, war and love, but also an antelope, a tree and a dream. Its scale demands closeness: you must bring your eye to the paper to see the details of power and poetry.
@@ -93,3 +105,9 @@ Mughal miniature joins Persian book layout, Indian figure traditions and Europea
 **Legacy and influence**
 
 The Persian-Indian-Europeanhybrid language of miniature influenced 18th-century local schools and provides the earliest sample for understanding "cross-cultural images" today: three traditions on the same page can translate each other without losing themselves. Its vocabulary and questions remain part of how images are made and read today.
+
+A movement label is not a fixed essence. Painters under one label may share exhibitions or dealers while differing in subjects and techniques; define the group by family resemblance and context.
+
+Movements spread through cities, markets and migration, and are adapted elsewhere. Their rise and decline belong to institutions and generations as much as taste.
+
+Its legacy is a repertoire of strategies later artists oppose, quote or commodify. The label is a resource, not a conclusion.

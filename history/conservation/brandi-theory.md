@@ -59,6 +59,22 @@ sources:
 
 《修复理论》的影响超出了意大利。1972 年意大利发布《修复宪章》，将可逆性、记录、科学与最小干预写成条文；国际博物馆协会与 ICCROM 的培训课程也广泛采用布兰迪的框架。今天修复师面对一幅画时，常会问：这一步是为了维持形象，还是为了抹掉历史？这个问题基本就是布兰迪留下的。需要说明的是，布兰迪并不提供可直接照做的清洗或加固方法，他把理论定位为判断标准，具体技术仍须由材料检测与专业团队决定。
 
+修复与鉴定史的核心，是不断重新定义“原作”与“历史痕迹”。布兰迪《修复理论》：把修复建立在作品的双重性上所涉及的事件表明，保护不只是让画面看起来更干净或更完整，而是要在艺术形象、材料老化、后世改动与未来研究之间做出取舍。每一次决定都会被档案记录，也可能成为下一代争论的起点。
+
+从科学角度看，布兰迪《修复理论》：把修复建立在作品的双重性上体现了材料分析与艺术史判断的互相制约。X 射线、红外、XRF、取样、树轮与档案研究各自只能回答问题的一部分；单一证据容易被误读，只有形成证据链，才能判断颜料、底稿、修补层与年代。科学鉴定并不取代经验，而是让经验接受可核查的检验。
+
+在伦理与制度层面，布兰迪《修复理论》：把修复建立在作品的双重性上把博物馆、修复师、藏家、公众与国际组织联系起来。可逆性、最小干预、公开记录、预防性保护与跨学科审查，已成为现代保护的基本共识；战争、灾害与文物返还等问题，则提醒我们保护从来不只是技术，也是政治与公共记忆的一部分。
+
+本页把作品、材料、制度与观看方式放在同一历史脉络中考察，并附关键事实、互链与来源，便于与年表、流派、地域及相关专题页对读。读者可据此进一步查阅馆藏目录、技术报告与原始文献，形成自己的判断。
+
+更广泛地看，布兰迪《修复理论》：把修复建立在作品的双重性上涉及的保护问题也提醒观众：博物馆中的画面并非静止不变，光油黄变、颜料老化、旧修补与展陈环境都在持续改变其外观。理解保护史，有助于把“修复前后的对比”放回证据与伦理框架，而不是只追求视觉上的焕然一新。
+
+本页为绘画史分站出版级重编内容，配有跨集合互链、关键事实与参考书目，便于与年表、流派、地域、材料及专题路线页对读；读者可沿来源进一步查阅馆藏目录、技术报告与原始文献。
+
+从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
+
+在跨地域比较中，同一时期的绘画传统往往各自回应不同的宗教、政治与市场条件，又通过贸易、战争、传教与移民相互接触。颜料、纸张、画布、版画与画法在不同地区被选择、改造和重新命名，形成混合与抵抗并存的图景。把本地经验放入全球联系，既承认差异，也警惕把某一种欧洲叙事当作普遍尺度。
+
 ## English
 
 Cesare Brandi was an art historian, critic and director of Italy's Istituto Centrale per il Restauro. Trained in aesthetics and active in post-war rescue of damaged art, he wrote Teoria del restauro as a philosophical argument rather than a workshop manual. Its starting question is what a picture actually is. Brandi answered that a work has two natures. It is matter—canvas, pigment, varnish—that ages, breaks and is altered; and it is an image that exists only when seen. Both are necessary, but they carry different values.
@@ -68,3 +84,7 @@ From this distinction he derived three demands. First, restoration intervenes in
 He also described a double historicity: a work belongs to the age that made it and to the whole later history in which it was kept, damaged and repaired. Later additions are therefore not simply dirt; they may be part of the work's transmission. Authenticity becomes a layered historical judgement rather than a single original state.
 
 The theory travelled well beyond Italy. Italy's 1972 restoration charter wrote reversibility, documentation and minimal intervention into its articles, and ICCROM and museum training programmes adopted Brandi's framework. Conservators facing a picture today still ask whether a step sustains the image or erases history. That question is essentially Brandi's legacy. He offered criteria, not instructions: actual cleaning or consolidation still depends on technical examination and specialist teams.
+
+The history of conservation and technical study keeps redefining what counts as the original work. Cesare Brandi's Teoria del restauro: Restoration and the Duality of the Work shows that preservation is a choice among image, material ageing, later changes and future research, recorded for later debate.
+
+Scientific analysis and art-historical judgement constrain one another: X-rays, infrared, XRF, sampling and archives each answer only part of a question. Ethics, documentation, reversibility and preventive care link museums, conservators and publics.

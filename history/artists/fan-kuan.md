@@ -181,6 +181,7 @@ updated: 2026-11-29
 ---
 
 ## English
+
 Start at the bottom of Travelers among Mountains and Streams. Two travellers and a few pack donkeys are entering the pass from the right; they are the size of rice grains. Raise your eyes: the central peak almost touches the top edge, dense forest pressing down on it like a heavy cap. At the right, a waterfall falls as thin as a thread.
 
 The National Palace Museum calls this Fan Kuan's only surviving masterpiece. Around it is a ring of paintings bearing his name: a snow scene in Tianjin, a scholar by a stream and an autumn waterfall in Taipei. They may be by his hand, or by later followers. The question is not only how Fan Kuan painted mountains, but how a name became a style.

@@ -169,6 +169,7 @@ updated: 2026-11-28
 ---
 
 ## English
+
 Rembrandt made nearly a hundred self-portraits. At twenty-three he paints himself as a young man squinting into the light; at sixty-three he paints a man with a heavy jaw and a large nose. What separates the two is not skill but life.
 
 ### From Leiden to Amsterdam
