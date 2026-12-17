@@ -83,6 +83,18 @@ title_en: Watercolour
 
 练「水彩」别贪多：一次只盯一个变量——方向、厚薄或速度，把它练稳了再加下一个。退远看整体，比凑近修边更重要。
 
+### 延伸讲解
+
+「水彩」是学画画课程中的材料、术语或技法条目（watercolor）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+### 延伸讲解
+
+在实际操作中，围绕「水彩」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「水彩」与纸张、底层和后续步骤的兼容性。
+
 ## English
 **Summary**
 
@@ -159,3 +171,22 @@ Three drills: one for direction only, one for tonal weight only, one for speed o
 ### Method reminder
 
 Do not try to master it all at once: watch one variable at a time, and only add the next once that one is steady. Looking at the whole from a distance matters more than touching up an edge.
+
+### Extended note
+
+watercolor is a painting course entry on "水彩" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "水彩", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "水彩": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "水彩" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

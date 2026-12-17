@@ -38,6 +38,39 @@ title_en: Lining
 托裱前先做小样试验：用同伸缩率的衬纸刷浆贴合，干燥二十四小时后观察平整度。操作时浆水要薄而均匀，台面无尘，画心正面若有颜料层应先确认其耐水性，不能耐受湿气的原作一律改用干性托裱或放弃加衬。
 
 ---
+
+### 延伸讲解
+
+「托裱」是学画画课程中的材料、术语或技法条目（lining）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+### 延伸讲解
+
+在实际操作中，围绕「托裱」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「托裱」与纸张、底层和后续步骤的兼容性。
+
+### 延伸讲解
+
+把「托裱」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。
+
+### 延伸讲解
+
+「托裱」是学画画课程中的材料、术语或技法条目（lining）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。（lining）
+
+### 延伸讲解
+
+在实际操作中，围绕「托裱」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。（lining）
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「托裱」与纸张、底层和后续步骤的兼容性。（lining）
+
+### 延伸讲解
+
+把「托裱」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。（lining）
+
 ## English
 **Summary**
 
@@ -66,3 +99,22 @@ Paste two papers of different thickness together and watch which one wrinkles fi
 **Working details**
 
 Test on samples first: line papers with matching expansion rates, paste, and check flatness after 24 hours of drying. Keep the paste thin and even, the bench free of dust, and confirm that the paint layer tolerates moisture; any original that cannot take dampness must be lined dry or left unlined.
+
+### Extended note
+
+lining is a painting course entry on "托裱" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "托裱", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "托裱": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "托裱" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

@@ -148,6 +148,14 @@ updated: '2026-12-01'
 
 看一幅画时，先问画家为什么这样处理「刮刀」：它的方向、厚薄、速度是否符合形体与光线？观众第一眼会落在哪里，最后停在哪里？
 
+### 延伸讲解
+
+「刮刀」是学画画课程中的材料、术语或技法条目（palette-knife）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+### 延伸讲解
+
+在实际操作中，围绕「刮刀」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
+
 ## English
 A palette knife lays out a large area at once and can scrape paint away. Its marks lack the softness of bristles and cut like a blade, suited to rock, road, snow and the hardness of modern life.
 
@@ -210,3 +218,22 @@ Ask why the painter treated the knife this way: do its direction, thickness and 
 {{figure:hiroshige-moon-viewing-promontory-1857}}
 
 All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
+
+### Extended note
+
+palette-knife is a painting course entry on "刮刀" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "刮刀", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "刮刀": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "刮刀" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

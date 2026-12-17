@@ -140,6 +140,10 @@ updated: '2026-12-01'
 - 新印象派点彩技法的相关研究文献。
 - 色彩科学教材中关于同时对比的章节。
 
+### 延伸讲解
+
+「色彩对比」是学画画课程中的材料、术语或技法条目（color-contrast）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
 ## English
 Simultaneous contrast pushes neighbouring colours apart: grey looks green beside red, warm yellow brightens beside cool blue. Impressionism and Post-Impressionism painted this effect rather than mixing it away on the palette.
 
@@ -194,3 +198,22 @@ Mix one neutral grey, place it on a red ground and on a blue ground, record the 
 {{figure:auto-9afb2e56}}
 
 All plates on this page come from the site's own records; title, date, holding and licence are given in each caption. Unless marked as period reference, they belong to the subject of this entry. Click a plate to enlarge it; the record link at the end of each caption leads back to the century site.
+
+### Extended note
+
+color-contrast is a painting course entry on "色彩对比" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "色彩对比", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "色彩对比": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "色彩对比" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

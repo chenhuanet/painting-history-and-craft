@@ -153,6 +153,10 @@ updated: '2026-12-01'
 
 把「底色层」拆成三个小练习各做一遍：一遍只练方向，一遍只练浓淡，一遍只练速度；合起来再画一张完整的，检查哪一环最弱。
 
+### 延伸讲解
+
+「底色层」是学画画课程中的材料、术语或技法条目（underpainting）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
 ## English
 An underpainting uses one colour or a narrow range to block in shape and tone before glazing or covering. It lets the painter solve structure first and colour second, and gives later layers something to sit on.
 
@@ -219,3 +223,22 @@ Three drills: one for direction only, one for tonal weight only, one for speed o
 {{figure:cle-2001-76-1420}}
 
 All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
+
+### Extended note
+
+underpainting is a painting course entry on "底色层" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "底色层", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "底色层": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "底色层" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

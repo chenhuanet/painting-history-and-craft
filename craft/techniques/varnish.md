@@ -152,6 +152,10 @@ updated: '2026-12-01'
 
 把「罩光」拆成三个小练习各做一遍：一遍只练方向，一遍只练浓淡，一遍只练速度；合起来再画一张完整的，检查哪一环最弱。
 
+### 延伸讲解
+
+「罩光」是学画画课程中的材料、术语或技法条目（varnish）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
 ## English
 Varnish is not a simple protective film. It changes refraction, deepening shadows and warming lights, and over time yellows and embrittles, becoming the most troublesome variable in reading old colour.
 
@@ -218,3 +222,22 @@ Three drills: one for direction only, one for tonal weight only, one for speed o
 {{figure:cle-1989-67-1500}}
 
 All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
+
+### Extended note
+
+varnish is a painting course entry on "罩光" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "罩光", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "罩光": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "罩光" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

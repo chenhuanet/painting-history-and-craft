@@ -39,6 +39,22 @@ work: monet-rouen-cathedral-1894
 
 这一系列被视为印象派处理光与时间最系统的一次尝试。石头的凹槽被蓝、粉、奶油白的小笔触填满；建筑不再是固体，而是光的容器，时间被切成一格格可比较的色温。系列把纪念碑变成天气报告；坚固只是光的某一刻——单看一张只是印象，并置才让光成为可测量的对象。
 
+### 延伸讲解
+
+「reading-monet-rouen-cathedral-1894」是学画画课程中的材料、术语或技法条目（reading-monet-rouen-cathedral-1894）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+### 延伸讲解
+
+在实际操作中，围绕「reading-monet-rouen-cathedral-1894」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「reading-monet-rouen-cathedral-1894」与纸张、底层和后续步骤的兼容性。
+
+### 延伸讲解
+
+把「reading-monet-rouen-cathedral-1894」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。
+
 ## English
 **Question**
 
@@ -72,3 +88,21 @@ Place two versions side by side: cool and warm readings of the same stone. The s
 
 Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
 
+### Extended note
+
+reading-monet-rouen-cathedral-1894 is a painting course entry on "reading-monet-rouen-cathedral-1894" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "reading-monet-rouen-cathedral-1894", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "reading-monet-rouen-cathedral-1894": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "reading-monet-rouen-cathedral-1894" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

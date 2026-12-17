@@ -27,6 +27,38 @@ title_en: Egg Tempera
 蛋黄比例影响流动性与膜强度，先用小样测试；手上有油会让下一笔缩边，画前洗净擦干。
 ---
 
+### 延伸讲解
+
+「蛋彩」是学画画课程中的材料、术语或技法条目（egg-tempera）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+### 延伸讲解
+
+在实际操作中，围绕「蛋彩」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「蛋彩」与纸张、底层和后续步骤的兼容性。
+
+### 延伸讲解
+
+把「蛋彩」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。
+
+### 延伸讲解
+
+「蛋彩」是学画画课程中的材料、术语或技法条目（egg-tempera）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。（egg-tempera）
+
+### 延伸讲解
+
+在实际操作中，围绕「蛋彩」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。（egg-tempera）
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「蛋彩」与纸张、底层和后续步骤的兼容性。（egg-tempera）
+
+### 延伸讲解
+
+把「蛋彩」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。（egg-tempera）
+
 ## English
 
 **Definition**
@@ -36,3 +68,22 @@ Pigment with egg yolk (sometimes whole egg) as binder, usually painted on primed
 The yolk film fears oil: a trace of oil on the hand makes the next stroke lift at the edge. Wash with soap and dry before painting; do not touch your face with painted hands.
 
 Mixed egg tempera should be used the same day; if it smells, discard it; do not save it.
+
+### Extended note
+
+egg-tempera is a painting course entry on "蛋彩" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "蛋彩", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "蛋彩": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "蛋彩" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

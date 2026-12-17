@@ -43,6 +43,9 @@ work: caillebotte-paris-rainy-day-1877
 
 再看伞下的人：他们擦肩而过却不交谈，城市是可以测量的，但人并不因此更近。伞的圆顶被安排成网格里的一枚枚逗号，把街道断成均匀的节拍；卡耶博特记录的不是雨，而是雨中被重新计算的人际距离——透视越精确，疏离越被放大。透视的秩序与人际的疏离同时成立：如果城市可以测量，人为什么仍然擦肩而过？
 
+### 延伸讲解
+
+「reading-caillebotte-paris-rainy-day-1877」是学画画课程中的材料、术语或技法条目（reading-caillebotte-paris-rainy-day-1877）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 ## English
 **Question**
@@ -72,3 +75,22 @@ Caillebotte was a key member and collector of the Impressionist group, and this 
 **Significance and viewing**
 
 This painting is often read as an early image of modernity: the order of perspective and the distance between people hold at once. Place it beside prints of the same Haussmann works: the prints record the shape of the street, the oil records its temperature. The two diagonals vanish at their meeting point, the faces are hidden by umbrellas and hats, and the city gains a measurable completeness while the people lose their faces: the first complete development of modernity on canvas.
+
+### Extended note
+
+reading-caillebotte-paris-rainy-day-1877 is a painting course entry on "reading-caillebotte-paris-rainy-day-1877" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "reading-caillebotte-paris-rainy-day-1877", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "reading-caillebotte-paris-rainy-day-1877": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "reading-caillebotte-paris-rainy-day-1877" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

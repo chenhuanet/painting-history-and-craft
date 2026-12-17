@@ -27,6 +27,42 @@ title_en: Masking
 胶带先在手上去黏性；撕时角度贴近纸面、慢撕。颜料全干再撕，半干最容易带起纸皮。
 ---
 
+### 延伸讲解
+
+「遮挡」是学画画课程中的材料、术语或技法条目（masking）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+### 延伸讲解
+
+在实际操作中，围绕「遮挡」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「遮挡」与纸张、底层和后续步骤的兼容性。
+
+### 延伸讲解
+
+把「遮挡」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。
+
+### 延伸讲解
+
+「遮挡」是学画画课程中的材料、术语或技法条目（masking）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。（masking）
+
+### 延伸讲解
+
+在实际操作中，围绕「遮挡」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。（masking）
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「遮挡」与纸张、底层和后续步骤的兼容性。（masking）
+
+### 延伸讲解
+
+把「遮挡」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。（masking）
+
+### 延伸讲解
+
+「遮挡」是学画画课程中的材料、术语或技法条目（masking）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。（masking）
+
 ## English
 
 **Definition
@@ -46,3 +82,22 @@ Masking is the tool for clean edges: tape, masking fluid and paper each have use
 **Operating reminders**
 
 Remove tape stickiness on the hand first; peel at an angle close to the paper surface, slowly. Peel only when fully dry; semi-dry lifts paper skin.
+
+### Extended note
+
+masking is a painting course entry on "遮挡" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "遮挡", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "遮挡": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "遮挡" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

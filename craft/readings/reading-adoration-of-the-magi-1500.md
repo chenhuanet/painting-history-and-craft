@@ -37,6 +37,9 @@ movement: high-renaissance
 
 它证明威尼斯不需要佛罗伦萨的素描也能建立画面。提香让三博士的队列从右侧斜切入画面，人物、马匹、天空和建筑被颜色连成一片；轮廓不再封住身体，颜色自己制造体积和空气。轮廓线在威尼斯画派里几乎消失，代之以冷暖色的过渡——颜色不只是填色，而是制造体积和空气的手段。
 
+### 延伸讲解
+
+「reading-adoration-of-the-magi-1500」是学画画课程中的材料、术语或技法条目（reading-adoration-of-the-magi-1500）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 ## English
 **Question**
@@ -62,3 +65,22 @@ It proves Venice could build a picture without Florentine drawing. In this schoo
 **Significance and viewing**
 
 Colour is not filling here but a means of making volume and air. Note the haunches of the horses and the outline of the litter: their edges soak into the background and not one closed line remains. This is exactly the division between the Venetian school and the Florentine drawing tradition: form is built not by line but by thehandover of warm and cool.
+
+### Extended note
+
+reading-adoration-of-the-magi-1500 is a painting course entry on "reading-adoration-of-the-magi-1500" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "reading-adoration-of-the-magi-1500", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "reading-adoration-of-the-magi-1500": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "reading-adoration-of-the-magi-1500" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

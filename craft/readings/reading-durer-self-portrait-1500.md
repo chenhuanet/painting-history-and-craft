@@ -36,6 +36,18 @@ movement: northern-renaissance
 
 丢勒是北方文艺复兴最重要的版画家和画家之一，这幅画属于纽伦堡的圣像传统，但把圣像的正面性给了画家本人。正面的对称构图、竖长的脸、按在胸前的手，都是基督像的标准配置；他题上我，丢勒的字样，等于宣告艺术家也能造人——不是工匠，而是能测量世界、也能解释世界的人。
 
+### 延伸讲解
+
+「reading-durer-self-portrait-1500」是学画画课程中的材料、术语或技法条目（reading-durer-self-portrait-1500）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+### 延伸讲解
+
+在实际操作中，围绕「reading-durer-self-portrait-1500」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「reading-durer-self-portrait-1500」与纸张、底层和后续步骤的兼容性。
+
 ## English
 **Question**
 
@@ -60,3 +72,22 @@ It raises the artist from craftsman to a man who can deify himself.
 **Significance and viewing**
 
 Note the frontality, symmetry, long hair and gesture: all standard equipment of Christ images. Dürer applied that equipment to himself and signed 1500 and I, Dürer, like declaring the artist's divinity: the painter too makes men. This is one of the earliest images of the artist's self-deification and a turning point from portrait as record to portrait as declaration.
+
+### Extended note
+
+reading-durer-self-portrait-1500 is a painting course entry on "reading-durer-self-portrait-1500" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "reading-durer-self-portrait-1500", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "reading-durer-self-portrait-1500": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "reading-durer-self-portrait-1500" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

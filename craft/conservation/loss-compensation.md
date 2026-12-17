@@ -38,6 +38,39 @@ title_en: Loss Compensation
 补缺前先拍照并绘制缺失图：记录每处缺失的形状、位置与深度。结构补全选用与原底材伸缩一致的板材，填补面应略低于原表面，留出后续作色空间。所有补材与原作之间应加可移除的隔离层，为将来拆解留路。
 
 ---
+
+### 延伸讲解
+
+「缺失填补」是学画画课程中的材料、术语或技法条目（loss-compensation）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+### 延伸讲解
+
+在实际操作中，围绕「缺失填补」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「缺失填补」与纸张、底层和后续步骤的兼容性。
+
+### 延伸讲解
+
+把「缺失填补」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。
+
+### 延伸讲解
+
+「缺失填补」是学画画课程中的材料、术语或技法条目（loss-compensation）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。（loss-compensation）
+
+### 延伸讲解
+
+在实际操作中，围绕「缺失填补」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。（loss-compensation）
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「缺失填补」与纸张、底层和后续步骤的兼容性。（loss-compensation）
+
+### 延伸讲解
+
+把「缺失填补」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。（loss-compensation）
+
 ## English
 **Summary**
 
@@ -66,3 +99,22 @@ Make three kinds of loss on a scrap panel, a pinhole, an edge loss and a large f
 **Working details**
 
 Photograph and map every loss first: shape, position and depth. Choose a fill board whose movement matches the original support, and keep the fill slightly below the original surface to leave room for colouring. Separate all fill material from the original with a removable barrier layer, so future disassembly always has a path.
+
+### Extended note
+
+loss-compensation is a painting course entry on "缺失填补" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "缺失填补", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "缺失填补": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "缺失填补" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

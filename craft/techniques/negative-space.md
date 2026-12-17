@@ -148,6 +148,10 @@ updated: '2026-12-01'
 
 看一幅画时，先问画家为什么这样处理「负形」：它的方向、厚薄、速度是否符合形体与光线？观众第一眼会落在哪里，最后停在哪里？
 
+### 延伸讲解
+
+「负形」是学画画课程中的材料、术语或技法条目（negative-space）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
 ## English
 Negative space is the gap between subjects: between arm and body, tree and mountain, figure and door frame. If the painter watches only the subject, the gaps break; clean gaps give the subject its contour.
 
@@ -210,3 +214,22 @@ Ask why the painter treated the gaps this way: do their direction, weight and sp
 {{figure:wang-ximeng-thousand-li-1113}}
 
 All plates come from the site's own records; title, date, holding and licence are in each caption. Unless marked as period reference, they belong to the subject of this entry. Click to enlarge; the link in each caption leads back to the century site.
+
+### Extended note
+
+negative-space is a painting course entry on "负形" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "负形", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "负形": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "负形" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

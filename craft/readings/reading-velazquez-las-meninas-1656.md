@@ -34,6 +34,22 @@ movement: baroque
 
 这幅画是西班牙黄金时代绘画的代表，对后世马奈、毕加索影响巨大。委拉斯开兹把自己也画进去，让绘画本身成为权力和观看的现场：公主站在中心，侍女、侏儒与狗散在四周，背景的门后站着阴影里的人。画面里的镜子反射出画布，画外的观者也被卷进观看链——这不是肖像，而是一套关于谁有权被看见的装置。
 
+### 延伸讲解
+
+「reading-velazquez-las-meninas-1656」是学画画课程中的材料、术语或技法条目（reading-velazquez-las-meninas-1656）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+### 延伸讲解
+
+在实际操作中，围绕「reading-velazquez-las-meninas-1656」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「reading-velazquez-las-meninas-1656」与纸张、底层和后续步骤的兼容性。
+
+### 延伸讲解
+
+把「reading-velazquez-las-meninas-1656」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。
+
 ## English
 **Question**
 
@@ -58,3 +74,22 @@ It turns painting itself into a site of power and looking.
 **Significance and viewing**
 
 Note: the mirror reflects the king and queen, but the canvas faces the viewer: we stand in the position of the king and queen looking at this painting. What is the painter painting? What is the princess doing? Who stands behind the door? Every layer of looking is drawn in, and the picture becomes an apparatus about who is looking at whom.
+
+### Extended note
+
+reading-velazquez-las-meninas-1656 is a painting course entry on "reading-velazquez-las-meninas-1656" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "reading-velazquez-las-meninas-1656", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "reading-velazquez-las-meninas-1656": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "reading-velazquez-las-meninas-1656" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

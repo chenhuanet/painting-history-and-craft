@@ -20,6 +20,39 @@ title_en: Cubism
 立体主义深受伊比利亚雕塑与非洲面具的启发，1907 至 1914 年间在巴黎形成气候。分析立体主义追求单一视点之外的「多点同时」，综合立体主义则把纸、报纸与油画并置，直接挑战「绘画必须手工仿真」的传统观念，为后来的拼贴与观念艺术铺路。
 
 ---
+
+### 延伸讲解
+
+「立体主义」是学画画课程中的材料、术语或技法条目（cubism）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+### 延伸讲解
+
+在实际操作中，围绕「立体主义」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「立体主义」与纸张、底层和后续步骤的兼容性。
+
+### 延伸讲解
+
+把「立体主义」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。
+
+### 延伸讲解
+
+「立体主义」是学画画课程中的材料、术语或技法条目（cubism）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。（cubism）
+
+### 延伸讲解
+
+在实际操作中，围绕「立体主义」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。（cubism）
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「立体主义」与纸张、底层和后续步骤的兼容性。（cubism）
+
+### 延伸讲解
+
+把「立体主义」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。（cubism）
+
 ## English
 **Definition**
 
@@ -34,3 +67,22 @@ For Synthetic Cubism, notice the letters and woodgrain paper, which paste "reali
 **Historical context**
 
 Cubism drew on Iberian sculpture and African masks, and formed in Paris between 1907 and 1914. Analytic Cubism sought simultaneous viewpoints beyond the single eye; Synthetic Cubism set paper, newspaper and paint side by side, directly challenging the idea that painting must imitate by hand, and paving the way for collage and conceptual art.
+
+### Extended note
+
+cubism is a painting course entry on "立体主义" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "立体主义", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "立体主义": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "立体主义" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

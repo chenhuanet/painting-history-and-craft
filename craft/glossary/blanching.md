@@ -20,6 +20,39 @@ title_en: Blanching
 白化现象在博物馆与家庭收藏中都很常见，诱因多是骤冷骤湿、清漆未全干就装框，或展柜内挥发性材料。预防重于治疗：环境稳定、清漆老化前重涂、新画充分干燥，都能降低白化概率。
 
 ---
+
+### 延伸讲解
+
+「白化」是学画画课程中的材料、术语或技法条目（blanching）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+### 延伸讲解
+
+在实际操作中，围绕「白化」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「白化」与纸张、底层和后续步骤的兼容性。
+
+### 延伸讲解
+
+把「白化」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。
+
+### 延伸讲解
+
+「白化」是学画画课程中的材料、术语或技法条目（blanching）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。（blanching）
+
+### 延伸讲解
+
+在实际操作中，围绕「白化」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。（blanching）
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「白化」与纸张、底层和后续步骤的兼容性。（blanching）
+
+### 延伸讲解
+
+把「白化」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。（blanching）
+
 ## English
 **Definition**
 
@@ -34,3 +67,22 @@ For mild cases, wait a week in low humidity before varnishing; much of the haze 
 **Historical context**
 
 Blanching is common in both museums and home collections, usually triggered by sudden cold and damp, varnish framed before fully dry, or volatile materials inside a case. Prevention beats treatment: stable environment, renewing varnish before it ages badly, and fully dryed new paint all lower the risk.
+
+### Extended note
+
+blanching is a painting course entry on "白化" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "白化", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "白化": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "白化" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

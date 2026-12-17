@@ -45,6 +45,14 @@ movement: baroque
 
 它证明极少的动作可以制造极强的心理张力。珍珠只有两笔：一笔白，一笔灰；先看她的眼睛，再看珍珠，最后看她转过来的那一刻。女孩转过头来，嘴唇微开，眼睛看向我们；背景几乎空，安静因此有了形状——画的全部张力都停在这两个未完成的动作之间。
 
+### 延伸讲解
+
+「reading-vermeer-girl-pearl-earring-1665」是学画画课程中的材料、术语或技法条目（reading-vermeer-girl-pearl-earring-1665）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+### 延伸讲解
+
+在实际操作中，围绕「reading-vermeer-girl-pearl-earring-1665」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
+
 ## English
 **Question**
 
@@ -73,3 +81,22 @@ Vermeer's slow, few-figure canvases make the quiet an exact effect; the pearl is
 **Significance and viewing**
 
 The tension rests between two unfinished actions: turning, about to speak. This Girl with a Pearl Earring is regarded as one of the most complete examples of his mature period; the quiet is an exact effect. The pearl has only two strokes: look first at her eyes, then at the pearl, then at the moment of her turning. The slightly open lips: she seems to have just turned, or to be about to speak.
+
+### Extended note
+
+reading-vermeer-girl-pearl-earring-1665 is a painting course entry on "reading-vermeer-girl-pearl-earring-1665" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "reading-vermeer-girl-pearl-earring-1665", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "reading-vermeer-girl-pearl-earring-1665": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "reading-vermeer-girl-pearl-earring-1665" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

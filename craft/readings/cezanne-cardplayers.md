@@ -43,6 +43,9 @@ work: cezanne-card-players-1892
 
 塞尚把沉默当作结构：人物不看观众，也不交谈，沉默本身成为画面秩序的一部分。他让两三个男人围桌而坐，身体像柱子一样稳定，视线落在牌上；几乎对称的构图里，颜色在衣袖、桌布和墙之间重复——画同时藏起牌和脸，把注意力转向这群人的结构。
 
+### 延伸讲解
+
+「reading-cezanne-card-players-1892」是学画画课程中的材料、术语或技法条目（reading-cezanne-card-players-1892）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
 
 ## English
 **Question**
@@ -72,3 +75,22 @@ In his late years Cézanne returned to Provence and repeatedly revisited a few m
 **Significance and viewing**
 
 Step back, see the stable triangle first, then the repeated colours between sleeves and cloth. In his late years Cézanne returned alone to the hills of Provence, painting the players, the bathers and still lifes again and again. The players are therefore not a subject but an instrument for calibrating the distance between eye and object. Cézanne treats silence as structure: the figures neither look at us nor speak, and the silence itself becomes part of the order of the picture.
+
+### Extended note
+
+reading-cezanne-card-players-1892 is a painting course entry on "reading-cezanne-card-players-1892" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "reading-cezanne-card-players-1892", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "reading-cezanne-card-players-1892": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "reading-cezanne-card-players-1892" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

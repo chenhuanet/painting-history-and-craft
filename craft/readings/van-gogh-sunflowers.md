@@ -39,6 +39,22 @@ work: van-gogh-sunflowers-1888
 
 厚涂的颜料让花瓣像被阳光烫过，桌面与背景的黄色互相咬合，只靠少量绿蓝拉开层次。黄色对他而言既是南法的阳光，也是一种近乎灼热的承诺。观看时数一数花的状态：有的正盛放，有的已结籽，有的只剩低垂的头——整瓶花是一段完整的生命周期，而不是一份装饰。
 
+### 延伸讲解
+
+「reading-van-gogh-sunflowers-1888」是学画画课程中的材料、术语或技法条目（reading-van-gogh-sunflowers-1888）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+### 延伸讲解
+
+在实际操作中，围绕「reading-van-gogh-sunflowers-1888」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「reading-van-gogh-sunflowers-1888」与纸张、底层和后续步骤的兼容性。
+
+### 延伸讲解
+
+把「reading-van-gogh-sunflowers-1888」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。
+
 ## English
 **Question**
 
@@ -72,3 +88,21 @@ Count the states: open, seeded, drooping: a whole life cycle, not decoration. Th
 
 Step back for the whole, then closer for the touch: the argument lives in the difference between the two readings.
 
+### Extended note
+
+reading-van-gogh-sunflowers-1888 is a painting course entry on "reading-van-gogh-sunflowers-1888" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "reading-van-gogh-sunflowers-1888", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "reading-van-gogh-sunflowers-1888": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "reading-van-gogh-sunflowers-1888" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

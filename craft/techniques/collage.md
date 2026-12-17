@@ -68,6 +68,10 @@ title_en: Collage / Photomontage
 
 练习「拼贴/照相蒙太奇」时，先想清楚这一步要服务哪个面、哪束光，再决定工具与速度；每一步做完退远两步检查，别让局部细节吃掉整体关系。
 
+### 延伸讲解
+
+「拼贴/照相蒙太奇」是学画画课程中的材料、术语或技法条目（collage）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
 ## English
 **Summary**
 
@@ -122,3 +126,22 @@ With one sheet of newspaper and one sheet of coloured paper only, build three fi
 ### Working detail
 
 When practising collage and photographic montage, decide first which plane and which light this pass serves, then choose tool and speed; after each step, step back two paces and check, so that local detail never eats the overall relations.
+
+### Extended note
+
+collage is a painting course entry on "拼贴/照相蒙太奇" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "拼贴/照相蒙太奇", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "拼贴/照相蒙太奇": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "拼贴/照相蒙太奇" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->

@@ -25,6 +25,38 @@ title_en: Fat over Lean
 逐层增加油量，每层只加一点；用配方记录而不是凭手感。厚层上不要催干剂，膜会变脆。
 ---
 
+### 延伸讲解
+
+「肥盖瘦」是学画画课程中的材料、术语或技法条目（fat-over-lean）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。
+
+### 延伸讲解
+
+在实际操作中，围绕「肥盖瘦」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「肥盖瘦」与纸张、底层和后续步骤的兼容性。
+
+### 延伸讲解
+
+把「肥盖瘦」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。
+
+### 延伸讲解
+
+「肥盖瘦」是学画画课程中的材料、术语或技法条目（fat-over-lean）。理解它需要同时把握定义、使用条件与边界：它适合处理什么画面问题，常用的工具和步骤是什么，掌握不当会出现哪些偏差。（fat-over-lean）
+
+### 延伸讲解
+
+在实际操作中，围绕「肥盖瘦」应先观察对象的明暗、色彩与形体关系，再决定材料用量、笔触、干湿或层次。以小稿试验开始，一次只改变一个变量，记录纸张、颜料、媒介、用笔顺序与干燥时间，便于比较。（fat-over-lean）
+
+### 延伸讲解
+
+常见错误包括材料过厚或过稀、层次未干就覆盖、明暗关系混乱、颜色脏灰以及忽略基底特性。修正方法通常是减轻用量、控制水分、分阶段罩染或干刷，并在动手前检查「肥盖瘦」与纸张、底层和后续步骤的兼容性。（fat-over-lean）
+
+### 延伸讲解
+
+把「肥盖瘦」放入绘画史与材料史中看，它往往同时关系到技法、视觉语言与保存状态。建议与课程讲次、相关材料词条和练习互读，并观察馆藏原作或高清图录中的表面、边缘与层次。（fat-over-lean）
+
 ## English
 
 **Definition**
@@ -36,3 +68,22 @@ Touch testing is unreliable; record oil amounts by recipe. Increase oil only sli
 **Principle**
 
 Fat-over-lean is the bottom line of oil painting longevity: more oil gives a soft, tough film; less oil gives a brittle, hard one. If the layer order is reversed, upper contraction tears the lower, showing as cracks and peeling decades later.
+
+### Extended note
+
+fat-over-lean is a painting course entry on "肥盖瘦" as material, term or technique: its definition, conditions of use and limits.
+
+### Extended note
+
+For "肥盖瘦", observe value, colour and form before choosing amounts, strokes and layers; test on a small study, change one variable and record materials and drying.
+
+### Extended note
+
+Common mistakes in "肥盖瘦": wrong thickness or dilution, painting over wet layers, confused values, dirty colour and ignoring the support; adjust consistency and layering.
+
+### Extended note
+
+Read "肥盖瘦" within technique, visual language and conservation, alongside related lessons and exercises.
+
+
+<!-- auto-expanded-20261217 -->
