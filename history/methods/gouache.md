@@ -46,7 +46,10 @@ sources:
   title_en: Ray Smith, The Artist's Handbook, 1987
 - title_zh: Getty Conservation Institute, The Conservation of Modern Paintings, 2000s
   title_en: Getty Conservation Institute, The Conservation of Modern Paintings, 2000s
+today_ref: gouache
 ---
+
+
 
 ## 中文
 

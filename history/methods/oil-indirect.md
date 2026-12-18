@@ -47,7 +47,10 @@ sources:
   title_en: Joyce Plesters, 'Cross-sections and Chemical Analysis of Paint Samples', Studies in Conservation, 1956
 - title_zh: 'Ernst van de Wetering, Rembrandt: The Painter at Work, 1997'
   title_en: 'Ernst van de Wetering, Rembrandt: The Painter at Work, 1997'
+today_ref: a06
 ---
+
+
 
 ## 中文
 

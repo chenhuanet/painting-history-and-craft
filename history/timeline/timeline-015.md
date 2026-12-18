@@ -40,6 +40,10 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 ---
 
+
+
+
+
 ## 中文
 
 “21 世纪”覆盖2000 年至今，主线是：数字图像、全球艺术市场、生态与 AI 挑战。年表页不是事件清单，而是用时间轴把材料、技法、制度与图像的变迁放在一起，帮助读者理解绘画为何在这一时期呈现特定面貌。
@@ -70,10 +74,76 @@ sources:
 
 从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
+### 年表事件（30 条）
+
+| 年份 | 作品 | 作者 | 来源 |
+|---:|---|---|---|
+| 1912 | 《浴者》 | 阿尔贝·格莱兹 | [来源](https://commons.wikimedia.org/wiki/File:Albert_Gleizes,_1912,_Les_Baigneuses,_oil_on_canvas,_105_x_171_cm,_Paris,_Mus%C3%A9e_d%27Art_Moderne_de_la_Ville_de_Paris.jpg) |
+| 1912 | 《毕加索肖像》 | 胡安·格里斯 | [来源](https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg) |
+| 1912 | 《蓝衣女子》 | 费尔南·莱热 | [来源](https://commons.wikimedia.org/wiki/File:Fernand_L%C3%A9ger,_Woman_in_Blue,_Femme_en_Bleu,_1912,_oil_on_canvas,_193_x_129.9_cm.jpg) |
+| 1912 | 《深山啸狼》 | 吉村凤龙 | [来源](https://clevelandart.org/art/1989.474) |
+| 1913 | 《构成第七号》 | 瓦西里·康定斯基 | [来源](https://commons.wikimedia.org/wiki/File%3AComposition_VII_-_Wassily_Kandinsky%2C_GAC.jpg) |
+| 1913 | 《征服天空》 | 罗歇·德·拉弗雷内 | [来源](https://commons.wikimedia.org/wiki/File:Fresnaye-la_conquete_de_l_air.png) |
+| 1913 | 《乌德妮（美国少女，舞蹈）》 | 弗朗西斯·皮卡比亚 | [来源](https://commons.wikimedia.org/wiki/File:Francis_Picabia,_1913,_Udnie_(Young_American_Girl,_The_Dance),_oil_on_canvas,_290_x_300_cm,_Mus%C3%A9e_National_d%E2%80%99Art_Moderne,_Centre_Georges_Pompidou,_Paris..jpg) |
+| 1915 | 《作为士兵的自画像》 | 恩斯特·路德维希·基尔希纳 | [来源](https://commons.wikimedia.org/wiki/File:Kirchner_-_Self_Portrait_as_a_Soldier_(1915).jpg) |
+| 1915 | 《黑方块》 | 卡济米尔·马列维奇 | [来源](https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg) |
+| 1916 | 《儿童肖像（安东·佩施卡之子）》 | 埃贡·席勒 | [来源](https://clevelandart.org/art/1964.285) |
+| 1917 | 《女子肖像》 | 阿梅代奥·莫迪利亚尼 | [来源](https://clevelandart.org/art/1951.358) |
+| 1918 | 《冷杉山景》 | 恩斯特·路德维希·基尔希纳 | [来源](https://clevelandart.org/art/1963.86) |
+| 1920 | Ivan Žabota - Portret starca | Ivan Žabota | [来源](https://commons.wikimedia.org/wiki/File:Ivan_%C5%BDabota_-_Portret_starca.jpg) |
+| 1920 | Lesser Ury - Nächtliche Strassenszene, Berlin (1920) | Lesser Ury | [来源](https://commons.wikimedia.org/wiki/File:Lesser_Ury_-_N%C3%A4chtliche_Strassenszene,_Berlin_(1920).jpg) |
+| 1920 | 《教堂街高架铁路》 | 查尔斯·希勒 | [来源](https://clevelandart.org/art/1977.43) |
+| 1922 | 《叽叽喳喳的机器》 | 保罗·克利 | [来源](https://commons.wikimedia.org/wiki/File:Paul_Klee,_Die_Zwitscher-Maschine%27.jpg) |
+| 1923 | 《构成第八号》 | 瓦西里·康定斯基 | [来源](https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_Composition_VIII.jpg) |
+| 1923 | 《走钢丝的人》 | 保罗·克利 | [来源](https://clevelandart.org/art/1961.154) |
+| 1925 | Kirkcaldy fishing boat in harbour | John Hamilton Glass | [来源](https://commons.wikimedia.org/wiki/File:Kirkcaldy_fishing_boat_in_harbour.jpg) |
+| 1927 | 《红、黄、蓝构成》 | 皮特·蒙德里安 | [来源](https://clevelandart.org/art/1967.215) |
+| 1930 | 《红、蓝、黄构成 II》 | 皮特·蒙德里安 | [来源](https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg) |
+| 1930 | 《美国哥特式》 | 格兰特·伍德 | [来源](https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg) |
+| 1930 | 《田横五百士》 | 徐悲鸿 | [来源](https://commons.wikimedia.org/wiki/File:Xu_beihong_Painting_Tianheng's_five_hundreds_heroes.jpg) |
+| 1943 | 《百老汇爵士乐》 | 皮特·蒙德里安 | [来源](https://commons.wikimedia.org/wiki/File:Piet_Mondrian,_1942_-_Broadway_Boogie_Woogie.jpg) |
+| 1946 | 《威茅斯湾，胜利日庆典》 | 缪尔黑德·博恩 | [来源](https://clevelandart.org/art/1954.772) |
+| 1949 | 《珀耳修斯的最后一役》 | 马克斯·贝克曼 | [来源](https://clevelandart.org/art/2013.7) |
+| 1987 | 《一个星期日下午》 | 丰斯·海恩斯布鲁克 | [来源](https://commons.wikimedia.org/wiki/File:1987_-_A_Sunday_afternoon_-_acrylic_painting_on_canvas_by_artist_Fons_Heijnsbroek.tif) |
+| 1990 | 《有太阳的抽象风景》 | 丰斯·海恩斯布鲁克 | [来源](https://commons.wikimedia.org/wiki/File:%27Abstract_landscape_with_sun%27_-_large_acrylic_painting_on_canvas,_painted_in_1990_by_Dutch_artist_Fons_Heijnsbroek,_free_image_of_art_in_high_resolutions.jpg) |
+| 2003 | 《Frame（框）》 | 丰斯·海恩斯布鲁克 | [来源](https://commons.wikimedia.org/wiki/File:Abstract_gouache_painting_%27Frame%27_-_watercolor_art_on_paper_in_red%2C_purple_and_black_shapes%2C_made_in_2003_by_Dutch_artist_Fons_Heijnsbroek.tif) |
+| 2004 | 《Crosslings 3（交错 3）》 | 丰斯·海恩斯布鲁克 | [来源](https://commons.wikimedia.org/wiki/File:%27Crosslings_3.%27_-_abstract_gouache_painting_on_paper%2C_made_by_Dutch_artist_Fons_Heijnsbroek_in_2004._Free_download_art_image_CC0%3B_photo_in_high_resolutions.jpg) |
+
 ## English
 
-A period is a transition zone rather than a sealed box. Earlier materials, images and institutions persist while new problems already appear. Seen over longer time, technical, patronage, visual and political changes move at different speeds; some transformations are named only much later.
+This page presents one chronological slice of the painting history timeline, with each event linked to its source record. Use it with the master timeline and related period pages to compare works, artists and places across time.
 
-Timelines are interpretations. Older art history centred on Europe and stylistic revolutions; global timelines now include trade, colonialism, missions, war and migration, acknowledge different regional rhythms and avoid a single line of progress.
+### Timeline events (30)
 
-Use a period alongside maps, works, materials and documents: define geography and material conditions, check dates and people and compare regions. This turns chronology into historical understanding and provides coordinates for chapters, movements, artists and thematic routes.
+| Year | Work | Artist | Source |
+|---:|---|---|---|
+| 1912 | The Bathers | Albert Gleizes | [Source](https://commons.wikimedia.org/wiki/File:Albert_Gleizes,_1912,_Les_Baigneuses,_oil_on_canvas,_105_x_171_cm,_Paris,_Mus%C3%A9e_d%27Art_Moderne_de_la_Ville_de_Paris.jpg) |
+| 1912 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg) |
+| 1912 | Woman in Blue | Fernand Léger | [Source](https://commons.wikimedia.org/wiki/File:Fernand_L%C3%A9ger,_Woman_in_Blue,_Femme_en_Bleu,_1912,_oil_on_canvas,_193_x_129.9_cm.jpg) |
+| 1912 | Howling Wolf in a Deep Mountain Valley | Yoshimura Hōryū | [Source](https://clevelandart.org/art/1989.474) |
+| 1913 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AComposition_VII_-_Wassily_Kandinsky%2C_GAC.jpg) |
+| 1913 | The Conquest of the Air | Roger de La Fresnaye | [Source](https://commons.wikimedia.org/wiki/File:Fresnaye-la_conquete_de_l_air.png) |
+| 1913 | Udnie (Young American Girl, The Dance) | Francis Picabia | [Source](https://commons.wikimedia.org/wiki/File:Francis_Picabia,_1913,_Udnie_(Young_American_Girl,_The_Dance),_oil_on_canvas,_290_x_300_cm,_Mus%C3%A9e_National_d%E2%80%99Art_Moderne,_Centre_Georges_Pompidou,_Paris..jpg) |
+| 1915 | Self-Portrait as a Soldier | Ernst Ludwig Kirchner | [Source](https://commons.wikimedia.org/wiki/File:Kirchner_-_Self_Portrait_as_a_Soldier_(1915).jpg) |
+| 1915 | Black Square | Kazimir Malevich | [Source](https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg) |
+| 1916 | Portrait of a Child (Anton Peschka Jr.) | Unknown artist | [Source](https://clevelandart.org/art/1964.285) |
+| 1917 | Portrait of a Woman | Amedeo Modigliani | [Source](https://clevelandart.org/art/1951.358) |
+| 1918 | Mountain Landscape with Fir Trees | Unknown artist | [Source](https://clevelandart.org/art/1963.86) |
+| 1920 | Portrait of an Old Man | Ivan Žabota | [Source](https://commons.wikimedia.org/wiki/File:Ivan_%C5%BDabota_-_Portret_starca.jpg) |
+| 1920 | Night Street Scene, Berlin | Lesser Ury | [Source](https://commons.wikimedia.org/wiki/File:Lesser_Ury_-_N%C3%A4chtliche_Strassenszene,_Berlin_(1920).jpg) |
+| 1920 | Church Street El | Charles Sheeler | [Source](https://clevelandart.org/art/1977.43) |
+| 1922 | Twittering Machine | Paul Klee | [Source](https://commons.wikimedia.org/wiki/File:Paul_Klee,_Die_Zwitscher-Maschine%27.jpg) |
+| 1923 | Composition 8 | Vasily Kandinsky | [Source](https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_Composition_VIII.jpg) |
+| 1923 | Tightrope Walker | Paul Klee | [Source](https://clevelandart.org/art/1961.154) |
+| 1925 | Kirkcaldy Fishing Boat in Harbour | John Hamilton Glass | [Source](https://commons.wikimedia.org/wiki/File:Kirkcaldy_fishing_boat_in_harbour.jpg) |
+| 1927 | Composition with Red, Yellow, and Blue | Piet Mondrian | [Source](https://clevelandart.org/art/1967.215) |
+| 1930 | Composition II in Red, Blue, and Yellow | Piet Mondrian | [Source](https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg) |
+| 1930 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg) |
+| 1930 | Tianheng and His Five Hundred Followers | Xu Beihong | [Source](https://commons.wikimedia.org/wiki/File:Xu_beihong_Painting_Tianheng's_five_hundreds_heroes.jpg) |
+| 1943 | Broadway Boogie Woogie | Piet Mondrian | [Source](https://commons.wikimedia.org/wiki/File:Piet_Mondrian,_1942_-_Broadway_Boogie_Woogie.jpg) |
+| 1946 | Weymouth Bay, Victory Day Celebrations | Muirhead Bone | [Source](https://clevelandart.org/art/1954.772) |
+| 1949 | Perseus's Last Duty | Max Beckmann | [Source](https://clevelandart.org/art/2013.7) |
+| 1987 | A Sunday Afternoon | Fons Heijnsbroek | [Source](https://commons.wikimedia.org/wiki/File:1987_-_A_Sunday_afternoon_-_acrylic_painting_on_canvas_by_artist_Fons_Heijnsbroek.tif) |
+| 1990 | Abstract Landscape with Sun | Fons Heijnsbroek | [Source](https://commons.wikimedia.org/wiki/File:%27Abstract_landscape_with_sun%27_-_large_acrylic_painting_on_canvas,_painted_in_1990_by_Dutch_artist_Fons_Heijnsbroek,_free_image_of_art_in_high_resolutions.jpg) |
+| 2003 | Frame | Fons Heijnsbroek | [Source](https://commons.wikimedia.org/wiki/File:Abstract_gouache_painting_%27Frame%27_-_watercolor_art_on_paper_in_red%2C_purple_and_black_shapes%2C_made_in_2003_by_Dutch_artist_Fons_Heijnsbroek.tif) |
+| 2004 | Crosslings 3 | Fons Heijnsbroek | [Source](https://commons.wikimedia.org/wiki/File:%27Crosslings_3.%27_-_abstract_gouache_painting_on_paper%2C_made_by_Dutch_artist_Fons_Heijnsbroek_in_2004._Free_download_art_image_CC0%3B_photo_in_high_resolutions.jpg) |

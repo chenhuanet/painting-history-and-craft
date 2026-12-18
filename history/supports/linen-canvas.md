@@ -35,7 +35,10 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 - title_zh: Joyce H. Townsend et al., The Development of Canvas Painting
   title_en: Joyce H. Townsend et al., The Development of Canvas Painting
+today_ref: linen
 ---
+
+
 
 ## 中文
 

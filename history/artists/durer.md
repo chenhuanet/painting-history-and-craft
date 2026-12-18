@@ -12,7 +12,12 @@ works:
 - durer-melencolia-i-1514
 title_zh: 阿尔布雷希特·丢勒
 title_en: Albrecht Dürer
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

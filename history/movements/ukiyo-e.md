@@ -6,135 +6,155 @@ site: paint
 tier: A
 title_zh: 浮世绘
 title_en: Ukiyo-e
-dek_zh: >-
-  浮世绘不是“日本画”，而是一种印刷商品：画师起稿，雕师刻版，摺师上色，版元出钱，一张只要一碗面的价钱。它画的是江户的当下——演员、美人、天气、街市。
-dek_en: >-
-  Ukiyo-e is not "Japanese painting" but a printed commodity: an artist draws, a carver cuts, a printer inks, a publisher pays, and a sheet costs about as much as a bowl of noodles. It pictures Edo's present — actors, beauties, weather, streets.
+dek_zh: 浮世绘不是“日本画”，而是一种印刷商品：画师起稿，雕师刻版，摺师上色，版元出钱，一张只要一碗面的价钱。它画的是江户的当下——演员、美人、天气、街市。
+dek_en: 'Ukiyo-e is not "Japanese painting" but a printed commodity: an artist draws, a carver cuts, a printer inks, a publisher
+  pays, and a sheet costs about as much as a bowl of noodles. It pictures Edo''s present — actors, beauties, weather, streets.'
 years_zh: 1670–1868
 years_en: 1670–1868
 difficulty: 入门
 hero: hokusai-great-wave-1831
 hero_caption_zh: 葛饰北斋《神奈川冲浪里》，约 1831，彩色木版画，25.7 × 37.9 厘米。巨浪像爪子一样卷下，三条船在浪里挣扎；富士山小小的，稳稳地坐在远处，被同一道浪框住。
-hero_caption_en: "Katsushika Hokusai, The Great Wave off Kanagawa, c. 1831, color woodblock print, 25.7 × 37.9 cm. A claw-like wave curls over three boats; Mount Fuji sits small and steady in the distance, framed by the same wave."
+hero_caption_en: Katsushika Hokusai, The Great Wave off Kanagawa, c. 1831, color woodblock print, 25.7 × 37.9 cm. A claw-like
+  wave curls over three boats; Mount Fuji sits small and steady in the distance, framed by the same wave.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/ukiyo-e.json
 figures:
-  - id: hokusai-great-wave-1831
-    kind: record
-    record: hokusai-great-wave-1831
-    caption_zh: 北斋《神奈川冲浪里》，约 1831，彩色木版画，25.7 × 37.9 厘米。浪的顶端分裂成许多小爪，船上的人缩成一排；富士山在浪的缺口里，几乎和浪一样高。
-    caption_en: "Hokusai, The Great Wave off Kanagawa, c. 1831, color woodblock print, 25.7 × 37.9 cm. The crest splits into claws, the boatmen crouch in a row; Fuji appears through the gap in the wave, almost as tall as the water."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: ukiyo-e-production
-    kind: diagram
-    src: /assets/diagrams/ukiyo-e-production.svg
-    caption_zh: 示意图：浮世绘的四道工序——版元策划、画师起稿、雕师刻版、摺师上色；一张画要经过至少三种手。
-    caption_en: "Diagram: the four stages of ukiyo-e — publisher commissions, artist draws, carver cuts, printer inks; a single sheet passes through at least three pairs of hands."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: hokusai-south-wind-clear-sky-1831
-    kind: record
-    record: hokusai-south-wind-clear-sky-1831
-    caption_zh: 北斋《南风晴空》（赤富士），约 1831，彩色木版画，25.6 × 37.5 厘米，克利夫兰艺术博物馆。富士山通体赤红，山顶还有残雪；天空是均匀的蓝，山脚是深绿的林。
-    caption_en: "Hokusai, South Wind, Clear Sky (Red Fuji), c. 1831, color woodblock print, 25.6 × 37.5 cm, Cleveland Museum of Art. Fuji is red all over with snow still on the peak; the sky is an even blue and the foot of the mountain a dark green forest."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: hokusai-rain-below-mountain-1832
-    kind: record
-    record: hokusai-rain-below-mountain-1832
-    caption_zh: 北斋《山下的雨》，1830 年代初，彩色木版画，25.4 × 38.4 厘米，克利夫兰艺术博物馆。富士山的山坡呈红褐与深黑，山脚沉在暗处；几道白色闪电从右下劈出，云在山腰两侧翻滚。
-    caption_en: "Hokusai, Rain Below the Mountain, early 1830s, color woodblock print, 25.4 × 38.4 cm, Cleveland Museum of Art. Fuji's slope is reddish-brown and near-black, its foot sunk in shadow; white lightning strikes from the lower right while clouds roll along both flanks."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: hiroshige-shono-driving-rain-1833
-    kind: record
-    record: hiroshige-shono-driving-rain-1833
-    caption_zh: 广重《庄野骤雨》，1833，彩色木刻，38 × 25.4 厘米，克利夫兰艺术博物馆。雨被刻成密集的斜线，行人弓着背跑过竹林；山坡的绿色和雨线的灰叠在一起。
-    caption_en: "Hiroshige, Driving Rain at Shōno, 1833, color woodblock print, 38 × 25.4 cm, Cleveland Museum of Art. Rain is cut as dense diagonals, travellers run bent through bamboo; the green of the slope and the grey of the rain overlap."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: hiroshige-sudden-shower-1857
-    kind: record
-    record: hiroshige-sudden-shower-1857
-    caption_zh: 广重《大桥骤雨》，1857，木版画，36.6 × 24.4 厘米。大桥横跨画面，雨线斜穿整张纸；桥上一群人撑伞低头，河面被雨打成灰色。
-    caption_en: "Hiroshige, Sudden Shower over Shin-Ōhashi Bridge, 1857, woodblock print, 36.6 × 24.4 cm. The bridge crosses the sheet, rain cuts diagonally through everything; figures on the bridge lower their umbrellas and the river turns grey."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: hiroshige-moon-viewing-promontory-1857
-    kind: record
-    record: hiroshige-moon-viewing-promontory-1857
-    caption_zh: 广重《月见台》，1857，彩色木版画，33.9 × 22.8 厘米，克利夫兰艺术博物馆。一间空茶屋：绿色榻榻米上散着烟盒、茶碗和红布，纸灯立在中央；窗外是海湾、帆船与初升的月亮。
-    caption_en: "Hiroshige, The Moon-Viewing Promontory, 1857, color woodblock print, 33.9 × 22.8 cm, Cleveland Museum of Art. An empty tea-house room: a tobacco box, tea bowls and a red cloth on green tatami, a paper lamp at the centre; beyond the railing, the bay, sailing boats and the rising moon."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: utamaro-three-beauties-1793
-    kind: record
-    record: utamaro-three-beauties-1793
-    caption_zh: 歌麿《三位美人》，约 1793，彩色木版画，38 × 25 厘米。三个女人半身并列，脸被画成同一种椭圆，衣服的纹样各不相同；她们不看观众，也不互相看。
-    caption_en: "Utamaro, Three Beauties of the Present Day, c. 1793, color woodblock print, 38 × 25 cm. Three women in half-length, faces drawn to one oval, robes patterned differently; they look neither at us nor at each other."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: sharaku-otani-tokuji-1794
-    kind: record
-    record: sharaku-otani-tokuji-1794
-    caption_zh: 写乐《大谷德次饰演苍助》，1794，彩色木版画，36.2 × 25.2 厘米，克利夫兰艺术博物馆。演员半身像：白脸、细眉，眼珠斜向一边，手里握着一卷东西；深灰蓝的底上没有背景。
-    caption_en: "Sharaku, Otani Tokuji I as the Retainer Sodesuke, 1794, color woodblock print, 36.2 × 25.2 cm, Cleveland Museum of Art. A half-length actor: white face, thin brows, eyes sliding aside, a rolled object in one hand; the dark grey-blue ground holds no setting."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
+- id: hokusai-great-wave-1831
+  kind: record
+  record: hokusai-great-wave-1831
+  caption_zh: 北斋《神奈川冲浪里》，约 1831，彩色木版画，25.7 × 37.9 厘米。浪的顶端分裂成许多小爪，船上的人缩成一排；富士山在浪的缺口里，几乎和浪一样高。
+  caption_en: Hokusai, The Great Wave off Kanagawa, c. 1831, color woodblock print, 25.7 × 37.9 cm. The crest splits into
+    claws, the boatmen crouch in a row; Fuji appears through the gap in the wave, almost as tall as the water.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: ukiyo-e-production
+  kind: diagram
+  src: /assets/diagrams/ukiyo-e-production.svg
+  caption_zh: 示意图：浮世绘的四道工序——版元策划、画师起稿、雕师刻版、摺师上色；一张画要经过至少三种手。
+  caption_en: 'Diagram: the four stages of ukiyo-e — publisher commissions, artist draws, carver cuts, printer inks; a single
+    sheet passes through at least three pairs of hands.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: hokusai-south-wind-clear-sky-1831
+  kind: record
+  record: hokusai-south-wind-clear-sky-1831
+  caption_zh: 北斋《南风晴空》（赤富士），约 1831，彩色木版画，25.6 × 37.5 厘米，克利夫兰艺术博物馆。富士山通体赤红，山顶还有残雪；天空是均匀的蓝，山脚是深绿的林。
+  caption_en: Hokusai, South Wind, Clear Sky (Red Fuji), c. 1831, color woodblock print, 25.6 × 37.5 cm, Cleveland Museum
+    of Art. Fuji is red all over with snow still on the peak; the sky is an even blue and the foot of the mountain a dark
+    green forest.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: hokusai-rain-below-mountain-1832
+  kind: record
+  record: hokusai-rain-below-mountain-1832
+  caption_zh: 北斋《山下的雨》，1830 年代初，彩色木版画，25.4 × 38.4 厘米，克利夫兰艺术博物馆。富士山的山坡呈红褐与深黑，山脚沉在暗处；几道白色闪电从右下劈出，云在山腰两侧翻滚。
+  caption_en: Hokusai, Rain Below the Mountain, early 1830s, color woodblock print, 25.4 × 38.4 cm, Cleveland Museum of Art.
+    Fuji's slope is reddish-brown and near-black, its foot sunk in shadow; white lightning strikes from the lower right while
+    clouds roll along both flanks.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: hiroshige-shono-driving-rain-1833
+  kind: record
+  record: hiroshige-shono-driving-rain-1833
+  caption_zh: 广重《庄野骤雨》，1833，彩色木刻，38 × 25.4 厘米，克利夫兰艺术博物馆。雨被刻成密集的斜线，行人弓着背跑过竹林；山坡的绿色和雨线的灰叠在一起。
+  caption_en: Hiroshige, Driving Rain at Shōno, 1833, color woodblock print, 38 × 25.4 cm, Cleveland Museum of Art. Rain is
+    cut as dense diagonals, travellers run bent through bamboo; the green of the slope and the grey of the rain overlap.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: hiroshige-sudden-shower-1857
+  kind: record
+  record: hiroshige-sudden-shower-1857
+  caption_zh: 广重《大桥骤雨》，1857，木版画，36.6 × 24.4 厘米。大桥横跨画面，雨线斜穿整张纸；桥上一群人撑伞低头，河面被雨打成灰色。
+  caption_en: Hiroshige, Sudden Shower over Shin-Ōhashi Bridge, 1857, woodblock print, 36.6 × 24.4 cm. The bridge crosses
+    the sheet, rain cuts diagonally through everything; figures on the bridge lower their umbrellas and the river turns grey.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: hiroshige-moon-viewing-promontory-1857
+  kind: record
+  record: hiroshige-moon-viewing-promontory-1857
+  caption_zh: 广重《月见台》，1857，彩色木版画，33.9 × 22.8 厘米，克利夫兰艺术博物馆。一间空茶屋：绿色榻榻米上散着烟盒、茶碗和红布，纸灯立在中央；窗外是海湾、帆船与初升的月亮。
+  caption_en: 'Hiroshige, The Moon-Viewing Promontory, 1857, color woodblock print, 33.9 × 22.8 cm, Cleveland Museum of Art.
+    An empty tea-house room: a tobacco box, tea bowls and a red cloth on green tatami, a paper lamp at the centre; beyond
+    the railing, the bay, sailing boats and the rising moon.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: utamaro-three-beauties-1793
+  kind: record
+  record: utamaro-three-beauties-1793
+  caption_zh: 歌麿《三位美人》，约 1793，彩色木版画，38 × 25 厘米。三个女人半身并列，脸被画成同一种椭圆，衣服的纹样各不相同；她们不看观众，也不互相看。
+  caption_en: Utamaro, Three Beauties of the Present Day, c. 1793, color woodblock print, 38 × 25 cm. Three women in half-length,
+    faces drawn to one oval, robes patterned differently; they look neither at us nor at each other.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: sharaku-otani-tokuji-1794
+  kind: record
+  record: sharaku-otani-tokuji-1794
+  caption_zh: 写乐《大谷德次饰演苍助》，1794，彩色木版画，36.2 × 25.2 厘米，克利夫兰艺术博物馆。演员半身像：白脸、细眉，眼珠斜向一边，手里握着一卷东西；深灰蓝的底上没有背景。
+  caption_en: 'Sharaku, Otani Tokuji I as the Retainer Sodesuke, 1794, color woodblock print, 36.2 × 25.2 cm, Cleveland Museum
+    of Art. A half-length actor: white face, thin brows, eyes sliding aside, a rolled object in one hand; the dark grey-blue
+    ground holds no setting.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
 key_facts:
-  - zh: 浮世绘是木版印刷品，不是手绘原作；一张画通常由版元、画师、雕师、摺师四方合作完成。
-    en: "Ukiyo-e is woodblock print, not a unique painting; a sheet usually results from a publisher, an artist, a carver and a printer working together."
-  - zh: “浮世”指转瞬即逝的现世，题材集中在演员、美人、风景、市井和故事，几乎不画宗教。
-    en: "'Ukiyo' means the fleeting present; subjects are actors, beauties, landscape, city life and stories, almost never religion."
-  - zh: 早期浮世绘以墨摺为主，十八世纪中叶发明多色印刷（锦绘），颜色数量成为商品等级的一部分。
-    en: "Early ukiyo-e was mostly black-and-white; full-colour printing (nishiki-e) developed in the mid-eighteenth century, and the number of colours became part of the product's rank."
-  - zh: 北斋《富岳三十六景》和广重《东海道五十三次》《江户名所百景》把风景变成系列商品，一张一张卖。
-    en: "Hokusai's Thirty-Six Views of Mount Fuji and Hiroshige's Fifty-Three Stations of the Tōkaidō and One Hundred Famous Views of Edo turned landscape into serial commodities, sold sheet by sheet."
-  - zh: 十九世纪后半叶，浮世绘大量流入欧洲，影响印象派和后印象派；但它在日本原本是廉价的日常印刷品。
-    en: "In the later nineteenth century ukiyo-e flooded into Europe and shaped Impressionism and Post-Impressionism, though in Japan it had been cheap everyday print."
+- zh: 浮世绘是木版印刷品，不是手绘原作；一张画通常由版元、画师、雕师、摺师四方合作完成。
+  en: Ukiyo-e is woodblock print, not a unique painting; a sheet usually results from a publisher, an artist, a carver and
+    a printer working together.
+- zh: “浮世”指转瞬即逝的现世，题材集中在演员、美人、风景、市井和故事，几乎不画宗教。
+  en: '''Ukiyo'' means the fleeting present; subjects are actors, beauties, landscape, city life and stories, almost never
+    religion.'
+- zh: 早期浮世绘以墨摺为主，十八世纪中叶发明多色印刷（锦绘），颜色数量成为商品等级的一部分。
+  en: Early ukiyo-e was mostly black-and-white; full-colour printing (nishiki-e) developed in the mid-eighteenth century,
+    and the number of colours became part of the product's rank.
+- zh: 北斋《富岳三十六景》和广重《东海道五十三次》《江户名所百景》把风景变成系列商品，一张一张卖。
+  en: Hokusai's Thirty-Six Views of Mount Fuji and Hiroshige's Fifty-Three Stations of the Tōkaidō and One Hundred Famous
+    Views of Edo turned landscape into serial commodities, sold sheet by sheet.
+- zh: 十九世纪后半叶，浮世绘大量流入欧洲，影响印象派和后印象派；但它在日本原本是廉价的日常印刷品。
+  en: In the later nineteenth century ukiyo-e flooded into Europe and shaped Impressionism and Post-Impressionism, though
+    in Japan it had been cheap everyday print.
 sources:
-  - title: "The Cleveland Museum of Art · Hokusai, South Wind, Clear Sky"
-    url: https://clevelandart.org/art/1930.189
-  - title: "The Cleveland Museum of Art · Hokusai, Rain Below the Mountain"
-    url: https://clevelandart.org/art/118800
-  - title: "The Cleveland Museum of Art · Hiroshige, Driving Rain at Shōno"
-    url: https://clevelandart.org/art/1948.306
-  - title: "The Cleveland Museum of Art · Hiroshige, The Moon-Viewing Promontory"
-    url: https://clevelandart.org/art/152499
-  - title: "The Cleveland Museum of Art · Sharaku, Otani Tokuji"
-    url: https://clevelandart.org/art/111676
-  - title: "Wikimedia Commons · Hokusai, The Great Wave off Kanagawa"
-    url: https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Thirty-Six_Views_of_Mount_Fuji-_The_Great_Wave_Off_the_Coast_of_Kanagawa_-_Google_Art_Project.jpg
+- title: The Cleveland Museum of Art · Hokusai, South Wind, Clear Sky
+  url: https://clevelandart.org/art/1930.189
+- title: The Cleveland Museum of Art · Hokusai, Rain Below the Mountain
+  url: https://clevelandart.org/art/118800
+- title: The Cleveland Museum of Art · Hiroshige, Driving Rain at Shōno
+  url: https://clevelandart.org/art/1948.306
+- title: The Cleveland Museum of Art · Hiroshige, The Moon-Viewing Promontory
+  url: https://clevelandart.org/art/152499
+- title: The Cleveland Museum of Art · Sharaku, Otani Tokuji
+  url: https://clevelandart.org/art/111676
+- title: Wikimedia Commons · Hokusai, The Great Wave off Kanagawa
+  url: https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Thirty-Six_Views_of_Mount_Fuji-_The_Great_Wave_Off_the_Coast_of_Kanagawa_-_Google_Art_Project.jpg
 related:
-  - type: movements
-    id: impressionism
-    title: 印象主义
-  - type: movements
-    id: post-impressionism
-    title: 后印象主义
-  - type: artists
-    id: hokusai
-    title: 葛饰北斋
-  - type: artists
-    id: harunobu
-    title: 铃木春信
-  - type: periods
-    id: 1700-1800
-    title: 1700–1800
-  - type: chapters
-    id: 13-waves-of-ukiyo-e
-    title: 东洋的波浪：浮世绘
-  - type: chapters
-    id: 16-japan-south-asia
-    title: 日本与南亚：屏风、书页与工坊
-  - type: chapters
-    id: 08-light-and-instant
-    title: 光与瞬间：印象主义
+- type: movements
+  id: impressionism
+  title: 印象主义
+- type: movements
+  id: post-impressionism
+  title: 后印象主义
+- type: artists
+  id: hokusai
+  title: 葛饰北斋
+- type: artists
+  id: harunobu
+  title: 铃木春信
+- type: periods
+  id: 1700-1800
+  title: 1700–1800
+- type: chapters
+  id: 13-waves-of-ukiyo-e
+  title: 东洋的波浪：浮世绘
+- type: chapters
+  id: 16-japan-south-asia
+  title: 日本与南亚：屏风、书页与工坊
+- type: chapters
+  id: 08-light-and-instant
+  title: 光与瞬间：印象主义
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

@@ -12,7 +12,12 @@ works:
 - huang-gongwang-summer-mountains-1350
 title_zh: 黄公望
 title_en: Huang Gongwang
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

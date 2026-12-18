@@ -6,148 +6,171 @@ site: paint
 tier: A
 title_zh: 现实主义
 title_en: Realism
-dek_zh: >-
-  现实主义不是“画得像”，而是一份关于谁有资格被画的声明。库尔贝把葬礼、碎石工和家乡的亲戚画成历史画的大小，从此“真实”成了一个政治词。
-dek_en: >-
-  Realism was not "painting realistically" but a claim about who deserved to be painted. Courbet gave a funeral, stone breakers and provincial relatives the scale of history painting, and "the real" became a political word.
+dek_zh: 现实主义不是“画得像”，而是一份关于谁有资格被画的声明。库尔贝把葬礼、碎石工和家乡的亲戚画成历史画的大小，从此“真实”成了一个政治词。
+dek_en: Realism was not "painting realistically" but a claim about who deserved to be painted. Courbet gave a funeral, stone
+  breakers and provincial relatives the scale of history painting, and "the real" became a political word.
 years_zh: 1848–1870
 years_en: 1848–1870
 difficulty: 入门
 hero: courbet-painters-studio-1855
 hero_caption_zh: 居斯塔夫·库尔贝《画室：一个概括我七年艺术与道德生活的真实寓言》，1855，布面油画，361 × 598 厘米，巴黎·奥赛博物馆。库尔贝坐在中央画风景，左边是他称作“日常生活、人民、悲惨与贫穷”的人群，右边是朋友、赞助人与文人。
-hero_caption_en: "Gustave Courbet, The Painter's Studio: A Real Allegory Summing Up Seven Years of My Artistic and Moral Life, 1855, oil on canvas, 361 × 598 cm, Musée d'Orsay, Paris. Courbet paints a landscape at the centre; to the left are the people he called 'daily life, the people, misery and poverty', to the right his friends, patrons and writers."
+hero_caption_en: 'Gustave Courbet, The Painter''s Studio: A Real Allegory Summing Up Seven Years of My Artistic and Moral
+  Life, 1855, oil on canvas, 361 × 598 cm, Musée d''Orsay, Paris. Courbet paints a landscape at the centre; to the left are
+  the people he called ''daily life, the people, misery and poverty'', to the right his friends, patrons and writers.'
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/realism.json
 figures:
-  - id: courbet-painters-studio-1855
-    kind: record
-    record: courbet-painters-studio-1855
-    caption_zh: 库尔贝《画室》，1855，布面油画，361 × 598 厘米，奥赛博物馆。画面被分成两半：左边是穷人、工人和乡邻，右边是朋友与赞助人；中间的孩子看画家，裸体模特站在他身后。
-    caption_en: "Courbet, The Painter's Studio, 1855, oil on canvas, 361 × 598 cm, Musée d'Orsay. The canvas splits in two: workers, the poor and neighbours on the left; friends and patrons on the right; a boy watches the painter while a nude model stands behind him."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: courbet-burial-ornans-1850
-    kind: record
-    record: courbet-burial-ornans-1850
-    caption_zh: 库尔贝《奥尔南的葬礼》，1849–1850，布面油画，315 × 668 厘米，奥赛博物馆。四十多个真人大小的人物排成一条横带，天空只占上部一小条；没有人是主角，也没有人在哭给观众看。
-    caption_en: "Courbet, A Burial at Ornans, 1849–50, oil on canvas, 315 × 668 cm, Musée d'Orsay. More than forty life-size figures form a horizontal band under a narrow strip of sky; no one is the protagonist and no one performs grief for us."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: millet-the-gleaners-1857
-    kind: record
-    record: millet-the-gleaners-1857
-    caption_zh: 米勒《拾穗者》，1857，布面油画，83.5 × 110 厘米，奥赛博物馆。三个女人弯腰在收割后的田里捡麦穗，远处是一车车收好的麦垛；她们的手离地面比离天空近。
-    caption_en: "Millet, The Gleaners, 1857, oil on canvas, 83.5 × 110 cm, Musée d'Orsay. Three women bend to pick leftover grain while loaded carts and stacks recede behind them; their hands are closer to the ground than to the sky."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: millet-angelus-1859
-    kind: record
-    record: millet-angelus-1859
-    caption_zh: 米勒《晚祷》，1857–1859，布面油画，55.5 × 66 厘米，奥赛博物馆。黄昏，一对农民夫妇停下农活低头祈祷；脚边一只篮子、一把叉，远处教堂的尖顶刚从地平线露出。
-    caption_en: "Millet, The Angelus, 1857–59, oil on canvas, 55.5 × 66 cm, Musée d'Orsay. At dusk a peasant couple stops work and bows their heads; a basket and a fork lie at their feet, and a church spire just clears the horizon."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: daumier-third-class-carriage-1864
-    kind: record
-    record: daumier-third-class-carriage-1864
-    caption_zh: 杜米埃《三等车厢》，约 1862–1864，布面油画，65.4 × 90.2 厘米，纽约·大都会艺术博物馆。前景左边一个年轻母亲在哺乳，中间一个提着篮子的老妇人，右边一个打盹的男孩；后排挤着戴高帽的男人和其他乘客。
-    caption_en: "Daumier, The Third-Class Carriage, c. 1862–64, oil on canvas, 65.4 × 90.2 cm, The Metropolitan Museum of Art, New York. In the foreground a young mother nurses her baby at the left, an old woman with a basket sits at the centre, a boy dozes at the right; behind them a crowd of passengers, including a man in a top hat."
-    credit: 大都会艺术博物馆 · CC0
-    credit_en: The Metropolitan Museum of Art · CC0
-  - id: salon-refuses
-    kind: diagram
-    src: /assets/diagrams/salon-refuses.svg
-    caption_zh: 示意图：沙龙评审的运行方式——送件、评审、挂画、授奖；1863 年的“落选者沙龙”把被拒的作品集中展出，拒绝本身变成了事件。
-    caption_en: "Diagram: how the Salon jury worked — submission, jury, hanging, awards; in 1863 the Salon des Refusés showed the rejected works together, and refusal itself became an event."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: manet-dejeuner-sur-herbe-1863
-    kind: record
-    record: manet-dejeuner-sur-herbe-1863
-    caption_zh: 马奈《草地上的午餐》，1863，布面油画，207 × 265 厘米，奥赛博物馆。两个穿衣男人和一个裸女坐在林间，另一名女子在水里弯腰；裸体的处理是平光的，没有神话，也没有羞耻。
-    caption_en: "Manet, Le Déjeuner sur l'herbe, 1863, oil on canvas, 207 × 265 cm, Musée d'Orsay. Two clothed men and a nude woman sit in a wood while another woman bends in the water; the nude is evenly lit, without myth or shame."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: manet-olympia-1863
-    kind: record
-    record: manet-olympia-1863
-    caption_zh: 马奈《奥林匹亚》，1863，布面油画，130 × 190 厘米，奥赛博物馆。女人躺在床上直视观众，黑人女仆捧着花，黑猫立在床尾；提香式的维纳斯被换成了一个不回避目光的巴黎女人。
-    caption_en: "Manet, Olympia, 1863, oil on canvas, 130 × 190 cm, Musée d'Orsay. The woman lies on a bed and looks straight at us, a Black servant holds flowers, a black cat stands at the foot; Titian's Venus has become a Parisian woman who does not look away."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: manet-bar-folies-bergere-1882
-    kind: record
-    record: manet-bar-folies-bergere-1882
-    caption_zh: 马奈《女神游乐厅的吧台》，1882，布面油画，96 × 130 厘米，伦敦·考陶尔德美术馆。女招待站在吧台后，面前摆满酒瓶；她身后的镜子里，人群和她的背影对不上，空间被故意弄错。
-    caption_en: "Manet, A Bar at the Folies-Bergère, 1882, oil on canvas, 96 × 130 cm, The Courtauld Gallery, London. A barmaid stands behind a counter crowded with bottles; in the mirror behind her the crowd and her own back do not line up, and the space is deliberately wrong."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: repin-barge-haulers-1873
-    kind: record
-    record: repin-barge-haulers-1873
-    caption_zh: 列宾《伏尔加河上的纤夫》，1870–1873，布面油画，131.5 × 281 厘米，圣彼得堡·俄罗斯博物馆。十一个纤夫在河岸上拉船，领头的老者与旁边的年轻人并排；远处的河面很亮，绳子绷得很直。
-    caption_en: "Repin, Barge Haulers on the Volga, 1870–73, oil on canvas, 131.5 × 281 cm, State Russian Museum, St Petersburg. Eleven haulers drag a boat along the bank, an older leader beside a younger man; the river shines in the distance and the ropes are taut."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
+- id: courbet-painters-studio-1855
+  kind: record
+  record: courbet-painters-studio-1855
+  caption_zh: 库尔贝《画室》，1855，布面油画，361 × 598 厘米，奥赛博物馆。画面被分成两半：左边是穷人、工人和乡邻，右边是朋友与赞助人；中间的孩子看画家，裸体模特站在他身后。
+  caption_en: 'Courbet, The Painter''s Studio, 1855, oil on canvas, 361 × 598 cm, Musée d''Orsay. The canvas splits in two:
+    workers, the poor and neighbours on the left; friends and patrons on the right; a boy watches the painter while a nude
+    model stands behind him.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: courbet-burial-ornans-1850
+  kind: record
+  record: courbet-burial-ornans-1850
+  caption_zh: 库尔贝《奥尔南的葬礼》，1849–1850，布面油画，315 × 668 厘米，奥赛博物馆。四十多个真人大小的人物排成一条横带，天空只占上部一小条；没有人是主角，也没有人在哭给观众看。
+  caption_en: Courbet, A Burial at Ornans, 1849–50, oil on canvas, 315 × 668 cm, Musée d'Orsay. More than forty life-size
+    figures form a horizontal band under a narrow strip of sky; no one is the protagonist and no one performs grief for us.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: millet-the-gleaners-1857
+  kind: record
+  record: millet-the-gleaners-1857
+  caption_zh: 米勒《拾穗者》，1857，布面油画，83.5 × 110 厘米，奥赛博物馆。三个女人弯腰在收割后的田里捡麦穗，远处是一车车收好的麦垛；她们的手离地面比离天空近。
+  caption_en: Millet, The Gleaners, 1857, oil on canvas, 83.5 × 110 cm, Musée d'Orsay. Three women bend to pick leftover grain
+    while loaded carts and stacks recede behind them; their hands are closer to the ground than to the sky.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: millet-angelus-1859
+  kind: record
+  record: millet-angelus-1859
+  caption_zh: 米勒《晚祷》，1857–1859，布面油画，55.5 × 66 厘米，奥赛博物馆。黄昏，一对农民夫妇停下农活低头祈祷；脚边一只篮子、一把叉，远处教堂的尖顶刚从地平线露出。
+  caption_en: Millet, The Angelus, 1857–59, oil on canvas, 55.5 × 66 cm, Musée d'Orsay. At dusk a peasant couple stops work
+    and bows their heads; a basket and a fork lie at their feet, and a church spire just clears the horizon.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: daumier-third-class-carriage-1864
+  kind: record
+  record: daumier-third-class-carriage-1864
+  caption_zh: 杜米埃《三等车厢》，约 1862–1864，布面油画，65.4 × 90.2 厘米，纽约·大都会艺术博物馆。前景左边一个年轻母亲在哺乳，中间一个提着篮子的老妇人，右边一个打盹的男孩；后排挤着戴高帽的男人和其他乘客。
+  caption_en: Daumier, The Third-Class Carriage, c. 1862–64, oil on canvas, 65.4 × 90.2 cm, The Metropolitan Museum of Art,
+    New York. In the foreground a young mother nurses her baby at the left, an old woman with a basket sits at the centre,
+    a boy dozes at the right; behind them a crowd of passengers, including a man in a top hat.
+  credit: 大都会艺术博物馆 · CC0
+  credit_en: The Metropolitan Museum of Art · CC0
+- id: salon-refuses
+  kind: diagram
+  src: /assets/diagrams/salon-refuses.svg
+  caption_zh: 示意图：沙龙评审的运行方式——送件、评审、挂画、授奖；1863 年的“落选者沙龙”把被拒的作品集中展出，拒绝本身变成了事件。
+  caption_en: 'Diagram: how the Salon jury worked — submission, jury, hanging, awards; in 1863 the Salon des Refusés showed
+    the rejected works together, and refusal itself became an event.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: manet-dejeuner-sur-herbe-1863
+  kind: record
+  record: manet-dejeuner-sur-herbe-1863
+  caption_zh: 马奈《草地上的午餐》，1863，布面油画，207 × 265 厘米，奥赛博物馆。两个穿衣男人和一个裸女坐在林间，另一名女子在水里弯腰；裸体的处理是平光的，没有神话，也没有羞耻。
+  caption_en: Manet, Le Déjeuner sur l'herbe, 1863, oil on canvas, 207 × 265 cm, Musée d'Orsay. Two clothed men and a nude
+    woman sit in a wood while another woman bends in the water; the nude is evenly lit, without myth or shame.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: manet-olympia-1863
+  kind: record
+  record: manet-olympia-1863
+  caption_zh: 马奈《奥林匹亚》，1863，布面油画，130 × 190 厘米，奥赛博物馆。女人躺在床上直视观众，黑人女仆捧着花，黑猫立在床尾；提香式的维纳斯被换成了一个不回避目光的巴黎女人。
+  caption_en: Manet, Olympia, 1863, oil on canvas, 130 × 190 cm, Musée d'Orsay. The woman lies on a bed and looks straight
+    at us, a Black servant holds flowers, a black cat stands at the foot; Titian's Venus has become a Parisian woman who does
+    not look away.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: manet-bar-folies-bergere-1882
+  kind: record
+  record: manet-bar-folies-bergere-1882
+  caption_zh: 马奈《女神游乐厅的吧台》，1882，布面油画，96 × 130 厘米，伦敦·考陶尔德美术馆。女招待站在吧台后，面前摆满酒瓶；她身后的镜子里，人群和她的背影对不上，空间被故意弄错。
+  caption_en: Manet, A Bar at the Folies-Bergère, 1882, oil on canvas, 96 × 130 cm, The Courtauld Gallery, London. A barmaid
+    stands behind a counter crowded with bottles; in the mirror behind her the crowd and her own back do not line up, and
+    the space is deliberately wrong.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: repin-barge-haulers-1873
+  kind: record
+  record: repin-barge-haulers-1873
+  caption_zh: 列宾《伏尔加河上的纤夫》，1870–1873，布面油画，131.5 × 281 厘米，圣彼得堡·俄罗斯博物馆。十一个纤夫在河岸上拉船，领头的老者与旁边的年轻人并排；远处的河面很亮，绳子绷得很直。
+  caption_en: Repin, Barge Haulers on the Volga, 1870–73, oil on canvas, 131.5 × 281 cm, State Russian Museum, St Petersburg.
+    Eleven haulers drag a boat along the bank, an older leader beside a younger man; the river shines in the distance and
+    the ropes are taut.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
 key_facts:
-  - zh: “现实主义”在 1850 年代的法国首先是一个宣言词，库尔贝 1855 年自建“现实主义馆”，把自己的画挂在官方博览会旁边。
-    en: "In 1850s France 'Realism' was first a manifesto word: in 1855 Courbet built his own Pavilion of Realism and hung his paintings beside the official exhibition."
-  - zh: 现实主义的激进之处是尺寸与身份：把农民、工人、葬礼画成历史画的大小，等于要求他们占同样的墙面。
-    en: "What made Realism radical was scale and status: painting peasants, workers and a funeral at history-painting size claimed the same wall space for them."
-  - zh: 摄影在 1839 年公布，但它不是现实主义的原因；它提供了一种新的“证据”标准，也逼画家回答绘画还能做什么。
-    en: "Photography was announced in 1839, but it did not cause Realism; it supplied a new standard of evidence and forced painters to say what painting could still do."
-  - zh: 现实主义没有统一画法：库尔贝厚涂、米勒柔和、杜米埃速写式、马奈平涂；共同点是拒绝把现实套进神话或道德故事。
-    en: "Realism had no single technique: Courbet impasto, Millet softness, Daumier sketch-like speed, Manet flatness; what they shared was a refusal to fit the present into myth or moral story."
-  - zh: 1863 年的落选者沙龙与 1865 年《奥林匹亚》的丑闻，说明“真实”的争议发生在制度里，而不只在画布上。
-    en: "The 1863 Salon des Refusés and the scandal of Olympia in 1865 show that the argument over 'the real' happened inside institutions, not only on canvas."
+- zh: “现实主义”在 1850 年代的法国首先是一个宣言词，库尔贝 1855 年自建“现实主义馆”，把自己的画挂在官方博览会旁边。
+  en: 'In 1850s France ''Realism'' was first a manifesto word: in 1855 Courbet built his own Pavilion of Realism and hung
+    his paintings beside the official exhibition.'
+- zh: 现实主义的激进之处是尺寸与身份：把农民、工人、葬礼画成历史画的大小，等于要求他们占同样的墙面。
+  en: 'What made Realism radical was scale and status: painting peasants, workers and a funeral at history-painting size claimed
+    the same wall space for them.'
+- zh: 摄影在 1839 年公布，但它不是现实主义的原因；它提供了一种新的“证据”标准，也逼画家回答绘画还能做什么。
+  en: Photography was announced in 1839, but it did not cause Realism; it supplied a new standard of evidence and forced painters
+    to say what painting could still do.
+- zh: 现实主义没有统一画法：库尔贝厚涂、米勒柔和、杜米埃速写式、马奈平涂；共同点是拒绝把现实套进神话或道德故事。
+  en: 'Realism had no single technique: Courbet impasto, Millet softness, Daumier sketch-like speed, Manet flatness; what
+    they shared was a refusal to fit the present into myth or moral story.'
+- zh: 1863 年的落选者沙龙与 1865 年《奥林匹亚》的丑闻，说明“真实”的争议发生在制度里，而不只在画布上。
+  en: The 1863 Salon des Refusés and the scandal of Olympia in 1865 show that the argument over 'the real' happened inside
+    institutions, not only on canvas.
 sources:
-  - title: "Wikimedia Commons · Gustave Courbet, A Burial at Ornans"
-    url: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg
-  - title: "Wikimedia Commons · Jean-François Millet, The Angelus"
-    url: https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Angelus_-_Google_Art_Project.jpg
-  - title: "The Metropolitan Museum of Art · Honoré Daumier, The Third-Class Carriage"
-    url: https://www.metmuseum.org/art/collection/search/436095
-  - title: "Wikimedia Commons · Édouard Manet, Olympia"
-    url: https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg
-  - title: "Wikimedia Commons · Édouard Manet, Le Déjeuner sur l'herbe"
-    url: https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Le_D%C3%A9jeuner_sur_l%27herbe%2C_1863.jpg
-  - title: "Wikimedia Commons · Ilya Repin, Barge Haulers on the Volga"
-    url: https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_Barge_Haulers_on_the_Volga_-_Google_Art_Project.jpg
+- title: Wikimedia Commons · Gustave Courbet, A Burial at Ornans
+  url: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg
+- title: Wikimedia Commons · Jean-François Millet, The Angelus
+  url: https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Angelus_-_Google_Art_Project.jpg
+- title: The Metropolitan Museum of Art · Honoré Daumier, The Third-Class Carriage
+  url: https://www.metmuseum.org/art/collection/search/436095
+- title: Wikimedia Commons · Édouard Manet, Olympia
+  url: https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg
+- title: Wikimedia Commons · Édouard Manet, Le Déjeuner sur l'herbe
+  url: https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Le_D%C3%A9jeuner_sur_l%27herbe%2C_1863.jpg
+- title: Wikimedia Commons · Ilya Repin, Barge Haulers on the Volga
+  url: https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_Barge_Haulers_on_the_Volga_-_Google_Art_Project.jpg
 related:
-  - type: movements
-    id: romanticism
-    title: 浪漫主义
-  - type: movements
-    id: neoclassicism
-    title: 新古典主义
-  - type: movements
-    id: impressionism
-    title: 印象主义
-  - type: artists
-    id: courbet
-    title: 库尔贝
-  - type: artists
-    id: manet
-    title: 马奈
-  - type: artists
-    id: cezanne
-    title: 塞尚
-  - type: artists
-    id: monet
-    title: 莫奈
-  - type: periods
-    id: 1800-1880
-    title: 1800–1880
-  - type: chapters
-    id: 07-seeing-ordinary
-    title: 看见普通人：现实主义
-  - type: chapters
-    id: 06-reason-and-storm
-    title: 理性与风暴：浪漫主义
+- type: movements
+  id: romanticism
+  title: 浪漫主义
+- type: movements
+  id: neoclassicism
+  title: 新古典主义
+- type: movements
+  id: impressionism
+  title: 印象主义
+- type: artists
+  id: courbet
+  title: 库尔贝
+- type: artists
+  id: manet
+  title: 马奈
+- type: artists
+  id: cezanne
+  title: 塞尚
+- type: artists
+  id: monet
+  title: 莫奈
+- type: periods
+  id: 1800-1880
+  title: 1800–1880
+- type: chapters
+  id: 07-seeing-ordinary
+  title: 看见普通人：现实主义
+- type: chapters
+  id: 06-reason-and-storm
+  title: 理性与风暴：浪漫主义
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

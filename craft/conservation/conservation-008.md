@@ -7,11 +7,17 @@ dek_zh: 绘画修复条目。
 dek_en: Painting conservation reference entry.
 date: '2026-12-16'
 license: CC BY 4.0
+sources:
+- title: The National Gallery, London, conservation and technical guides
+- title: ICOM-CC, conservation terminology and ethics resources
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 
-本页为绘画修复条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 
 ### 延伸讲解
 
@@ -44,3 +50,5 @@ license: CC BY 4.0
 A structured reference page for Painting conservation: definition, key points, related entries and sources.
 
 <!-- auto-expanded-20261217 -->
+
+Conservation work asks not only what looks right today but what will remain stable in ten, fifty or a hundred years. For Painting conservation 008, document condition before treatment, identify materials and prior repairs, and separate reversible preventive care from intervention. Photograph the surface under even and raking light, record cracks, flaking, discolouration and changes in gloss, and note environmental factors such as light, humidity and handling. Ethical practice favours minimal intervention, clear records and consultation with conservators; the aim is to slow deterioration rather than restore an imagined original.

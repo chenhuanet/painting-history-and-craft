@@ -81,7 +81,11 @@ related:
   title: 罩染
 review_status: ai_pre_review
 updated: '2026-12-01'
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 同时对比会让相邻颜色朝相反方向偏移：红旁边的灰发绿，冷蓝旁边的暖黄更亮。印象派与后印象派把这种效应直接画进画面，而不是在调色板上调匀。

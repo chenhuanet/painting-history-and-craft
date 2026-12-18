@@ -11,7 +11,12 @@ works:
 - zhang-zeduan-qingming-scroll-1100
 title_zh: 张择端
 title_en: Zhang Zeduan
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

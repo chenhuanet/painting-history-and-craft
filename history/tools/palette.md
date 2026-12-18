@@ -39,7 +39,10 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 - title_zh: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
+today_ref: palette
 ---
+
+
 
 ## 中文
 

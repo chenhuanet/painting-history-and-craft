@@ -81,7 +81,11 @@ related:
   title: 罩染
 review_status: ai_pre_review
 updated: '2026-12-01'
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 刮刀能一次铺开大片颜色，也能把颜料刮掉。它的痕迹没有笔毛的柔软，边缘像刀切，适合表现岩石、路面、雪和现代生活的硬度。

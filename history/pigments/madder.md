@@ -40,7 +40,10 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 - title_zh: Anthony S. Travis, The Rainbow Makers, 1993
   title_en: Anthony S. Travis, The Rainbow Makers, 1993
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

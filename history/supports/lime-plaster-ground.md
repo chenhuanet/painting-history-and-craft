@@ -35,7 +35,10 @@ sources:
   title_en: Cennino Cennini, Il libro dell'arte, c. 1400
 - title_zh: Stefano Papetti, Fresco painting materials and techniques
   title_en: Stefano Papetti, fresco painting materials and techniques
+today_ref: fresco
 ---
+
+
 
 ## 中文
 

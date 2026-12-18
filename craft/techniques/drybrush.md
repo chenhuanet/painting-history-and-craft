@@ -82,7 +82,11 @@ related:
   title: 罩染
 review_status: ai_pre_review
 updated: '2026-12-01'
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 干笔适合表现粗糙表面：树皮、石墙、枯草、衣褶的高光。它不覆盖底层，而是把底层的颜色留在缝隙里，因此有一种透气感。

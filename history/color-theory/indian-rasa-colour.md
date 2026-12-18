@@ -45,7 +45,10 @@ sources:
   title_en: Vishnu Purana, Chitrasutra passages
 - title_zh: Isabella Nardi, The Theory of Citrasutras in Indian Painting, 2006
   title_en: Isabella Nardi, The Theory of Citrasutras in Indian Painting, 2006
+today_ref: color
 ---
+
+
 
 ## 中文
 

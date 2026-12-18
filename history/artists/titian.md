@@ -12,7 +12,12 @@ works:
 - titian-submersion-pharaoh-1549
 title_zh: 提香
 title_en: Titian (Tiziano Vecellio)
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

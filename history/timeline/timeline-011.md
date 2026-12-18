@@ -40,6 +40,10 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 ---
 
+
+
+
+
 ## 中文
 
 “两战之间”覆盖1918—1939，主线是：超现实主义、包豪斯、社会写实与新客观主义。年表页不是事件清单，而是用时间轴把材料、技法、制度与图像的变迁放在一起，帮助读者理解绘画为何在这一时期呈现特定面貌。
@@ -70,10 +74,76 @@ sources:
 
 从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
+### 年表事件（30 条）
+
+| 年份 | 作品 | 作者 | 来源 |
+|---:|---|---|---|
+| 1734 | 《厨房用具、韭葱、鱼与鸡蛋》 | 让-巴蒂斯特-西梅翁·夏尔丹 | [来源](https://clevelandart.org/art/1980.37) |
+| 1735 | 《戴察合台帽的女子椭圆肖像》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1920.1967) |
+| 1738 | 《谷仓中更衣的女伶》 | William Hogarth | [来源](https://clevelandart.org/art/1959.310) |
+| 1740 | 《马太与马可福音》 | 作者不详（源站未著录） | [来源](https://www.europeana.eu/item/1100/2727) |
+| 1742 | 《服饰、衣袖与手部习作》 | Pietro Longhi | [来源](https://clevelandart.org/art/1996.210) |
+| 1743 | 《蜀道》 | 袁耀 | [来源](https://clevelandart.org/art/2019.167) |
+| 1745 | 《仿古诗意册页：倚石观泉图》 | 華喦 | [来源](https://clevelandart.org/art/1982.68.7) |
+| 1745 | 《古诗为画册：书案旁侍童研墨图》 | 華喦 | [来源](https://clevelandart.org/art/1982.68.10) |
+| 1745 | 《仿古诗意册页：牧童》 | 華喦 | [来源](https://clevelandart.org/art/1982.68.8) |
+| 1745 | 《仿古诗意册页：园圃嬉游》 | 華喦 | [来源](https://clevelandart.org/art/1982.68.9) |
+| 1745 | 《古诗为画册：听琴》 | 華喦 | [来源](https://clevelandart.org/art/1982.68.11) |
+| 1745 | 《仿古诗意册页：倚杖观菊》 | 華喦 | [来源](https://clevelandart.org/art/1982.68.3) |
+| 1745 | 《古诗为画册：松下高士图》 | 華喦 | [来源](https://clevelandart.org/art/1982.68.1) |
+| 1745 | 《仿古诗意册页·三株大树，溪边坐一老者》 | 華喦 | [来源](https://clevelandart.org/art/1982.68.2) |
+| 1745 | 《仿古诗意册页：园中刺绣仕女图》 | 華喦 | [来源](https://clevelandart.org/art/1982.68.6) |
+| 1745 | 《音乐、舞蹈与丘比特的密谋》 | 弗朗索瓦·布歇 | [来源](https://clevelandart.org/art/1948.181) |
+| 1747 | 《罗马万神殿内部》 | Giovanni Paolo Panini | [来源](https://clevelandart.org/art/1974.39) |
+| 1747 | 《贾加特·辛格二世狩猎》 | Jugarsi, son of Jiva | [来源](https://clevelandart.org/art/1998.102) |
+| 1750 | 《圣母赞歌与赞辞》 | 作者不详（源站未著录） | [来源](https://www.europeana.eu/item/1100/3028) |
+| 1750 | 《溪山风景》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1915.216) |
+| 1755 | 《夜间露台公主与侍从（另面书法）》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/2013.341) |
+| 1755 | 《湿婆夜祭图（另面书法）》 | Muhammad Rizavi Hindi | [来源](https://clevelandart.org/art/2013.350) |
+| 1755 | 《罗摩与悉多受猴熊军致敬（《战争篇》）》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/2018.117) |
+| 1761 | 《街头歌手与孩子》 | John Opie | [来源](https://clevelandart.org/art/1916.1030) |
+| 1765 | 《名妓与沉睡侍女》 | Suzuki Harunobu | [来源](https://clevelandart.org/art/1985.309) |
+| 1769 | 《卡德伊德里斯山与马多克河》 | Richard Wilson | [来源](https://clevelandart.org/art/1989.52) |
+| 1770 | 《甘比尔先生肖像》 | John I Smart | [来源](https://clevelandart.org/art/1941.566) |
+| 1775 | 《康格拉王桑萨尔·昌德与廷臣》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1986.63) |
+| 1777 | 《岩树景观与溪堰》 | Thomas Gainsborough | [来源](https://clevelandart.org/art/1984.59) |
+| 1777 | 《塔纳岛男子像》 | J. Basire | [来源](https://www.europeana.eu/item/9200579/wzzj5723) |
+
 ## English
 
-A period is a transition zone rather than a sealed box. Earlier materials, images and institutions persist while new problems already appear. Seen over longer time, technical, patronage, visual and political changes move at different speeds; some transformations are named only much later.
+This page presents one chronological slice of the painting history timeline, with each event linked to its source record. Use it with the master timeline and related period pages to compare works, artists and places across time.
 
-Timelines are interpretations. Older art history centred on Europe and stylistic revolutions; global timelines now include trade, colonialism, missions, war and migration, acknowledge different regional rhythms and avoid a single line of progress.
+### Timeline events (30)
 
-Use a period alongside maps, works, materials and documents: define geography and material conditions, check dates and people and compare regions. This turns chronology into historical understanding and provides coordinates for chapters, movements, artists and thematic routes.
+| Year | Work | Artist | Source |
+|---:|---|---|---|
+| 1734 | Kitchen Utensils with Leeks, Fish, and Eggs | Unknown artist | [Source](https://clevelandart.org/art/1980.37) |
+| 1735 | Oval portrait of a woman in a Chaghtai hat | Unknown artist | [Source](https://clevelandart.org/art/1920.1967) |
+| 1738 | Strolling Actresses Dressing in a Barn | William Hogarth | [Source](https://clevelandart.org/art/1959.310) |
+| 1740 | Gospels of Matthew and Mark | Unknown artist | [Source](https://www.europeana.eu/item/1100/2727) |
+| 1742 | Studies of a Costume, Sleeve, and Hand | Pietro Longhi | [Source](https://clevelandart.org/art/1996.210) |
+| 1743 | Road to Shu | Yuan Yao | [Source](https://clevelandart.org/art/2019.167) |
+| 1745 | Album of Landscape Paintings Illustrating Old Poems: A Man Reclining and Enjoying the View | Hua Yan | [Source](https://clevelandart.org/art/1982.68.7) |
+| 1745 | Album of Landscape Paintings Illustrating Old Poems: A Scholar at a Table with a Servant aside Preparing the Ink | Hua Yan | [Source](https://clevelandart.org/art/1982.68.10) |
+| 1745 | Album of Landscape Paintings Illustrating Old Poems: Boy Holding a Horse | Hua Yan | [Source](https://clevelandart.org/art/1982.68.8) |
+| 1745 | Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman's Buff in a Garden | Hua Yan | [Source](https://clevelandart.org/art/1982.68.9) |
+| 1745 | Album of Landscape Paintings Illustrating Old Poems: Listening to the Qin | Hua Yan | [Source](https://clevelandart.org/art/1982.68.11) |
+| 1745 | Album of Landscape Paintings Illustrating Old Poems: Man with a Staff Admires Chrysanthemums at a Fence | Hua Yan | [Source](https://clevelandart.org/art/1982.68.3) |
+| 1745 | Album of Landscape Paintings Illustrating Old Poems: Scholar under a Pine Tree | Hua Yan | [Source](https://clevelandart.org/art/1982.68.1) |
+| 1745 | Album of Landscape Paintings Illustrating Old Poems: Three Big Trees, a Stream with an Old Man Sitting on the Bank | Hua Yan | [Source](https://clevelandart.org/art/1982.68.2) |
+| 1745 | Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden | Hua Yan | [Source](https://clevelandart.org/art/1982.68.6) |
+| 1745 | Music and Dance and Cupids in Conspiracy | Unknown artist | [Source](https://clevelandart.org/art/1948.181) |
+| 1747 | Interior of the Pantheon, Rome | Giovanni Paolo Panini | [Source](https://clevelandart.org/art/1974.39) |
+| 1747 | Maharana Jagat Singh II Hunting | Jugarsi, son of Jiva | [Source](https://clevelandart.org/art/1998.102) |
+| 1750 | Praises of Mary (Weddase Maryam) & Praises and Commendation to the Mother of Adonai (Weddase wa-genay la-Emma Adonay) | Unknown artist | [Source](https://www.europeana.eu/item/1100/3028) |
+| 1750 | Landscape with Streams and Mountains | Unknown artist | [Source](https://clevelandart.org/art/1915.216) |
+| 1755 | A princess on a terrace with attendants at night (recto); Calligraphy (verso) | Unknown artist | [Source](https://clevelandart.org/art/2013.341) |
+| 1755 | A night scene of Shiva puja (recto); Calligraphy (verso) | Muhammad Rizavi Hindi | [Source](https://clevelandart.org/art/2013.350) |
+| 1755 | Enthroned Rama and Sita receive homage from their monkey and bear Allies, from the Yuddha Kanda (Book of the War) of a Ramayana (Rama’s Journey) | Unknown artist | [Source](https://clevelandart.org/art/2018.117) |
+| 1761 | Street Singer and Child | John Opie | [Source](https://clevelandart.org/art/1916.1030) |
+| 1765 | Courtesan and Sleeping Attendant | Suzuki Harunobu | [Source](https://clevelandart.org/art/1985.309) |
+| 1769 | Cader Idris, with the Mawddach River | Richard Wilson | [Source](https://clevelandart.org/art/1989.52) |
+| 1770 | Portrait of Mr. Gambier | John I Smart | [Source](https://clevelandart.org/art/1941.566) |
+| 1775 | Raja Sansar Chand of Kangra and courtiers | Unknown artist | [Source](https://clevelandart.org/art/1986.63) |
+| 1777 | Rocky, Wooded Landscape with a Dell and Weir | Thomas Gainsborough | [Source](https://clevelandart.org/art/1984.59) |
+| 1777 | A man from the island of Tanna, head and shoulders. Engraving by J. Basire after W. Hodges, 1 February 1777. | J. Basire | [Source](https://www.europeana.eu/item/9200579/wzzj5723) |

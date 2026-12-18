@@ -5,189 +5,228 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 笔墨的圈子：明清文人
-title_en: "Circles of Brush and Ink: Ming-Qing Literati"
-dek_zh: >-
-  1467 年，沈周把一座山送给老师做寿礼；一百多年后，徐渭把卖不出去的葡萄画在纸上。明清文人画不只是山水花鸟，它是一张由寿礼、册页、题跋、仿古、画谱和市场织成的关系网。
-dek_en: >-
-  In 1467 Shen Zhou gave a mountain to his teacher as a birthday gift; a century later Xu Wei painted grapes he could not sell. Ming-Qing literati painting is not just landscape and flowers: it is a network of gifts, albums, colophons, copies, manuals and prices.
+title_en: 'Circles of Brush and Ink: Ming-Qing Literati'
+dek_zh: 1467 年，沈周把一座山送给老师做寿礼；一百多年后，徐渭把卖不出去的葡萄画在纸上。明清文人画不只是山水花鸟，它是一张由寿礼、册页、题跋、仿古、画谱和市场织成的关系网。
+dek_en: 'In 1467 Shen Zhou gave a mountain to his teacher as a birthday gift; a century later Xu Wei painted grapes he could
+  not sell. Ming-Qing literati painting is not just landscape and flowers: it is a network of gifts, albums, colophons, copies,
+  manuals and prices.'
 years_zh: 1467–1800
 years_en: 1467–1800
 difficulty: 入门
 hero: shen-zhou-loft-mount-lu-1467
 hero_caption_zh: 沈周《庐山高图》，1467，纸本设色，193.8 × 98.1 厘米，台北国立故宫博物院。主峰几乎顶到画面上缘，瀑布从左侧落下，山脚小路上站着两个极小的人；右上是“庐山高”三字与长题，写明这是给老师陈宽七十寿辰的礼物。
-hero_caption_en: "Shen Zhou, Lofty Mount Lu, 1467, ink and colour on paper, 193.8 × 98.1 cm, National Palace Museum, Taipei. The main peak almost reaches the top edge, a waterfall falls at the left, two tiny figures stand on a path at the foot; at the upper right the three characters 'Lofty Mount Lu' and a long inscription name the painting as a gift for his teacher Chen Kuan's seventieth birthday."
+hero_caption_en: Shen Zhou, Lofty Mount Lu, 1467, ink and colour on paper, 193.8 × 98.1 cm, National Palace Museum, Taipei.
+  The main peak almost reaches the top edge, a waterfall falls at the left, two tiny figures stand on a path at the foot;
+  at the upper right the three characters 'Lofty Mount Lu' and a long inscription name the painting as a gift for his teacher
+  Chen Kuan's seventieth birthday.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/15-ming-qing-literati.json
 figures:
-  - id: shen-zhou-loft-mount-lu-1467
-    kind: record
-    record: shen-zhou-loft-mount-lu-1467
-    caption_zh: 沈周《庐山高图》，1467，纸本设色，193.8 × 98.1 厘米，台北国立故宫博物院。主峰几乎顶到画面上缘，瀑布从左侧落下，山脚小路上站着两个极小的人；右上是“庐山高”三字与长题，写明这是给老师陈宽七十寿辰的礼物。
-    caption_en: "Shen Zhou, Lofty Mount Lu, 1467, ink and colour on paper, 193.8 × 98.1 cm, National Palace Museum, Taipei. The main peak almost reaches the top edge, a waterfall falls at the left, two tiny figures stand on a path at the foot; at the upper right the three characters 'Lofty Mount Lu' and a long inscription name the painting as a gift for his teacher Chen Kuan's seventieth birthday."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: twelve-views-of-tiger-hill-1491
-    kind: record
-    record: twelve-views-of-tiger-hill-1491
-    caption_zh: 沈周《虎丘十二景》册封面，约 1491，织锦封面与纸签，36.5 × 49.9 厘米（整开），克利夫兰艺术博物馆。深色织锦上织着团花与云纹，中央纸签写着“沈周 虎丘圖”；册页首先是一件可以拿在手里的器物。
-    caption_en: "Cover of Shen Zhou's Twelve Views of Tiger Hill, c. 1491, brocade cover with paper label, 36.5 × 49.9 cm (overall), Cleveland Museum of Art. Dark brocade woven with round florets and cloud patterns, a paper label at the centre reading 'Shen Zhou, Tiger Hill'; an album is first of all an object you can hold."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: the-pine-retreat-from-twelve-views-of-tiger-hill-suzhou-1491
-    kind: record
-    record: the-pine-retreat-from-twelve-views-of-tiger-hill-suzhou-1491
-    caption_zh: 沈周《虎丘十二景·松风绝壑》，约 1491，纸本设色，31.3 × 40.9 厘米，克利夫兰艺术博物馆。山坡上叠着屋顶与回廊，石阶把视线引向两个人物；松树从岩缝里伸出，墨色比房子更重。
-    caption_en: "Shen Zhou, The Pine Retreat, from Twelve Views of Tiger Hill, c. 1491, ink and colour on paper, 31.3 × 40.9 cm, Cleveland Museum of Art. Roofs and galleries stack up the hillside, a stone stair leads the eye to two figures; pines push out of the rock, their ink heavier than the buildings."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: the-sword-spring-tiger-hill-from-twelve-views-of-tiger-hill-su-1491
-    kind: record
-    record: the-sword-spring-tiger-hill-from-twelve-views-of-tiger-hill-su-1491
-    caption_zh: 沈周《虎丘十二景·虎丘剑池》，约 1491，纸本设色，31.2 × 40.6 厘米，克利夫兰艺术博物馆。悬崖夹出深谷，上方有廊桥，右侧大树下有一座亭子，三个人在谷底路上交谈；剑池的水被压在画面左下角。
-    caption_en: "Shen Zhou, The Sword Spring, Tiger Hill, from Twelve Views of Tiger Hill, c. 1491, ink and colour on paper, 31.2 × 40.6 cm, Cleveland Museum of Art. Cliffs pinch a deep gorge, a covered bridge above, a pavilion under a large tree at the right, three figures talking on the path below; the water of the Sword Pool is pressed into the lower left."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: album-sequence
-    kind: diagram
-    src: /assets/diagrams/album-sequence.svg
-    caption_zh: 示意图：册页的封面、十二页与对开；一页一景，翻页就是观看的节奏。
-    caption_en: "Diagram: the cover, twelve leaves and a spread of an album; one view per leaf, and turning the page is the rhythm of looking."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: portrait-of-an-qi-1715
-    kind: record
-    record: portrait-of-an-qi-1715
-    caption_zh: 王翬、涂洛、杨晋《安岐肖像》，1715，纸本设色，122 × 53.6 厘米（画心），259.7 × 80.1 厘米（含题跋），克利夫兰艺术博物馆。安岐坐在园林中的席子上，身旁站着侍童，右侧一只白鹤；画心四周的绫边写满了同时代人的题跋。
-    caption_en: "Wang Hui, Tu Luo and Yang Jin, Portrait of An Qi, 1715, ink and colour on paper, 122 × 53.6 cm (image), 259.7 × 80.1 cm (overall with colophons), Cleveland Museum of Art. An Qi sits on a mat in a garden, a boy attendant beside him, a white crane at the right; the mounting silk around the image is covered with colophons by contemporaries."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: xu-wei-grapes-1580
-    kind: record
-    record: xu-wei-grapes-1580
-    caption_zh: 徐渭《墨葡萄图》，约 1580，纸本水墨，165.7 × 64.5 厘米，北京故宫博物院。葡萄从右上垂下，叶与果都用湿墨点出，藤条像乱发；左上题诗，字迹瘦硬，最后一句是“闲抛闲掷野藤中”。
-    caption_en: "Xu Wei, Ink Grapes, c. 1580, ink on paper, 165.7 × 64.5 cm, Palace Museum, Beijing. Grapes hang from the upper right, leaves and fruit dotted in wet ink, vines like tangled hair; a poem at the upper left in lean, hard characters ends with the line 'idly tossed into the wild vines.'"
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: landscape-after-ni-zan-1707
-    kind: record
-    record: landscape-after-ni-zan-1707
-    caption_zh: 王原祁《仿倪瓒山水图》，1707，纸本设色，80.6 × 43.8 厘米，克利夫兰艺术博物馆。前景是树与坡岸，中景一片水，后面立起一座浓密的山；右上题识写明“仿倪云林”，倪瓒的空疏被换成了层层积染。
-    caption_en: "Wang Yuanqi, Landscape after Ni Zan, 1707, ink and colour on paper, 80.6 × 43.8 cm, Cleveland Museum of Art. Trees and banks in the foreground, a stretch of water in the middle, a dense mountain behind; the inscription at the upper right names Ni Yunlin, whose emptiness is replaced by layer upon layer of texture and wash."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: fang-transformation
-    kind: diagram
-    src: /assets/diagrams/fang-transformation.svg
-    caption_zh: 示意图：仿古的三个动作——取势、换皴、积染；保留结构，换掉笔法。
-    caption_en: "Diagram: three moves of painting after the ancients — keep the structure, change the texture strokes, layer ink and colour."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: cle-2025-123-1700
-    kind: record
-    record: cle-2025-123-1700
-    caption_zh: 《芥子园画传》版画，1700 年代，纸本设色，25.6 × 32.2 厘米，克利夫兰艺术博物馆。一页上画着菊花、湖石和一只蚱蜢，左下题字；花瓣、叶脉、石头的轮廓都被拆成可以照着画的单元。
-    caption_en: "Page from the Mustard Garden Manual, 1700s, colour woodblock print on paper, 25.6 × 32.2 cm, Cleveland Museum of Art. A page with chrysanthemums, a garden rock and a grasshopper, an inscription at the lower left; petals, veins and rock contours are broken into units a learner can copy."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: copybook-page
-    kind: diagram
-    src: /assets/diagrams/copybook-page.svg
-    caption_zh: 示意图：画谱把花、石、虫拆成单元，再组合成一幅画；程式是可以学的语法。
-    caption_en: "Diagram: the manual separates flower, rock and insect into units, then combines them into a painting; formula is a grammar that can be learned."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: album-of-landscape-paintings-illustrating-old-poems-three-big--1745
-    kind: record
-    record: album-of-landscape-paintings-illustrating-old-poems-three-big--1745
-    caption_zh: 华喦《仿古诗意册页·三株大树，溪边坐一老者》，1745，纸本设色，11.2 × 13.1 厘米（每开），克利夫兰艺术博物馆。大树占据左侧，枝叶用细点攒成；一位老者坐在溪边石上，远处一座淡蓝的山；右上题诗，红印一方。
-    caption_en: "Hua Yan, album leaf from Landscape Paintings Illustrating Old Poems: Three Big Trees, a Stream with an Old Man Sitting on the Bank, 1745, ink and colour on paper, 11.2 × 13.1 cm (each leaf), Cleveland Museum of Art. Large trees fill the left, their foliage built from fine dots; an old man sits on a rock by the stream, a pale blue mountain beyond; a poem and a red seal at the upper right."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: five-pine-trees-1747
-    kind: record
-    record: five-pine-trees-1747
-    caption_zh: 李鱓《五棵松》，1747，纸本水墨，199.9 × 94.3 厘米，克利夫兰艺术博物馆。五棵松的枝干缠在一起，针叶用浓墨横点，几乎填满整张纸；右侧和下方都是题跋，字与枝干抢空间。
-    caption_en: "Li Shan, Five Pine Trees, 1747, ink on paper, 199.9 × 94.3 cm, Cleveland Museum of Art. Five pines twist together, needles dotted in heavy ink, almost filling the sheet; inscriptions at the right and below compete with the branches for space."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: shitao-thirty-six-peaks-1705
-    kind: record
-    record: shitao-thirty-six-peaks-1705
-    caption_zh: 石涛《黄山三十六峰图》，约 1705，纸本水墨，205.9 × 78.7 厘米，纽约大都会艺术博物馆。峰顶从云里探出，山脚一条小船，船上一人；松、石、云都用湿墨挤在一起，左上一条长题。
-    caption_en: "Shitao, Thirty-six Peaks of Mount Huang Recollected, c. 1705, ink on paper, 205.9 × 78.7 cm, The Metropolitan Museum of Art, New York. Peaks push out of cloud, a small boat with a figure at the foot; pines, rocks and clouds are crowded together in wet ink, a long inscription at the upper left."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: castiglione-hundred-horses-1728
-    kind: record
-    record: castiglione-hundred-horses-1728
-    caption_zh: 郎世宁《百骏图》（局部），1728，绢本设色，94.5 × 776.2 厘米（全卷），台北国立故宫博物院。草场上散着马群，左侧一株老松，远处湖水与山峦；马的皮毛有明暗，地面有透视，树石仍用中国画的笔法。
-    caption_en: "Giuseppe Castiglione, One Hundred Horses (detail), 1728, ink and colour on silk, 94.5 × 776.2 cm (whole scroll), National Palace Museum, Taipei. Horses scatter across a meadow, an old pine at the left, a lake and mountains beyond; the horses' coats are modelled in light and shade and the ground recedes in perspective, while trees and rocks still use Chinese brushwork."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
+- id: shen-zhou-loft-mount-lu-1467
+  kind: record
+  record: shen-zhou-loft-mount-lu-1467
+  caption_zh: 沈周《庐山高图》，1467，纸本设色，193.8 × 98.1 厘米，台北国立故宫博物院。主峰几乎顶到画面上缘，瀑布从左侧落下，山脚小路上站着两个极小的人；右上是“庐山高”三字与长题，写明这是给老师陈宽七十寿辰的礼物。
+  caption_en: Shen Zhou, Lofty Mount Lu, 1467, ink and colour on paper, 193.8 × 98.1 cm, National Palace Museum, Taipei. The
+    main peak almost reaches the top edge, a waterfall falls at the left, two tiny figures stand on a path at the foot; at
+    the upper right the three characters 'Lofty Mount Lu' and a long inscription name the painting as a gift for his teacher
+    Chen Kuan's seventieth birthday.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: twelve-views-of-tiger-hill-1491
+  kind: record
+  record: twelve-views-of-tiger-hill-1491
+  caption_zh: 沈周《虎丘十二景》册封面，约 1491，织锦封面与纸签，36.5 × 49.9 厘米（整开），克利夫兰艺术博物馆。深色织锦上织着团花与云纹，中央纸签写着“沈周 虎丘圖”；册页首先是一件可以拿在手里的器物。
+  caption_en: Cover of Shen Zhou's Twelve Views of Tiger Hill, c. 1491, brocade cover with paper label, 36.5 × 49.9 cm (overall),
+    Cleveland Museum of Art. Dark brocade woven with round florets and cloud patterns, a paper label at the centre reading
+    'Shen Zhou, Tiger Hill'; an album is first of all an object you can hold.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: the-pine-retreat-from-twelve-views-of-tiger-hill-suzhou-1491
+  kind: record
+  record: the-pine-retreat-from-twelve-views-of-tiger-hill-suzhou-1491
+  caption_zh: 沈周《虎丘十二景·松风绝壑》，约 1491，纸本设色，31.3 × 40.9 厘米，克利夫兰艺术博物馆。山坡上叠着屋顶与回廊，石阶把视线引向两个人物；松树从岩缝里伸出，墨色比房子更重。
+  caption_en: Shen Zhou, The Pine Retreat, from Twelve Views of Tiger Hill, c. 1491, ink and colour on paper, 31.3 × 40.9
+    cm, Cleveland Museum of Art. Roofs and galleries stack up the hillside, a stone stair leads the eye to two figures; pines
+    push out of the rock, their ink heavier than the buildings.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: the-sword-spring-tiger-hill-from-twelve-views-of-tiger-hill-su-1491
+  kind: record
+  record: the-sword-spring-tiger-hill-from-twelve-views-of-tiger-hill-su-1491
+  caption_zh: 沈周《虎丘十二景·虎丘剑池》，约 1491，纸本设色，31.2 × 40.6 厘米，克利夫兰艺术博物馆。悬崖夹出深谷，上方有廊桥，右侧大树下有一座亭子，三个人在谷底路上交谈；剑池的水被压在画面左下角。
+  caption_en: Shen Zhou, The Sword Spring, Tiger Hill, from Twelve Views of Tiger Hill, c. 1491, ink and colour on paper,
+    31.2 × 40.6 cm, Cleveland Museum of Art. Cliffs pinch a deep gorge, a covered bridge above, a pavilion under a large tree
+    at the right, three figures talking on the path below; the water of the Sword Pool is pressed into the lower left.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: album-sequence
+  kind: diagram
+  src: /assets/diagrams/album-sequence.svg
+  caption_zh: 示意图：册页的封面、十二页与对开；一页一景，翻页就是观看的节奏。
+  caption_en: 'Diagram: the cover, twelve leaves and a spread of an album; one view per leaf, and turning the page is the
+    rhythm of looking.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: portrait-of-an-qi-1715
+  kind: record
+  record: portrait-of-an-qi-1715
+  caption_zh: 王翬、涂洛、杨晋《安岐肖像》，1715，纸本设色，122 × 53.6 厘米（画心），259.7 × 80.1 厘米（含题跋），克利夫兰艺术博物馆。安岐坐在园林中的席子上，身旁站着侍童，右侧一只白鹤；画心四周的绫边写满了同时代人的题跋。
+  caption_en: Wang Hui, Tu Luo and Yang Jin, Portrait of An Qi, 1715, ink and colour on paper, 122 × 53.6 cm (image), 259.7
+    × 80.1 cm (overall with colophons), Cleveland Museum of Art. An Qi sits on a mat in a garden, a boy attendant beside him,
+    a white crane at the right; the mounting silk around the image is covered with colophons by contemporaries.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: xu-wei-grapes-1580
+  kind: record
+  record: xu-wei-grapes-1580
+  caption_zh: 徐渭《墨葡萄图》，约 1580，纸本水墨，165.7 × 64.5 厘米，北京故宫博物院。葡萄从右上垂下，叶与果都用湿墨点出，藤条像乱发；左上题诗，字迹瘦硬，最后一句是“闲抛闲掷野藤中”。
+  caption_en: Xu Wei, Ink Grapes, c. 1580, ink on paper, 165.7 × 64.5 cm, Palace Museum, Beijing. Grapes hang from the upper
+    right, leaves and fruit dotted in wet ink, vines like tangled hair; a poem at the upper left in lean, hard characters
+    ends with the line 'idly tossed into the wild vines.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: landscape-after-ni-zan-1707
+  kind: record
+  record: landscape-after-ni-zan-1707
+  caption_zh: 王原祁《仿倪瓒山水图》，1707，纸本设色，80.6 × 43.8 厘米，克利夫兰艺术博物馆。前景是树与坡岸，中景一片水，后面立起一座浓密的山；右上题识写明“仿倪云林”，倪瓒的空疏被换成了层层积染。
+  caption_en: Wang Yuanqi, Landscape after Ni Zan, 1707, ink and colour on paper, 80.6 × 43.8 cm, Cleveland Museum of Art.
+    Trees and banks in the foreground, a stretch of water in the middle, a dense mountain behind; the inscription at the upper
+    right names Ni Yunlin, whose emptiness is replaced by layer upon layer of texture and wash.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: fang-transformation
+  kind: diagram
+  src: /assets/diagrams/fang-transformation.svg
+  caption_zh: 示意图：仿古的三个动作——取势、换皴、积染；保留结构，换掉笔法。
+  caption_en: 'Diagram: three moves of painting after the ancients — keep the structure, change the texture strokes, layer
+    ink and colour.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: cle-2025-123-1700
+  kind: record
+  record: cle-2025-123-1700
+  caption_zh: 《芥子园画传》版画，1700 年代，纸本设色，25.6 × 32.2 厘米，克利夫兰艺术博物馆。一页上画着菊花、湖石和一只蚱蜢，左下题字；花瓣、叶脉、石头的轮廓都被拆成可以照着画的单元。
+  caption_en: Page from the Mustard Garden Manual, 1700s, colour woodblock print on paper, 25.6 × 32.2 cm, Cleveland Museum
+    of Art. A page with chrysanthemums, a garden rock and a grasshopper, an inscription at the lower left; petals, veins and
+    rock contours are broken into units a learner can copy.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: copybook-page
+  kind: diagram
+  src: /assets/diagrams/copybook-page.svg
+  caption_zh: 示意图：画谱把花、石、虫拆成单元，再组合成一幅画；程式是可以学的语法。
+  caption_en: 'Diagram: the manual separates flower, rock and insect into units, then combines them into a painting; formula
+    is a grammar that can be learned.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: album-of-landscape-paintings-illustrating-old-poems-three-big--1745
+  kind: record
+  record: album-of-landscape-paintings-illustrating-old-poems-three-big--1745
+  caption_zh: 华喦《仿古诗意册页·三株大树，溪边坐一老者》，1745，纸本设色，11.2 × 13.1 厘米（每开），克利夫兰艺术博物馆。大树占据左侧，枝叶用细点攒成；一位老者坐在溪边石上，远处一座淡蓝的山；右上题诗，红印一方。
+  caption_en: 'Hua Yan, album leaf from Landscape Paintings Illustrating Old Poems: Three Big Trees, a Stream with an Old
+    Man Sitting on the Bank, 1745, ink and colour on paper, 11.2 × 13.1 cm (each leaf), Cleveland Museum of Art. Large trees
+    fill the left, their foliage built from fine dots; an old man sits on a rock by the stream, a pale blue mountain beyond;
+    a poem and a red seal at the upper right.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: five-pine-trees-1747
+  kind: record
+  record: five-pine-trees-1747
+  caption_zh: 李鱓《五棵松》，1747，纸本水墨，199.9 × 94.3 厘米，克利夫兰艺术博物馆。五棵松的枝干缠在一起，针叶用浓墨横点，几乎填满整张纸；右侧和下方都是题跋，字与枝干抢空间。
+  caption_en: Li Shan, Five Pine Trees, 1747, ink on paper, 199.9 × 94.3 cm, Cleveland Museum of Art. Five pines twist together,
+    needles dotted in heavy ink, almost filling the sheet; inscriptions at the right and below compete with the branches for
+    space.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: shitao-thirty-six-peaks-1705
+  kind: record
+  record: shitao-thirty-six-peaks-1705
+  caption_zh: 石涛《黄山三十六峰图》，约 1705，纸本水墨，205.9 × 78.7 厘米，纽约大都会艺术博物馆。峰顶从云里探出，山脚一条小船，船上一人；松、石、云都用湿墨挤在一起，左上一条长题。
+  caption_en: Shitao, Thirty-six Peaks of Mount Huang Recollected, c. 1705, ink on paper, 205.9 × 78.7 cm, The Metropolitan
+    Museum of Art, New York. Peaks push out of cloud, a small boat with a figure at the foot; pines, rocks and clouds are
+    crowded together in wet ink, a long inscription at the upper left.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: castiglione-hundred-horses-1728
+  kind: record
+  record: castiglione-hundred-horses-1728
+  caption_zh: 郎世宁《百骏图》（局部），1728，绢本设色，94.5 × 776.2 厘米（全卷），台北国立故宫博物院。草场上散着马群，左侧一株老松，远处湖水与山峦；马的皮毛有明暗，地面有透视，树石仍用中国画的笔法。
+  caption_en: Giuseppe Castiglione, One Hundred Horses (detail), 1728, ink and colour on silk, 94.5 × 776.2 cm (whole scroll),
+    National Palace Museum, Taipei. Horses scatter across a meadow, an old pine at the left, a lake and mountains beyond;
+    the horses' coats are modelled in light and shade and the ground recedes in perspective, while trees and rocks still use
+    Chinese brushwork.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
 key_facts:
-  - zh: 明清文人画的核心是关系：寿礼、册页、题跋、仿古、画谱、市场，每种关系都决定画面。
-    en: "Ming-Qing literati painting is above all a set of relationships: gift, album, colophon, after-the-ancients, manual and market each determine what the picture is."
-  - zh: 《庐山高图》是沈周给老师陈宽七十寿辰的礼物；山代替人，题识写明受画者与场合。
-    en: "Lofty Mount Lu is Shen Zhou's gift for his teacher Chen Kuan's seventieth birthday; the mountain stands in for the man, and the inscription names recipient and occasion."
-  - zh: 王原祁的“仿倪瓒”不是复制：保留“一河两岸”的骨架，用皴法和积染把它填满。
-    en: "Wang Yuanqi's 'after Ni Zan' is not a copy: he keeps the 'one river, two banks' structure and fills it with texture strokes and layered washes."
-  - zh: 《芥子园画传》让画法可以印刷、可以教；扬州画家则让画价进入市场，郑燮 1759 年的润格是明证。
-    en: "The Mustard Garden Manual made method printable and teachable; the Yangzhou painters brought prices into the open, as Zheng Xie's 1759 price list shows."
+- zh: 明清文人画的核心是关系：寿礼、册页、题跋、仿古、画谱、市场，每种关系都决定画面。
+  en: 'Ming-Qing literati painting is above all a set of relationships: gift, album, colophon, after-the-ancients, manual
+    and market each determine what the picture is.'
+- zh: 《庐山高图》是沈周给老师陈宽七十寿辰的礼物；山代替人，题识写明受画者与场合。
+  en: Lofty Mount Lu is Shen Zhou's gift for his teacher Chen Kuan's seventieth birthday; the mountain stands in for the man,
+    and the inscription names recipient and occasion.
+- zh: 王原祁的“仿倪瓒”不是复制：保留“一河两岸”的骨架，用皴法和积染把它填满。
+  en: 'Wang Yuanqi''s ''after Ni Zan'' is not a copy: he keeps the ''one river, two banks'' structure and fills it with texture
+    strokes and layered washes.'
+- zh: 《芥子园画传》让画法可以印刷、可以教；扬州画家则让画价进入市场，郑燮 1759 年的润格是明证。
+  en: The Mustard Garden Manual made method printable and teachable; the Yangzhou painters brought prices into the open, as
+    Zheng Xie's 1759 price list shows.
 sources:
-  - title: "The Metropolitan Museum of Art · Shitao, Thirty-six Peaks of Mount Huang Recollected"
-    url: https://www.metmuseum.org/art/collection/search/49181
-  - title: "The Cleveland Museum of Art · Shen Zhou, Twelve Views of Tiger Hill"
-    url: https://clevelandart.org/art/1964.371
-  - title: "The Cleveland Museum of Art · Portrait of An Qi"
-    url: https://clevelandart.org/art/1971.17
-  - title: "The Cleveland Museum of Art · Wang Yuanqi, Landscape after Ni Zan"
-    url: https://clevelandart.org/art/1954.583
-  - title: "The Cleveland Museum of Art · Mustard Garden Print"
-    url: https://clevelandart.org/art/2025.123
-  - title: "The Cleveland Museum of Art · Hua Yan, Album of Landscape Paintings Illustrating Old Poems"
-    url: https://clevelandart.org/art/1982.68.2
-  - title: "Wikimedia Commons · Shen Zhou, Lofty Mount Lu"
-    url: https://commons.wikimedia.org/wiki/File:Lofty_Mt.Lu_by_Shen_Zhou.jpg
-  - title: "Wikimedia Commons · Xu Wei, Ink Grapes"
-    url: https://commons.wikimedia.org/wiki/File:%E5%BE%90%E6%B8%AD%E6%B0%B4%E5%A2%A8%E8%91%A1%E8%90%84%E5%9B%BE%E8%BD%B4.png
+- title: The Metropolitan Museum of Art · Shitao, Thirty-six Peaks of Mount Huang Recollected
+  url: https://www.metmuseum.org/art/collection/search/49181
+- title: The Cleveland Museum of Art · Shen Zhou, Twelve Views of Tiger Hill
+  url: https://clevelandart.org/art/1964.371
+- title: The Cleveland Museum of Art · Portrait of An Qi
+  url: https://clevelandart.org/art/1971.17
+- title: The Cleveland Museum of Art · Wang Yuanqi, Landscape after Ni Zan
+  url: https://clevelandart.org/art/1954.583
+- title: The Cleveland Museum of Art · Mustard Garden Print
+  url: https://clevelandart.org/art/2025.123
+- title: The Cleveland Museum of Art · Hua Yan, Album of Landscape Paintings Illustrating Old Poems
+  url: https://clevelandart.org/art/1982.68.2
+- title: Wikimedia Commons · Shen Zhou, Lofty Mount Lu
+  url: https://commons.wikimedia.org/wiki/File:Lofty_Mt.Lu_by_Shen_Zhou.jpg
+- title: Wikimedia Commons · Xu Wei, Ink Grapes
+  url: https://commons.wikimedia.org/wiki/File:%E5%BE%90%E6%B8%AD%E6%B0%B4%E5%A2%A8%E8%91%A1%E8%90%84%E5%9B%BE%E8%BD%B4.png
 related:
-  - type: movements
-    id: ming-literati
-    title: 吴门文人画
-  - type: movements
-    id: qing-individualists
-    title: 清初个人主义
-  - type: movements
-    id: qing-court
-    title: 清代宫廷绘画
-  - type: artists
-    id: shen-zhou
-    title: 沈周
-  - type: artists
-    id: shitao
-    title: 石涛
-  - type: artists
-    id: hua-yan
-    title: 华喦
-  - type: artists
-    id: ni-zan
-    title: 倪瓒
-  - type: periods
-    id: 1300-1500
-    title: 1300–1500
-  - type: periods
-    id: 1500-1600
-    title: 1500–1600
-  - type: periods
-    id: 1600-1700
-    title: 1600–1700
-  - type: periods
-    id: 1700-1800
-    title: 1700–1800
+- type: movements
+  id: ming-literati
+  title: 吴门文人画
+- type: movements
+  id: qing-individualists
+  title: 清初个人主义
+- type: movements
+  id: qing-court
+  title: 清代宫廷绘画
+- type: artists
+  id: shen-zhou
+  title: 沈周
+- type: artists
+  id: shitao
+  title: 石涛
+- type: artists
+  id: hua-yan
+  title: 华喦
+- type: artists
+  id: ni-zan
+  title: 倪瓒
+- type: periods
+  id: 1300-1500
+  title: 1300–1500
+- type: periods
+  id: 1500-1600
+  title: 1500–1600
+- type: periods
+  id: 1600-1700
+  title: 1600–1700
+- type: periods
+  id: 1700-1800
+  title: 1700–1800
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

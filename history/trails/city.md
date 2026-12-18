@@ -5,7 +5,12 @@ source_module: paint-history/trails.py
 hero: manet-bar-folies-bergere-1882
 title_zh: 城市
 title_en: The city
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The National Gallery, London, subject and technique guides
 ---
+
+
 
 ## 中文
 

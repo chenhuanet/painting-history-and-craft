@@ -4,7 +4,14 @@ collection: dialogues
 source_module: paint-history/dialogues.py
 title_zh: 身体与镜子：委拉斯开兹与安格尔
 title_en: 'Body and Mirror: Velázquez and Ingres'
+sources:
+- title: The National Gallery, London, artist and technique guides
+- title: The Oxford Companion to Western Art, 2001
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 ### 1. velazquez-las-meninas-1656 / ingres-grande-odalisque-1814

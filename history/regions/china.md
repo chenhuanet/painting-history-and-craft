@@ -19,7 +19,12 @@ artists:
 hero: fan-kuan-travelers-1025
 title_zh: 中国
 title_en: China
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
 ---
+
+
 
 ## 中文
 

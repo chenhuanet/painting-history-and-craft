@@ -48,7 +48,10 @@ sources:
   title_en: Anthony S. Travis, The Rainbow Makers, Lehigh University Press, 1993
 - title_zh: Willy Herbst, Klaus Hunger, Industrial Organic Pigments, Wiley-VCH, 3rd ed., 2004
   title_en: Willy Herbst and Klaus Hunger, Industrial Organic Pigments, Wiley-VCH, 2004
+today_ref: palette
 ---
+
+
 
 ## 中文
 

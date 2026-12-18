@@ -36,7 +36,10 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 - title_zh: Willy Herbst, Klaus Hunger, Industrial Organic Pigments, 2004
   title_en: Willy Herbst and Klaus Hunger, Industrial Organic Pigments, 2004
+today_ref: pigment
 ---
+
+
 
 ## 中文
 

@@ -12,7 +12,12 @@ works:
 - hokusai-south-wind-clear-sky-1831
 title_zh: 葛饰北斋
 title_en: Katsushika Hokusai
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

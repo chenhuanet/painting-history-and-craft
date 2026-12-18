@@ -48,7 +48,10 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 - title_zh: Sally Woodcock, Contemporary History of Artistic Pigments, 1993
   title_en: Sally Woodcock, Contemporary History of Artistic Pigments, 1993
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

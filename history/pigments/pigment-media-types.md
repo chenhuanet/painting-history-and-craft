@@ -42,7 +42,10 @@ sources:
   title_en: Cennino Cennini, Il libro dell'arte, c. 1400
 - title_zh: 于非闇《中国画颜色的研究》，1955
   title_en: Yu Fei'an, Zhongguo hua yanse de yanjiu, 1955
+today_ref: pigment
 ---
+
+
 
 ## 中文
 

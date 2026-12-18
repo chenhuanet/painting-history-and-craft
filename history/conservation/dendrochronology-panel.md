@@ -46,7 +46,10 @@ sources:
   title_en: J. Burke, J. C. Y. Watt, 'The Panel Paintings of the Fogg Art Museum', 1980s
 - title_zh: National Gallery, The Art of the Picture Frame and Panel History, 1990s
   title_en: National Gallery, The Art of the Picture Frame and Panel History, 1990s
+today_ref: panel
 ---
+
+
 
 ## 中文
 

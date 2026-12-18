@@ -46,7 +46,10 @@ sources:
   title_en: 'Joyce H. Townsend et al. (eds.), Conservation Science: Heritage Materials, 2006'
 - title_zh: Thomas J. S. Learner, Analysis of Modern Paints, Getty Conservation Institute, 2004
   title_en: Thomas J. S. Learner, Analysis of Modern Paints, Getty Conservation Institute, 2004
+today_ref: pigment
 ---
+
+
 
 ## 中文
 

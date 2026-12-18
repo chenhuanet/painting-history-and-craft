@@ -5,7 +5,12 @@ source_module: paint-history/trails.py
 hero: munch-the-scream-1893
 title_zh: 身体
 title_en: Body
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The National Gallery, London, subject and technique guides
 ---
+
+
 
 ## 中文
 

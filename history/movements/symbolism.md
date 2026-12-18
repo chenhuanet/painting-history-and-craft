@@ -18,7 +18,12 @@ artists:
 chapter: 10-inner-theatre
 title_zh: 象征主义
 title_en: Symbolism
+sources:
+- title: The Grove Encyclopedia of Western Art, Oxford University Press
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

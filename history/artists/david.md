@@ -14,7 +14,12 @@ works:
 - david-cupid-psyche-1817
 title_zh: 雅克-路易·大卫
 title_en: Jacques-Louis David
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

@@ -11,7 +11,12 @@ works:
 - chardin-the-ray-1728
 title_zh: 让-巴蒂斯特-西梅翁·夏尔丹
 title_en: Jean-Baptiste-Siméon Chardin
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

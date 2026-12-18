@@ -45,7 +45,10 @@ sources:
   title_en: David Hockney, acrylic works, 1960s–1980s
 - title_zh: Getty Conservation Institute, The Conservation of Acrylic Paintings, 2000s
   title_en: Getty Conservation Institute, The Conservation of Acrylic Paintings, 2000s
+today_ref: acrylic
 ---
+
+
 
 ## 中文
 

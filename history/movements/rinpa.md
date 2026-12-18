@@ -13,7 +13,12 @@ artists:
 chapter: 16-japan-south-asia
 title_zh: 琳派
 title_en: Rinpa
+sources:
+- title: The Grove Encyclopedia of Western Art, Oxford University Press
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

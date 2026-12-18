@@ -47,7 +47,10 @@ sources:
   title_en: Giuseppe Tucci, Tibetan Painted Scrolls, 1949
 - title_zh: 'David P. Jackson, Tibetan Thangka Painting: Methods and Materials, 1984'
   title_en: 'David P. Jackson, Tibetan Thangka Painting: Methods and Materials, 1984'
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

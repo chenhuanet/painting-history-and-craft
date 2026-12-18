@@ -37,7 +37,10 @@ sources:
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
 - title_zh: Jill Dunkerton et al., Giotto to Dürer, 1991
   title_en: Jill Dunkerton et al., Giotto to Dürer, 1991
+today_ref: egg-tempera
 ---
+
+
 
 ## 中文
 

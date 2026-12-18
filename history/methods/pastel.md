@@ -47,7 +47,10 @@ sources:
   title_en: Rosalind E. Krauss, 'Pastel and the Body', 1990s
 - title_zh: Ray Smith, The Artist's Handbook, 1987
   title_en: Ray Smith, The Artist's Handbook, 1987
+today_ref: pastel
 ---
+
+
 
 ## 中文
 

@@ -36,7 +36,10 @@ sources:
   title_en: Cennino Cennini, Il libro dell'arte, c. 1400
 - title_zh: Rutherford J. Gettens, George L. Stout, Painting Materials, 1942
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
+today_ref: oil
 ---
+
+
 
 ## 中文
 

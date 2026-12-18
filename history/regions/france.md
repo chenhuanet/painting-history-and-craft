@@ -15,7 +15,12 @@ artists:
 hero: monet-impression-sunrise-1872
 title_zh: 法国
 title_en: France
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
 ---
+
+
 
 ## 中文
 

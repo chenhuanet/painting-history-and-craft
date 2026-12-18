@@ -40,6 +40,10 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 ---
 
+
+
+
+
 ## 中文
 
 “史前与早期文明的图像”覆盖公元前 4 万年—前 1000 年，主线是：洞窟壁画、彩陶与埃及墓室绘画建立图像与仪式秩序。年表页不是事件清单，而是用时间轴把材料、技法、制度与图像的变迁放在一起，帮助读者理解绘画为何在这一时期呈现特定面貌。
@@ -70,10 +74,76 @@ sources:
 
 从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
+### 年表事件（30 条）
+
+| 年份 | 作品 | 作者 | 来源 |
+|---:|---|---|---|
+| 400 | 《女史箴图》 | 顾恺之（传） | [来源](https://commons.wikimedia.org/wiki/File:Gu_Kaizhi_002.jpg) |
+| 400 | 《列女仁智图》 | 顾恺之（传） | [来源](https://commons.wikimedia.org/wiki/File:%E5%88%97%E5%A5%B3%E4%BB%81%E6%99%BA%E5%9C%96.jpg) |
+| 400 | 《斫琴图》 | 顾恺之（传） | [来源](https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E4%BA%BA%E6%91%B9%E9%A1%BE%E6%81%BA%E4%B9%8B%E6%96%AB%E7%90%B4%E5%9B%BE%E5%8D%B7.png) |
+| 500 | 《描绘贵族男子和龙舌兰叶的壁画残片》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1963.252) |
+| 618 | 《说法佛像》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1926.238) |
+| 850 | 《释迦牟尼三尊：文殊菩萨与普贤菩萨侍奉的佛陀》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1975.92) |
+| 960 | 《溪山旁的佛教静修地》 | 巨然 | [来源](https://clevelandart.org/art/1959.348) |
+| 975 | 《溪山兰若图》 | 巨然 | [来源](https://clevelandart.org/art/1959.348) |
+| 1000 | 《秋林飞瀑图》 | 范宽（传） | [来源](https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E8%8C%83%E5%AF%AC%E7%A7%8B%E6%9E%97%E9%A3%9B%E7%80%91_%E8%BB%B8.jpg) |
+| 1000 | 《雪景寒林图》 | 范宽 | [来源](https://commons.wikimedia.org/wiki/File:Xuejinghanlintu.jpg) |
+| 1000 | 《宫殿景观》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1971.40) |
+| 1000 | 《释迦牟尼佛说法图祈愿灌顶卡（tsakali）》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/2000.67) |
+| 1025 | 《溪山行旅图》 | 范宽 | [来源](https://commons.wikimedia.org/wiki/File%3AFan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg) |
+| 1100 | 《古兰经》双面叶 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1939.507) |
+| 1100 | 《栖居于龙眠山》 | 李公麟 | [来源](https://clevelandart.org/art/1981.57) |
+| 1100 | 《百子嬉戏图》 | 蘇漢臣、Wang Juzhen | [来源](https://clevelandart.org/art/1961.261) |
+| 1113 | 《千里江山图》 | 王希孟 | [来源](https://commons.wikimedia.org/wiki/File:Wang_Ximeng_-_A_Thousand_Li_of_River_(Bridge).jpg) |
+| 1117 | 《秋季迷雾丛林中的乡村小屋》 | 李安忠 | [来源](https://clevelandart.org/art/1963.588) |
+| 1127 | 《瀑布上方的树上栖息着鸟儿》 | 李迪 | [来源](https://clevelandart.org/art/1964.155) |
+| 1127 | 《秋景中的水牛与男孩》 | 閻次平 | [来源](https://clevelandart.org/art/1997.86) |
+| 1145 | 《人、水牛和小牛》 | 李祐 | [来源](https://clevelandart.org/art/1960.41) |
+| 1150 | 《城门口西湖泊船》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1978.68) |
+| 1150 | 《大日如来（金刚萨埵相）》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1989.104) |
+| 1180 | 《荡秋千的长臂猿》 | 夏珪 | [来源](https://clevelandart.org/art/1978.1) |
+| 1185 | 《药师如来与十二神将》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1938.422) |
+| 1189 | 《足球运动员》 | 馬遠 | [来源](https://clevelandart.org/art/1971.26) |
+| 1190 | 《竹子与昆虫》 | 吳炳 | [来源](https://clevelandart.org/art/1964.154) |
+| 1200 | 《五秘密菩萨》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1961.423) |
+| 1200 | 《阿弥陀佛与二胁侍菩萨》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1974.35) |
+| 1200 | 《月下山景》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1987.37) |
+
 ## English
 
-A period is a transition zone rather than a sealed box. Earlier materials, images and institutions persist while new problems already appear. Seen over longer time, technical, patronage, visual and political changes move at different speeds; some transformations are named only much later.
+This page presents one chronological slice of the painting history timeline, with each event linked to its source record. Use it with the master timeline and related period pages to compare works, artists and places across time.
 
-Timelines are interpretations. Older art history centred on Europe and stylistic revolutions; global timelines now include trade, colonialism, missions, war and migration, acknowledge different regional rhythms and avoid a single line of progress.
+### Timeline events (30)
 
-Use a period alongside maps, works, materials and documents: define geography and material conditions, check dates and people and compare regions. This turns chronology into historical understanding and provides coordinates for chapters, movements, artists and thematic routes.
+| Year | Work | Artist | Source |
+|---:|---|---|---|
+| 400 | Admonitions of the Instructress to the Court Ladies | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Gu_Kaizhi_002.jpg) |
+| 400 | Wise and Benevolent Women | Gu Kaizhi | [Source](https://commons.wikimedia.org/wiki/File:%E5%88%97%E5%A5%B3%E4%BB%81%E6%99%BA%E5%9C%96.jpg) |
+| 400 | Making the Qin | Gu Kaizhi | [Source](https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E4%BA%BA%E6%91%B9%E9%A1%BE%E6%81%BA%E4%B9%8B%E6%96%AB%E7%90%B4%E5%9B%BE%E5%8D%B7.png) |
+| 500 | Mural Fragment with Elite Male and Maguey Cactus Leaves | Unknown artist | [Source](https://clevelandart.org/art/1963.252) |
+| 618 | Buddha in the Preaching Attitude | Unknown artist | [Source](https://clevelandart.org/art/1926.238) |
+| 850 | Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra | Unknown artist | [Source](https://clevelandart.org/art/1975.92) |
+| 960 | Buddhist Retreat by Stream and Mountains | Juran | [Source](https://clevelandart.org/art/1959.348) |
+| 975 | Buddhist Retreat by Stream and Mountains | Unknown artist | [Source](https://clevelandart.org/art/1959.348) |
+| 1000 | Autumn Forest and Flying Waterfall | Fan Kuan | [Source](https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E8%8C%83%E5%AF%AC%E7%A7%8B%E6%9E%97%E9%A3%9B%E7%80%91_%E8%BB%B8.jpg) |
+| 1000 | Snow Scene with Cold Forest | Fan Kuan | [Source](https://commons.wikimedia.org/wiki/File:Xuejinghanlintu.jpg) |
+| 1000 | Palace Landscape | Unknown artist | [Source](https://clevelandart.org/art/1971.40) |
+| 1000 | Votive initiation card (tsakali) with preaching Buddha Shakyamuni | Unknown artist | [Source](https://clevelandart.org/art/2000.67) |
+| 1025 | Travelers Among Mountains and Streams | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AFan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg) |
+| 1100 | Double-Sided Leaf from a Qur'an | Unknown artist | [Source](https://clevelandart.org/art/1939.507) |
+| 1100 | Dwelling in the Longmian ("Sleeping Dragon") Mountains | Li Gonglin | [Source](https://clevelandart.org/art/1981.57) |
+| 1100 | One Hundred Children at Play | Su Hanchen、Wang Juzhen | [Source](https://clevelandart.org/art/1961.261) |
+| 1113 | A Thousand Li of Rivers and Mountains | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Wang_Ximeng_-_A_Thousand_Li_of_River_(Bridge).jpg) |
+| 1117 | Cottages in a Misty Grove in Autumn | Li Anzhong | [Source](https://clevelandart.org/art/1963.588) |
+| 1127 | Birds on a Tree above a Cataract | Li Di | [Source](https://clevelandart.org/art/1964.155) |
+| 1127 | Buffalo and Boy in Autumnal Landscape | Yan Ciping | [Source](https://clevelandart.org/art/1997.86) |
+| 1145 | Man, Buffalo, and Calf | Li You | [Source](https://clevelandart.org/art/1960.41) |
+| 1150 | Boats at Anchor on West Lake at the City Gate | Unknown artist | [Source](https://clevelandart.org/art/1978.68) |
+| 1150 | Tantric Buddha Vairochana as Vajrasattva | Unknown artist | [Source](https://clevelandart.org/art/1989.104) |
+| 1180 | Swinging Gibbon | Xia Gui | [Source](https://clevelandart.org/art/1978.1) |
+| 1185 | Medicine Master Buddha and the Twelve Divine Generals | Unknown artist | [Source](https://clevelandart.org/art/1938.422) |
+| 1189 | The Football Players | Ma Yuan | [Source](https://clevelandart.org/art/1971.26) |
+| 1190 | Bamboo and Insects | Wu Bing | [Source](https://clevelandart.org/art/1964.154) |
+| 1200 | The Secret Five Bodhisattvas (Gohimitsu Bosatsu) | Unknown artist | [Source](https://clevelandart.org/art/1961.423) |
+| 1200 | Buddha Amitābha with Two Attending Bodhisattvas | Unknown artist | [Source](https://clevelandart.org/art/1974.35) |
+| 1200 | Mountain Landscape in Moonlight | Unknown artist | [Source](https://clevelandart.org/art/1987.37) |

@@ -5,168 +5,194 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 山水与长卷：元明清绘画
-title_en: "Mountains and Scrolls: Yuan, Ming and Qing Painting"
-dek_zh: >-
-  1350 年，黄公望在富春江边画一卷可以走进去的山。此后四百年，元明清的画家把“怎么画”变成了比“画什么”更重要的事。
-dek_en: >-
-  In 1350 Huang Gongwang painted a mountain you could walk into along the Fuchun River. For the next four centuries, Yuan, Ming and Qing painters made 'how to paint' matter more than 'what to paint'.
+title_en: 'Mountains and Scrolls: Yuan, Ming and Qing Painting'
+dek_zh: 1350 年，黄公望在富春江边画一卷可以走进去的山。此后四百年，元明清的画家把“怎么画”变成了比“画什么”更重要的事。
+dek_en: In 1350 Huang Gongwang painted a mountain you could walk into along the Fuchun River. For the next four centuries,
+  Yuan, Ming and Qing painters made 'how to paint' matter more than 'what to paint'.
 years_zh: 1350–1728
 years_en: 1350–1728
 difficulty: 入门
 hero: huang-gongwang-fuchun-1350
 hero_caption_zh: 黄公望《富春山居图》（局部），1347–1350，纸本水墨，33 × 636.9 厘米，台北·国立故宫博物院。山势从右向左展开，坡岸、树林、渔村、云雾依次出现；干笔淡墨，披麻皴。
-hero_caption_en: "Huang Gongwang, Dwelling in the Fuchun Mountains (section), 1347–1350, ink on paper, 33 × 636.9 cm, National Palace Museum, Taipei. Mountains unfold from right to left, with banks, woods, fishing villages and mist in sequence; dry brush, pale ink, hemp-fibre strokes."
+hero_caption_en: Huang Gongwang, Dwelling in the Fuchun Mountains (section), 1347–1350, ink on paper, 33 × 636.9 cm, National
+  Palace Museum, Taipei. Mountains unfold from right to left, with banks, woods, fishing villages and mist in sequence; dry
+  brush, pale ink, hemp-fibre strokes.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/12-mountains-and-scrolls.json
 figures:
-  - id: huang-gongwang-fuchun-1350
-    kind: record
-    record: huang-gongwang-fuchun-1350
-    caption_zh: 黄公望《富春山居图》（局部），1347–1350，纸本水墨，33 × 636.9 厘米，台北·国立故宫博物院。山势从右向左展开，坡岸、树林、渔村、云雾依次出现；干笔淡墨，披麻皴。
-    caption_en: "Huang Gongwang, Dwelling in the Fuchun Mountains (section), 1347–1350, ink on paper, 33 × 636.9 cm, National Palace Museum, Taipei. Mountains unfold from right to left, with banks, woods, fishing villages and mist in sequence; dry brush, pale ink, hemp-fibre strokes."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: huang-gongwang-summer-mountains-1350
-    kind: record
-    record: huang-gongwang-summer-mountains-1350
-    caption_zh: 黄公望《夏山图》，约 1350，绢本水墨淡设色，131.7 × 55.6 厘米，克利夫兰艺术博物馆。立轴：主峰居中，山脚有溪流、松树和人物；与长卷不同，它要求一次看完。
-    caption_en: "Huang Gongwang, Summer Mountains, c. 1350, ink and slight colour on silk, 131.7 × 55.6 cm, The Cleveland Museum of Art. A hanging scroll: the main peak at the centre, stream, pines and figures below; unlike a handscroll, it asks to be seen at once."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: handscroll-reading
-    kind: diagram
-    src: /assets/diagrams/handscroll-reading.svg
-    caption_zh: 示意图：长卷从右向左展开，一次一臂；题跋、印章和空白与画一起被阅读。
-    caption_en: "Diagram: a handscroll is unrolled from right to left, one arm's length at a time; colophons, seals and blank silk are read together with the painting."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: bamboo-rock-and-tall-tree-1300
-    kind: record
-    record: bamboo-rock-and-tall-tree-1300
-    caption_zh: 倪瓒《筠石乔柯》，约 14 世纪，纸本水墨，67.3 × 36.8 厘米，克利夫兰艺术博物馆。一株枯树、几竿竹、一块坡石；上半是题跋、印章和大片空白。
-    caption_en: "Ni Zan, Bamboo, Rock, and Tall Tree, c. 14th century, ink on paper, 67.3 × 36.8 cm, The Cleveland Museum of Art. A bare tree, a few stalks of bamboo, a slope of rock; above them colophons, seals and a large area of blank silk."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: writing-books-under-the-pine-trees-1303
-    kind: record
-    record: writing-books-under-the-pine-trees-1303
-    caption_zh: 王蒙《松下作书》，约 1350，纸本设色，39.8 × 56.9 厘米，克利夫兰艺术博物馆。册页：松林、茅屋、读书人；山石用解索皴，笔线密而转。
-    caption_en: "Wang Meng, Writing Books under the Pine Trees, c. 1350, ink and colour on paper, 39.8 × 56.9 cm, The Cleveland Museum of Art. An album leaf: pine forest, thatched hut, a scholar writing; rocks built with dense, turning unravelled-rope strokes."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: texture-strokes
-    kind: diagram
-    src: /assets/diagrams/texture-strokes.svg
-    caption_zh: 示意图：披麻皴、折带皴、解索皴、泼墨；笔法不是风格标签，是画家看石头和呼吸的方式。
-    caption_en: "Diagram: hemp-fibre, folded-ribbon, unravelled-rope strokes and splashed ink; a stroke is not a style label but a way of looking at rock and breathing."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: shen-zhou-loft-mount-lu-1467
-    kind: record
-    record: shen-zhou-loft-mount-lu-1467
-    caption_zh: 沈周《庐山高图》，1467，纸本设色，193.8 × 98.1 厘米，台北·国立故宫博物院。立轴：庐山几乎顶到画面上缘，瀑布从山腰落下，山脚一个文人仰望；为老师陈宽七十寿辰而作。
-    caption_en: "Shen Zhou, Lofty Mount Lu, 1467, ink and colour on paper, 193.8 × 98.1 cm, National Palace Museum, Taipei. A hanging scroll: Mount Lu almost reaches the top edge, a waterfall falls from the middle, a scholar looks up from the foot; painted for his teacher Chen Kuan's seventieth birthday."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: three-distances
-    kind: diagram
-    src: /assets/diagrams/three-distances.svg
-    caption_zh: 示意图：郭熙的“三远”——高远、深远、平远；同一座山，可以用三种看法。
-    caption_en: "Diagram: Guo Xi's three distances — high, deep and level; the same mountain can be seen in three ways."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: xu-wei-grapes-1580
-    kind: record
-    record: xu-wei-grapes-1580
-    caption_zh: 徐渭《墨葡萄图》，约 16 世纪后期，纸本水墨，165.7 × 64.5 厘米，北京·故宫博物院。藤蔓从上方垂下，葡萄用湿墨点出，叶子用大笔扫开；左上是行草题诗，下半大片空白。
-    caption_en: "Xu Wei, Ink Grapes, late 16th century, ink on paper, 165.7 × 64.5 cm, The Palace Museum, Beijing. Vines hang from above, grapes dotted in wet ink, leaves swept with a broad brush; a cursive poem at the upper left, a large blank area below."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: landscape-after-ni-zan-1707
-    kind: record
-    record: landscape-after-ni-zan-1707
-    caption_zh: 王原祁《仿倪瓒山水图》，1707，纸本设色，80.6 × 43.8 厘米，克利夫兰艺术博物馆。立轴：仿倪瓒的疏林坡岸，但用干笔层层积染，山石像一组互相咬合的方块。
-    caption_en: "Wang Yuanqi, Landscape after Ni Zan, 1707, ink and light colour on paper, 80.6 × 43.8 cm, The Cleveland Museum of Art. A hanging scroll: Ni Zan's sparse trees and banks, but built with layer upon layer of dry brush, the rocks like interlocking blocks."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: shitao-thirty-six-peaks-1705
-    kind: record
-    record: shitao-thirty-six-peaks-1705
-    caption_zh: 石涛《黄山三十六峰图》，约 1705，纸本水墨，205.9 × 78.7 厘米，纽约·大都会艺术博物馆。立轴：山峰向上堆叠，云雾断开山腰，松树和茅屋在下方；右上长题，记凭记忆重画黄山。
-    caption_en: "Shitao, Thirty-six Peaks of Mount Huang Recollected, c. 1705, ink on paper, 205.9 × 78.7 cm, The Metropolitan Museum of Art, New York. A hanging scroll: peaks pile upward, mist cuts the mountain's waist, pines and a thatched hut below; a long inscription at the upper right records painting Huang from memory."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: castiglione-hundred-horses-1728
-    kind: record
-    record: castiglione-hundred-horses-1728
-    caption_zh: 郎世宁《百骏图》（局部），1728，绢本设色，94.5 × 776.2 厘米，台北·国立故宫博物院。手卷：松树、草坡、溪流和湖面；马群或立或卧，身体有明暗体积，远山用中国式的淡墨。
-    caption_en: "Castiglione, One Hundred Horses (section), 1728, ink and colour on silk, 94.5 × 776.2 cm, National Palace Museum, Taipei. A handscroll: pines, grassy slopes, a stream and a lake; horses stand or lie, their bodies modelled in light and shade, distant mountains in Chinese pale ink."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
+- id: huang-gongwang-fuchun-1350
+  kind: record
+  record: huang-gongwang-fuchun-1350
+  caption_zh: 黄公望《富春山居图》（局部），1347–1350，纸本水墨，33 × 636.9 厘米，台北·国立故宫博物院。山势从右向左展开，坡岸、树林、渔村、云雾依次出现；干笔淡墨，披麻皴。
+  caption_en: Huang Gongwang, Dwelling in the Fuchun Mountains (section), 1347–1350, ink on paper, 33 × 636.9 cm, National
+    Palace Museum, Taipei. Mountains unfold from right to left, with banks, woods, fishing villages and mist in sequence;
+    dry brush, pale ink, hemp-fibre strokes.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: huang-gongwang-summer-mountains-1350
+  kind: record
+  record: huang-gongwang-summer-mountains-1350
+  caption_zh: 黄公望《夏山图》，约 1350，绢本水墨淡设色，131.7 × 55.6 厘米，克利夫兰艺术博物馆。立轴：主峰居中，山脚有溪流、松树和人物；与长卷不同，它要求一次看完。
+  caption_en: 'Huang Gongwang, Summer Mountains, c. 1350, ink and slight colour on silk, 131.7 × 55.6 cm, The Cleveland Museum
+    of Art. A hanging scroll: the main peak at the centre, stream, pines and figures below; unlike a handscroll, it asks to
+    be seen at once.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: handscroll-reading
+  kind: diagram
+  src: /assets/diagrams/handscroll-reading.svg
+  caption_zh: 示意图：长卷从右向左展开，一次一臂；题跋、印章和空白与画一起被阅读。
+  caption_en: 'Diagram: a handscroll is unrolled from right to left, one arm''s length at a time; colophons, seals and blank
+    silk are read together with the painting.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: bamboo-rock-and-tall-tree-1300
+  kind: record
+  record: bamboo-rock-and-tall-tree-1300
+  caption_zh: 倪瓒《筠石乔柯》，约 14 世纪，纸本水墨，67.3 × 36.8 厘米，克利夫兰艺术博物馆。一株枯树、几竿竹、一块坡石；上半是题跋、印章和大片空白。
+  caption_en: Ni Zan, Bamboo, Rock, and Tall Tree, c. 14th century, ink on paper, 67.3 × 36.8 cm, The Cleveland Museum of
+    Art. A bare tree, a few stalks of bamboo, a slope of rock; above them colophons, seals and a large area of blank silk.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: writing-books-under-the-pine-trees-1303
+  kind: record
+  record: writing-books-under-the-pine-trees-1303
+  caption_zh: 王蒙《松下作书》，约 1350，纸本设色，39.8 × 56.9 厘米，克利夫兰艺术博物馆。册页：松林、茅屋、读书人；山石用解索皴，笔线密而转。
+  caption_en: 'Wang Meng, Writing Books under the Pine Trees, c. 1350, ink and colour on paper, 39.8 × 56.9 cm, The Cleveland
+    Museum of Art. An album leaf: pine forest, thatched hut, a scholar writing; rocks built with dense, turning unravelled-rope
+    strokes.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: texture-strokes
+  kind: diagram
+  src: /assets/diagrams/texture-strokes.svg
+  caption_zh: 示意图：披麻皴、折带皴、解索皴、泼墨；笔法不是风格标签，是画家看石头和呼吸的方式。
+  caption_en: 'Diagram: hemp-fibre, folded-ribbon, unravelled-rope strokes and splashed ink; a stroke is not a style label
+    but a way of looking at rock and breathing.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: shen-zhou-loft-mount-lu-1467
+  kind: record
+  record: shen-zhou-loft-mount-lu-1467
+  caption_zh: 沈周《庐山高图》，1467，纸本设色，193.8 × 98.1 厘米，台北·国立故宫博物院。立轴：庐山几乎顶到画面上缘，瀑布从山腰落下，山脚一个文人仰望；为老师陈宽七十寿辰而作。
+  caption_en: 'Shen Zhou, Lofty Mount Lu, 1467, ink and colour on paper, 193.8 × 98.1 cm, National Palace Museum, Taipei.
+    A hanging scroll: Mount Lu almost reaches the top edge, a waterfall falls from the middle, a scholar looks up from the
+    foot; painted for his teacher Chen Kuan''s seventieth birthday.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: three-distances
+  kind: diagram
+  src: /assets/diagrams/three-distances.svg
+  caption_zh: 示意图：郭熙的“三远”——高远、深远、平远；同一座山，可以用三种看法。
+  caption_en: 'Diagram: Guo Xi''s three distances — high, deep and level; the same mountain can be seen in three ways.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: xu-wei-grapes-1580
+  kind: record
+  record: xu-wei-grapes-1580
+  caption_zh: 徐渭《墨葡萄图》，约 16 世纪后期，纸本水墨，165.7 × 64.5 厘米，北京·故宫博物院。藤蔓从上方垂下，葡萄用湿墨点出，叶子用大笔扫开；左上是行草题诗，下半大片空白。
+  caption_en: Xu Wei, Ink Grapes, late 16th century, ink on paper, 165.7 × 64.5 cm, The Palace Museum, Beijing. Vines hang
+    from above, grapes dotted in wet ink, leaves swept with a broad brush; a cursive poem at the upper left, a large blank
+    area below.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: landscape-after-ni-zan-1707
+  kind: record
+  record: landscape-after-ni-zan-1707
+  caption_zh: 王原祁《仿倪瓒山水图》，1707，纸本设色，80.6 × 43.8 厘米，克利夫兰艺术博物馆。立轴：仿倪瓒的疏林坡岸，但用干笔层层积染，山石像一组互相咬合的方块。
+  caption_en: 'Wang Yuanqi, Landscape after Ni Zan, 1707, ink and light colour on paper, 80.6 × 43.8 cm, The Cleveland Museum
+    of Art. A hanging scroll: Ni Zan''s sparse trees and banks, but built with layer upon layer of dry brush, the rocks like
+    interlocking blocks.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: shitao-thirty-six-peaks-1705
+  kind: record
+  record: shitao-thirty-six-peaks-1705
+  caption_zh: 石涛《黄山三十六峰图》，约 1705，纸本水墨，205.9 × 78.7 厘米，纽约·大都会艺术博物馆。立轴：山峰向上堆叠，云雾断开山腰，松树和茅屋在下方；右上长题，记凭记忆重画黄山。
+  caption_en: 'Shitao, Thirty-six Peaks of Mount Huang Recollected, c. 1705, ink on paper, 205.9 × 78.7 cm, The Metropolitan
+    Museum of Art, New York. A hanging scroll: peaks pile upward, mist cuts the mountain''s waist, pines and a thatched hut
+    below; a long inscription at the upper right records painting Huang from memory.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: castiglione-hundred-horses-1728
+  kind: record
+  record: castiglione-hundred-horses-1728
+  caption_zh: 郎世宁《百骏图》（局部），1728，绢本设色，94.5 × 776.2 厘米，台北·国立故宫博物院。手卷：松树、草坡、溪流和湖面；马群或立或卧，身体有明暗体积，远山用中国式的淡墨。
+  caption_en: 'Castiglione, One Hundred Horses (section), 1728, ink and colour on silk, 94.5 × 776.2 cm, National Palace Museum,
+    Taipei. A handscroll: pines, grassy slopes, a stream and a lake; horses stand or lie, their bodies modelled in light and
+    shade, distant mountains in Chinese pale ink.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
 key_facts:
-  - zh: 长卷不是一幅大画，是一段时间；观看者一次展开一臂，停下来读题跋、看印章。
-    en: "A handscroll is not one large picture but a stretch of time; the viewer unrolls an arm's length, stops to read colophons and look at seals."
-  - zh: 元明清文人画把“怎么画”放在“画什么”前面；笔法是个性的痕迹，不是模仿的对象。
-    en: "Yuan, Ming and Qing literati painting puts 'how' before 'what'; brushwork is the trace of a person, not something to copy."
-  - zh: 师古与创新不是对立：王原祁仿倪瓒，石涛说“我用我法”；两人都在和传统谈判。
-    en: "Learning from the ancients and inventing are not opposites: Wang Yuanqi copies Ni Zan, Shitao says 'I use my own method'; both negotiate with tradition."
-  - zh: 清代宫廷绘画是另一条路：郎世宁带来西方透视和解剖，但马群仍被安排在皇帝的苑囿里。
-    en: "Qing court painting is another road: Castiglione brings Western perspective and anatomy, but the herd is still arranged inside the emperor's park."
+- zh: 长卷不是一幅大画，是一段时间；观看者一次展开一臂，停下来读题跋、看印章。
+  en: A handscroll is not one large picture but a stretch of time; the viewer unrolls an arm's length, stops to read colophons
+    and look at seals.
+- zh: 元明清文人画把“怎么画”放在“画什么”前面；笔法是个性的痕迹，不是模仿的对象。
+  en: Yuan, Ming and Qing literati painting puts 'how' before 'what'; brushwork is the trace of a person, not something to
+    copy.
+- zh: 师古与创新不是对立：王原祁仿倪瓒，石涛说“我用我法”；两人都在和传统谈判。
+  en: 'Learning from the ancients and inventing are not opposites: Wang Yuanqi copies Ni Zan, Shitao says ''I use my own method'';
+    both negotiate with tradition.'
+- zh: 清代宫廷绘画是另一条路：郎世宁带来西方透视和解剖，但马群仍被安排在皇帝的苑囿里。
+  en: 'Qing court painting is another road: Castiglione brings Western perspective and anatomy, but the herd is still arranged
+    inside the emperor''s park.'
 sources:
-  - title: "The Cleveland Museum of Art · Huang Gongwang, Summer Mountains"
-    url: https://clevelandart.org/art/1992.1
-  - title: "The Cleveland Museum of Art · Ni Zan, Bamboo, Rock, and Tall Tree"
-    url: https://clevelandart.org/art/1978.65
-  - title: "The Cleveland Museum of Art · Wang Meng, Writing Books under the Pine Trees"
-    url: https://clevelandart.org/art/1997.94
-  - title: "The Cleveland Museum of Art · Wang Yuanqi, Landscape after Ni Zan"
-    url: https://clevelandart.org/art/1954.583
-  - title: "Wikimedia Commons · Huang Gongwang, Dwelling in the Fuchun Mountains"
-    url: https://commons.wikimedia.org/wiki/File:Dwelling_in_the_Fuchun_Mountains_(first_half).JPG
-  - title: "Wikimedia Commons · Shitao, Thirty-six Peaks of Mount Huang Recollected"
-    url: https://commons.wikimedia.org/wiki/File:Shitao_(Zhu_Ruoji)_-_Thirty-six_Peaks_of_Mount_Huang_Recollected_-_1976.1.1_-_Metropolitan_Museum_of_Art.jpg
-  - title: "Wikimedia Commons · Xu Wei, Ink Grapes"
-    url: https://commons.wikimedia.org/wiki/File:%E5%BE%90%E6%B8%AD%E6%B0%B4%E5%A2%A8%E8%91%A1%E8%90%84%E5%9B%BE%E8%BD%B4.png
-  - title: "Wikimedia Commons · Castiglione, One Hundred Horses"
-    url: https://commons.wikimedia.org/wiki/File:One_Hundred_Horses_(part3).jpg
+- title: The Cleveland Museum of Art · Huang Gongwang, Summer Mountains
+  url: https://clevelandart.org/art/1992.1
+- title: The Cleveland Museum of Art · Ni Zan, Bamboo, Rock, and Tall Tree
+  url: https://clevelandart.org/art/1978.65
+- title: The Cleveland Museum of Art · Wang Meng, Writing Books under the Pine Trees
+  url: https://clevelandart.org/art/1997.94
+- title: The Cleveland Museum of Art · Wang Yuanqi, Landscape after Ni Zan
+  url: https://clevelandart.org/art/1954.583
+- title: Wikimedia Commons · Huang Gongwang, Dwelling in the Fuchun Mountains
+  url: https://commons.wikimedia.org/wiki/File:Dwelling_in_the_Fuchun_Mountains_(first_half).JPG
+- title: Wikimedia Commons · Shitao, Thirty-six Peaks of Mount Huang Recollected
+  url: https://commons.wikimedia.org/wiki/File:Shitao_(Zhu_Ruoji)_-_Thirty-six_Peaks_of_Mount_Huang_Recollected_-_1976.1.1_-_Metropolitan_Museum_of_Art.jpg
+- title: Wikimedia Commons · Xu Wei, Ink Grapes
+  url: https://commons.wikimedia.org/wiki/File:%E5%BE%90%E6%B8%AD%E6%B0%B4%E5%A2%A8%E8%91%A1%E8%90%84%E5%9B%BE%E8%BD%B4.png
+- title: Wikimedia Commons · Castiglione, One Hundred Horses
+  url: https://commons.wikimedia.org/wiki/File:One_Hundred_Horses_(part3).jpg
 related:
-  - type: movements
-    id: yuan-literati
-    title: 元代文人画
-  - type: movements
-    id: wu-school
-    title: 吴门画派
-  - type: movements
-    id: qing-individualists
-    title: 清初个性派
-  - type: movements
-    id: qing-court
-    title: 清代宫廷绘画
-  - type: artists
-    id: huang-gongwang
-    title: 黄公望
-  - type: artists
-    id: ni-zan
-    title: 倪瓒
-  - type: artists
-    id: shen-zhou
-    title: 沈周
-  - type: artists
-    id: shitao
-    title: 石涛
-  - type: periods
-    id: 1300-1500
-    title: 1300–1500
-  - type: periods
-    id: 1500-1600
-    title: 1500–1600
-  - type: periods
-    id: 1700-1800
-    title: 1700–1800
+- type: movements
+  id: yuan-literati
+  title: 元代文人画
+- type: movements
+  id: wu-school
+  title: 吴门画派
+- type: movements
+  id: qing-individualists
+  title: 清初个性派
+- type: movements
+  id: qing-court
+  title: 清代宫廷绘画
+- type: artists
+  id: huang-gongwang
+  title: 黄公望
+- type: artists
+  id: ni-zan
+  title: 倪瓒
+- type: artists
+  id: shen-zhou
+  title: 沈周
+- type: artists
+  id: shitao
+  title: 石涛
+- type: periods
+  id: 1300-1500
+  title: 1300–1500
+- type: periods
+  id: 1500-1600
+  title: 1500–1600
+- type: periods
+  id: 1700-1800
+  title: 1700–1800
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

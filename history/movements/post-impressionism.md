@@ -6,155 +6,177 @@ site: paint
 tier: A
 title_zh: 后印象主义
 title_en: Post-Impressionism
-dek_zh: >-
-  “后印象派”不是印象派的后半段，而是四个方向的分岔：修拉把光变成系统，梵高把颜色变成动作，高更把平面变成信仰，塞尚把观看变成结构。他们都不再满足于“画下眼睛看到的那一下”。
-dek_en: >-
-  Post-Impressionism is not the second half of Impressionism but a four-way split: Seurat turned light into a system, Van Gogh turned colour into action, Gauguin turned flatness into belief, and Cézanne turned seeing into structure. None of them was satisfied with "paint the glance".
+dek_zh: “后印象派”不是印象派的后半段，而是四个方向的分岔：修拉把光变成系统，梵高把颜色变成动作，高更把平面变成信仰，塞尚把观看变成结构。他们都不再满足于“画下眼睛看到的那一下”。
+dek_en: 'Post-Impressionism is not the second half of Impressionism but a four-way split: Seurat turned light into a system,
+  Van Gogh turned colour into action, Gauguin turned flatness into belief, and Cézanne turned seeing into structure. None
+  of them was satisfied with "paint the glance".'
 years_zh: 1886–1905
 years_en: 1886–1905
 difficulty: 入门
 hero: seurat-grande-jatte-1886
 hero_caption_zh: 乔治·修拉《大碗岛的星期天下午》，1884–1886，布面油画，207.6 × 308 厘米，芝加哥艺术博物馆。河岸上的人像被剪影一样排开，草地和阴影由无数小点组成；右边一对男女撑着伞，猴子拴在女人手上。
-hero_caption_en: "Georges Seurat, A Sunday on La Grande Jatte, 1884–86, oil on canvas, 207.6 × 308 cm, Art Institute of Chicago. Figures line the riverbank like cut-outs, grass and shadow built from countless small dots; at the right a couple stands under a parasol, a monkey on a leash."
+hero_caption_en: Georges Seurat, A Sunday on La Grande Jatte, 1884–86, oil on canvas, 207.6 × 308 cm, Art Institute of Chicago.
+  Figures line the riverbank like cut-outs, grass and shadow built from countless small dots; at the right a couple stands
+  under a parasol, a monkey on a leash.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/post-impressionism.json
 figures:
-  - id: seurat-grande-jatte-1886
-    kind: record
-    record: seurat-grande-jatte-1886
-    caption_zh: 修拉《大碗岛的星期天下午》，1884–1886，布面油画，207.6 × 308 厘米，芝加哥艺术博物馆。人物几乎都正面或侧面站立，像建筑一样稳定；水面、草地和阴影用点彩铺成。
-    caption_en: "Seurat, A Sunday on La Grande Jatte, 1884–86, oil on canvas, 207.6 × 308 cm, Art Institute of Chicago. Figures stand almost frontally or in profile, stable as architecture; water, grass and shadow are laid in with dots."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: pointillism-dots
-    kind: diagram
-    src: /assets/diagrams/pointillism-dots.svg
-    caption_zh: 示意图：点彩法——不调匀颜色，把小色点并置，让眼睛在观看距离上完成混合；近看是点，远看是光和形。
-    caption_en: "Diagram: pointillism — colours are not blended on the palette but placed side by side as small dots, and the eye mixes them at viewing distance; dots up close, light and form from afar."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: van-gogh-sunflowers-1888
-    kind: record
-    record: van-gogh-sunflowers-1888
-    caption_zh: 梵高《向日葵》，1888，布面油画，92.1 × 73 厘米，伦敦·国家美术馆。十五朵向日葵挤在一只黄陶罐里，花瓣像手指一样张开；背景是一整片黄，花和墙几乎分不开。
-    caption_en: "Van Gogh, Sunflowers, 1888, oil on canvas, 92.1 × 73 cm, The National Gallery, London. Fifteen sunflowers crowd a yellow pot, petals opening like fingers; the background is a single yellow field, flower and wall almost inseparable."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: van-gogh-bedroom-1888
-    kind: record
-    record: van-gogh-bedroom-1888
-    caption_zh: 梵高《阿尔勒的卧室》，1888 年 10 月，布面油画，72.4 × 91.3 厘米，梵高博物馆。木床靠墙，床下两把椅子，墙上挂着画和镜子；地板是红砖色，墙是淡紫蓝。
-    caption_en: "Van Gogh, The Bedroom, October 1888, oil on canvas, 72.4 × 91.3 cm, Van Gogh Museum. A wooden bed against the wall, two chairs beneath it, pictures and a mirror on the wall; brick-red floor, pale violet-blue walls."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: van-gogh-starry-night-1889
-    kind: record
-    record: van-gogh-starry-night-1889
-    caption_zh: 梵高《星月夜》，1889，布面油画，73.7 × 92.1 厘米，纽约现代艺术博物馆。天空被画成旋涡，星星有光圈，柏树像黑火一样往上烧；下面的村庄安静得几乎不存在。
-    caption_en: "Van Gogh, The Starry Night, 1889, oil on canvas, 73.7 × 92.1 cm, The Museum of Modern Art, New York. The sky churns in vortices, stars carry haloes, a cypress rises like black fire; the village below is almost too quiet to exist."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: gauguin-vision-sermon-1888
-    kind: record
-    record: gauguin-vision-sermon-1888
-    caption_zh: 高更《布道后的幻象（雅各与天使搏斗）》，1888，布面油画，72.2 × 91 厘米，苏格兰国家美术馆。前景一排戴白头巾的农妇背对我们，右上角雅各与天使在红色地面上搏斗；一棵树干斜着切开画面。
-    caption_en: "Gauguin, Vision after the Sermon, 1888, oil on canvas, 72.2 × 91 cm, Scottish National Gallery. A row of Breton women in white coifs turn their backs to us; at the upper right Jacob wrestles the angel on a red ground, a tree trunk cutting diagonally across."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: gauguin-where-do-we-come-from-1898
-    kind: record
-    record: gauguin-where-do-we-come-from-1898
-    caption_zh: 高更《我们从何处来？我们是谁？我们向何处去？》，1897–1898，布面油画，139.1 × 374.6 厘米，波士顿美术馆。长卷上人物从右到左排列，婴儿、女人、老人和神像被同一片蓝绿包围；标题写在左上角。
-    caption_en: "Gauguin, Where Do We Come From? What Are We? Where Are We Going?, 1897–98, oil on canvas, 139.1 × 374.6 cm, Museum of Fine Arts, Boston. Figures run from right to left across the frieze — infant, women, old woman and idol in one blue-green field; the title sits at the upper left."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: toulouse-lautrec-moulin-rouge-1895
-    kind: record
-    record: toulouse-lautrec-moulin-rouge-1895
-    caption_zh: 洛特雷克《在红磨坊》，1892–1895，布面油画，123 × 141 厘米，芝加哥艺术博物馆。舞厅里一群人围桌而坐，右侧高个女人戴着帽子；灯光把脸压成绿、黄、粉三块。
-    caption_en: "Toulouse-Lautrec, At the Moulin Rouge, 1892–95, oil on canvas, 123 × 141 cm, Art Institute of Chicago. A group sits around a table, a tall woman in a hat stands at the right; gaslight presses faces into green, yellow and pink."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: cezanne-the-brook-1898
-    kind: record
-    record: cezanne-the-brook-1898
-    caption_zh: 塞尚《溪流》，约 1895–1900，布面油画，克利夫兰艺术博物馆。溪水、石头和两岸的树用同一套短笔触画出；水的方向由笔触的方向决定，不由透视决定。
-    caption_en: "Cézanne, The Brook, c. 1895–1900, oil on canvas, The Cleveland Museum of Art. Water, stones and bank trees are built from the same short strokes; the direction of the water is given by the strokes, not by perspective."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: cezanne-mont-sainte-victoire-1904
-    kind: record
-    record: cezanne-mont-sainte-victoire-1904
-    caption_zh: 塞尚《圣维克多山》，1902–1904，布面油画，65.4 × 81.3 厘米，费城艺术博物馆。山体被切成斜向的色片，天空和山用同样的笔触；近处的树像一层网。
-    caption_en: "Cézanne, Mont Sainte-Victoire, 1902–04, oil on canvas, 65.4 × 81.3 cm, Philadelphia Museum of Art. The mountain is cut into slanting patches of colour, sky and rock sharing the same stroke; trees in the foreground net the picture together."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: four-answers
-    kind: diagram
-    src: /assets/diagrams/four-answers.svg
-    caption_zh: 示意图：修拉、梵高、高更、塞尚的四种答案——点、笔触、平面、结构；他们从同一次印象派危机里走向四个方向。
-    caption_en: "Diagram: four answers from Seurat, Van Gogh, Gauguin and Cézanne — dots, strokes, flatness, structure; one Impressionist crisis, four directions out."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
+- id: seurat-grande-jatte-1886
+  kind: record
+  record: seurat-grande-jatte-1886
+  caption_zh: 修拉《大碗岛的星期天下午》，1884–1886，布面油画，207.6 × 308 厘米，芝加哥艺术博物馆。人物几乎都正面或侧面站立，像建筑一样稳定；水面、草地和阴影用点彩铺成。
+  caption_en: Seurat, A Sunday on La Grande Jatte, 1884–86, oil on canvas, 207.6 × 308 cm, Art Institute of Chicago. Figures
+    stand almost frontally or in profile, stable as architecture; water, grass and shadow are laid in with dots.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: pointillism-dots
+  kind: diagram
+  src: /assets/diagrams/pointillism-dots.svg
+  caption_zh: 示意图：点彩法——不调匀颜色，把小色点并置，让眼睛在观看距离上完成混合；近看是点，远看是光和形。
+  caption_en: 'Diagram: pointillism — colours are not blended on the palette but placed side by side as small dots, and the
+    eye mixes them at viewing distance; dots up close, light and form from afar.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: van-gogh-sunflowers-1888
+  kind: record
+  record: van-gogh-sunflowers-1888
+  caption_zh: 梵高《向日葵》，1888，布面油画，92.1 × 73 厘米，伦敦·国家美术馆。十五朵向日葵挤在一只黄陶罐里，花瓣像手指一样张开；背景是一整片黄，花和墙几乎分不开。
+  caption_en: Van Gogh, Sunflowers, 1888, oil on canvas, 92.1 × 73 cm, The National Gallery, London. Fifteen sunflowers crowd
+    a yellow pot, petals opening like fingers; the background is a single yellow field, flower and wall almost inseparable.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: van-gogh-bedroom-1888
+  kind: record
+  record: van-gogh-bedroom-1888
+  caption_zh: 梵高《阿尔勒的卧室》，1888 年 10 月，布面油画，72.4 × 91.3 厘米，梵高博物馆。木床靠墙，床下两把椅子，墙上挂着画和镜子；地板是红砖色，墙是淡紫蓝。
+  caption_en: Van Gogh, The Bedroom, October 1888, oil on canvas, 72.4 × 91.3 cm, Van Gogh Museum. A wooden bed against the
+    wall, two chairs beneath it, pictures and a mirror on the wall; brick-red floor, pale violet-blue walls.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: van-gogh-starry-night-1889
+  kind: record
+  record: van-gogh-starry-night-1889
+  caption_zh: 梵高《星月夜》，1889，布面油画，73.7 × 92.1 厘米，纽约现代艺术博物馆。天空被画成旋涡，星星有光圈，柏树像黑火一样往上烧；下面的村庄安静得几乎不存在。
+  caption_en: Van Gogh, The Starry Night, 1889, oil on canvas, 73.7 × 92.1 cm, The Museum of Modern Art, New York. The sky
+    churns in vortices, stars carry haloes, a cypress rises like black fire; the village below is almost too quiet to exist.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: gauguin-vision-sermon-1888
+  kind: record
+  record: gauguin-vision-sermon-1888
+  caption_zh: 高更《布道后的幻象（雅各与天使搏斗）》，1888，布面油画，72.2 × 91 厘米，苏格兰国家美术馆。前景一排戴白头巾的农妇背对我们，右上角雅各与天使在红色地面上搏斗；一棵树干斜着切开画面。
+  caption_en: Gauguin, Vision after the Sermon, 1888, oil on canvas, 72.2 × 91 cm, Scottish National Gallery. A row of Breton
+    women in white coifs turn their backs to us; at the upper right Jacob wrestles the angel on a red ground, a tree trunk
+    cutting diagonally across.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: gauguin-where-do-we-come-from-1898
+  kind: record
+  record: gauguin-where-do-we-come-from-1898
+  caption_zh: 高更《我们从何处来？我们是谁？我们向何处去？》，1897–1898，布面油画，139.1 × 374.6 厘米，波士顿美术馆。长卷上人物从右到左排列，婴儿、女人、老人和神像被同一片蓝绿包围；标题写在左上角。
+  caption_en: Gauguin, Where Do We Come From? What Are We? Where Are We Going?, 1897–98, oil on canvas, 139.1 × 374.6 cm,
+    Museum of Fine Arts, Boston. Figures run from right to left across the frieze — infant, women, old woman and idol in one
+    blue-green field; the title sits at the upper left.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: toulouse-lautrec-moulin-rouge-1895
+  kind: record
+  record: toulouse-lautrec-moulin-rouge-1895
+  caption_zh: 洛特雷克《在红磨坊》，1892–1895，布面油画，123 × 141 厘米，芝加哥艺术博物馆。舞厅里一群人围桌而坐，右侧高个女人戴着帽子；灯光把脸压成绿、黄、粉三块。
+  caption_en: Toulouse-Lautrec, At the Moulin Rouge, 1892–95, oil on canvas, 123 × 141 cm, Art Institute of Chicago. A group
+    sits around a table, a tall woman in a hat stands at the right; gaslight presses faces into green, yellow and pink.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: cezanne-the-brook-1898
+  kind: record
+  record: cezanne-the-brook-1898
+  caption_zh: 塞尚《溪流》，约 1895–1900，布面油画，克利夫兰艺术博物馆。溪水、石头和两岸的树用同一套短笔触画出；水的方向由笔触的方向决定，不由透视决定。
+  caption_en: Cézanne, The Brook, c. 1895–1900, oil on canvas, The Cleveland Museum of Art. Water, stones and bank trees are
+    built from the same short strokes; the direction of the water is given by the strokes, not by perspective.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: cezanne-mont-sainte-victoire-1904
+  kind: record
+  record: cezanne-mont-sainte-victoire-1904
+  caption_zh: 塞尚《圣维克多山》，1902–1904，布面油画，65.4 × 81.3 厘米，费城艺术博物馆。山体被切成斜向的色片，天空和山用同样的笔触；近处的树像一层网。
+  caption_en: Cézanne, Mont Sainte-Victoire, 1902–04, oil on canvas, 65.4 × 81.3 cm, Philadelphia Museum of Art. The mountain
+    is cut into slanting patches of colour, sky and rock sharing the same stroke; trees in the foreground net the picture
+    together.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: four-answers
+  kind: diagram
+  src: /assets/diagrams/four-answers.svg
+  caption_zh: 示意图：修拉、梵高、高更、塞尚的四种答案——点、笔触、平面、结构；他们从同一次印象派危机里走向四个方向。
+  caption_en: 'Diagram: four answers from Seurat, Van Gogh, Gauguin and Cézanne — dots, strokes, flatness, structure; one
+    Impressionist crisis, four directions out.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
 key_facts:
-  - zh: “后印象派”这个名字是英国评论家罗杰·弗莱在 1910 年一次展览上用的，比这些画晚了二十多年。
-    en: "The name 'Post-Impressionism' was coined by the British critic Roger Fry for a 1910 exhibition, more than twenty years after the paintings were made."
-  - zh: 1886 年第八次印象派展览是最后一次；修拉《大碗岛》首次亮相，团体随即分裂。
-    en: "The eighth Impressionist exhibition in 1886 was the last; Seurat's Grande Jatte was shown there, and the group split soon after."
-  - zh: 四个人几乎没有共同风格：修拉系统、梵高行动、高更平面、塞尚结构；共同点是拒绝印象派的“瞬间”。
-    en: "The four share almost no style: Seurat is systemic, Van Gogh active, Gauguin flat, Cézanne structural; what they share is a refusal of the Impressionist instant."
-  - zh: 他们大多靠画商、独立展览和版画生存，沙龙体系已不再是唯一通道。
-    en: "Most of them lived through dealers, independent exhibitions and prints; the Salon was no longer the only gate."
-  - zh: 梵高生前只卖出很少作品，但他的书信和版画在 1890 年代已经进入前卫圈子。
-    en: "Van Gogh sold very little in his lifetime, but his letters and prints were already circulating among the avant-garde in the 1890s."
+- zh: “后印象派”这个名字是英国评论家罗杰·弗莱在 1910 年一次展览上用的，比这些画晚了二十多年。
+  en: The name 'Post-Impressionism' was coined by the British critic Roger Fry for a 1910 exhibition, more than twenty years
+    after the paintings were made.
+- zh: 1886 年第八次印象派展览是最后一次；修拉《大碗岛》首次亮相，团体随即分裂。
+  en: The eighth Impressionist exhibition in 1886 was the last; Seurat's Grande Jatte was shown there, and the group split
+    soon after.
+- zh: 四个人几乎没有共同风格：修拉系统、梵高行动、高更平面、塞尚结构；共同点是拒绝印象派的“瞬间”。
+  en: 'The four share almost no style: Seurat is systemic, Van Gogh active, Gauguin flat, Cézanne structural; what they share
+    is a refusal of the Impressionist instant.'
+- zh: 他们大多靠画商、独立展览和版画生存，沙龙体系已不再是唯一通道。
+  en: Most of them lived through dealers, independent exhibitions and prints; the Salon was no longer the only gate.
+- zh: 梵高生前只卖出很少作品，但他的书信和版画在 1890 年代已经进入前卫圈子。
+  en: Van Gogh sold very little in his lifetime, but his letters and prints were already circulating among the avant-garde
+    in the 1890s.
 sources:
-  - title: "Art Institute of Chicago · Georges Seurat, A Sunday on La Grande Jatte"
-    url: https://www.artic.edu/artworks/27992
-  - title: "The Museum of Modern Art · Vincent van Gogh, The Starry Night"
-    url: https://www.moma.org/collection/works/79802
-  - title: "Van Gogh Museum · Vincent van Gogh, The Bedroom"
-    url: https://www.vangoghmuseum.nl/en/collection/s0047V1962
-  - title: "National Galleries of Scotland · Paul Gauguin, Vision of the Sermon"
-    url: https://www.nationalgalleries.org/art-and-artists/4940
-  - title: "Wikimedia Commons · Paul Gauguin, Where Do We Come From?"
-    url: https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_D%27ou_venons-nous.jpg
-  - title: "Art Institute of Chicago · Henri de Toulouse-Lautrec, At the Moulin Rouge"
-    url: https://www.artic.edu/artworks/61128
+- title: Art Institute of Chicago · Georges Seurat, A Sunday on La Grande Jatte
+  url: https://www.artic.edu/artworks/27992
+- title: The Museum of Modern Art · Vincent van Gogh, The Starry Night
+  url: https://www.moma.org/collection/works/79802
+- title: Van Gogh Museum · Vincent van Gogh, The Bedroom
+  url: https://www.vangoghmuseum.nl/en/collection/s0047V1962
+- title: National Galleries of Scotland · Paul Gauguin, Vision of the Sermon
+  url: https://www.nationalgalleries.org/art-and-artists/4940
+- title: Wikimedia Commons · Paul Gauguin, Where Do We Come From?
+  url: https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_D%27ou_venons-nous.jpg
+- title: Art Institute of Chicago · Henri de Toulouse-Lautrec, At the Moulin Rouge
+  url: https://www.artic.edu/artworks/61128
 related:
-  - type: movements
-    id: impressionism
-    title: 印象主义
-  - type: movements
-    id: cubism
-    title: 立体主义
-  - type: movements
-    id: expressionism
-    title: 表现主义
-  - type: movements
-    id: symbolism
-    title: 象征主义
-  - type: artists
-    id: cezanne
-    title: 塞尚
-  - type: artists
-    id: van-gogh
-    title: 梵高
-  - type: periods
-    id: 1880-1914
-    title: 1880–1914
-  - type: chapters
-    id: 08-light-and-instant
-    title: 光与瞬间：印象主义
-  - type: chapters
-    id: 09-dismantle-and-rebuild
-    title: 拆解与重建：后印象主义
-  - type: chapters
-    id: 11-cubism-and-abstraction
-    title: 拆解与纯色：立体主义与抽象
+- type: movements
+  id: impressionism
+  title: 印象主义
+- type: movements
+  id: cubism
+  title: 立体主义
+- type: movements
+  id: expressionism
+  title: 表现主义
+- type: movements
+  id: symbolism
+  title: 象征主义
+- type: artists
+  id: cezanne
+  title: 塞尚
+- type: artists
+  id: van-gogh
+  title: 梵高
+- type: periods
+  id: 1880-1914
+  title: 1880–1914
+- type: chapters
+  id: 08-light-and-instant
+  title: 光与瞬间：印象主义
+- type: chapters
+  id: 09-dismantle-and-rebuild
+  title: 拆解与重建：后印象主义
+- type: chapters
+  id: 11-cubism-and-abstraction
+  title: 拆解与纯色：立体主义与抽象
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

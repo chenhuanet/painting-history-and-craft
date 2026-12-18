@@ -47,7 +47,10 @@ sources:
   title_en: Johann Wolfgang von Goethe, Zur Farbenlehre, 1810
 - title_zh: Josef Albers, Interaction of Color, 1963
   title_en: Josef Albers, Interaction of Color, 1963
+today_ref: color
 ---
+
+
 
 ## 中文
 

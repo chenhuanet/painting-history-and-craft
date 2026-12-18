@@ -40,7 +40,10 @@ sources:
   title_en: R. A. Donkin, Spanish Red, 1977
 - title_zh: Nicholas Eastaugh et al., The Pigment Compendium, 2004
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

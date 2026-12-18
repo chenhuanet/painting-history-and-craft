@@ -4,7 +4,14 @@ collection: looking
 site: paint
 title_zh: 尺幅
 title_en: Scale
+sources:
+- title: The National Gallery, London, close-looking guides
+- title: The Metropolitan Museum of Art, object and technique resources
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 ## 中文
 
 **摘要**

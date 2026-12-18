@@ -18,7 +18,12 @@ artists:
 hero: durer-self-portrait-1500
 title_zh: 德语区
 title_en: German-speaking lands
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
 ---
+
+
 
 ## 中文
 

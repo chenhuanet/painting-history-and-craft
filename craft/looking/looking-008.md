@@ -7,11 +7,17 @@ dek_zh: 读画条目。
 dek_en: Looking at painting reference entry.
 date: '2026-12-16'
 license: CC BY 4.0
+sources:
+- title: The National Gallery, London, close-looking guides
+- title: The Metropolitan Museum of Art, object and technique resources
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 
-本页为读画条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 
 ### 延伸讲解
 
@@ -44,3 +50,5 @@ license: CC BY 4.0
 A structured reference page for Looking at painting: definition, key points, related entries and sources.
 
 <!-- auto-expanded-20261217 -->
+
+Looking carefully is an active technique. For Looking at painting 008, first describe what is visible without interpretation: edges, overlaps, relative tones, scale and direction of marks. Then ask how those marks were made and how the support, medium and lighting affect what you see. Compare a detail with the whole painting and imagine walking around the object in a gallery. Slowing down for three minutes usually reveals passages that a first glance missed; write down two observations and one question to guide your next studio experiment.

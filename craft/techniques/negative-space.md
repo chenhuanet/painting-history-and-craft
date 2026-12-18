@@ -81,7 +81,11 @@ related:
   title: 罩染
 review_status: ai_pre_review
 updated: '2026-12-01'
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 负形是主体之间的空隙：手臂与身体之间、树与山之间、人与门框之间。画家若只看主体，负形就会碎；负形整齐，主体才有轮廓。

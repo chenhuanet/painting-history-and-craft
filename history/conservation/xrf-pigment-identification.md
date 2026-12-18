@@ -48,7 +48,10 @@ sources:
   title_en: Richard Newman, 'The Analysis of Pigments by X-ray Diffraction', Studies in Conservation, 1980s
 - title_zh: Koen Janssens et al., 'Macro-XRF Scanning of Paintings', Analytical Chemistry, 2010s
   title_en: Koen Janssens et al., 'Macro-XRF Scanning of Paintings', Analytical Chemistry, 2010s
+today_ref: pigment
 ---
+
+
 
 ## 中文
 

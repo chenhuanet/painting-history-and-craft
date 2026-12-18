@@ -13,7 +13,12 @@ works:
 - dragon-tiger-1250
 title_zh: 牧溪
 title_en: Fachang Muqi
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

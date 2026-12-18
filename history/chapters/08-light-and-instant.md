@@ -5,166 +5,196 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 光与瞬间：印象主义
-title_en: "Light and the Instant: Impressionism"
-dek_zh: >-
-  1874 年，三十个艺术家注册了一家公司，自己办展览。评论家骂他们“印象派”，他们把这个词接了过来。
-dek_en: >-
-  In 1874 thirty artists registered a company and mounted their own exhibition. A critic called them impressionists, and they kept the word.
+title_en: 'Light and the Instant: Impressionism'
+dek_zh: 1874 年，三十个艺术家注册了一家公司，自己办展览。评论家骂他们“印象派”，他们把这个词接了过来。
+dek_en: In 1874 thirty artists registered a company and mounted their own exhibition. A critic called them impressionists,
+  and they kept the word.
 years_zh: 1872–1897
 years_en: 1872–1897
 difficulty: 入门
 hero: monet-impression-sunrise-1872
 hero_caption_zh: 莫奈《印象·日出》，1872，布面油画，巴黎·马蒙丹莫奈美术馆。勒阿弗尔港的早晨：橙红的太阳偏在右上方，青灰的水面，雾里的吊车、桅杆和一条冒烟的船；前景一条小船，两个人。
-hero_caption_en: "Monet, Impression, Sunrise, 1872, oil on canvas, Musée Marmottan Monet, Paris. Morning at Le Havre: an orange-red sun at the upper right, blue-grey water, cranes, masts and a smoking steamer in the mist; a small boat with two figures in the foreground."
+hero_caption_en: 'Monet, Impression, Sunrise, 1872, oil on canvas, Musée Marmottan Monet, Paris. Morning at Le Havre: an orange-red
+  sun at the upper right, blue-grey water, cranes, masts and a smoking steamer in the mist; a small boat with two figures
+  in the foreground.'
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/08-light-and-instant.json
 figures:
-  - id: monet-impression-sunrise-1872
-    kind: record
-    record: monet-impression-sunrise-1872
-    caption_zh: 莫奈《印象·日出》，1872，布面油画，巴黎·马蒙丹莫奈美术馆。勒阿弗尔港的早晨：橙红的太阳偏在右上方，青灰的水面，雾里的吊车、桅杆和一条冒烟的船；前景一条小船，两个人。
-    caption_en: "Monet, Impression, Sunrise, 1872, oil on canvas, Musée Marmottan Monet, Paris. Morning at Le Havre: an orange-red sun at the upper right, blue-grey water, cranes, masts and a smoking steamer in the mist; a small boat with two figures in the foreground."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: monet-red-kerchief-1870
-    kind: record
-    record: monet-red-kerchief-1870
-    caption_zh: 莫奈《红围巾》，约 1868–1873，布面油画，99 × 79.8 厘米，克利夫兰艺术博物馆。下雪天，卡米耶站在阿让特伊家中的落地玻璃门外；红斗篷是画面里唯一饱和的颜色，中间的门框切过她的身体。
-    caption_en: "Monet, The Red Kerchief, c. 1868–73, oil on canvas, 99 × 79.8 cm, The Cleveland Museum of Art. On a snowy day Camille stands outside the French doors at Argenteuil; the red cape is the only saturated colour, and the central door frame cuts across her body."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: colour-contrast
-    kind: diagram
-    src: /assets/diagrams/colour-contrast.svg
-    caption_zh: 示意图：同一个灰方块，放在橙色上显得偏冷，放在蓝灰上显得偏暖；印象派把颜色并排放，让眼睛完成混合。
-    caption_en: "Diagram: the same grey square looks cooler on orange and warmer on blue-grey; the Impressionists set colours side by side and let the eye do the mixing."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: morisot-the-cradle-1872
-    kind: record
-    record: morisot-the-cradle-1872
-    caption_zh: 莫里索《摇篮》，1872，布面油画，56 × 46 厘米，巴黎·奥赛博物馆。埃德玛坐在摇篮边，手托下巴，看着睡着的女儿布兰奇；白纱用宽的斜笔触画出，纱的褶皱和颜料的厚度是同一件事。
-    caption_en: "Morisot, The Cradle, 1872, oil on canvas, 56 × 46 cm, Musée d'Orsay, Paris. Edma sits by the cradle, chin in hand, watching her sleeping daughter Blanche; the white veil is painted in broad diagonal strokes, so its folds and the thickness of the paint are the same thing."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: degas-dance-class-1874
-    kind: record
-    record: degas-dance-class-1874
-    caption_zh: 德加《舞蹈课》，1873–1876，布面油画，85 × 75 厘米，巴黎·奥赛博物馆。老师拄着长棍站在右边；中间一个系绿腰带的舞者张开手臂；前景的舞者背对我们整理衣服，画框切掉了钢琴的一半。
-    caption_en: "Degas, The Dance Class, 1873–76, oil on canvas, 85 × 75 cm, Musée d'Orsay, Paris. The master stands at the right leaning on a long cane; a dancer with a green sash opens her arms at the centre; in the foreground a dancer turns her back to adjust her dress, and the frame cuts the piano in half."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: crop-frame
-    kind: diagram
-    src: /assets/diagrams/crop-frame.svg
-    caption_zh: 示意图：学院构图把完整的人放在中间；德加把主体放在边上，让画框切下去，画外的房间因此继续存在。
-    caption_en: "Diagram: academic composition centres a complete figure; Degas puts the subject at the edge and lets the frame cut it, so the room beyond the frame keeps existing."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: renoir-bal-moulin-galette-1876
-    kind: record
-    record: renoir-bal-moulin-galette-1876
-    caption_zh: 雷诺阿《煎饼磨坊的舞会》，1876，布面油画，131 × 175 厘米，巴黎·奥赛博物馆。前景长椅上的人各自坐着，左边一对舞者在阳光里转圈；树叶把光筛成蓝白的斑，落在脸、肩和裙子上。
-    caption_en: "Renoir, Bal du moulin de la Galette, 1876, oil on canvas, 131 × 175 cm, Musée d'Orsay, Paris. Figures sit separately on the bench in the foreground while a couple dances in the sunlight at the left; leaves sieve the light into blue-white patches on faces, shoulders and dresses."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: pissarro-boulevard-montmartre-night-1897
-    kind: record
-    record: pissarro-boulevard-montmartre-night-1897
-    caption_zh: 毕沙罗《蒙马特大道·夜色》，1897，布面油画，53.3 × 64.8 厘米，伦敦·国家美术馆。从旅馆窗口俯看大道：电灯的冷白、橱窗的暖黄、湿路面的反光；这是他 1897 年十四张大道系列中唯一的一张夜景。
-    caption_en: "Pissarro, The Boulevard Montmartre at Night, 1897, oil on canvas, 53.3 × 64.8 cm, The National Gallery, London. Looking down from a hotel window: the cool white of electric lamps, the warm yellow of shop windows, reflections on the wet street; the only night scene among his fourteen boulevard views of 1897."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: series-time
-    kind: diagram
-    src: /assets/diagrams/series-time.svg
-    caption_zh: 示意图：莫奈的干草堆、鲁昂大教堂和毕沙罗的蒙马特大道，都是同一对象在不同小时、不同天气里的系列；系列不是复制，是把时间分开画。
-    caption_en: "Diagram: Monet's haystacks and Rouen Cathedral and Pissarro's Boulevard Montmartre are series of one motif in different hours and weather; a series is not a copy but time painted in separate pictures."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: trouillebert-elevated-railway-vincennes-1888
-    kind: record
-    record: trouillebert-elevated-railway-vincennes-1888
-    caption_zh: 特鲁耶贝尔《高架铁路的建造：万塞讷大道桥》，1888，布面油画，38.2 × 56 厘米，克利夫兰艺术博物馆。前景是泥地、木板和工棚，铁桥横跨画面；这是公共工程承包商埃德姆·皮奥委托的五张施工记录之一。
-    caption_en: "Trouillebert, Construction of an Elevated Railway: Bridge over the Cours de Vincennes, 1888, oil on canvas, 38.2 × 56 cm, The Cleveland Museum of Art. Dirt, planks and site sheds in the foreground, an iron bridge across the picture; one of five construction views commissioned by the public-works contractor Edme Piot."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: pissarro-rue-saint-lazare-1897
-    kind: record
-    record: pissarro-rue-saint-lazare-1897
-    caption_zh: 毕沙罗《巴黎圣拉扎尔街》，1897，石版画，图像 21 × 14.2 厘米，克利夫兰艺术博物馆。圣拉扎尔车站附近的街道：房子、马车、行人都是几笔带过，天空只有几道横线；下边还有艺术家的手写题字。
-    caption_en: "Pissarro, Rue Saint-Lazare, Paris, 1897, lithograph, image 21 × 14.2 cm, The Cleveland Museum of Art. The street near Saint-Lazare station: buildings, carriages and pedestrians in a few strokes, the sky in a few horizontal lines; the artist's handwritten inscription runs along the lower margin."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: whistler-charing-cross-bridge-1896
-    kind: record
-    record: whistler-charing-cross-bridge-1896
-    caption_zh: 惠斯勒《查令十字铁路桥》，1896，石版画，克利夫兰艺术博物馆。桥是泰晤士河上的一条深色横线，桥墩、船和岸树都只是几笔；大片空白是水，也是雾。
-    caption_en: "Whistler, Charing Cross Railway Bridge, 1896, lithograph, The Cleveland Museum of Art. The bridge is a dark horizontal band on the Thames; piers, boats and bank trees are only a few strokes; the large blank areas are water and fog."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: sargent-madame-x-1884
-    kind: record
-    record: sargent-madame-x-1884
-    caption_zh: 萨金特《X 夫人》，1883–1884，布面油画，208.6 × 109.9 厘米，纽约·大都会艺术博物馆。戈特罗侧身站立，右手撑在圆桌上，左手捏着黑缎裙；她不看观众，看画面的右边。原画中滑落的肩带后来被萨金特改了回来。
-    caption_en: "Sargent, Madame X, 1883–84, oil on canvas, 208.6 × 109.9 cm, The Metropolitan Museum of Art, New York. Gautreau stands in profile, her right hand on a round table, her left hand holding the black satin dress; she looks to the right, away from us. Sargent later repainted the slipped strap that had caused the scandal."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
+- id: monet-impression-sunrise-1872
+  kind: record
+  record: monet-impression-sunrise-1872
+  caption_zh: 莫奈《印象·日出》，1872，布面油画，巴黎·马蒙丹莫奈美术馆。勒阿弗尔港的早晨：橙红的太阳偏在右上方，青灰的水面，雾里的吊车、桅杆和一条冒烟的船；前景一条小船，两个人。
+  caption_en: 'Monet, Impression, Sunrise, 1872, oil on canvas, Musée Marmottan Monet, Paris. Morning at Le Havre: an orange-red
+    sun at the upper right, blue-grey water, cranes, masts and a smoking steamer in the mist; a small boat with two figures
+    in the foreground.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: monet-red-kerchief-1870
+  kind: record
+  record: monet-red-kerchief-1870
+  caption_zh: 莫奈《红围巾》，约 1868–1873，布面油画，99 × 79.8 厘米，克利夫兰艺术博物馆。下雪天，卡米耶站在阿让特伊家中的落地玻璃门外；红斗篷是画面里唯一饱和的颜色，中间的门框切过她的身体。
+  caption_en: Monet, The Red Kerchief, c. 1868–73, oil on canvas, 99 × 79.8 cm, The Cleveland Museum of Art. On a snowy day
+    Camille stands outside the French doors at Argenteuil; the red cape is the only saturated colour, and the central door
+    frame cuts across her body.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: colour-contrast
+  kind: diagram
+  src: /assets/diagrams/colour-contrast.svg
+  caption_zh: 示意图：同一个灰方块，放在橙色上显得偏冷，放在蓝灰上显得偏暖；印象派把颜色并排放，让眼睛完成混合。
+  caption_en: 'Diagram: the same grey square looks cooler on orange and warmer on blue-grey; the Impressionists set colours
+    side by side and let the eye do the mixing.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: morisot-the-cradle-1872
+  kind: record
+  record: morisot-the-cradle-1872
+  caption_zh: 莫里索《摇篮》，1872，布面油画，56 × 46 厘米，巴黎·奥赛博物馆。埃德玛坐在摇篮边，手托下巴，看着睡着的女儿布兰奇；白纱用宽的斜笔触画出，纱的褶皱和颜料的厚度是同一件事。
+  caption_en: Morisot, The Cradle, 1872, oil on canvas, 56 × 46 cm, Musée d'Orsay, Paris. Edma sits by the cradle, chin in
+    hand, watching her sleeping daughter Blanche; the white veil is painted in broad diagonal strokes, so its folds and the
+    thickness of the paint are the same thing.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: degas-dance-class-1874
+  kind: record
+  record: degas-dance-class-1874
+  caption_zh: 德加《舞蹈课》，1873–1876，布面油画，85 × 75 厘米，巴黎·奥赛博物馆。老师拄着长棍站在右边；中间一个系绿腰带的舞者张开手臂；前景的舞者背对我们整理衣服，画框切掉了钢琴的一半。
+  caption_en: Degas, The Dance Class, 1873–76, oil on canvas, 85 × 75 cm, Musée d'Orsay, Paris. The master stands at the right
+    leaning on a long cane; a dancer with a green sash opens her arms at the centre; in the foreground a dancer turns her
+    back to adjust her dress, and the frame cuts the piano in half.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: crop-frame
+  kind: diagram
+  src: /assets/diagrams/crop-frame.svg
+  caption_zh: 示意图：学院构图把完整的人放在中间；德加把主体放在边上，让画框切下去，画外的房间因此继续存在。
+  caption_en: 'Diagram: academic composition centres a complete figure; Degas puts the subject at the edge and lets the frame
+    cut it, so the room beyond the frame keeps existing.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: renoir-bal-moulin-galette-1876
+  kind: record
+  record: renoir-bal-moulin-galette-1876
+  caption_zh: 雷诺阿《煎饼磨坊的舞会》，1876，布面油画，131 × 175 厘米，巴黎·奥赛博物馆。前景长椅上的人各自坐着，左边一对舞者在阳光里转圈；树叶把光筛成蓝白的斑，落在脸、肩和裙子上。
+  caption_en: Renoir, Bal du moulin de la Galette, 1876, oil on canvas, 131 × 175 cm, Musée d'Orsay, Paris. Figures sit separately
+    on the bench in the foreground while a couple dances in the sunlight at the left; leaves sieve the light into blue-white
+    patches on faces, shoulders and dresses.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: pissarro-boulevard-montmartre-night-1897
+  kind: record
+  record: pissarro-boulevard-montmartre-night-1897
+  caption_zh: 毕沙罗《蒙马特大道·夜色》，1897，布面油画，53.3 × 64.8 厘米，伦敦·国家美术馆。从旅馆窗口俯看大道：电灯的冷白、橱窗的暖黄、湿路面的反光；这是他 1897 年十四张大道系列中唯一的一张夜景。
+  caption_en: 'Pissarro, The Boulevard Montmartre at Night, 1897, oil on canvas, 53.3 × 64.8 cm, The National Gallery, London.
+    Looking down from a hotel window: the cool white of electric lamps, the warm yellow of shop windows, reflections on the
+    wet street; the only night scene among his fourteen boulevard views of 1897.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: series-time
+  kind: diagram
+  src: /assets/diagrams/series-time.svg
+  caption_zh: 示意图：莫奈的干草堆、鲁昂大教堂和毕沙罗的蒙马特大道，都是同一对象在不同小时、不同天气里的系列；系列不是复制，是把时间分开画。
+  caption_en: 'Diagram: Monet''s haystacks and Rouen Cathedral and Pissarro''s Boulevard Montmartre are series of one motif
+    in different hours and weather; a series is not a copy but time painted in separate pictures.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: trouillebert-elevated-railway-vincennes-1888
+  kind: record
+  record: trouillebert-elevated-railway-vincennes-1888
+  caption_zh: 特鲁耶贝尔《高架铁路的建造：万塞讷大道桥》，1888，布面油画，38.2 × 56 厘米，克利夫兰艺术博物馆。前景是泥地、木板和工棚，铁桥横跨画面；这是公共工程承包商埃德姆·皮奥委托的五张施工记录之一。
+  caption_en: 'Trouillebert, Construction of an Elevated Railway: Bridge over the Cours de Vincennes, 1888, oil on canvas,
+    38.2 × 56 cm, The Cleveland Museum of Art. Dirt, planks and site sheds in the foreground, an iron bridge across the picture;
+    one of five construction views commissioned by the public-works contractor Edme Piot.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: pissarro-rue-saint-lazare-1897
+  kind: record
+  record: pissarro-rue-saint-lazare-1897
+  caption_zh: 毕沙罗《巴黎圣拉扎尔街》，1897，石版画，图像 21 × 14.2 厘米，克利夫兰艺术博物馆。圣拉扎尔车站附近的街道：房子、马车、行人都是几笔带过，天空只有几道横线；下边还有艺术家的手写题字。
+  caption_en: 'Pissarro, Rue Saint-Lazare, Paris, 1897, lithograph, image 21 × 14.2 cm, The Cleveland Museum of Art. The street
+    near Saint-Lazare station: buildings, carriages and pedestrians in a few strokes, the sky in a few horizontal lines; the
+    artist''s handwritten inscription runs along the lower margin.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: whistler-charing-cross-bridge-1896
+  kind: record
+  record: whistler-charing-cross-bridge-1896
+  caption_zh: 惠斯勒《查令十字铁路桥》，1896，石版画，克利夫兰艺术博物馆。桥是泰晤士河上的一条深色横线，桥墩、船和岸树都只是几笔；大片空白是水，也是雾。
+  caption_en: Whistler, Charing Cross Railway Bridge, 1896, lithograph, The Cleveland Museum of Art. The bridge is a dark
+    horizontal band on the Thames; piers, boats and bank trees are only a few strokes; the large blank areas are water and
+    fog.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: sargent-madame-x-1884
+  kind: record
+  record: sargent-madame-x-1884
+  caption_zh: 萨金特《X 夫人》，1883–1884，布面油画，208.6 × 109.9 厘米，纽约·大都会艺术博物馆。戈特罗侧身站立，右手撑在圆桌上，左手捏着黑缎裙；她不看观众，看画面的右边。原画中滑落的肩带后来被萨金特改了回来。
+  caption_en: Sargent, Madame X, 1883–84, oil on canvas, 208.6 × 109.9 cm, The Metropolitan Museum of Art, New York. Gautreau
+    stands in profile, her right hand on a round table, her left hand holding the black satin dress; she looks to the right,
+    away from us. Sargent later repainted the slipped strap that had caused the scandal.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
 key_facts:
-  - zh: 1874 年的“印象派”不是一份宣言，是一家合作社和一句骂人的话；画家们把骂人的词接了过来。
-    en: "The impressionists of 1874 were not a manifesto but a cooperative and an insult; the painters took the insult and kept it."
-  - zh: 印象派改的不是“画什么”，是“画到哪里算完成”：笔触、未上光的表面、被画框切断的人，都可以是完成。
-    en: "Impressionism did not change what was painted so much as where a picture ended: visible brushwork, an unvarnished surface and a figure cut by the frame could all be finished."
-  - zh: 系列把时间变成主题：同一座教堂、同一片干草堆、同一条大道，在不同小时是不同的画。
-    en: "The series turned time into the subject: the same cathedral, the same haystacks, the same boulevard are different pictures at different hours."
-  - zh: 印象派的胜利也是市场的胜利：独立展览、画商、版画和纽约，让画家不再只等沙龙评审。
-    en: "The impressionist victory was also a market victory: independent exhibitions, dealers, prints and New York let painters stop waiting for the Salon jury."
+- zh: 1874 年的“印象派”不是一份宣言，是一家合作社和一句骂人的话；画家们把骂人的词接了过来。
+  en: The impressionists of 1874 were not a manifesto but a cooperative and an insult; the painters took the insult and kept
+    it.
+- zh: 印象派改的不是“画什么”，是“画到哪里算完成”：笔触、未上光的表面、被画框切断的人，都可以是完成。
+  en: 'Impressionism did not change what was painted so much as where a picture ended: visible brushwork, an unvarnished surface
+    and a figure cut by the frame could all be finished.'
+- zh: 系列把时间变成主题：同一座教堂、同一片干草堆、同一条大道，在不同小时是不同的画。
+  en: 'The series turned time into the subject: the same cathedral, the same haystacks, the same boulevard are different pictures
+    at different hours.'
+- zh: 印象派的胜利也是市场的胜利：独立展览、画商、版画和纽约，让画家不再只等沙龙评审。
+  en: 'The impressionist victory was also a market victory: independent exhibitions, dealers, prints and New York let painters
+    stop waiting for the Salon jury.'
 sources:
-  - title: "National Gallery of Art · Paris 1874: The Impressionist Moment"
-    url: https://www.nga.gov/exhibitions/paris-1874
-  - title: "National Gallery of Art · 1874: The Birth of Impressionism"
-    url: https://www.nga.gov/stories/articles/1874-birth-impressionism
-  - title: "Musée Marmottan Monet · Claude Monet, Impression, soleil levant"
-    url: https://www.marmottan.fr/notice/4014/
-  - title: "The Cleveland Museum of Art · Monet, The Red Kerchief"
-    url: https://www.clevelandart.org/art/1958.39
-  - title: "Panorama de l'art · Berthe Morisot, Le Berceau"
-    url: https://panoramadelart.com/analyse/le-berceau
-  - title: "The Metropolitan Museum of Art · Degas, The Dance Class"
-    url: https://www.metmuseum.org/art/collection/search/438817
-  - title: "The National Gallery · Pissarro, The Boulevard Montmartre at Night"
-    url: https://www.nationalgallery.org.uk/paintings/camille-pissarro-the-boulevard-montmartre-at-night
-  - title: "The Metropolitan Museum of Art · Sargent, Madame X"
-    url: https://www.metmuseum.org/art/collection/search/12127
+- title: 'National Gallery of Art · Paris 1874: The Impressionist Moment'
+  url: https://www.nga.gov/exhibitions/paris-1874
+- title: 'National Gallery of Art · 1874: The Birth of Impressionism'
+  url: https://www.nga.gov/stories/articles/1874-birth-impressionism
+- title: Musée Marmottan Monet · Claude Monet, Impression, soleil levant
+  url: https://www.marmottan.fr/notice/4014/
+- title: The Cleveland Museum of Art · Monet, The Red Kerchief
+  url: https://www.clevelandart.org/art/1958.39
+- title: Panorama de l'art · Berthe Morisot, Le Berceau
+  url: https://panoramadelart.com/analyse/le-berceau
+- title: The Metropolitan Museum of Art · Degas, The Dance Class
+  url: https://www.metmuseum.org/art/collection/search/438817
+- title: The National Gallery · Pissarro, The Boulevard Montmartre at Night
+  url: https://www.nationalgallery.org.uk/paintings/camille-pissarro-the-boulevard-montmartre-at-night
+- title: The Metropolitan Museum of Art · Sargent, Madame X
+  url: https://www.metmuseum.org/art/collection/search/12127
 related:
-  - type: movements
-    id: impressionism
-    title: 印象派
-  - type: movements
-    id: realism
-    title: 现实主义
-  - type: movements
-    id: post-impressionism
-    title: 后印象派
-  - type: artists
-    id: monet
-    title: 莫奈
-  - type: artists
-    id: pissarro
-    title: 毕沙罗
-  - type: artists
-    id: manet
-    title: 马奈
-  - type: artists
-    id: whistler
-    title: 惠斯勒
-  - type: periods
-    id: 1800-1880
-    title: 1800–1880
+- type: movements
+  id: impressionism
+  title: 印象派
+- type: movements
+  id: realism
+  title: 现实主义
+- type: movements
+  id: post-impressionism
+  title: 后印象派
+- type: artists
+  id: monet
+  title: 莫奈
+- type: artists
+  id: pissarro
+  title: 毕沙罗
+- type: artists
+  id: manet
+  title: 马奈
+- type: artists
+  id: whistler
+  title: 惠斯勒
+- type: periods
+  id: 1800-1880
+  title: 1800–1880
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

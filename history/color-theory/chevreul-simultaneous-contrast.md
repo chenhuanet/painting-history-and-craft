@@ -46,7 +46,10 @@ sources:
   title_en: Paul Signac, D'Eugène Delacroix au néo-impressionnisme, 1899
 - title_zh: Josef Albers, Interaction of Color, 1963
   title_en: Josef Albers, Interaction of Color, 1963
+today_ref: simultaneous-contrast
 ---
+
+
 
 ## 中文
 

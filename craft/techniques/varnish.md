@@ -81,7 +81,11 @@ related:
   title: 罩染
 review_status: ai_pre_review
 updated: '2026-12-01'
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 罩光不是简单的保护膜。它会改变颜色的折射，让暗部更深、亮部更暖；也会随时间变黄、变脆，成为老画颜色判断中最麻烦的变量。

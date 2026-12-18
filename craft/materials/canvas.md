@@ -4,7 +4,14 @@ collection: materials
 site: paint
 title_zh: 画布
 title_en: Canvas
+sources:
+- title: The Artist's Handbook of Materials and Techniques, Ralph Mayer, 5th ed., 1991
+- title: The National Gallery, London, technical guides and pigment records
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 ## 中文
 
 **摘要**

@@ -18,7 +18,11 @@ artists:
 hero: zhang-zeduan-qingming-scroll-1100
 title_zh: 卷轴装裱
 title_en: Scroll Mounting
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **摘要**

@@ -5,7 +5,12 @@ source_module: paint-history/trails.py
 hero: chardin-the-ray-1728
 title_zh: 日常
 title_en: The everyday
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The National Gallery, London, subject and technique guides
 ---
+
+
 
 ## 中文
 

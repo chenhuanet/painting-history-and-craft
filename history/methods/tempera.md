@@ -47,7 +47,10 @@ sources:
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1936
 - title_zh: 'National Gallery, The Art of the Icon: Russian Icons, 2010s'
   title_en: 'National Gallery, The Art of the Icon: Russian Icons, 2010s'
+today_ref: egg-tempera
 ---
+
+
 
 ## 中文
 

@@ -4,7 +4,14 @@ collection: dialogues
 source_module: paint-history/dialogues.py
 title_zh: 线与信仰：顾恺之与乔托
 title_en: 'Line and Faith: Gu Kaizhi and Giotto'
+sources:
+- title: The National Gallery, London, artist and technique guides
+- title: The Oxford Companion to Western Art, 2001
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 

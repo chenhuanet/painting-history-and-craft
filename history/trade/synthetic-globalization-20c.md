@@ -51,7 +51,10 @@ sources:
   title_en: Nicholas Eastaugh et al., Pigment Compendium, 2008
 - title_zh: Anthony S. Travis, The Rainbowmakers, 1993
   title_en: Anthony S. Travis, The Rainbowmakers, 1993
+today_ref: acrylic
 ---
+
+
 
 ## 中文
 

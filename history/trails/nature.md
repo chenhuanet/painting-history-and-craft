@@ -5,7 +5,12 @@ source_module: paint-history/trails.py
 hero: friedrich-wanderer-1818
 title_zh: 自然
 title_en: Nature
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The National Gallery, London, subject and technique guides
 ---
+
+
 
 ## 中文
 

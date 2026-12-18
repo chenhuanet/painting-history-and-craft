@@ -12,7 +12,12 @@ works:
 - botticelli-birth-of-venus-1485
 title_zh: 桑德罗·波提切利
 title_en: Sandro Botticelli
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

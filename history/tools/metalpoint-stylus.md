@@ -36,7 +36,10 @@ sources:
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
 - title_zh: National Gallery of Art, Metalpoint drawing technique materials
   title_en: National Gallery of Art, metalpoint drawing technique
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

@@ -16,7 +16,11 @@ artists:
 hero: leonardo-last-supper-1495
 title_zh: 线性透视
 title_en: Linear perspective
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **摘要**

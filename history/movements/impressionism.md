@@ -6,155 +6,182 @@ site: paint
 tier: A
 title_zh: 印象主义
 title_en: Impressionism
-dek_zh: >-
-  印象主义不是一种统一的画法，而是一份临时合同：一群人同意不再等沙龙评审，然后把各自的眼睛用到极限。这一页讲怎么认出它、它到底改了什么，以及哪些流行说法靠不住。
-dek_en: >-
-  Impressionism was less a style than a temporary contract: a group agreed to stop waiting for the Salon jury, then each painter pushed his or her own eye to the limit. This page is about how to recognise it, what it actually changed, and which popular claims do not hold.
+dek_zh: 印象主义不是一种统一的画法，而是一份临时合同：一群人同意不再等沙龙评审，然后把各自的眼睛用到极限。这一页讲怎么认出它、它到底改了什么，以及哪些流行说法靠不住。
+dek_en: 'Impressionism was less a style than a temporary contract: a group agreed to stop waiting for the Salon jury, then
+  each painter pushed his or her own eye to the limit. This page is about how to recognise it, what it actually changed, and
+  which popular claims do not hold.'
 years_zh: 1874–1886
 years_en: 1874–1886
 difficulty: 入门
 hero: monet-impression-sunrise-1872
 hero_caption_zh: 克劳德·莫奈《印象·日出》，1872，布面油画，48 × 63 厘米，巴黎·马蒙丹莫奈美术馆。勒阿弗尔港的早晨，橘红的太阳偏在右上方，青灰的水面上有一串断开的橙色倒影；雾里有吊车、桅杆和一条冒烟的船。
-hero_caption_en: "Claude Monet, Impression, Sunrise, 1872, oil on canvas, 48 × 63 cm, Musée Marmottan Monet, Paris. Morning at Le Havre: an orange-red sun at the upper right, a broken line of orange reflection on blue-grey water, cranes, masts and a smoking steamer in the mist."
+hero_caption_en: 'Claude Monet, Impression, Sunrise, 1872, oil on canvas, 48 × 63 cm, Musée Marmottan Monet, Paris. Morning
+  at Le Havre: an orange-red sun at the upper right, a broken line of orange reflection on blue-grey water, cranes, masts
+  and a smoking steamer in the mist.'
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/impressionism.json
 figures:
-  - id: monet-impression-sunrise-1872
-    kind: record
-    record: monet-impression-sunrise-1872
-    caption_zh: 莫奈《印象·日出》，1872，布面油画，48 × 63 厘米，巴黎·马蒙丹莫奈美术馆。太阳的明度并不比天空高，它跳出来靠的是色相与饱和度；退后一步太阳就亮了，走近只是一块橙色。
-    caption_en: "Monet, Impression, Sunrise, 1872, oil on canvas, 48 × 63 cm, Musée Marmottan Monet, Paris. The sun is not brighter than the sky; it jumps out through hue and saturation. Step back and it glows, step close and it is a patch of orange."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: monet-gare-saint-lazare-1877
-    kind: record
-    record: monet-gare-saint-lazare-1877
-    caption_zh: 莫奈《诺曼底列车进站，圣拉扎尔车站》，1877，布面油画，60.3 × 80.2 厘米，芝加哥艺术博物馆。玻璃顶棚下的站台，蒸汽从机车侧面喷出，把人和铁架一起吞掉一半；蓝灰的烟里露出几块橙黄的光。
-    caption_en: "Monet, Arrival of the Normandy Train, Gare Saint-Lazare, 1877, oil on canvas, 60.3 × 80.2 cm, Art Institute of Chicago. A platform under a glass roof, steam bursting from the locomotive and half-swallowing people and ironwork, a few patches of orange light in the blue-grey smoke."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: caillebotte-paris-rainy-day-1877
-    kind: record
-    record: caillebotte-paris-rainy-day-1877
-    caption_zh: 卡耶博特《巴黎街道；雨天》，1877，布面油画，212.2 × 276.2 厘米，芝加哥艺术博物馆。石板路泛着湿光，都柏林广场的六条街在背景交汇；前景一对男女被画框切掉半个身子，最清楚的是石头，最不清楚的是脸。
-    caption_en: "Caillebotte, Paris Street; Rainy Day, 1877, oil on canvas, 212.2 × 276.2 cm, Art Institute of Chicago. Wet paving stones shine, six streets meet at the Place de Dublin behind, and a couple in the foreground is cut in half by the frame; the stone is sharpest, the faces least sharp."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: colour-contrast
-    kind: diagram
-    src: /assets/diagrams/colour-contrast.svg
-    caption_zh: 示意图：同一个灰方块，放在橙色上显得偏冷，放在蓝灰上显得偏暖；印象派把冷暖并排放，让眼睛完成混合。
-    caption_en: "Diagram: the same grey square looks cooler on orange and warmer on blue-grey; the Impressionists set warm and cool side by side and let the eye mix them."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: morisot-the-cradle-1872
-    kind: record
-    record: morisot-the-cradle-1872
-    caption_zh: 莫里索《摇篮》，1872，布面油画，56 × 46 厘米，巴黎·奥赛博物馆。埃德玛坐在摇篮边，手托下巴看着睡着的女儿布兰奇；白纱用宽的斜笔触画出，纱的褶皱和颜料的厚度是同一件事。
-    caption_en: "Morisot, The Cradle, 1872, oil on canvas, 56 × 46 cm, Musée d'Orsay, Paris. Edma sits by the cradle, chin in hand, watching her sleeping daughter Blanche; the white veil is painted in broad diagonal strokes, so its folds and the thickness of the paint are the same thing."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: degas-dance-class-1874
-    kind: record
-    record: degas-dance-class-1874
-    caption_zh: 德加《舞蹈课》，1873–1876，布面油画，85 × 75 厘米，巴黎·奥赛博物馆。老师拄着长棍站在右边，中间一个系绿腰带的舞者张开手臂；前景的舞者背对我们整理衣服，画框切掉了钢琴的一半。
-    caption_en: "Degas, The Dance Class, 1873–76, oil on canvas, 85 × 75 cm, Musée d'Orsay, Paris. The master leans on a long cane at the right, a dancer with a green sash opens her arms at the centre, and a dancer in the foreground turns her back to adjust her dress; the frame cuts the piano in half."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: renoir-bal-moulin-galette-1876
-    kind: record
-    record: renoir-bal-moulin-galette-1876
-    caption_zh: 雷诺阿《煎饼磨坊的舞会》，1876，布面油画，131 × 175 厘米，巴黎·奥赛博物馆。树叶把光筛成蓝白的斑，落在脸、肩和裙子上；前景长椅上的人各自坐着，左边一对舞者在阳光里转圈。
-    caption_en: "Renoir, Bal du moulin de la Galette, 1876, oil on canvas, 131 × 175 cm, Musée d'Orsay, Paris. Leaves sieve the light into blue-white patches on faces, shoulders and dresses; figures sit apart on the bench in the foreground while a couple dances in the sun at the left."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: pissarro-boulevard-montmartre-night-1897
-    kind: record
-    record: pissarro-boulevard-montmartre-night-1897
-    caption_zh: 毕沙罗《蒙马特大道·夜色》，1897，布面油画，53.3 × 64.8 厘米，伦敦·国家美术馆。从旅馆窗口俯看大道：电灯的冷白、橱窗的暖黄、湿路面的反光；这是 1897 年十四张大道系列中唯一一张夜景。
-    caption_en: "Pissarro, The Boulevard Montmartre at Night, 1897, oil on canvas, 53.3 × 64.8 cm, The National Gallery, London. Looking down from a hotel window: cold white electric lamps, warm yellow shop windows, reflections on wet stone; the only night scene among his fourteen boulevard views of 1897."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: monet-rouen-cathedral-1894
-    kind: record
-    record: monet-rouen-cathedral-1894
-    caption_zh: 莫奈《鲁昂大教堂，西立面，阳光》，1894，布面油画，100.1 × 65.8 厘米，华盛顿·美国国家美术馆。立面几乎填满画面，石头的凹槽用蓝、粉、奶油白的小笔触堆出；签名和年份在下缘。
-    caption_en: "Monet, Rouen Cathedral, West Façade, Sunlight, 1894, oil on canvas, 100.1 × 65.8 cm, National Gallery of Art, Washington. The façade fills almost the whole canvas, its hollows built from small touches of blue, pink and cream; the signature and date sit along the lower edge."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: series-time
-    kind: diagram
-    src: /assets/diagrams/series-time.svg
-    caption_zh: 示意图：干草堆、鲁昂大教堂、蒙马特大道——同一对象在不同小时、不同天气里被分成许多张画；系列不是复制，是把时间切开来看。
-    caption_en: "Diagram: haystacks, Rouen Cathedral, Boulevard Montmartre — one motif split into many pictures at different hours and weather; a series is not repetition but time cut into slices."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: monet-water-lilies-1906
-    kind: record
-    record: monet-water-lilies-1906
-    caption_zh: 莫奈《睡莲》，1906，布面油画，89.9 × 94.1 厘米，芝加哥艺术博物馆。没有岸，也没有地平线；水面填满画布，天光落在水里而不是水面上。
-    caption_en: "Monet, Water Lilies, 1906, oil on canvas, 89.9 × 94.1 cm, Art Institute of Chicago. No bank, no horizon; water fills the canvas, and sky light sits in the water rather than on it."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
+- id: monet-impression-sunrise-1872
+  kind: record
+  record: monet-impression-sunrise-1872
+  caption_zh: 莫奈《印象·日出》，1872，布面油画，48 × 63 厘米，巴黎·马蒙丹莫奈美术馆。太阳的明度并不比天空高，它跳出来靠的是色相与饱和度；退后一步太阳就亮了，走近只是一块橙色。
+  caption_en: Monet, Impression, Sunrise, 1872, oil on canvas, 48 × 63 cm, Musée Marmottan Monet, Paris. The sun is not brighter
+    than the sky; it jumps out through hue and saturation. Step back and it glows, step close and it is a patch of orange.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: monet-gare-saint-lazare-1877
+  kind: record
+  record: monet-gare-saint-lazare-1877
+  caption_zh: 莫奈《诺曼底列车进站，圣拉扎尔车站》，1877，布面油画，60.3 × 80.2 厘米，芝加哥艺术博物馆。玻璃顶棚下的站台，蒸汽从机车侧面喷出，把人和铁架一起吞掉一半；蓝灰的烟里露出几块橙黄的光。
+  caption_en: Monet, Arrival of the Normandy Train, Gare Saint-Lazare, 1877, oil on canvas, 60.3 × 80.2 cm, Art Institute
+    of Chicago. A platform under a glass roof, steam bursting from the locomotive and half-swallowing people and ironwork,
+    a few patches of orange light in the blue-grey smoke.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: caillebotte-paris-rainy-day-1877
+  kind: record
+  record: caillebotte-paris-rainy-day-1877
+  caption_zh: 卡耶博特《巴黎街道；雨天》，1877，布面油画，212.2 × 276.2 厘米，芝加哥艺术博物馆。石板路泛着湿光，都柏林广场的六条街在背景交汇；前景一对男女被画框切掉半个身子，最清楚的是石头，最不清楚的是脸。
+  caption_en: Caillebotte, Paris Street; Rainy Day, 1877, oil on canvas, 212.2 × 276.2 cm, Art Institute of Chicago. Wet paving
+    stones shine, six streets meet at the Place de Dublin behind, and a couple in the foreground is cut in half by the frame;
+    the stone is sharpest, the faces least sharp.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: colour-contrast
+  kind: diagram
+  src: /assets/diagrams/colour-contrast.svg
+  caption_zh: 示意图：同一个灰方块，放在橙色上显得偏冷，放在蓝灰上显得偏暖；印象派把冷暖并排放，让眼睛完成混合。
+  caption_en: 'Diagram: the same grey square looks cooler on orange and warmer on blue-grey; the Impressionists set warm and
+    cool side by side and let the eye mix them.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: morisot-the-cradle-1872
+  kind: record
+  record: morisot-the-cradle-1872
+  caption_zh: 莫里索《摇篮》，1872，布面油画，56 × 46 厘米，巴黎·奥赛博物馆。埃德玛坐在摇篮边，手托下巴看着睡着的女儿布兰奇；白纱用宽的斜笔触画出，纱的褶皱和颜料的厚度是同一件事。
+  caption_en: Morisot, The Cradle, 1872, oil on canvas, 56 × 46 cm, Musée d'Orsay, Paris. Edma sits by the cradle, chin in
+    hand, watching her sleeping daughter Blanche; the white veil is painted in broad diagonal strokes, so its folds and the
+    thickness of the paint are the same thing.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: degas-dance-class-1874
+  kind: record
+  record: degas-dance-class-1874
+  caption_zh: 德加《舞蹈课》，1873–1876，布面油画，85 × 75 厘米，巴黎·奥赛博物馆。老师拄着长棍站在右边，中间一个系绿腰带的舞者张开手臂；前景的舞者背对我们整理衣服，画框切掉了钢琴的一半。
+  caption_en: Degas, The Dance Class, 1873–76, oil on canvas, 85 × 75 cm, Musée d'Orsay, Paris. The master leans on a long
+    cane at the right, a dancer with a green sash opens her arms at the centre, and a dancer in the foreground turns her back
+    to adjust her dress; the frame cuts the piano in half.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: renoir-bal-moulin-galette-1876
+  kind: record
+  record: renoir-bal-moulin-galette-1876
+  caption_zh: 雷诺阿《煎饼磨坊的舞会》，1876，布面油画，131 × 175 厘米，巴黎·奥赛博物馆。树叶把光筛成蓝白的斑，落在脸、肩和裙子上；前景长椅上的人各自坐着，左边一对舞者在阳光里转圈。
+  caption_en: Renoir, Bal du moulin de la Galette, 1876, oil on canvas, 131 × 175 cm, Musée d'Orsay, Paris. Leaves sieve the
+    light into blue-white patches on faces, shoulders and dresses; figures sit apart on the bench in the foreground while
+    a couple dances in the sun at the left.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: pissarro-boulevard-montmartre-night-1897
+  kind: record
+  record: pissarro-boulevard-montmartre-night-1897
+  caption_zh: 毕沙罗《蒙马特大道·夜色》，1897，布面油画，53.3 × 64.8 厘米，伦敦·国家美术馆。从旅馆窗口俯看大道：电灯的冷白、橱窗的暖黄、湿路面的反光；这是 1897 年十四张大道系列中唯一一张夜景。
+  caption_en: 'Pissarro, The Boulevard Montmartre at Night, 1897, oil on canvas, 53.3 × 64.8 cm, The National Gallery, London.
+    Looking down from a hotel window: cold white electric lamps, warm yellow shop windows, reflections on wet stone; the only
+    night scene among his fourteen boulevard views of 1897.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: monet-rouen-cathedral-1894
+  kind: record
+  record: monet-rouen-cathedral-1894
+  caption_zh: 莫奈《鲁昂大教堂，西立面，阳光》，1894，布面油画，100.1 × 65.8 厘米，华盛顿·美国国家美术馆。立面几乎填满画面，石头的凹槽用蓝、粉、奶油白的小笔触堆出；签名和年份在下缘。
+  caption_en: Monet, Rouen Cathedral, West Façade, Sunlight, 1894, oil on canvas, 100.1 × 65.8 cm, National Gallery of Art,
+    Washington. The façade fills almost the whole canvas, its hollows built from small touches of blue, pink and cream; the
+    signature and date sit along the lower edge.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: series-time
+  kind: diagram
+  src: /assets/diagrams/series-time.svg
+  caption_zh: 示意图：干草堆、鲁昂大教堂、蒙马特大道——同一对象在不同小时、不同天气里被分成许多张画；系列不是复制，是把时间切开来看。
+  caption_en: 'Diagram: haystacks, Rouen Cathedral, Boulevard Montmartre — one motif split into many pictures at different
+    hours and weather; a series is not repetition but time cut into slices.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: monet-water-lilies-1906
+  kind: record
+  record: monet-water-lilies-1906
+  caption_zh: 莫奈《睡莲》，1906，布面油画，89.9 × 94.1 厘米，芝加哥艺术博物馆。没有岸，也没有地平线；水面填满画布，天光落在水里而不是水面上。
+  caption_en: Monet, Water Lilies, 1906, oil on canvas, 89.9 × 94.1 cm, Art Institute of Chicago. No bank, no horizon; water
+    fills the canvas, and sky light sits in the water rather than on it.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
 key_facts:
-  - zh: 印象派在 1874–1886 年间办了八次独立展览；参加者每次不同，毕沙罗是唯一八次都参加的人。
-    en: "The Impressionists held eight independent exhibitions between 1874 and 1886; the participants changed each time, and Pissarro was the only artist in all eight."
-  - zh: 印象派没有宣言。它是一份关于展览、销售和评审的临时协议，不是一份风格纲领。
-    en: "Impressionism had no manifesto. It was a temporary agreement about exhibitions, sales and juries, not a programme of style."
-  - zh: “印象派画得很快”只说对了一半：单次写生时间短，但许多画在画室里反复修改，系列作品跨月甚至跨年。
-    en: "The claim that Impressionists painted fast is only half true: a sitting was short, but many canvases were reworked in the studio, and series stretched over months or years."
-  - zh: 印象派真正的共同点是把“完成”的标准从题材与素描转到光色关系与观看现场。
-    en: "What the Impressionists truly shared was a shift in the standard of finish, from subject and drawing to colour relations and the act of looking."
-  - zh: 摄影与日本版画提供了裁切与平面化的词汇，但把印象派的出现全部归因于它们，证据不足。
-    en: "Photography and Japanese prints supplied a vocabulary of cropping and flatness, but explaining Impressionism entirely through them outruns the evidence."
+- zh: 印象派在 1874–1886 年间办了八次独立展览；参加者每次不同，毕沙罗是唯一八次都参加的人。
+  en: The Impressionists held eight independent exhibitions between 1874 and 1886; the participants changed each time, and
+    Pissarro was the only artist in all eight.
+- zh: 印象派没有宣言。它是一份关于展览、销售和评审的临时协议，不是一份风格纲领。
+  en: Impressionism had no manifesto. It was a temporary agreement about exhibitions, sales and juries, not a programme of
+    style.
+- zh: “印象派画得很快”只说对了一半：单次写生时间短，但许多画在画室里反复修改，系列作品跨月甚至跨年。
+  en: 'The claim that Impressionists painted fast is only half true: a sitting was short, but many canvases were reworked
+    in the studio, and series stretched over months or years.'
+- zh: 印象派真正的共同点是把“完成”的标准从题材与素描转到光色关系与观看现场。
+  en: What the Impressionists truly shared was a shift in the standard of finish, from subject and drawing to colour relations
+    and the act of looking.
+- zh: 摄影与日本版画提供了裁切与平面化的词汇，但把印象派的出现全部归因于它们，证据不足。
+  en: Photography and Japanese prints supplied a vocabulary of cropping and flatness, but explaining Impressionism entirely
+    through them outruns the evidence.
 sources:
-  - title: "National Gallery of Art · Paris 1874: The Impressionist Moment"
-    url: https://www.nga.gov/exhibitions/paris-1874
-  - title: "Musée Marmottan Monet · Claude Monet, Impression, soleil levant"
-    url: https://www.marmottan.fr/notice/4014/
-  - title: "Art Institute of Chicago · Gustave Caillebotte, Paris Street; Rainy Day"
-    url: https://www.artic.edu/artworks/20684
-  - title: "National Gallery of Art · Claude Monet, Rouen Cathedral, West Façade, Sunlight"
-    url: https://www.nga.gov/collection/art-object-page.46654.html
-  - title: "Art Institute of Chicago · Claude Monet, Arrival of the Normandy Train"
-    url: https://www.artic.edu/artworks/16571
-  - title: "The Metropolitan Museum of Art · Heilbrunn Timeline: Impressionism"
-    url: https://www.metmuseum.org/toah/hd/imml/hd_imml.htm
+- title: 'National Gallery of Art · Paris 1874: The Impressionist Moment'
+  url: https://www.nga.gov/exhibitions/paris-1874
+- title: Musée Marmottan Monet · Claude Monet, Impression, soleil levant
+  url: https://www.marmottan.fr/notice/4014/
+- title: Art Institute of Chicago · Gustave Caillebotte, Paris Street; Rainy Day
+  url: https://www.artic.edu/artworks/20684
+- title: National Gallery of Art · Claude Monet, Rouen Cathedral, West Façade, Sunlight
+  url: https://www.nga.gov/collection/art-object-page.46654.html
+- title: Art Institute of Chicago · Claude Monet, Arrival of the Normandy Train
+  url: https://www.artic.edu/artworks/16571
+- title: 'The Metropolitan Museum of Art · Heilbrunn Timeline: Impressionism'
+  url: https://www.metmuseum.org/toah/hd/imml/hd_imml.htm
 related:
-  - type: movements
-    id: realism
-    title: 现实主义
-  - type: movements
-    id: post-impressionism
-    title: 后印象主义
-  - type: movements
-    id: ukiyo-e
-    title: 浮世绘
-  - type: artists
-    id: monet
-    title: 莫奈
-  - type: artists
-    id: pissarro
-    title: 毕沙罗
-  - type: artists
-    id: manet
-    title: 马奈
-  - type: artists
-    id: cezanne
-    title: 塞尚
-  - type: periods
-    id: 1800-1880
-    title: 1800–1880
-  - type: chapters
-    id: 08-light-and-instant
-    title: 光与瞬间：印象主义
-  - type: chapters
-    id: 07-seeing-ordinary
-    title: 看见日常：现实主义
+- type: movements
+  id: realism
+  title: 现实主义
+- type: movements
+  id: post-impressionism
+  title: 后印象主义
+- type: movements
+  id: ukiyo-e
+  title: 浮世绘
+- type: artists
+  id: monet
+  title: 莫奈
+- type: artists
+  id: pissarro
+  title: 毕沙罗
+- type: artists
+  id: manet
+  title: 马奈
+- type: artists
+  id: cezanne
+  title: 塞尚
+- type: periods
+  id: 1800-1880
+  title: 1800–1880
+- type: chapters
+  id: 08-light-and-instant
+  title: 光与瞬间：印象主义
+- type: chapters
+  id: 07-seeing-ordinary
+  title: 看见日常：现实主义
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

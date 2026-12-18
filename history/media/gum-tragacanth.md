@@ -35,7 +35,10 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 - title_zh: Mayer, Ralph, The Artist's Handbook of Materials and Techniques, 1991
   title_en: Ralph Mayer, The Artist's Handbook of Materials and Techniques, 1991
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

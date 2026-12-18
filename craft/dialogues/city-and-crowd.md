@@ -4,7 +4,14 @@ collection: dialogues
 source_module: paint-history/dialogues.py
 title_zh: 城市与人群：张择端与勃鲁盖尔
 title_en: 'City and Crowd: Zhang Zeduan and Bruegel'
+sources:
+- title: The National Gallery, London, artist and technique guides
+- title: The Oxford Companion to Western Art, 2001
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 

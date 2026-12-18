@@ -14,7 +14,11 @@ artists:
 hero: pissarro-rue-saint-lazare-1897
 title_zh: 石版画
 title_en: Lithography
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **摘要**

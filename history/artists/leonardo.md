@@ -12,7 +12,12 @@ works:
 - leonardo-mona-lisa-1503
 title_zh: 列奥纳多·达·芬奇
 title_en: Leonardo da Vinci
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

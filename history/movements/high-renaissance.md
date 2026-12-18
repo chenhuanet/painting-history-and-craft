@@ -6,132 +6,149 @@ site: paint
 tier: A
 title_zh: 盛期文艺复兴
 title_en: High Renaissance
-dek_zh: >-
-  “盛期”不是“最好”，而是一段很短的时期：大约 1490–1520 年，罗马、佛罗伦萨和威尼斯同时出现了几种把空间、身体和光算到极致的画法。它后来被学院奉为标准，也因此被误读。
-dek_en: >-
-  "High" does not mean "best" but a short period: roughly 1490–1520, when Rome, Florence and Venice produced several ways of calculating space, body and light to an extreme. Later academies made it the standard, and that is how it got misread.
+dek_zh: “盛期”不是“最好”，而是一段很短的时期：大约 1490–1520 年，罗马、佛罗伦萨和威尼斯同时出现了几种把空间、身体和光算到极致的画法。它后来被学院奉为标准，也因此被误读。
+dek_en: '"High" does not mean "best" but a short period: roughly 1490–1520, when Rome, Florence and Venice produced several
+  ways of calculating space, body and light to an extreme. Later academies made it the standard, and that is how it got misread.'
 years_zh: 1490–1520
 years_en: 1490–1520
 difficulty: 入门
 hero: raphael-school-of-athens-1511
 hero_caption_zh: 拉斐尔《雅典学院》，1509–1511，湿壁画，500 × 770 厘米，梵蒂冈·签字厅。柏拉图与亚里士多德走在中央，一个指天，一个指地；四周是数学家、天文学家、画家和诗人，各自围成小组。
-hero_caption_en: "Raphael, The School of Athens, 1509–11, fresco, 500 × 770 cm, Stanza della Segnatura, Vatican. Plato and Aristotle walk at the centre, one pointing up, one down; around them mathematicians, astronomers, painters and poets form separate groups."
+hero_caption_en: Raphael, The School of Athens, 1509–11, fresco, 500 × 770 cm, Stanza della Segnatura, Vatican. Plato and
+  Aristotle walk at the centre, one pointing up, one down; around them mathematicians, astronomers, painters and poets form
+  separate groups.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/high-renaissance.json
 figures:
-  - id: raphael-school-of-athens-1511
-    kind: record
-    record: raphael-school-of-athens-1511
-    caption_zh: 拉斐尔《雅典学院》，1509–1511，湿壁画，500 × 770 厘米，签字厅。画面用一道拱门把人群收进来，中央两个人边走边说话；台阶、柱子和人物共同撑起一个稳定的空间。
-    caption_en: "Raphael, The School of Athens, 1509–11, fresco, 500 × 770 cm, Stanza della Segnatura. An arch gathers the crowd; two men walk and talk at the centre, and steps, piers and bodies together hold a stable space."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: leonardo-last-supper-1495
-    kind: record
-    record: leonardo-last-supper-1495
-    caption_zh: 达·芬奇《最后的晚餐》，1495–1498，湿壁画（干壁技法），460 × 880 厘米，米兰·恩宠圣母教堂。十三个人坐在长桌后，基督刚说完“你们中有一个人要出卖我”；十二个人分成四组，手势全指向中间。
-    caption_en: "Leonardo, The Last Supper, 1495–98, wall painting (dry technique), 460 × 880 cm, Santa Maria delle Grazie, Milan. Thirteen figures sit behind a long table just after Christ says one of them will betray him; the twelve divide into four groups, every gesture pointing to the centre."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: leonardo-mona-lisa-1503
-    kind: record
-    record: leonardo-mona-lisa-1503
-    caption_zh: 达·芬奇《蒙娜丽莎》，约 1503–1519，木板油画，77 × 53 厘米，卢浮宫。女人坐着，双手交叠，嘴角有一点笑；背景是山路和河水，越远越蓝。
-    caption_en: "Leonardo, Mona Lisa, c. 1503–19, oil on panel, 77 × 53 cm, Musée du Louvre. A woman sits with folded hands, a trace of a smile; behind her, roads and rivers recede into blue."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: leonardo-virgin-rocks-1486
-    kind: record
-    record: leonardo-virgin-rocks-1486
-    caption_zh: 达·芬奇《岩间圣母》（卢浮宫本），约 1483–1486，木板油画，199 × 122 厘米，卢浮宫。圣母、圣婴、施洗约翰和天使坐在岩洞里，四个人被排成一个三角形；背景的山水比人更大。
-    caption_en: "Leonardo, The Virgin of the Rocks (Louvre), c. 1483–86, oil on panel, 199 × 122 cm, Musée du Louvre. The Virgin, the Christ child, John the Baptist and an angel sit in a grotto, arranged in a triangle; the landscape behind is larger than the figures."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: michelangelo-creation-of-adam-1511
-    kind: record
-    record: michelangelo-creation-of-adam-1511
-    caption_zh: 米开朗基罗《创造亚当》，约 1511，湿壁画，280 × 570 厘米，梵蒂冈·西斯廷礼拜堂。亚当侧躺在地上，手指伸向神；两只手几乎碰到，却没有碰到。
-    caption_en: "Michelangelo, The Creation of Adam, c. 1511, fresco, 280 × 570 cm, Sistine Chapel, Vatican. Adam lies on the ground, his finger reaching toward God; the two hands almost touch and do not."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: giorgione-tempest-1508
-    kind: record
-    record: giorgione-tempest-1508
-    caption_zh: 乔尔乔内《暴风雨》，约 1508，布面油画，82 × 73 厘米，威尼斯美术学院美术馆。天空压着乌云，闪电落在远处城市；左边一个男人拄杖站着，右边一个女人坐着给婴儿喂奶。
-    caption_en: "Giorgione, The Tempest, c. 1508, oil on canvas, 82 × 73 cm, Gallerie dell'Accademia, Venice. Storm clouds press down, lightning strikes near a distant city; a man leans on a staff at the left, a woman sits nursing a child at the right."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: titian-venus-urbino-1538
-    kind: record
-    record: titian-venus-urbino-1538
-    caption_zh: 提香《乌尔比诺的维纳斯》，1538，布面油画，119 × 165 厘米，乌菲齐美术馆。女人躺在床榻上，手放在腿间，直视画外；脚边一只小狗，背景是女仆在箱子里找衣服。
-    caption_en: "Titian, Venus of Urbino, 1538, oil on canvas, 119 × 165 cm, Uffizi. A woman lies on a bed, one hand between her thighs, looking out; a small dog at her feet, a maid searching a chest behind her."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: titian-adoration-magi-1520
-    kind: record
-    record: titian-adoration-magi-1520
-    caption_zh: 提香《三王来朝》，约 1520，布面油画，克利夫兰艺术博物馆。圣母坐在右边，三王从左边进来；人群被画成一条斜线，远处的天空刚刚亮起来。
-    caption_en: "Titian, The Adoration of the Magi, c. 1520, oil on canvas, Cleveland Museum of Art. The Virgin sits at the right as the Magi enter from the left; the crowd forms a diagonal and the sky is just beginning to brighten."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
+- id: raphael-school-of-athens-1511
+  kind: record
+  record: raphael-school-of-athens-1511
+  caption_zh: 拉斐尔《雅典学院》，1509–1511，湿壁画，500 × 770 厘米，签字厅。画面用一道拱门把人群收进来，中央两个人边走边说话；台阶、柱子和人物共同撑起一个稳定的空间。
+  caption_en: Raphael, The School of Athens, 1509–11, fresco, 500 × 770 cm, Stanza della Segnatura. An arch gathers the crowd;
+    two men walk and talk at the centre, and steps, piers and bodies together hold a stable space.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: leonardo-last-supper-1495
+  kind: record
+  record: leonardo-last-supper-1495
+  caption_zh: 达·芬奇《最后的晚餐》，1495–1498，湿壁画（干壁技法），460 × 880 厘米，米兰·恩宠圣母教堂。十三个人坐在长桌后，基督刚说完“你们中有一个人要出卖我”；十二个人分成四组，手势全指向中间。
+  caption_en: Leonardo, The Last Supper, 1495–98, wall painting (dry technique), 460 × 880 cm, Santa Maria delle Grazie, Milan.
+    Thirteen figures sit behind a long table just after Christ says one of them will betray him; the twelve divide into four
+    groups, every gesture pointing to the centre.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: leonardo-mona-lisa-1503
+  kind: record
+  record: leonardo-mona-lisa-1503
+  caption_zh: 达·芬奇《蒙娜丽莎》，约 1503–1519，木板油画，77 × 53 厘米，卢浮宫。女人坐着，双手交叠，嘴角有一点笑；背景是山路和河水，越远越蓝。
+  caption_en: Leonardo, Mona Lisa, c. 1503–19, oil on panel, 77 × 53 cm, Musée du Louvre. A woman sits with folded hands,
+    a trace of a smile; behind her, roads and rivers recede into blue.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: leonardo-virgin-rocks-1486
+  kind: record
+  record: leonardo-virgin-rocks-1486
+  caption_zh: 达·芬奇《岩间圣母》（卢浮宫本），约 1483–1486，木板油画，199 × 122 厘米，卢浮宫。圣母、圣婴、施洗约翰和天使坐在岩洞里，四个人被排成一个三角形；背景的山水比人更大。
+  caption_en: Leonardo, The Virgin of the Rocks (Louvre), c. 1483–86, oil on panel, 199 × 122 cm, Musée du Louvre. The Virgin,
+    the Christ child, John the Baptist and an angel sit in a grotto, arranged in a triangle; the landscape behind is larger
+    than the figures.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: michelangelo-creation-of-adam-1511
+  kind: record
+  record: michelangelo-creation-of-adam-1511
+  caption_zh: 米开朗基罗《创造亚当》，约 1511，湿壁画，280 × 570 厘米，梵蒂冈·西斯廷礼拜堂。亚当侧躺在地上，手指伸向神；两只手几乎碰到，却没有碰到。
+  caption_en: Michelangelo, The Creation of Adam, c. 1511, fresco, 280 × 570 cm, Sistine Chapel, Vatican. Adam lies on the
+    ground, his finger reaching toward God; the two hands almost touch and do not.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: giorgione-tempest-1508
+  kind: record
+  record: giorgione-tempest-1508
+  caption_zh: 乔尔乔内《暴风雨》，约 1508，布面油画，82 × 73 厘米，威尼斯美术学院美术馆。天空压着乌云，闪电落在远处城市；左边一个男人拄杖站着，右边一个女人坐着给婴儿喂奶。
+  caption_en: Giorgione, The Tempest, c. 1508, oil on canvas, 82 × 73 cm, Gallerie dell'Accademia, Venice. Storm clouds press
+    down, lightning strikes near a distant city; a man leans on a staff at the left, a woman sits nursing a child at the right.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: titian-venus-urbino-1538
+  kind: record
+  record: titian-venus-urbino-1538
+  caption_zh: 提香《乌尔比诺的维纳斯》，1538，布面油画，119 × 165 厘米，乌菲齐美术馆。女人躺在床榻上，手放在腿间，直视画外；脚边一只小狗，背景是女仆在箱子里找衣服。
+  caption_en: Titian, Venus of Urbino, 1538, oil on canvas, 119 × 165 cm, Uffizi. A woman lies on a bed, one hand between
+    her thighs, looking out; a small dog at her feet, a maid searching a chest behind her.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: titian-adoration-magi-1520
+  kind: record
+  record: titian-adoration-magi-1520
+  caption_zh: 提香《三王来朝》，约 1520，布面油画，克利夫兰艺术博物馆。圣母坐在右边，三王从左边进来；人群被画成一条斜线，远处的天空刚刚亮起来。
+  caption_en: Titian, The Adoration of the Magi, c. 1520, oil on canvas, Cleveland Museum of Art. The Virgin sits at the right
+    as the Magi enter from the left; the crowd forms a diagonal and the sky is just beginning to brighten.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
 key_facts:
-  - zh: “盛期文艺复兴”是十九世纪艺术史造出来的分期，当时并没有人这样叫自己。
-    en: "'High Renaissance' is a nineteenth-century art-historical period; nobody in the sixteenth century called themselves that."
-  - zh: 核心作品集中在 1500–1520 年：达·芬奇在米兰和佛罗伦萨，米开朗基罗与拉斐尔在罗马，乔尔乔内与提香在威尼斯。
-    en: "The core works cluster between 1500 and 1520: Leonardo in Milan and Florence, Michelangelo and Raphael in Rome, Giorgione and Titian in Venice."
-  - zh: 三种方法并不同：达·芬奇靠晕涂和空气，米开朗基罗靠人体结构，拉斐尔靠构图把复杂变清楚。
-    en: "The methods differ: Leonardo works through sfumato and atmosphere, Michelangelo through anatomy, Raphael through composition that makes complexity legible."
-  - zh: 威尼斯画派把颜色放在形体之前，油画布和暖色底子让颜色更亮、更厚。
-    en: "Venetian painters put colour before form; canvas and warm grounds let colour become brighter and thicker."
-  - zh: 1520 年拉斐尔去世后，样式主义很快出现；盛期的“稳定”只维持了很短一段时间。
-    en: "After Raphael's death in 1520 Mannerism quickly emerged; the 'stability' of the High Renaissance lasted only a short while."
+- zh: “盛期文艺复兴”是十九世纪艺术史造出来的分期，当时并没有人这样叫自己。
+  en: '''High Renaissance'' is a nineteenth-century art-historical period; nobody in the sixteenth century called themselves
+    that.'
+- zh: 核心作品集中在 1500–1520 年：达·芬奇在米兰和佛罗伦萨，米开朗基罗与拉斐尔在罗马，乔尔乔内与提香在威尼斯。
+  en: 'The core works cluster between 1500 and 1520: Leonardo in Milan and Florence, Michelangelo and Raphael in Rome, Giorgione
+    and Titian in Venice.'
+- zh: 三种方法并不同：达·芬奇靠晕涂和空气，米开朗基罗靠人体结构，拉斐尔靠构图把复杂变清楚。
+  en: 'The methods differ: Leonardo works through sfumato and atmosphere, Michelangelo through anatomy, Raphael through composition
+    that makes complexity legible.'
+- zh: 威尼斯画派把颜色放在形体之前，油画布和暖色底子让颜色更亮、更厚。
+  en: Venetian painters put colour before form; canvas and warm grounds let colour become brighter and thicker.
+- zh: 1520 年拉斐尔去世后，样式主义很快出现；盛期的“稳定”只维持了很短一段时间。
+  en: After Raphael's death in 1520 Mannerism quickly emerged; the 'stability' of the High Renaissance lasted only a short
+    while.
 sources:
-  - title: "Vatican Museums · Raphael, The School of Athens"
-    url: https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html
-  - title: "Musée du Louvre · Leonardo da Vinci, Mona Lisa"
-    url: https://collections.louvre.fr/en/ark:/53355/cl010062370
-  - title: "Wikimedia Commons · Leonardo, The Last Supper"
-    url: https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg
-  - title: "Wikimedia Commons · Titian, Venus of Urbino"
-    url: https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg
-  - title: "The Cleveland Museum of Art · Titian, The Adoration of the Magi"
-    url: https://clevelandart.org/art/1957.150
+- title: Vatican Museums · Raphael, The School of Athens
+  url: https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html
+- title: Musée du Louvre · Leonardo da Vinci, Mona Lisa
+  url: https://collections.louvre.fr/en/ark:/53355/cl010062370
+- title: Wikimedia Commons · Leonardo, The Last Supper
+  url: https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg
+- title: Wikimedia Commons · Titian, Venus of Urbino
+  url: https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg
+- title: The Cleveland Museum of Art · Titian, The Adoration of the Magi
+  url: https://clevelandart.org/art/1957.150
 related:
-  - type: movements
-    id: early-renaissance
-    title: 早期文艺复兴
-  - type: movements
-    id: northern-renaissance
-    title: 北方文艺复兴
-  - type: movements
-    id: mannerism
-    title: 矫饰主义
-  - type: movements
-    id: baroque
-    title: 巴洛克
-  - type: artists
-    id: leonardo
-    title: 列奥纳多·达·芬奇
-  - type: artists
-    id: michelangelo
-    title: 米开朗基罗
-  - type: artists
-    id: raphael
-    title: 拉斐尔
-  - type: artists
-    id: titian
-    title: 提香
-  - type: periods
-    id: 1500-1600
-    title: 1500–1600
-  - type: chapters
-    id: 02-from-divine-to-human
-    title: 从神性到人性：意大利文艺复兴
+- type: movements
+  id: early-renaissance
+  title: 早期文艺复兴
+- type: movements
+  id: northern-renaissance
+  title: 北方文艺复兴
+- type: movements
+  id: mannerism
+  title: 矫饰主义
+- type: movements
+  id: baroque
+  title: 巴洛克
+- type: artists
+  id: leonardo
+  title: 列奥纳多·达·芬奇
+- type: artists
+  id: michelangelo
+  title: 米开朗基罗
+- type: artists
+  id: raphael
+  title: 拉斐尔
+- type: artists
+  id: titian
+  title: 提香
+- type: periods
+  id: 1500-1600
+  title: 1500–1600
+- type: chapters
+  id: 02-from-divine-to-human
+  title: 从神性到人性：意大利文艺复兴
 review_status: ai_pre_review
 updated: 2026-11-29
 ---
+
+
 
 ## 中文
 

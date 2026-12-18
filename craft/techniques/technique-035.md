@@ -7,11 +7,17 @@ dek_zh: 绘画技法条目。
 dek_en: Painting technique reference entry.
 date: '2026-12-16'
 license: CC BY 4.0
+sources:
+- title: The National Gallery, London, technical and artist guides
+- title: The Practical Handbook of Painting Techniques, Watson-Guptill
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 
-本页为绘画技法条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 
 ### 延伸讲解
 
@@ -44,3 +50,5 @@ license: CC BY 4.0
 A structured reference page for Painting technique: definition, key points, related entries and sources.
 
 <!-- auto-expanded-20261217 -->
+
+As a painting technique, Painting technique 035 combines a clear working principle with repeatable hand skills. Begin with a small study: choose one brush or tool, control the amount of water or medium, and change only one variable at a time so that the result can be judged. Look for edge quality, evenness of tone, overlapping layers and whether the surface remains flexible after drying. The exercise becomes reliable when you can repeat it on different supports and explain why a failed attempt happened. Cross-reference the glossary, material notes and close-looking prompts to connect handling with visual result.

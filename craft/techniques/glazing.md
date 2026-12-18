@@ -14,7 +14,11 @@ artists:
 hero: van-eyck-arnolfini-1434
 title_zh: 罩染
 title_en: Glazing
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **摘要**

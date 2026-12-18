@@ -40,6 +40,10 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 ---
 
+
+
+
+
 ## 中文
 
 “古典古代”覆盖公元前 1000—公元 500 年，主线是：希腊瓶画、罗马壁画与镶嵌发展写实与装饰体系。年表页不是事件清单，而是用时间轴把材料、技法、制度与图像的变迁放在一起，帮助读者理解绘画为何在这一时期呈现特定面貌。
@@ -70,10 +74,76 @@ sources:
 
 从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
+### 年表事件（30 条）
+
+| 年份 | 作品 | 作者 | 来源 |
+|---:|---|---|---|
+| 1200 | 《喜鹊与野兔》 | Li Yong | [来源](https://clevelandart.org/art/1997.87) |
+| 1200 | 《水禽与芦苇》 | 梁楷 | [来源](https://clevelandart.org/art/1984.42) |
+| 1225 | 《杏仁形光环中的基督，带有受难的刑具，下方有圣斯德望和圣老楞佐》 | Berlinghiero | [来源](https://clevelandart.org/art/1966.237.c) |
+| 1225 | 《带受难场景的十字架》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1995.5) |
+| 1225 | 《燕子和莲花》 | 法常 牧谿 | [来源](https://clevelandart.org/art/1981.34) |
+| 1225 | 《圣安德烈受难图，下方有圣方济各和圣保罗》 | Berlinghiero | [来源](https://clevelandart.org/art/1966.237.b) |
+| 1225 | 《圣母子与诸圣》 | Berlinghiero | [来源](https://clevelandart.org/art/1966.237) |
+| 1250 | 《风中竹》 | 普明（雪窗） | [来源](https://clevelandart.org/art/1953.246) |
+| 1250 | 《龙虎》 | 法常 牧谿 | [来源](https://clevelandart.org/art/1958.427) |
+| 1250 | 《Hemachandra的瑜伽经第22页：耆那教僧侣与弟子、两位在家信徒、两位尼姑和一位在家女信徒（正面）；文字（背面）》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1971.129) |
+| 1250 | 《绿度母》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1970.156) |
+| 1250 | 《风景中的牧童和水牛》 | 郭敏 | [来源](https://clevelandart.org/art/1999.216) |
+| 1251 | 《终南山王维》 | 馬麟 | [来源](https://clevelandart.org/art/1961.421.1) |
+| 1260 | 《龙图》 | 牧溪（法常） | [来源](https://clevelandart.org/art/1958.427.1) |
+| 1270 | 《巴瓦德瓦-苏里帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）中的第2页：僧侣向弟子和俗众宣讲（正面）；文字（背面）》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1971.125) |
+| 1270 | 《僧侣向弟子布道，有俗家听众在场，来自巴瓦德瓦·苏里（Bhavadeva-suri）的帕什瓦那塔·查里特拉（帕什瓦尊者的生平和故事）的第2页（正面）》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1971.125.a) |
+| 1278 | 《第167页，选自劫经和迦罗迦传：两位尼姑在教导在家女信徒（正面）；谱系文本（背面）》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1971.126) |
+| 1279 | 《第2页，选自劫经和提婆旃陀的迦拉迦查雅故事：坐于宝座上的僧侣乔达摩（正面）；文字（背面）》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1971.123) |
+| 1286 | 《第141页，选自劫经和迦罗迦传：文字（正面）；僧人手持鲜花，受在家弟子礼拜（背面）》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1971.127) |
+| 1286 | 《第2页，选自劫经和迦拉迦查的故事：手持鲜花的僧侣（正面）；文字（背面）》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1971.120) |
+| 1290 | 《启示录》抄本细密画 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1983.73) |
+| 1298 | 《河畔村庄：渔夫的喜悦》 | 趙孟頫 | [来源](https://clevelandart.org/art/1978.66) |
+| 1300 | 《月光下的梅花》 | 王冕 | [来源](https://clevelandart.org/art/1974.26) |
+| 1300 | 《释迦牟尼与二侍者》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1982.25) |
+| 1300 | 《溪山渔隐图》 | 趙雍 | [来源](https://clevelandart.org/art/1997.93) |
+| 1300 | 《山水墨戏》 | 方從義 | [来源](https://clevelandart.org/art/1982.34) |
+| 1300 | 《龙树（约公元150–250年）与一位佛教大师》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1985.186) |
+| 1303 | 《松下作书》 | 王蒙 | [来源](https://clevelandart.org/art/1997.94) |
+| 1305 | 《哀悼基督》 | 乔托 | [来源](https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_(The_Mourning_of_Christ)_adj.jpg) |
+| 1308 | 《圣母登宝座》（《马埃斯塔》） | 杜乔·迪·博宁塞尼亚 | [来源](https://commons.wikimedia.org/wiki/File:Duccio_Maest%C3%A0.jpg) |
+
 ## English
 
-A period is a transition zone rather than a sealed box. Earlier materials, images and institutions persist while new problems already appear. Seen over longer time, technical, patronage, visual and political changes move at different speeds; some transformations are named only much later.
+This page presents one chronological slice of the painting history timeline, with each event linked to its source record. Use it with the master timeline and related period pages to compare works, artists and places across time.
 
-Timelines are interpretations. Older art history centred on Europe and stylistic revolutions; global timelines now include trade, colonialism, missions, war and migration, acknowledge different regional rhythms and avoid a single line of progress.
+### Timeline events (30)
 
-Use a period alongside maps, works, materials and documents: define geography and material conditions, check dates and people and compare regions. This turns chronology into historical understanding and provides coordinates for chapters, movements, artists and thematic routes.
+| Year | Work | Artist | Source |
+|---:|---|---|---|
+| 1200 | Magpies and Wild Rabbits | Li Yong | [Source](https://clevelandart.org/art/1997.87) |
+| 1200 | Waterfowl and Reeds | Liang Kai | [Source](https://clevelandart.org/art/1984.42) |
+| 1225 | Christ in a Mandorla, with the instruments of the Passion, with St. Stephen and St. Lawrence below | Berlinghiero | [Source](https://clevelandart.org/art/1966.237.c) |
+| 1225 | Crucifix with Scenes of the Passion | Unknown artist | [Source](https://clevelandart.org/art/1995.5) |
+| 1225 | Swallow and Lotus | Fachang Muqi | [Source](https://clevelandart.org/art/1981.34) |
+| 1225 | The Crucifixion of St. Andrew, with St. Francis and St. Paul below | Berlinghiero | [Source](https://clevelandart.org/art/1966.237.b) |
+| 1225 | Virgin and Child with Saints | Berlinghiero | [Source](https://clevelandart.org/art/1966.237) |
+| 1250 | Bamboo in the Wind | Puming | [Source](https://clevelandart.org/art/1953.246) |
+| 1250 | Dragon; Tiger | Fachang Muqi | [Source](https://clevelandart.org/art/1958.427) |
+| 1250 | Folio 22 from a Yoga-shastra of Hemachandra: Jain Monk with disciple and two laymen, two Nuns, and a laywoman (recto); Text (verso) | Unknown artist | [Source](https://clevelandart.org/art/1971.129) |
+| 1250 | Green Tara | Unknown artist | [Source](https://clevelandart.org/art/1970.156) |
+| 1250 | Herdboys and Buffalo in Landscapes | Guo Min | [Source](https://clevelandart.org/art/1999.216) |
+| 1251 | Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei | Ma Lin | [Source](https://clevelandart.org/art/1961.421.1) |
+| 1260 | Dragon | Unknown artist | [Source](https://clevelandart.org/art/1958.427.1) |
+| 1270 | Folio 2 from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri: Monk preaching to a disciple with a lay audience (recto); Text (verso) | Unknown artist | [Source](https://clevelandart.org/art/1971.125) |
+| 1270 | Monk preaching to a disciple with a lay audience, folio 2 (recto) from a Parshvanatha Charitra (Life and Stories of Lord Parshva) of Bhavadeva-suri | Unknown artist | [Source](https://clevelandart.org/art/1971.125.a) |
+| 1278 | Folio 167, from a Kalpa-sutra and Story of Kalakacharya: two nuns teaching lay women (recto); genealogical text (verso) | Unknown artist | [Source](https://clevelandart.org/art/1971.126) |
+| 1279 | Folio 2, from a Kalpa-sutra and Story of Kalakacharya of Devachandra: Enthroned Monk Gautama (recto); Text (verso) | Unknown artist | [Source](https://clevelandart.org/art/1971.123) |
+| 1286 | Folio 141, from a Kalpa-sutra and Story of Kalakacharya: Text (recto); Monk Holding a Flower Venerated by a Lay disciple (verso) | Unknown artist | [Source](https://clevelandart.org/art/1971.127) |
+| 1286 | Folio 2, from a Kalpa-sutra and Story of Kalakacharya: Monk Holding a Flower (recto); text (verso) | Unknown artist | [Source](https://clevelandart.org/art/1971.120) |
+| 1290 | Miniatures from a Manuscript of the Apocalypse | Unknown artist | [Source](https://clevelandart.org/art/1983.73) |
+| 1298 | River Village: Fisherman's Joy | Zhao Mengfu | [Source](https://clevelandart.org/art/1978.66) |
+| 1300 | A Prunus in the Moonlight | Wang Mian | [Source](https://clevelandart.org/art/1974.26) |
+| 1300 | Shakyamuni with two attendants | Unknown artist | [Source](https://clevelandart.org/art/1982.25) |
+| 1300 | Fishermen-Hermits in Stream and Mountain | Zhao Yong | [Source](https://clevelandart.org/art/1997.93) |
+| 1300 | Landscape Ink-Play | Fang Congyi | [Source](https://clevelandart.org/art/1982.34) |
+| 1300 | Nagarjuna (c. 150–250 CE) with a Buddhist Master | Unknown artist | [Source](https://clevelandart.org/art/1985.186) |
+| 1303 | Writing Books under the Pine Trees | Wang Meng | [Source](https://clevelandart.org/art/1997.94) |
+| 1305 | Lamentation | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_(The_Mourning_of_Christ)_adj.jpg) |
+| 1308 | Maestà (Madonna Enthroned with Saints and Angels) | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Duccio_Maest%C3%A0.jpg) |

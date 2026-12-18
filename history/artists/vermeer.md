@@ -12,7 +12,12 @@ works:
 - vermeer-girl-pearl-earring-1665
 title_zh: 约翰内斯·维米尔
 title_en: Johannes Vermeer
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

@@ -12,7 +12,12 @@ works:
 - mondrian-composition-red-yellow-blue-1927
 title_zh: 皮特·蒙德里安
 title_en: Piet Mondrian
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

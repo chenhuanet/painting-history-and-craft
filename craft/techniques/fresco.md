@@ -16,7 +16,11 @@ artists:
 hero: michelangelo-creation-of-adam-1511
 title_zh: 湿壁画
 title_en: Fresco
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **摘要**

@@ -15,7 +15,12 @@ artists:
 hero: van-eyck-arnolfini-1434
 title_zh: 低地国家
 title_en: Low Countries
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
 ---
+
+
 
 ## 中文
 

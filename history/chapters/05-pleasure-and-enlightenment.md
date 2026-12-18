@@ -5,202 +5,226 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 享乐与物：洛可可与启蒙
-title_en: "Pleasure and Things: Rococo and Enlightenment"
-dek_zh: >-
-  十八世纪的画从教堂和宫廷搬进客厅、厨房和沙龙：享乐变成室内艺术，物开始替人说话，公众也学会了评论。
-dek_en: >-
-  In the eighteenth century painting moved from church and court into the drawing room, the kitchen and the Salon: pleasure became an indoor art, objects began to speak for people, and the public learned to argue about pictures.
+title_en: 'Pleasure and Things: Rococo and Enlightenment'
+dek_zh: 十八世纪的画从教堂和宫廷搬进客厅、厨房和沙龙：享乐变成室内艺术，物开始替人说话，公众也学会了评论。
+dek_en: 'In the eighteenth century painting moved from church and court into the drawing room, the kitchen and the Salon:
+  pleasure became an indoor art, objects began to speak for people, and the public learned to argue about pictures.'
 years_zh: 1717–1784
 years_en: 1717–1784
 difficulty: 入门
 hero: watteau-pilgrimage-cythera-1717
 hero_caption_zh: 华托《舟发西苔岛》，1717，布面油画，129.5 × 194 厘米，巴黎·卢浮宫。
-hero_caption_en: "Watteau, Pilgrimage to Cythera, 1717, oil on canvas, 129.5 × 194 cm, Musée du Louvre, Paris."
+hero_caption_en: Watteau, Pilgrimage to Cythera, 1717, oil on canvas, 129.5 × 194 cm, Musée du Louvre, Paris.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/05-pleasure-and-enlightenment.json
 figures:
-  - id: watteau-pilgrimage-cythera-1717
-    kind: record
-    record: watteau-pilgrimage-cythera-1717
-    caption_zh: 华托《舟发西苔岛》，1717，巴黎·卢浮宫。一群穿丝绸的人停在树荫和金色小船之间；画面没有一对真正离开，也没有一对真正到达。
-    caption_en: "Watteau, Pilgrimage to Cythera, 1717, Musée du Louvre, Paris. A group in silk pauses between the trees and a gilded boat; no couple truly leaves, and none truly arrives."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: watteau-romancer-study-1716
-    kind: record
-    record: watteau-romancer-study-1716
-    caption_zh: 华托《〈说书人〉习作》，约 1716，红色粉笔，35 × 27.5 厘米，克利夫兰。两个人物，左上角另画了一张戴帽的头；线条很松，人物却已经站稳。
-    caption_en: "Watteau, Study for 'The Romancer', c. 1716, red chalk, 35 × 27.5 cm, Cleveland. Two figures, with a separate hatted head at upper left; the lines are loose, but the bodies already stand."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: fragonard-the-swing-1767
-    kind: record
-    record: fragonard-the-swing-1767
-    caption_zh: 弗拉戈纳尔《秋千》，1767，伦敦·华莱士收藏馆。女子在秋千上踢掉一只鞋，年轻男子藏在灌木里，年长的男人在拉绳；丘比特把手指放在唇边。
-    caption_en: "Fragonard, The Swing, 1767, The Wallace Collection, London. The woman kicks off a shoe, the young man hides in the bushes, the older man pulls the rope; Cupid holds a finger to his lips."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: boucher-music-dance-1740
-    kind: record
-    record: boucher-music-dance-1740
-    caption_zh: 布歇《音乐、舞蹈与密谋的小爱神》，约 1745，克利夫兰。牧羊人、舞者和小爱神挤在树下；粉蓝的天空、花环和乐器把画面变成一块横向的装饰板。
-    caption_en: "Boucher, Music and Dance and Cupids in Conspiracy, c. 1745, Cleveland. Shepherds, dancers and small cupids crowd beneath the trees; pink-blue sky, garlands and instruments turn the canvas into a horizontal decorative panel."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: cle-1929-96-1726
-    kind: record
-    record: cle-1929-96-1726
-    caption_zh: 科佩尔《圣雅各的奇迹》，1726，克利夫兰。圣雅各在蓝袍外披红斗篷，举手为病人祝福；地上摊着一本书，左边一个女人抱着孩子。
-    caption_en: "Noël Nicolas Coypel, The Miracles of Saint James the Greater, 1726, Cleveland. Saint James, in a blue robe and red cloak, raises his hand over a sick man; a book lies open on the floor, and a woman holds a child at the left."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: chardin-the-ray-1728
-    kind: record
-    record: chardin-the-ray-1728
-    caption_zh: 夏尔丹《鳐鱼》，1728，巴黎·卢浮宫。一条鳐鱼挂在钩子上，肚腹剖开；猫踩在牡蛎壳上，铜锅、玻璃瓶、白布和刀各占一个位置。
-    caption_en: "Chardin, The Ray, 1728, Musée du Louvre, Paris. A skate hangs from a hook, its belly slit open; a cat stands on oyster shells, while copper pot, glass bottle, white cloth and knife each hold a place."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: still-life-surfaces
-    kind: diagram
-    src: /assets/diagrams/still-life-surfaces.svg
-    caption_zh: 示意图：铜、玻璃、陶釉和鱼皮对光的不同反应；夏尔丹画的不是物体，而是每种材质接住光的方式。
-    caption_en: "Diagram: how copper, glass, glaze and fish skin receive light differently; Chardin paints not the object but the way each material catches light."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: chardin-kitchen-utensils-1734
-    kind: record
-    record: chardin-kitchen-utensils-1734
-    caption_zh: 夏尔丹《厨房用具、葱、鱼和蛋》，1734，克利夫兰。铜锅、研钵、鸡蛋、葱和白布挤在一块石台上；画面很低，像蹲下来看。
-    caption_en: "Chardin, Kitchen Utensils with Leeks, Fish, and Eggs, 1734, Cleveland. Copper pot, mortar, eggs, leeks and a white cloth crowd a stone ledge; the viewpoint is low, as if we had crouched down."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: cle-1974-39-1747
-    kind: record
-    record: cle-1974-39-1747
-    caption_zh: 帕尼尼《罗马万神殿内部》，1747，克利夫兰。穹顶开着一个圆孔，一束光落下来；穿现代衣服的游客在柱子之间散开。
-    caption_en: "Panini, Interior of the Pantheon, Rome, 1747, Cleveland. The dome opens at the oculus and a shaft of light falls; visitors in modern dress scatter between the columns."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: cle-1925-1239-5-1735
-    kind: record
-    record: cle-1925-1239-5-1735
-    caption_zh: 卡纳莱托《多洛港景》，1735–1746，蚀刻版画，克利夫兰。船、木棚、对岸的房屋和一座钟楼；蚀刻线把水面切成细密的横纹。
-    caption_en: "Canaletto, The Harbor at Dolo, 1735–1746, etching, Cleveland. Boats, wooden sheds, houses across the water and a bell tower; etched lines cut the water into fine horizontals."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: cle-1959-310-1738
-    kind: record
-    record: cle-1959-310-1738
-    caption_zh: 贺加斯《谷仓中更衣的女伶》，1738，铜版画，克利夫兰。谷仓里，女伶们围着自己的道具更衣；假发、面具、鼓、纺车和一只狗挤在一起。
-    caption_en: "Hogarth, Strolling Actresses Dressing in a Barn, 1738, engraving, Cleveland. In a barn, actresses dress among their props; wigs, masks, a drum, a spinning wheel and a dog crowd together."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: cle-1996-210-1742
-    kind: record
-    record: cle-1996-210-1742
-    caption_zh: 隆吉《服饰、衣袖与手部习作》，约 1742，黑粉笔与红粉笔，24.7 × 18.4 厘米，克利夫兰。一件男式外套，下方用红粉笔画了一只手，握住一根杖。
-    caption_en: "Pietro Longhi, Studies of a Costume, Sleeve, and Hand, c. 1742, black and red chalk, 24.7 × 18.4 cm, Cleveland. A man's coat, with a hand holding a staff drawn in red chalk below."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: salon-hanging
-    kind: diagram
-    src: /assets/diagrams/salon-hanging.svg
-    caption_zh: 示意图：沙龙展把画从地板挂到天花板，观众在画与画之间移动；私人房间只给一幅画一面墙。
-    caption_en: "Diagram: the Salon stacks pictures from floor to ceiling and the viewer moves between them; a private cabinet gives one painting a wall."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: castiglione-hundred-horses-1728
-    kind: record
-    record: castiglione-hundred-horses-1728
-    caption_zh: 郎世宁《百骏图》（局部），1728，绢本设色，94.5 × 776.2 厘米，台北·国立故宫博物院。马群散在松树、坡地和远水之间；一匹低头吃草，另一匹被骑手牵着。
-    caption_en: "Giuseppe Castiglione (Lang Shining), One Hundred Horses (detail), 1728, ink and colour on silk, 94.5 × 776.2 cm, National Palace Museum, Taipei. Horses spread across pines, slopes and distant water; one grazes, another is led by a rider."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: cle-1989-52-1769
-    kind: record
-    record: cle-1989-52-1769
-    caption_zh: 威尔逊《卡德伊德里斯山与马多克河》，约 1769–1774，克利夫兰。山在雾里，山谷里的河弯成一条亮线；前景一个赶驴的人停在岩石旁。
-    caption_en: "Richard Wilson, Cader Idris, with the Mawddach River, c. 1769–1774, Cleveland. The mountain rises in mist, the river in the valley bends into a bright line; a driver with a donkey stops by the rocks in the foreground."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: cle-1984-59-1777
-    kind: record
-    record: cle-1984-59-1777
-    caption_zh: 庚斯博罗《岩树景观与溪堰》，约 1777–1783，克利夫兰。岩石、树丛和一道小堰；羊在左边的小路上，笔触很松，光像被风吹散。
-    caption_en: "Gainsborough, Rocky, Wooded Landscape with a Dell and Weir, c. 1777–1783, Cleveland. Rocks, trees and a small weir; sheep on a path at the left, the brushwork loose, the light scattered as if by wind."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: david-oath-of-horatii-1784
-    kind: record
-    record: david-oath-of-horatii-1784
-    caption_zh: 大卫《荷拉斯兄弟之誓》，1784，布面油画，330 × 425 厘米，巴黎·卢浮宫。三兄弟向父亲举手宣誓，父亲举起三把剑；右边的女人低着头，身体软下去。
-    caption_en: "David, Oath of the Horatii, 1784, oil on canvas, 330 × 425 cm, Musée du Louvre, Paris. The three brothers swear with raised arms, the father lifts three swords; at the right the women bow their heads and sag."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: david-young-woman-turban-1780
-    kind: record
-    record: david-young-woman-turban-1780
-    caption_zh: 大卫《戴头巾的年轻女子》，1780，克利夫兰。一个戴白头巾的年轻女子，灰裙，脸转向光；笔触很松，像一张未完成的头像。
-    caption_en: "David, Young Woman with a Turban, 1780, Cleveland. A young woman in a white turban and grey dress turns her face to the light; the brushwork is loose, like an unfinished head."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: fragonard-boy-red-cloak-1780
-    kind: record
-    record: fragonard-boy-red-cloak-1780
-    caption_zh: 弗拉戈纳尔《披红衬里斗篷的男孩》，1782，克利夫兰。男孩穿深色外套，红衬里的斗篷翻在肩上；白领托住脸，眼睛直视我们。
-    caption_en: "Fragonard, A Boy in a Red-Lined Cloak, 1782, Cleveland. A boy in a dark coat, the red lining of his cloak turned over his shoulder; a white collar frames his face, and his eyes meet ours."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
+- id: watteau-pilgrimage-cythera-1717
+  kind: record
+  record: watteau-pilgrimage-cythera-1717
+  caption_zh: 华托《舟发西苔岛》，1717，巴黎·卢浮宫。一群穿丝绸的人停在树荫和金色小船之间；画面没有一对真正离开，也没有一对真正到达。
+  caption_en: Watteau, Pilgrimage to Cythera, 1717, Musée du Louvre, Paris. A group in silk pauses between the trees and a
+    gilded boat; no couple truly leaves, and none truly arrives.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: watteau-romancer-study-1716
+  kind: record
+  record: watteau-romancer-study-1716
+  caption_zh: 华托《〈说书人〉习作》，约 1716，红色粉笔，35 × 27.5 厘米，克利夫兰。两个人物，左上角另画了一张戴帽的头；线条很松，人物却已经站稳。
+  caption_en: Watteau, Study for 'The Romancer', c. 1716, red chalk, 35 × 27.5 cm, Cleveland. Two figures, with a separate
+    hatted head at upper left; the lines are loose, but the bodies already stand.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: fragonard-the-swing-1767
+  kind: record
+  record: fragonard-the-swing-1767
+  caption_zh: 弗拉戈纳尔《秋千》，1767，伦敦·华莱士收藏馆。女子在秋千上踢掉一只鞋，年轻男子藏在灌木里，年长的男人在拉绳；丘比特把手指放在唇边。
+  caption_en: Fragonard, The Swing, 1767, The Wallace Collection, London. The woman kicks off a shoe, the young man hides
+    in the bushes, the older man pulls the rope; Cupid holds a finger to his lips.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: boucher-music-dance-1740
+  kind: record
+  record: boucher-music-dance-1740
+  caption_zh: 布歇《音乐、舞蹈与密谋的小爱神》，约 1745，克利夫兰。牧羊人、舞者和小爱神挤在树下；粉蓝的天空、花环和乐器把画面变成一块横向的装饰板。
+  caption_en: Boucher, Music and Dance and Cupids in Conspiracy, c. 1745, Cleveland. Shepherds, dancers and small cupids crowd
+    beneath the trees; pink-blue sky, garlands and instruments turn the canvas into a horizontal decorative panel.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: cle-1929-96-1726
+  kind: record
+  record: cle-1929-96-1726
+  caption_zh: 科佩尔《圣雅各的奇迹》，1726，克利夫兰。圣雅各在蓝袍外披红斗篷，举手为病人祝福；地上摊着一本书，左边一个女人抱着孩子。
+  caption_en: Noël Nicolas Coypel, The Miracles of Saint James the Greater, 1726, Cleveland. Saint James, in a blue robe and
+    red cloak, raises his hand over a sick man; a book lies open on the floor, and a woman holds a child at the left.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: chardin-the-ray-1728
+  kind: record
+  record: chardin-the-ray-1728
+  caption_zh: 夏尔丹《鳐鱼》，1728，巴黎·卢浮宫。一条鳐鱼挂在钩子上，肚腹剖开；猫踩在牡蛎壳上，铜锅、玻璃瓶、白布和刀各占一个位置。
+  caption_en: Chardin, The Ray, 1728, Musée du Louvre, Paris. A skate hangs from a hook, its belly slit open; a cat stands
+    on oyster shells, while copper pot, glass bottle, white cloth and knife each hold a place.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: still-life-surfaces
+  kind: diagram
+  src: /assets/diagrams/still-life-surfaces.svg
+  caption_zh: 示意图：铜、玻璃、陶釉和鱼皮对光的不同反应；夏尔丹画的不是物体，而是每种材质接住光的方式。
+  caption_en: 'Diagram: how copper, glass, glaze and fish skin receive light differently; Chardin paints not the object but
+    the way each material catches light.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: chardin-kitchen-utensils-1734
+  kind: record
+  record: chardin-kitchen-utensils-1734
+  caption_zh: 夏尔丹《厨房用具、葱、鱼和蛋》，1734，克利夫兰。铜锅、研钵、鸡蛋、葱和白布挤在一块石台上；画面很低，像蹲下来看。
+  caption_en: Chardin, Kitchen Utensils with Leeks, Fish, and Eggs, 1734, Cleveland. Copper pot, mortar, eggs, leeks and a
+    white cloth crowd a stone ledge; the viewpoint is low, as if we had crouched down.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: cle-1974-39-1747
+  kind: record
+  record: cle-1974-39-1747
+  caption_zh: 帕尼尼《罗马万神殿内部》，1747，克利夫兰。穹顶开着一个圆孔，一束光落下来；穿现代衣服的游客在柱子之间散开。
+  caption_en: Panini, Interior of the Pantheon, Rome, 1747, Cleveland. The dome opens at the oculus and a shaft of light falls;
+    visitors in modern dress scatter between the columns.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: cle-1925-1239-5-1735
+  kind: record
+  record: cle-1925-1239-5-1735
+  caption_zh: 卡纳莱托《多洛港景》，1735–1746，蚀刻版画，克利夫兰。船、木棚、对岸的房屋和一座钟楼；蚀刻线把水面切成细密的横纹。
+  caption_en: Canaletto, The Harbor at Dolo, 1735–1746, etching, Cleveland. Boats, wooden sheds, houses across the water and
+    a bell tower; etched lines cut the water into fine horizontals.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: cle-1959-310-1738
+  kind: record
+  record: cle-1959-310-1738
+  caption_zh: 贺加斯《谷仓中更衣的女伶》，1738，铜版画，克利夫兰。谷仓里，女伶们围着自己的道具更衣；假发、面具、鼓、纺车和一只狗挤在一起。
+  caption_en: Hogarth, Strolling Actresses Dressing in a Barn, 1738, engraving, Cleveland. In a barn, actresses dress among
+    their props; wigs, masks, a drum, a spinning wheel and a dog crowd together.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: cle-1996-210-1742
+  kind: record
+  record: cle-1996-210-1742
+  caption_zh: 隆吉《服饰、衣袖与手部习作》，约 1742，黑粉笔与红粉笔，24.7 × 18.4 厘米，克利夫兰。一件男式外套，下方用红粉笔画了一只手，握住一根杖。
+  caption_en: Pietro Longhi, Studies of a Costume, Sleeve, and Hand, c. 1742, black and red chalk, 24.7 × 18.4 cm, Cleveland.
+    A man's coat, with a hand holding a staff drawn in red chalk below.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: salon-hanging
+  kind: diagram
+  src: /assets/diagrams/salon-hanging.svg
+  caption_zh: 示意图：沙龙展把画从地板挂到天花板，观众在画与画之间移动；私人房间只给一幅画一面墙。
+  caption_en: 'Diagram: the Salon stacks pictures from floor to ceiling and the viewer moves between them; a private cabinet
+    gives one painting a wall.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: castiglione-hundred-horses-1728
+  kind: record
+  record: castiglione-hundred-horses-1728
+  caption_zh: 郎世宁《百骏图》（局部），1728，绢本设色，94.5 × 776.2 厘米，台北·国立故宫博物院。马群散在松树、坡地和远水之间；一匹低头吃草，另一匹被骑手牵着。
+  caption_en: Giuseppe Castiglione (Lang Shining), One Hundred Horses (detail), 1728, ink and colour on silk, 94.5 × 776.2
+    cm, National Palace Museum, Taipei. Horses spread across pines, slopes and distant water; one grazes, another is led by
+    a rider.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: cle-1989-52-1769
+  kind: record
+  record: cle-1989-52-1769
+  caption_zh: 威尔逊《卡德伊德里斯山与马多克河》，约 1769–1774，克利夫兰。山在雾里，山谷里的河弯成一条亮线；前景一个赶驴的人停在岩石旁。
+  caption_en: Richard Wilson, Cader Idris, with the Mawddach River, c. 1769–1774, Cleveland. The mountain rises in mist, the
+    river in the valley bends into a bright line; a driver with a donkey stops by the rocks in the foreground.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: cle-1984-59-1777
+  kind: record
+  record: cle-1984-59-1777
+  caption_zh: 庚斯博罗《岩树景观与溪堰》，约 1777–1783，克利夫兰。岩石、树丛和一道小堰；羊在左边的小路上，笔触很松，光像被风吹散。
+  caption_en: Gainsborough, Rocky, Wooded Landscape with a Dell and Weir, c. 1777–1783, Cleveland. Rocks, trees and a small
+    weir; sheep on a path at the left, the brushwork loose, the light scattered as if by wind.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: david-oath-of-horatii-1784
+  kind: record
+  record: david-oath-of-horatii-1784
+  caption_zh: 大卫《荷拉斯兄弟之誓》，1784，布面油画，330 × 425 厘米，巴黎·卢浮宫。三兄弟向父亲举手宣誓，父亲举起三把剑；右边的女人低着头，身体软下去。
+  caption_en: David, Oath of the Horatii, 1784, oil on canvas, 330 × 425 cm, Musée du Louvre, Paris. The three brothers swear
+    with raised arms, the father lifts three swords; at the right the women bow their heads and sag.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: david-young-woman-turban-1780
+  kind: record
+  record: david-young-woman-turban-1780
+  caption_zh: 大卫《戴头巾的年轻女子》，1780，克利夫兰。一个戴白头巾的年轻女子，灰裙，脸转向光；笔触很松，像一张未完成的头像。
+  caption_en: David, Young Woman with a Turban, 1780, Cleveland. A young woman in a white turban and grey dress turns her
+    face to the light; the brushwork is loose, like an unfinished head.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: fragonard-boy-red-cloak-1780
+  kind: record
+  record: fragonard-boy-red-cloak-1780
+  caption_zh: 弗拉戈纳尔《披红衬里斗篷的男孩》，1782，克利夫兰。男孩穿深色外套，红衬里的斗篷翻在肩上；白领托住脸，眼睛直视我们。
+  caption_en: Fragonard, A Boy in a Red-Lined Cloak, 1782, Cleveland. A boy in a dark coat, the red lining of his cloak turned
+    over his shoulder; a white collar frames his face, and his eyes meet ours.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
 key_facts:
-  - zh: 十八世纪的画从教堂和宫廷搬进客厅、卧室、厨房和沙龙；空间的尺寸决定了人物的自由。
-    en: "Eighteenth-century painting moved from church and court into drawing rooms, bedrooms, kitchens and the Salon; the size of the space decides the freedom of the figures."
-  - zh: 洛可可不只是轻浮的装饰；它可以很轻，也可以很重，夏尔丹和科佩尔就是证据。
-    en: "Rococo is not only frivolous decoration; it can be light or heavy, as Chardin and Coypel prove."
-  - zh: 沙龙把画变成公共事件：画要和邻作竞争，批评家开始写展评，观众学会了比较。
-    en: "The Salon turned painting into a public event: pictures competed with their neighbours, critics began to review exhibitions, and viewers learned to compare."
-  - zh: 启蒙与洛可可并不互相排斥；同一个世纪既有秋千和牧歌，也有百科全书、公共展览和新古典主义的誓言。
-    en: "Enlightenment and Rococo are not opposites; the same century produced swings and pastorals as well as encyclopedias, public exhibitions and neoclassical oaths."
+- zh: 十八世纪的画从教堂和宫廷搬进客厅、卧室、厨房和沙龙；空间的尺寸决定了人物的自由。
+  en: Eighteenth-century painting moved from church and court into drawing rooms, bedrooms, kitchens and the Salon; the size
+    of the space decides the freedom of the figures.
+- zh: 洛可可不只是轻浮的装饰；它可以很轻，也可以很重，夏尔丹和科佩尔就是证据。
+  en: Rococo is not only frivolous decoration; it can be light or heavy, as Chardin and Coypel prove.
+- zh: 沙龙把画变成公共事件：画要和邻作竞争，批评家开始写展评，观众学会了比较。
+  en: 'The Salon turned painting into a public event: pictures competed with their neighbours, critics began to review exhibitions,
+    and viewers learned to compare.'
+- zh: 启蒙与洛可可并不互相排斥；同一个世纪既有秋千和牧歌，也有百科全书、公共展览和新古典主义的誓言。
+  en: Enlightenment and Rococo are not opposites; the same century produced swings and pastorals as well as encyclopedias,
+    public exhibitions and neoclassical oaths.
 sources:
-  - title: "Musée du Louvre · Jacques-Louis David, The Oath of the Horatii"
-    url: https://collections.louvre.fr/en/ark:/53355/cl010066868
-  - title: "The Wallace Collection · Jean-Honoré Fragonard, The Swing"
-    url: https://www.wallacecollection.org/art/the-swing/
-  - title: "Musée du Louvre · Jean-Siméon Chardin, Young Man with a Violin"
-    url: https://collections.louvre.fr/en/ark:/53355/cl010066339
-  - title: "Cleveland Museum of Art · Chardin, Kitchen Utensils with Leeks, Fish, and Eggs"
-    url: https://clevelandart.org/art/1980.37
-  - title: "Cleveland Museum of Art · Panini, Interior of the Pantheon, Rome"
-    url: https://clevelandart.org/art/1974.39
-  - title: "Cleveland Museum of Art · Hogarth, Strolling Actresses Dressing in a Barn"
-    url: https://clevelandart.org/art/1959.310
-  - title: "Cleveland Museum of Art · Boucher, Music and Dance and Cupids in Conspiracy"
-    url: https://clevelandart.org/art/1948.181
-  - title: "The Metropolitan Museum of Art · The Grand Tour"
-    url: https://www.metmuseum.org/toah/hd/grtr/hd_grtr.htm
+- title: Musée du Louvre · Jacques-Louis David, The Oath of the Horatii
+  url: https://collections.louvre.fr/en/ark:/53355/cl010066868
+- title: The Wallace Collection · Jean-Honoré Fragonard, The Swing
+  url: https://www.wallacecollection.org/art/the-swing/
+- title: Musée du Louvre · Jean-Siméon Chardin, Young Man with a Violin
+  url: https://collections.louvre.fr/en/ark:/53355/cl010066339
+- title: Cleveland Museum of Art · Chardin, Kitchen Utensils with Leeks, Fish, and Eggs
+  url: https://clevelandart.org/art/1980.37
+- title: Cleveland Museum of Art · Panini, Interior of the Pantheon, Rome
+  url: https://clevelandart.org/art/1974.39
+- title: Cleveland Museum of Art · Hogarth, Strolling Actresses Dressing in a Barn
+  url: https://clevelandart.org/art/1959.310
+- title: Cleveland Museum of Art · Boucher, Music and Dance and Cupids in Conspiracy
+  url: https://clevelandart.org/art/1948.181
+- title: The Metropolitan Museum of Art · The Grand Tour
+  url: https://www.metmuseum.org/toah/hd/grtr/hd_grtr.htm
 related:
-  - type: movements
-    id: rococo
-    title: 洛可可
-  - type: movements
-    id: qing-court
-    title: 清代宫廷绘画
-  - type: artists
-    id: watteau
-    title: 华托
-  - type: artists
-    id: chardin
-    title: 夏尔丹
-  - type: artists
-    id: david
-    title: 大卫
-  - type: periods
-    id: 1700-1800
-    title: 1700–1800
+- type: movements
+  id: rococo
+  title: 洛可可
+- type: movements
+  id: qing-court
+  title: 清代宫廷绘画
+- type: artists
+  id: watteau
+  title: 华托
+- type: artists
+  id: chardin
+  title: 夏尔丹
+- type: artists
+  id: david
+  title: 大卫
+- type: periods
+  id: 1700-1800
+  title: 1700–1800
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

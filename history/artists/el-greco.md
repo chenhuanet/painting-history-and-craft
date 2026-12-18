@@ -12,7 +12,12 @@ works:
 - christ-on-the-cross-1600
 title_zh: 埃尔·格列柯
 title_en: El Greco
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

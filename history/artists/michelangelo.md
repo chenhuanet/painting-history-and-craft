@@ -11,7 +11,12 @@ works:
 - michelangelo-creation-of-adam-1511
 title_zh: 米开朗基罗
 title_en: Michelangelo Buonarroti
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

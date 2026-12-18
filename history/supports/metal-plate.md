@@ -37,7 +37,10 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 - title_zh: 'Tate, Metal supports in modern painting: conservation'
   title_en: 'Tate, metal supports in modern painting: conservation'
+today_ref: material-045
 ---
+
+
 
 ## 中文
 

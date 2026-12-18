@@ -12,7 +12,11 @@ artists:
 hero: gris-portrait-of-picasso-1912
 title_zh: 拼贴/照相蒙太奇
 title_en: Collage / Photomontage
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 ## 中文
 **摘要**
 

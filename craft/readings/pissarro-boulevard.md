@@ -3,7 +3,14 @@ id: reading-pissarro-boulevard-montmartre-night-1897
 collection: readings
 source_module: paint-history/readings.py
 work: pissarro-boulevard-montmartre-night-1897
+sources:
+- title: The Oxford Companion to Western Art, 2001
+- title: The National Gallery, London, technical guides
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **问题**

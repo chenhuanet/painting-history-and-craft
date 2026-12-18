@@ -7,11 +7,17 @@ dek_zh: 对读条目。
 dek_en: Painting dialogue reference entry.
 date: '2026-12-16'
 license: CC BY 4.0
+sources:
+- title: The National Gallery, London, artist and technique guides
+- title: The Oxford Companion to Western Art, 2001
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 
-本页为对读条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 
 ### 延伸讲解
 
@@ -44,3 +50,5 @@ license: CC BY 4.0
 A structured reference page for Painting dialogue: definition, key points, related entries and sources.
 
 <!-- auto-expanded-20261217 -->
+
+The dialogue format lets a technical question be examined from more than one point of view. As you read Painting dialogue 004, separate the practical claim from the assumption behind it: what material or scale is being discussed, what result is being sought, and what would change the advice? Try restating both sides in your own words, then test one recommendation in a small study. Good studio dialogue is not a contest of opinions but a shared investigation of evidence, vocabulary and consequences. Link the discussion to a concrete exercise and note what remains uncertain.

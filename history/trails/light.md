@@ -5,7 +5,12 @@ source_module: paint-history/trails.py
 hero: turner-fighting-temeraire-1839
 title_zh: 光
 title_en: Light
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The National Gallery, London, subject and technique guides
 ---
+
+
 
 ## 中文
 

@@ -12,7 +12,12 @@ works:
 - cle-1985-309-1765
 title_zh: 铃木春信
 title_en: Suzuki Harunobu
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

@@ -4,11 +4,17 @@ collection: craft
 title_zh: 银尖笔
 title_en: Silverpoint Stylus
 dek_zh: 用银合金尖在涂底纸上刻画，线条随氧化渐深，几乎不可擦，适合精细排线与古典素描。
-dek_en: 'Silverpoint Stylus: material properties, conditions of use, compatibility
-  and preservation.'
+dek_en: 'Silverpoint Stylus: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
+sources:
+- title: The Artist's Handbook of Materials and Techniques, Ralph Mayer, 5th ed., 1991
+- title: The National Gallery, London, technical guides and pigment records
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 
 
@@ -19,7 +25,6 @@ license: CC BY 4.0
 
 用银合金尖在涂底纸上刻画，线条随氧化渐深，几乎不可擦，适合精细排线与古典素描。
 
-本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 
 ### 延伸讲解
 
@@ -52,3 +57,5 @@ license: CC BY 4.0
 A structured reference page for Painting material: definition, key points, related entries and sources.
 
 <!-- auto-expanded-20261217 -->
+
+In studio practice, Silverpoint Stylus belongs to the material side of painting: it affects how colour behaves, how a layer dries, and how the finished surface ages. Compare it on absorbent paper and on a primed support, vary the amount of medium, and note transparency, drying time, film strength and compatibility with adjacent layers. Keep tests labelled and small before using it in a finished work. Related entries in this section explain substitutes, safety precautions and conservation risks, while the painting-history pages show how historical workshop practice shaped the look of surviving works.

@@ -36,7 +36,10 @@ sources:
   title_en: Yu Fei'an, Zhongguo hua yanse de yanjiu, 1955
 - title_zh: 王定理《中国画颜料》，中国美术学院出版社
   title_en: Wang Dingli, Zhongguo hua yanliao, China Academy of Art Press
+today_ref: material-026
 ---
+
+
 
 ## 中文
 

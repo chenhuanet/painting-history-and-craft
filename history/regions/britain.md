@@ -14,7 +14,12 @@ artists:
 hero: turner-fighting-temeraire-1839
 title_zh: 英国
 title_en: Britain
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
 ---
+
+
 
 ## 中文
 

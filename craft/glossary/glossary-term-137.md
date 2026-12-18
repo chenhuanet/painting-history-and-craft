@@ -7,11 +7,17 @@ dek_zh: 绘画术语条目。
 dek_en: Painting glossary reference entry.
 date: '2026-12-16'
 license: CC BY 4.0
+sources:
+- title: The Oxford Dictionary of Art and Artists, Oxford University Press
+- title: The National Gallery, London, glossary and technical guides
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 
-本页为绘画术语条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 
 ### 延伸讲解
 
@@ -44,3 +50,5 @@ license: CC BY 4.0
 A structured reference page for Painting glossary: definition, key points, related entries and sources.
 
 <!-- auto-expanded-20261217 -->
+
+This term, Painting glossary 137, names a working concept that painters use to describe, choose or judge what happens on the surface. Learn its core meaning first, then distinguish it from nearby terms that are often confused with it in studio conversation. A useful test is to find two examples in museum reproductions and one in your own practice where the term helps explain a visible effect. Because definitions shift between traditions and between oil, watercolour and acrylic painting, always ask which medium and period the usage belongs to. Follow the related technique and material entries for worked examples.

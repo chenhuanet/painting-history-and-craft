@@ -81,7 +81,11 @@ related:
   title: 罩染
 review_status: ai_pre_review
 updated: '2026-12-01'
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 贴金多用于宗教画、圣像和手抄本：金不是一种颜色，而是光的替身。金箔极薄，胶、呼吸和风都会让它破裂，因此贴金也是一项精度极高的手工。

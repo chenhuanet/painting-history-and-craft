@@ -47,7 +47,10 @@ sources:
   title_en: Bamber Gascoigne, How to Identify Prints, 1986
 - title_zh: 'Pat Gilmour, Ken Tyler: Master Printer and the American Print Renaissance, 1986'
   title_en: 'Pat Gilmour, Ken Tyler: Master Printer and the American Print Renaissance, 1986'
+today_ref: pop-art
 ---
+
+
 
 ## 中文
 

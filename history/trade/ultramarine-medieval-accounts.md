@@ -44,7 +44,10 @@ sources:
   title_en: Michael Baxandall, Painting and Experience in Fifteenth Century Italy, 1972
 - title_zh: Nicholas Eastaugh et al., Pigment Compendium, 2008
   title_en: Nicholas Eastaugh et al., Pigment Compendium, 2008
+today_ref: pigment
 ---
+
+
 
 ## 中文
 

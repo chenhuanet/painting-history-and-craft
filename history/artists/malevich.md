@@ -11,7 +11,12 @@ works:
 - malevich-black-square-1915
 title_zh: 卡济米尔·马列维奇
 title_en: Kazimir Malevich
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

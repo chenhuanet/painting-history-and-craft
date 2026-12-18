@@ -12,7 +12,12 @@ artists:
 chapter: 17-modernism-fracture
 title_zh: 新艺术运动
 title_en: Art Nouveau
+sources:
+- title: The Grove Encyclopedia of Western Art, Oxford University Press
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

@@ -48,7 +48,10 @@ sources:
   title_en: Nicholas Eastaugh et al., Pigment Compendium, 2008
 - title_zh: 《延喜式》（Engishiki），10 世纪初
   title_en: Engishiki, early tenth century
+today_ref: pigment
 ---
+
+
 
 ## 中文
 

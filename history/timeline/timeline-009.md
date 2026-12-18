@@ -40,6 +40,10 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 ---
 
+
+
+
+
 ## 中文
 
 “印象派与后印象派”覆盖1860—1900，主线是：户外光色、管装颜料与形式自主的突破。年表页不是事件清单，而是用时间轴把材料、技法、制度与图像的变迁放在一起，帮助读者理解绘画为何在这一时期呈现特定面貌。
@@ -70,10 +74,76 @@ sources:
 
 从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
+### 年表事件（30 条）
+
+| 年份 | 作品 | 作者 | 来源 |
+|---:|---|---|---|
+| 1615 | 《男子肖像》 | Tanzio da Varallo | [来源](https://clevelandart.org/art/1985.143) |
+| 1615 | 《静物：肉类、鱼类、蔬菜和水果》 | Jacob van Hulsdonck | [来源](https://clevelandart.org/art/2018.258) |
+| 1615 | 《三位一体》 | Hendrik van Balen | [来源](https://clevelandart.org/art/1996.26) |
+| 1616 | 《驾驭战车穿越岩石地貌的驭手，周围有步兵和乐师随行，出自拉兹姆·纳玛（战争之书），改编自梵文摩诃婆罗多》 | Yusuf Ali | [来源](https://clevelandart.org/art/2013.322) |
+| 1616 | 《圣杰罗姆》 | Hendrick ter Brugghen | [来源](https://clevelandart.org/art/1977.2) |
+| 1617 | 《比贾布尔苏丹易卜拉欣·阿迪勒·沙二世（1570–1627）的瑙拉斯之书中的多哈拉（歌曲）；正面：摘自第36首和第40首多哈拉；背面：摘自第40首和第42首多》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/2013.284) |
+| 1619 | 《一位女士的肖像，可能是伊丽莎白·布思比》 | Cornelis Jonson | [来源](https://clevelandart.org/art/1973.185) |
+| 1620 | 《朱迪斯斩首荷罗孚尼》 | 阿尔泰米西娅·真蒂莱斯基 | [来源](https://commons.wikimedia.org/wiki/File%3AJudit_decapitando_a_Holofernes%2C_por_Artemisia_Gentileschi.jpg) |
+| 1620 | 《伊莎贝拉·布兰特肖像》 | Peter Paul Rubens | [来源](https://clevelandart.org/art/1947.207) |
+| 1622 | 《静物与糖果》 | Juan van der Hamen y Léon | [来源](https://clevelandart.org/art/1980.6) |
+| 1623 | 《一位热那亚女士和她的孩子》 | Anthony van Dyck | [来源](https://clevelandart.org/art/1954.392) |
+| 1624 | 《逃往埃及途中歇息》 | Guercino | [来源](https://clevelandart.org/art/1967.123) |
+| 1625 | 《湖畔的旅人》 | Esaias van de Velde | [来源](https://clevelandart.org/art/1982.128) |
+| 1630 | 《黑天与牧人跳水（《罗悉迦》）》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/2018.126) |
+| 1632 | 《尼古拉斯·杜尔普医生的解剖课》 | 伦勃朗 | [来源](https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp_-_146_-_Mauritshuis.jpg) |
+| 1634 | 《熊猎》习作 | Peter Paul Rubens | [来源](https://clevelandart.org/art/1983.69) |
+| 1635 | 《岩景废墟》 | Salvator Rosa | [来源](https://clevelandart.org/art/1958.472) |
+| 1635 | 《书法》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/2013.289.b) |
+| 1642 | 《夜巡》 | 伦勃朗 | [来源](https://commons.wikimedia.org/wiki/File%3AThe_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg) |
+| 1645 | 《悔悟的圣彼得》 | Georges de La Tour | [来源](https://clevelandart.org/art/1951.454) |
+| 1647 | 《伦敦新宫院与钟楼》 | Wenceslaus Hollar | [来源](https://clevelandart.org/art/1928.643) |
+| 1648 | 《宝石佛陀说法像》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1973.69) |
+| 1648 | 《台阶上的圣家族》 | 尼古拉·普桑 | [来源](https://clevelandart.org/art/1981.18) |
+| 1650 | 《地中海港口》 | Adrian van der Cabel | [来源](https://clevelandart.org/art/1943.559) |
+| 1650 | 《列那狐朝圣》 | Allart van Everdingen | [来源](https://clevelandart.org/art/1982.179.34) |
+| 1660 | 《枯山毛榉下的低瀑》 | Jacob van Ruisdael | [来源](https://clevelandart.org/art/1967.63) |
+| 1660 | 《代尔夫特风景》 | 约翰内斯·维米尔 | [来源](https://commons.wikimedia.org/wiki/File%3AJohannes_Vermeer_-_View_of_Delft_-_92_-_Mauritshuis.jpg) |
+| 1662 | 《西式版画与西文》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/2025.68) |
+| 1662 | 《呢绒商行会的理事们》 | 伦勃朗 | [来源](https://commons.wikimedia.org/wiki/File:Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_(waardijns)_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg) |
+| 1665 | 《犹太新娘》 | 伦勃朗 | [来源](https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Het_Joodse_bruidje.jpg) |
+
 ## English
 
-A period is a transition zone rather than a sealed box. Earlier materials, images and institutions persist while new problems already appear. Seen over longer time, technical, patronage, visual and political changes move at different speeds; some transformations are named only much later.
+This page presents one chronological slice of the painting history timeline, with each event linked to its source record. Use it with the master timeline and related period pages to compare works, artists and places across time.
 
-Timelines are interpretations. Older art history centred on Europe and stylistic revolutions; global timelines now include trade, colonialism, missions, war and migration, acknowledge different regional rhythms and avoid a single line of progress.
+### Timeline events (30)
 
-Use a period alongside maps, works, materials and documents: define geography and material conditions, check dates and people and compare regions. This turns chronology into historical understanding and provides coordinates for chapters, movements, artists and thematic routes.
+| Year | Work | Artist | Source |
+|---:|---|---|---|
+| 1615 | Portrait of a Man | Tanzio da Varallo | [Source](https://clevelandart.org/art/1985.143) |
+| 1615 | Still Life with Meat, Fish, Vegetables, and Fruit | Jacob van Hulsdonck | [Source](https://clevelandart.org/art/2018.258) |
+| 1615 | The Trinity | Hendrik van Balen | [Source](https://clevelandart.org/art/1996.26) |
+| 1616 | A charioteer riding through a rocky landscape with an entourage of footmen and musicians, page from a Razm-nama (Book of Wars) adapted from the Sanskrit Mahabharata and translated | Yusuf Ali | [Source](https://clevelandart.org/art/2013.322) |
+| 1616 | Saint Jerome | Hendrick ter Brugghen | [Source](https://clevelandart.org/art/1977.2) |
+| 1617 | Dohras (Songs) from the Kitab-i Nauras of Sultan Ibrahim Adil Shah II of Bijapur (1570–1627); recto: From Dohras 36 and 40; verso: From Dohras 40 and 42 | Unknown artist | [Source](https://clevelandart.org/art/2013.284) |
+| 1619 | Portrait of a Woman, possibly Elizabeth Boothby | Cornelis Jonson | [Source](https://clevelandart.org/art/1973.185) |
+| 1620 | Judith Slaying Holofernes | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AJudit_decapitando_a_Holofernes%2C_por_Artemisia_Gentileschi.jpg) |
+| 1620 | Portrait of Isabella Brant | Peter Paul Rubens | [Source](https://clevelandart.org/art/1947.207) |
+| 1622 | Still Life with Sweets | Juan van der Hamen y Léon | [Source](https://clevelandart.org/art/1980.6) |
+| 1623 | A Genoese Lady with Her Child | Anthony van Dyck | [Source](https://clevelandart.org/art/1954.392) |
+| 1624 | Rest on the Flight into Egypt | Guercino | [Source](https://clevelandart.org/art/1967.123) |
+| 1625 | Travelers by a Lake | Esaias van de Velde | [Source](https://clevelandart.org/art/1982.128) |
+| 1630 | Krishna and the Cowherds Dive into the River, from a Rasikapriya | Unknown artist | [Source](https://clevelandart.org/art/2018.126) |
+| 1632 | The Anatomy Lesson of Dr Nicolaes Tulp | Rembrandt van Rijn | [Source](https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp_-_146_-_Mauritshuis.jpg) |
+| 1634 | Study for "The Bear Hunt" (for the Alcázar, Madrid) | Peter Paul Rubens | [Source](https://clevelandart.org/art/1983.69) |
+| 1635 | Ruins in a Rocky Landscape | Salvator Rosa | [Source](https://clevelandart.org/art/1958.472) |
+| 1635 | Calligraphy | Unknown artist | [Source](https://clevelandart.org/art/2013.289.b) |
+| 1642 | The Night Watch | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AThe_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg) |
+| 1645 | Saint Peter Repentant | Georges de La Tour | [Source](https://clevelandart.org/art/1951.454) |
+| 1647 | Views of London:  New Palace Yard with Westminster Hall, and the Clock House | Wenceslaus Hollar | [Source](https://clevelandart.org/art/1928.643) |
+| 1648 | Bejeweled Buddha Preaching | Unknown artist | [Source](https://clevelandart.org/art/1973.69) |
+| 1648 | The Holy Family on the Steps | Unknown artist | [Source](https://clevelandart.org/art/1981.18) |
+| 1650 | A Mediterranean Harbor | Adrian van der Cabel | [Source](https://clevelandart.org/art/1943.559) |
+| 1650 | Reynard the Fox:  Reynard Equipped for his Pilgrimage | Allart van Everdingen | [Source](https://clevelandart.org/art/1982.179.34) |
+| 1660 | Low Waterfall in a Wooded Landscape with a Dead Beech Tree | Jacob van Ruisdael | [Source](https://clevelandart.org/art/1967.63) |
+| 1660 | View of Delft | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AJohannes_Vermeer_-_View_of_Delft_-_92_-_Mauritshuis.jpg) |
+| 1662 | Print in Western Style with Western Text | Unknown artist | [Source](https://clevelandart.org/art/2025.68) |
+| 1662 | The Syndics of the Drapers' Guild | Rembrandt van Rijn | [Source](https://commons.wikimedia.org/wiki/File:Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_(waardijns)_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg) |
+| 1665 | The Jewish Bride | Rembrandt van Rijn | [Source](https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Het_Joodse_bruidje.jpg) |

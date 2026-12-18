@@ -5,7 +5,12 @@ source_module: paint-history/trails.py
 hero: caillebotte-paris-rainy-day-1877
 title_zh: 雨
 title_en: Rain
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The National Gallery, London, subject and technique guides
 ---
+
+
 
 ## 中文
 

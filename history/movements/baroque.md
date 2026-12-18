@@ -6,148 +6,172 @@ site: paint
 tier: A
 title_zh: 巴洛克
 title_en: Baroque
-dek_zh: >-
-  巴洛克不是“装饰得很满”，而是一套让人站不稳的构图方法：光从画外打进来，身体在斜线上移动，观众被放进画面里。它同时服务教堂、宫廷和市场。
-dek_en: >-
-  Baroque is not "lots of ornament" but a way of making the viewer unsteady: light enters from outside the frame, bodies move on diagonals, and the spectator is placed inside the picture. It served church, court and market at once.
+dek_zh: 巴洛克不是“装饰得很满”，而是一套让人站不稳的构图方法：光从画外打进来，身体在斜线上移动，观众被放进画面里。它同时服务教堂、宫廷和市场。
+dek_en: 'Baroque is not "lots of ornament" but a way of making the viewer unsteady: light enters from outside the frame, bodies
+  move on diagonals, and the spectator is placed inside the picture. It served church, court and market at once.'
 years_zh: 1600–1750
 years_en: 1600–1750
 difficulty: 入门
 hero: velazquez-las-meninas-1656
 hero_caption_zh: 迭戈·委拉斯开兹《宫娥》，1656，布面油画，318 × 276 厘米，马德里·普拉多博物馆。画面中央的小公主被宫女围着，左边是正在画画的委拉斯开兹，背后的镜子里映出国王与王后；观众站的位置，正是他们站的位置。
-hero_caption_en: "Diego Velázquez, Las Meninas, 1656, oil on canvas, 318 × 276 cm, Museo del Prado, Madrid. The young infanta stands at the centre surrounded by her maids, Velázquez paints at the left, and the mirror behind reflects the king and queen; the viewer stands where they stand."
+hero_caption_en: Diego Velázquez, Las Meninas, 1656, oil on canvas, 318 × 276 cm, Museo del Prado, Madrid. The young infanta
+  stands at the centre surrounded by her maids, Velázquez paints at the left, and the mirror behind reflects the king and
+  queen; the viewer stands where they stand.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/baroque.json
 figures:
-  - id: velazquez-las-meninas-1656
-    kind: record
-    record: velazquez-las-meninas-1656
-    caption_zh: 委拉斯开兹《宫娥》，1656，布面油画，318 × 276 厘米，普拉多博物馆。小公主站在中央，宫女一蹲一立；画家在左边看向我们，镜子里的国王与王后把画外的空间接进画面。
-    caption_en: "Velázquez, Las Meninas, 1656, oil on canvas, 318 × 276 cm, Museo del Prado. The infanta stands at the centre between a kneeling and a standing maid; the painter looks out at us from the left, and the mirror's king and queen pull the space outside the picture inside."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: caravaggio-calling-of-matthew-1600
-    kind: record
-    record: caravaggio-calling-of-matthew-1600
-    caption_zh: 卡拉瓦乔《圣马太蒙召》，1599–1600，布面油画，322 × 340 厘米，罗马·圣路易吉·德·弗朗切西教堂。税吏围桌数钱，基督在右侧伸手，一道斜光从上方切进来；谁被点到，画里没有明说。
-    caption_en: "Caravaggio, The Calling of Saint Matthew, 1599–1600, oil on canvas, 322 × 340 cm, San Luigi dei Francesi, Rome. Tax collectors sit counting money, Christ gestures from the right, a shaft of light cuts down from above; who has been called is left open."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: tenebrism
-    kind: diagram
-    src: /assets/diagrams/tenebrism.svg
-    caption_zh: 示意图：暗底与单侧强光——大部分画面沉在暗部，只有一条斜光把人物从背景里挖出来；巴洛克用这种方法安排注意力。
-    caption_en: "Diagram: a dark ground with one strong light — most of the picture stays in shadow while a diagonal shaft carves the figures out; Baroque uses this to direct attention."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: caravaggio-judith-1599
-    kind: record
-    record: caravaggio-judith-1599
-    caption_zh: 卡拉瓦乔《朱迪斯斩首荷罗孚尼》，约 1598–1599，布面油画，145 × 195 厘米，罗马·巴贝里尼宫。朱迪斯一手按头一手持刀，身体向后缩；老妇举着布袋，血迹落在白床单上。
-    caption_en: "Caravaggio, Judith Beheading Holofernes, c. 1598–99, oil on canvas, 145 × 195 cm, Palazzo Barberini, Rome. Judith holds the head and the sword while her body recoils; the old woman holds a bag, and blood falls on the white sheet."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: artemisia-judith-1620
-    kind: record
-    record: artemisia-judith-1620
-    caption_zh: 阿尔泰米西娅·真蒂莱斯基《朱迪斯斩首荷罗孚尼》，约 1620，布面油画，146.5 × 108 厘米，佛罗伦萨·乌菲齐美术馆。两个女人一起用力，手臂压住男人的身体；血从床上流下来，刀光在画面正中。
-    caption_en: "Artemisia Gentileschi, Judith Slaying Holofernes, c. 1620, oil on canvas, 146.5 × 108 cm, Uffizi, Florence. Two women press down together, their arms pinning the man's body; blood runs from the bed and the blade catches the light at the centre."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: rubens-descent-from-cross-1614
-    kind: record
-    record: rubens-descent-from-cross-1614
-    caption_zh: 鲁本斯《下十字架》，1612–1614，布面油画，421 × 311 厘米，安特卫普圣母大教堂。基督的身体沿一条斜线滑下，白布像一条绷紧的绳；上面的人弯腰，下面的人张开手臂接住。
-    caption_en: "Rubens, The Descent from the Cross, 1612–14, oil on canvas, 421 × 311 cm, Cathedral of Our Lady, Antwerp. Christ's body slides down a diagonal, the white shroud taut as a rope; figures above bend, figures below open their arms to receive him."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: rembrandt-night-watch-1642
-    kind: record
-    record: rembrandt-night-watch-1642
-    caption_zh: 伦勃朗《夜巡》，1642，布面油画，379.5 × 453.5 厘米，阿姆斯特丹·国立博物馆。民兵队从门洞里走出来，上尉和中尉走在最前；小女孩腰间挂着一只鸡，光落在她身上。
-    caption_en: "Rembrandt, The Night Watch, 1642, oil on canvas, 379.5 × 453.5 cm, Rijksmuseum, Amsterdam. The militia steps out of a doorway, captain and lieutenant in front; a girl with a chicken at her belt catches the light."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: vermeer-view-of-delft-1660
-    kind: record
-    record: vermeer-view-of-delft-1660
-    caption_zh: 维米尔《代尔夫特风景》，约 1659–1661，布面油画，96.5 × 117.5 厘米，海牙·莫瑞泰斯皇家美术馆。城市在雨后放晴，云影压住半边天；近处的船和远处屋顶用同一种细点画成。
-    caption_en: "Vermeer, View of Delft, c. 1659–61, oil on canvas, 96.5 × 117.5 cm, Mauritshuis, The Hague. The city clears after rain, cloud shadow covers half the sky; boats in the foreground and roofs in the distance are built from the same fine dots."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: vermeer-girl-pearl-earring-1665
-    kind: record
-    record: vermeer-girl-pearl-earring-1665
-    caption_zh: 维米尔《戴珍珠耳环的少女》，约 1665，布面油画，44.5 × 39 厘米，莫瑞泰斯皇家美术馆。少女回头，嘴唇微张，珍珠只有两笔高光；背景是一片深色，没有房间。
-    caption_en: "Vermeer, Girl with a Pearl Earring, c. 1665, oil on canvas, 44.5 × 39 cm, Mauritshuis. The girl turns, lips parted, the pearl reduced to two highlights; the background is a dark field with no room in it."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: poussin-holy-family-steps-1648
-    kind: record
-    record: poussin-holy-family-steps-1648
-    caption_zh: 普桑《台阶上的圣家族》，1648，布面油画，73.3 × 105.8 厘米，克利夫兰艺术博物馆。人物被安排在台阶与方块之间，衣褶像建筑；画面安静，边缘清楚，和鲁本斯的斜线正好相反。
-    caption_en: "Poussin, The Holy Family on the Steps, 1648, oil on canvas, 73.3 × 105.8 cm, Cleveland Museum of Art. Figures are placed among steps and blocks, drapery behaves like architecture; the picture is quiet, its edges clear, the opposite of Rubens's diagonals."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
+- id: velazquez-las-meninas-1656
+  kind: record
+  record: velazquez-las-meninas-1656
+  caption_zh: 委拉斯开兹《宫娥》，1656，布面油画，318 × 276 厘米，普拉多博物馆。小公主站在中央，宫女一蹲一立；画家在左边看向我们，镜子里的国王与王后把画外的空间接进画面。
+  caption_en: Velázquez, Las Meninas, 1656, oil on canvas, 318 × 276 cm, Museo del Prado. The infanta stands at the centre
+    between a kneeling and a standing maid; the painter looks out at us from the left, and the mirror's king and queen pull
+    the space outside the picture inside.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: caravaggio-calling-of-matthew-1600
+  kind: record
+  record: caravaggio-calling-of-matthew-1600
+  caption_zh: 卡拉瓦乔《圣马太蒙召》，1599–1600，布面油画，322 × 340 厘米，罗马·圣路易吉·德·弗朗切西教堂。税吏围桌数钱，基督在右侧伸手，一道斜光从上方切进来；谁被点到，画里没有明说。
+  caption_en: Caravaggio, The Calling of Saint Matthew, 1599–1600, oil on canvas, 322 × 340 cm, San Luigi dei Francesi, Rome.
+    Tax collectors sit counting money, Christ gestures from the right, a shaft of light cuts down from above; who has been
+    called is left open.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: tenebrism
+  kind: diagram
+  src: /assets/diagrams/tenebrism.svg
+  caption_zh: 示意图：暗底与单侧强光——大部分画面沉在暗部，只有一条斜光把人物从背景里挖出来；巴洛克用这种方法安排注意力。
+  caption_en: 'Diagram: a dark ground with one strong light — most of the picture stays in shadow while a diagonal shaft carves
+    the figures out; Baroque uses this to direct attention.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: caravaggio-judith-1599
+  kind: record
+  record: caravaggio-judith-1599
+  caption_zh: 卡拉瓦乔《朱迪斯斩首荷罗孚尼》，约 1598–1599，布面油画，145 × 195 厘米，罗马·巴贝里尼宫。朱迪斯一手按头一手持刀，身体向后缩；老妇举着布袋，血迹落在白床单上。
+  caption_en: Caravaggio, Judith Beheading Holofernes, c. 1598–99, oil on canvas, 145 × 195 cm, Palazzo Barberini, Rome. Judith
+    holds the head and the sword while her body recoils; the old woman holds a bag, and blood falls on the white sheet.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: artemisia-judith-1620
+  kind: record
+  record: artemisia-judith-1620
+  caption_zh: 阿尔泰米西娅·真蒂莱斯基《朱迪斯斩首荷罗孚尼》，约 1620，布面油画，146.5 × 108 厘米，佛罗伦萨·乌菲齐美术馆。两个女人一起用力，手臂压住男人的身体；血从床上流下来，刀光在画面正中。
+  caption_en: Artemisia Gentileschi, Judith Slaying Holofernes, c. 1620, oil on canvas, 146.5 × 108 cm, Uffizi, Florence.
+    Two women press down together, their arms pinning the man's body; blood runs from the bed and the blade catches the light
+    at the centre.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: rubens-descent-from-cross-1614
+  kind: record
+  record: rubens-descent-from-cross-1614
+  caption_zh: 鲁本斯《下十字架》，1612–1614，布面油画，421 × 311 厘米，安特卫普圣母大教堂。基督的身体沿一条斜线滑下，白布像一条绷紧的绳；上面的人弯腰，下面的人张开手臂接住。
+  caption_en: Rubens, The Descent from the Cross, 1612–14, oil on canvas, 421 × 311 cm, Cathedral of Our Lady, Antwerp. Christ's
+    body slides down a diagonal, the white shroud taut as a rope; figures above bend, figures below open their arms to receive
+    him.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: rembrandt-night-watch-1642
+  kind: record
+  record: rembrandt-night-watch-1642
+  caption_zh: 伦勃朗《夜巡》，1642，布面油画，379.5 × 453.5 厘米，阿姆斯特丹·国立博物馆。民兵队从门洞里走出来，上尉和中尉走在最前；小女孩腰间挂着一只鸡，光落在她身上。
+  caption_en: Rembrandt, The Night Watch, 1642, oil on canvas, 379.5 × 453.5 cm, Rijksmuseum, Amsterdam. The militia steps
+    out of a doorway, captain and lieutenant in front; a girl with a chicken at her belt catches the light.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: vermeer-view-of-delft-1660
+  kind: record
+  record: vermeer-view-of-delft-1660
+  caption_zh: 维米尔《代尔夫特风景》，约 1659–1661，布面油画，96.5 × 117.5 厘米，海牙·莫瑞泰斯皇家美术馆。城市在雨后放晴，云影压住半边天；近处的船和远处屋顶用同一种细点画成。
+  caption_en: Vermeer, View of Delft, c. 1659–61, oil on canvas, 96.5 × 117.5 cm, Mauritshuis, The Hague. The city clears
+    after rain, cloud shadow covers half the sky; boats in the foreground and roofs in the distance are built from the same
+    fine dots.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: vermeer-girl-pearl-earring-1665
+  kind: record
+  record: vermeer-girl-pearl-earring-1665
+  caption_zh: 维米尔《戴珍珠耳环的少女》，约 1665，布面油画，44.5 × 39 厘米，莫瑞泰斯皇家美术馆。少女回头，嘴唇微张，珍珠只有两笔高光；背景是一片深色，没有房间。
+  caption_en: Vermeer, Girl with a Pearl Earring, c. 1665, oil on canvas, 44.5 × 39 cm, Mauritshuis. The girl turns, lips
+    parted, the pearl reduced to two highlights; the background is a dark field with no room in it.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: poussin-holy-family-steps-1648
+  kind: record
+  record: poussin-holy-family-steps-1648
+  caption_zh: 普桑《台阶上的圣家族》，1648，布面油画，73.3 × 105.8 厘米，克利夫兰艺术博物馆。人物被安排在台阶与方块之间，衣褶像建筑；画面安静，边缘清楚，和鲁本斯的斜线正好相反。
+  caption_en: Poussin, The Holy Family on the Steps, 1648, oil on canvas, 73.3 × 105.8 cm, Cleveland Museum of Art. Figures
+    are placed among steps and blocks, drapery behaves like architecture; the picture is quiet, its edges clear, the opposite
+    of Rubens's diagonals.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
 key_facts:
-  - zh: “巴洛克”原本是贬义词，十八世纪评论家用它形容“不规则、怪诞”；它成为风格名称是十九世纪以后的事。
-    en: "'Baroque' began as an insult: eighteenth-century critics used it for the irregular and grotesque; it became a style label only in the nineteenth century."
-  - zh: 巴洛克同时服务三种客户：天主教教堂、绝对君主宫廷、新兴市民市场；同一套手法在不同地方长出不同结果。
-    en: "Baroque served three clients at once: the Catholic Church, absolutist courts and the new bourgeois market; the same devices produced different results in each."
-  - zh: 光是最重要的构图工具：卡拉瓦乔把光从画外打进暗室，维米尔让光从窗子落在墙上，伦勃朗让光从人物内部透出来。
-    en: "Light is the main compositional tool: Caravaggio drives it into a dark room from outside, Vermeer lets it fall through a window, Rembrandt makes it seem to come from inside the body."
-  - zh: 巴洛克有两条主线：一条是卡拉瓦乔式的自然主义，一条是普桑式的古典主义；两者都反对文艺复兴的稳定中心。
-    en: "Baroque has two main lines: Caravaggesque naturalism and Poussinesque classicism; both break with the stable centre of the Renaissance."
-  - zh: 委拉斯开兹的《宫娥》把观众、画家、镜中王室放进同一个空间，成为后来三百年里被讨论最多的画之一。
-    en: "Velázquez's Las Meninas puts viewer, painter and the royal couple in the mirror into one space, and became one of the most discussed paintings of the following three centuries."
+- zh: “巴洛克”原本是贬义词，十八世纪评论家用它形容“不规则、怪诞”；它成为风格名称是十九世纪以后的事。
+  en: '''Baroque'' began as an insult: eighteenth-century critics used it for the irregular and grotesque; it became a style
+    label only in the nineteenth century.'
+- zh: 巴洛克同时服务三种客户：天主教教堂、绝对君主宫廷、新兴市民市场；同一套手法在不同地方长出不同结果。
+  en: 'Baroque served three clients at once: the Catholic Church, absolutist courts and the new bourgeois market; the same
+    devices produced different results in each.'
+- zh: 光是最重要的构图工具：卡拉瓦乔把光从画外打进暗室，维米尔让光从窗子落在墙上，伦勃朗让光从人物内部透出来。
+  en: 'Light is the main compositional tool: Caravaggio drives it into a dark room from outside, Vermeer lets it fall through
+    a window, Rembrandt makes it seem to come from inside the body.'
+- zh: 巴洛克有两条主线：一条是卡拉瓦乔式的自然主义，一条是普桑式的古典主义；两者都反对文艺复兴的稳定中心。
+  en: 'Baroque has two main lines: Caravaggesque naturalism and Poussinesque classicism; both break with the stable centre
+    of the Renaissance.'
+- zh: 委拉斯开兹的《宫娥》把观众、画家、镜中王室放进同一个空间，成为后来三百年里被讨论最多的画之一。
+  en: Velázquez's Las Meninas puts viewer, painter and the royal couple in the mirror into one space, and became one of the
+    most discussed paintings of the following three centuries.
 sources:
-  - title: "Wikimedia Commons · Diego Velázquez, Las Meninas"
-    url: https://commons.wikimedia.org/wiki/File:Las_Meninas_01.jpg
-  - title: "Wikimedia Commons · Caravaggio, The Calling of Saint Matthew"
-    url: https://commons.wikimedia.org/wiki/File:Caravaggio,_Michelangelo_Merisi_da_-_The_Calling_of_Saint_Matthew_-_1599-1600_(hi_res).jpg
-  - title: "The Cleveland Museum of Art · Nicolas Poussin, The Holy Family on the Steps"
-    url: https://clevelandart.org/art/1981.18
-  - title: "Wikimedia Commons · Johannes Vermeer, View of Delft"
-    url: https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_View_of_Delft_-_92_-_Mauritshuis.jpg
-  - title: "Wikimedia Commons · Rembrandt, The Night Watch"
-    url: https://commons.wikimedia.org/wiki/File:The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg
-  - title: "Wikimedia Commons · Artemisia Gentileschi, Judith Slaying Holofernes"
-    url: https://commons.wikimedia.org/wiki/File:Judit_decapitando_a_Holofernes,_por_Artemisia_Gentileschi.jpg
+- title: Wikimedia Commons · Diego Velázquez, Las Meninas
+  url: https://commons.wikimedia.org/wiki/File:Las_Meninas_01.jpg
+- title: Wikimedia Commons · Caravaggio, The Calling of Saint Matthew
+  url: https://commons.wikimedia.org/wiki/File:Caravaggio,_Michelangelo_Merisi_da_-_The_Calling_of_Saint_Matthew_-_1599-1600_(hi_res).jpg
+- title: The Cleveland Museum of Art · Nicolas Poussin, The Holy Family on the Steps
+  url: https://clevelandart.org/art/1981.18
+- title: Wikimedia Commons · Johannes Vermeer, View of Delft
+  url: https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_View_of_Delft_-_92_-_Mauritshuis.jpg
+- title: Wikimedia Commons · Rembrandt, The Night Watch
+  url: https://commons.wikimedia.org/wiki/File:The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg
+- title: Wikimedia Commons · Artemisia Gentileschi, Judith Slaying Holofernes
+  url: https://commons.wikimedia.org/wiki/File:Judit_decapitando_a_Holofernes,_por_Artemisia_Gentileschi.jpg
 related:
-  - type: movements
-    id: high-renaissance
-    title: 盛期文艺复兴
-  - type: movements
-    id: rococo
-    title: 洛可可
-  - type: movements
-    id: neoclassicism
-    title: 新古典主义
-  - type: artists
-    id: caravaggio
-    title: 卡拉瓦乔
-  - type: artists
-    id: rubens
-    title: 鲁本斯
-  - type: artists
-    id: rembrandt
-    title: 伦勃朗
-  - type: artists
-    id: vermeer
-    title: 维米尔
-  - type: artists
-    id: velazquez
-    title: 委拉斯开兹
-  - type: periods
-    id: 1600-1700
-    title: 1600–1700
-  - type: chapters
-    id: 04-drama-and-power
-    title: 戏剧与权力：巴洛克
+- type: movements
+  id: high-renaissance
+  title: 盛期文艺复兴
+- type: movements
+  id: rococo
+  title: 洛可可
+- type: movements
+  id: neoclassicism
+  title: 新古典主义
+- type: artists
+  id: caravaggio
+  title: 卡拉瓦乔
+- type: artists
+  id: rubens
+  title: 鲁本斯
+- type: artists
+  id: rembrandt
+  title: 伦勃朗
+- type: artists
+  id: vermeer
+  title: 维米尔
+- type: artists
+  id: velazquez
+  title: 委拉斯开兹
+- type: periods
+  id: 1600-1700
+  title: 1600–1700
+- type: chapters
+  id: 04-drama-and-power
+  title: 戏剧与权力：巴洛克
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

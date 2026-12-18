@@ -18,7 +18,11 @@ artists:
 hero: huang-gongwang-fuchun-1350
 title_zh: 水墨
 title_en: Ink painting
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **摘要**

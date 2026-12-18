@@ -48,7 +48,10 @@ sources:
   title_en: Jo Kirby et al., Natural Colorants for Dyeing and Lake Pigments, 2014
 - title_zh: Amy Butler Greenfield, A Perfect Red, 2005
   title_en: Amy Butler Greenfield, A Perfect Red, 2005
+today_ref: palette
 ---
+
+
 
 ## 中文
 

@@ -5,159 +5,187 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 拆解与重建：后印象主义
-title_en: "Dismantle and Rebuild: Post-Impressionism"
-dek_zh: >-
-  1886 年，最后一次印象派展览上，修拉用点把光变成系统。梵高、高更、塞尚各自走向另一个方向：笔触、平面、结构。
-dek_en: >-
-  At the last Impressionist exhibition in 1886, Seurat turned light into a system of dots. Van Gogh, Gauguin and Cézanne each left in a different direction: stroke, flat colour, structure.
+title_en: 'Dismantle and Rebuild: Post-Impressionism'
+dek_zh: 1886 年，最后一次印象派展览上，修拉用点把光变成系统。梵高、高更、塞尚各自走向另一个方向：笔触、平面、结构。
+dek_en: 'At the last Impressionist exhibition in 1886, Seurat turned light into a system of dots. Van Gogh, Gauguin and Cézanne
+  each left in a different direction: stroke, flat colour, structure.'
 years_zh: 1886–1905
 years_en: 1886–1905
 difficulty: 入门
 hero: seurat-grande-jatte-1886
 hero_caption_zh: 修拉《大碗岛的星期天下午》，1884–1886，布面油画，207.6 × 308 厘米，芝加哥艺术博物馆。塞纳河边的草地上，人们坐着、站着、钓鱼、遛狗；右边一个高个子女人牵着猴子；近看是互补色的点，远看是形体。
-hero_caption_en: "Seurat, A Sunday on La Grande Jatte — 1884, 1884–86, oil on canvas, 207.6 × 308 cm, The Art Institute of Chicago. On the grass by the Seine people sit, stand, fish and walk dogs; at the right a tall woman holds a monkey on a leash; close up the picture is dots of complementary colour, from a distance it is bodies."
+hero_caption_en: Seurat, A Sunday on La Grande Jatte — 1884, 1884–86, oil on canvas, 207.6 × 308 cm, The Art Institute of
+  Chicago. On the grass by the Seine people sit, stand, fish and walk dogs; at the right a tall woman holds a monkey on a
+  leash; close up the picture is dots of complementary colour, from a distance it is bodies.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/09-dismantle-and-rebuild.json
 figures:
-  - id: seurat-grande-jatte-1886
-    kind: record
-    record: seurat-grande-jatte-1886
-    caption_zh: 修拉《大碗岛的星期天下午》，1884–1886，布面油画，207.6 × 308 厘米，芝加哥艺术博物馆。塞纳河边的草地上，人们坐着、站着、钓鱼、遛狗；右边一个高个子女人牵着猴子；近看是互补色的点，远看是形体。
-    caption_en: "Seurat, A Sunday on La Grande Jatte — 1884, 1884–86, oil on canvas, 207.6 × 308 cm, The Art Institute of Chicago. On the grass by the Seine people sit, stand, fish and walk dogs; at the right a tall woman holds a monkey on a leash; close up the picture is dots of complementary colour, from a distance it is bodies."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: pointillism-dots
-    kind: diagram
-    src: /assets/diagrams/pointillism-dots.svg
-    caption_zh: 示意图：近看是橙与蓝的点，退后几步，眼睛把它们混成灰紫；修拉不调匀颜色，他让视网膜去混合。
-    caption_en: "Diagram: close up, orange and blue dots; step back and the eye mixes them into grey-violet. Seurat did not blend the colours; he let the retina do it."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: van-gogh-sunflowers-1888
-    kind: record
-    record: van-gogh-sunflowers-1888
-    caption_zh: 梵高《向日葵》，1888，布面油画，92.1 × 73 厘米，伦敦·国家美术馆。十五朵向日葵处在不同阶段：一朵未开，七朵盛开，七朵开始结籽；背景是浅黄，桌面是更深的黄，交界处有一道蓝线；花瓶上是蓝色的签名。
-    caption_en: "Van Gogh, Sunflowers, 1888, oil on canvas, 92.1 × 73 cm, The National Gallery, London. Fifteen sunflowers at different stages: one bud, seven in bloom, seven losing their petals; the background is pale yellow, the table a deeper yellow, a blue line between them; the blue signature sits on the vase."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: van-gogh-starry-night-over-rhone-1888
-    kind: record
-    record: van-gogh-starry-night-over-rhone-1888
-    caption_zh: 梵高《罗讷河上的星夜》，1888，布面油画，72.5 × 92 厘米，巴黎·奥赛博物馆。阿尔勒的罗讷河岸：深蓝的天空、北斗七星、岸边的煤气灯在水面拉出金色倒影；右下角一对散步的人。
-    caption_en: "Van Gogh, Starry Night Over the Rhône, 1888, oil on canvas, 72.5 × 92 cm, Musée d'Orsay, Paris. The Rhône at Arles: a deep blue sky, the Big Dipper, gaslights along the bank pulling golden reflections across the water; a couple walking at the lower right."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: gauguin-where-do-we-come-from-1898
-    kind: record
-    record: gauguin-where-do-we-come-from-1898
-    caption_zh: 高更《我们从何处来？我们是谁？我们向何处去？》，1897–1898，布面油画，139.1 × 374.6 厘米，波士顿美术馆。画面从右向左读：睡着的婴儿、年轻的女人、垂死的老人；中间一个看不出性别的人伸手摘果，左边蓝色的神像张开双臂；左上角写着法文标题。
-    caption_en: "Gauguin, Where Do We Come From? What Are We? Where Are We Going?, 1897–98, oil on canvas, 139.1 × 374.6 cm, Museum of Fine Arts, Boston. Read from right to left: a sleeping infant, young women, an old woman nearing death; at the centre an androgynous figure reaches for fruit, at the left a blue idol opens its arms; the French title is inscribed at the upper left."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: cezanne-mont-sainte-victoire-1904
-    kind: record
-    record: cezanne-mont-sainte-victoire-1904
-    caption_zh: 塞尚《圣维克多山》，1902–1904，布面油画，费城艺术博物馆。山在远处，田野和房屋在近处；轮廓是断的，色块彼此咬合，白色画布从笔触间露出来。
-    caption_en: "Cézanne, Mont Sainte-Victoire, 1902–04, oil on canvas, Philadelphia Museum of Art. The mountain in the distance, fields and houses in front; the contours are broken, the colour patches interlock, and white canvas shows between the strokes."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: cezanne-the-brook-1898
-    kind: record
-    record: cezanne-the-brook-1898
-    caption_zh: 塞尚《溪流》，约 1895–1900，布面油画，59.2 × 81 厘米，克利夫兰艺术博物馆。溪水、岩石、树叶用同一套斜笔触画出；水没有倒影，只有另一组色块。
-    caption_en: "Cézanne, The Brook, c. 1895–1900, oil on canvas, 59.2 × 81 cm, The Cleveland Museum of Art. Stream, rocks and leaves are built from the same diagonal strokes; the water has no reflections, only another set of colour patches."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: cezanne-passage
-    kind: diagram
-    src: /assets/diagrams/cezanne-passage.svg
-    caption_zh: 示意图：传统透视用一个消失点和连续轮廓；塞尚让轮廓断开，让色块互相咬合，空间由观看者自己搭建。
-    caption_en: "Diagram: traditional perspective uses one vanishing point and continuous contours; Cézanne breaks the contour and lets colour patches interlock, so the viewer builds the space."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: moreau-jupiter-semele-1895
-    kind: record
-    record: moreau-jupiter-semele-1895
-    caption_zh: 莫罗《朱庇特与塞墨勒》，1895，布面油画，213 × 233 厘米，巴黎·居斯塔夫·莫罗美术馆。朱庇特坐在宝座上，一条巨蛇盘在胸前；塞墨勒倒在前景，身体被神光穿透，几乎溶解；金色、蓝色和红色堆成一座没有出口的宫殿。
-    caption_en: "Moreau, Jupiter and Semele, 1895, oil on canvas, 213 × 233 cm, Musée Gustave Moreau, Paris. Jupiter sits enthroned with a great serpent across his chest; Semele lies in the foreground, her body pierced by divine light and almost dissolving; gold, blue and red pile into a palace with no exit."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: redon-vase-flowers-1905
-    kind: record
-    record: redon-vase-flowers-1905
-    caption_zh: 雷东《瓶花》，约 1905，布面油画，克利夫兰艺术博物馆。花瓶在下方，花束向上散开：橙红的花、白色的碎花、蓝绿的叶子、几枝黄色的菊；背景是斑驳的赭色，花瓣的边缘几乎融进去。
-    caption_en: "Redon, Vase of Flowers, c. 1905, oil on canvas, The Cleveland Museum of Art. The vase sits low, the bouquet opens upward: orange-red flowers, small white blooms, blue-green leaves, a few yellow daisies; the background is mottled ochre and the petal edges almost dissolve into it."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: pissarro-boulevard-montmartre-night-1897
-    kind: record
-    record: pissarro-boulevard-montmartre-night-1897
-    caption_zh: 毕沙罗《蒙马特大道·夜色》，1897，布面油画，53.3 × 64.8 厘米，伦敦·国家美术馆。上一章的结尾：同一扇窗，十四张画；冷白的电灯、暖黄的橱窗、湿路面的反光。
-    caption_en: "Pissarro, The Boulevard Montmartre at Night, 1897, oil on canvas, 53.3 × 64.8 cm, The National Gallery, London. The previous chapter's ending: one window, fourteen paintings; cool white electric lamps, warm yellow shop windows, reflections on the wet street."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: four-answers
-    kind: diagram
-    src: /assets/diagrams/four-answers.svg
-    caption_zh: 示意图：修拉用点建立系统，梵高用笔触建立方向，高更用平面建立符号，塞尚用色块建立结构；四个人没有组成一个运动。
-    caption_en: "Diagram: Seurat builds a system from dots, Van Gogh a direction from strokes, Gauguin a symbol from flat colour, Cézanne a structure from patches; the four did not form one movement."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
+- id: seurat-grande-jatte-1886
+  kind: record
+  record: seurat-grande-jatte-1886
+  caption_zh: 修拉《大碗岛的星期天下午》，1884–1886，布面油画，207.6 × 308 厘米，芝加哥艺术博物馆。塞纳河边的草地上，人们坐着、站着、钓鱼、遛狗；右边一个高个子女人牵着猴子；近看是互补色的点，远看是形体。
+  caption_en: Seurat, A Sunday on La Grande Jatte — 1884, 1884–86, oil on canvas, 207.6 × 308 cm, The Art Institute of Chicago.
+    On the grass by the Seine people sit, stand, fish and walk dogs; at the right a tall woman holds a monkey on a leash;
+    close up the picture is dots of complementary colour, from a distance it is bodies.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: pointillism-dots
+  kind: diagram
+  src: /assets/diagrams/pointillism-dots.svg
+  caption_zh: 示意图：近看是橙与蓝的点，退后几步，眼睛把它们混成灰紫；修拉不调匀颜色，他让视网膜去混合。
+  caption_en: 'Diagram: close up, orange and blue dots; step back and the eye mixes them into grey-violet. Seurat did not
+    blend the colours; he let the retina do it.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: van-gogh-sunflowers-1888
+  kind: record
+  record: van-gogh-sunflowers-1888
+  caption_zh: 梵高《向日葵》，1888，布面油画，92.1 × 73 厘米，伦敦·国家美术馆。十五朵向日葵处在不同阶段：一朵未开，七朵盛开，七朵开始结籽；背景是浅黄，桌面是更深的黄，交界处有一道蓝线；花瓶上是蓝色的签名。
+  caption_en: 'Van Gogh, Sunflowers, 1888, oil on canvas, 92.1 × 73 cm, The National Gallery, London. Fifteen sunflowers at
+    different stages: one bud, seven in bloom, seven losing their petals; the background is pale yellow, the table a deeper
+    yellow, a blue line between them; the blue signature sits on the vase.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: van-gogh-starry-night-over-rhone-1888
+  kind: record
+  record: van-gogh-starry-night-over-rhone-1888
+  caption_zh: 梵高《罗讷河上的星夜》，1888，布面油画，72.5 × 92 厘米，巴黎·奥赛博物馆。阿尔勒的罗讷河岸：深蓝的天空、北斗七星、岸边的煤气灯在水面拉出金色倒影；右下角一对散步的人。
+  caption_en: 'Van Gogh, Starry Night Over the Rhône, 1888, oil on canvas, 72.5 × 92 cm, Musée d''Orsay, Paris. The Rhône
+    at Arles: a deep blue sky, the Big Dipper, gaslights along the bank pulling golden reflections across the water; a couple
+    walking at the lower right.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: gauguin-where-do-we-come-from-1898
+  kind: record
+  record: gauguin-where-do-we-come-from-1898
+  caption_zh: 高更《我们从何处来？我们是谁？我们向何处去？》，1897–1898，布面油画，139.1 × 374.6 厘米，波士顿美术馆。画面从右向左读：睡着的婴儿、年轻的女人、垂死的老人；中间一个看不出性别的人伸手摘果，左边蓝色的神像张开双臂；左上角写着法文标题。
+  caption_en: 'Gauguin, Where Do We Come From? What Are We? Where Are We Going?, 1897–98, oil on canvas, 139.1 × 374.6 cm,
+    Museum of Fine Arts, Boston. Read from right to left: a sleeping infant, young women, an old woman nearing death; at the
+    centre an androgynous figure reaches for fruit, at the left a blue idol opens its arms; the French title is inscribed
+    at the upper left.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: cezanne-mont-sainte-victoire-1904
+  kind: record
+  record: cezanne-mont-sainte-victoire-1904
+  caption_zh: 塞尚《圣维克多山》，1902–1904，布面油画，费城艺术博物馆。山在远处，田野和房屋在近处；轮廓是断的，色块彼此咬合，白色画布从笔触间露出来。
+  caption_en: Cézanne, Mont Sainte-Victoire, 1902–04, oil on canvas, Philadelphia Museum of Art. The mountain in the distance,
+    fields and houses in front; the contours are broken, the colour patches interlock, and white canvas shows between the
+    strokes.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: cezanne-the-brook-1898
+  kind: record
+  record: cezanne-the-brook-1898
+  caption_zh: 塞尚《溪流》，约 1895–1900，布面油画，59.2 × 81 厘米，克利夫兰艺术博物馆。溪水、岩石、树叶用同一套斜笔触画出；水没有倒影，只有另一组色块。
+  caption_en: Cézanne, The Brook, c. 1895–1900, oil on canvas, 59.2 × 81 cm, The Cleveland Museum of Art. Stream, rocks and
+    leaves are built from the same diagonal strokes; the water has no reflections, only another set of colour patches.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: cezanne-passage
+  kind: diagram
+  src: /assets/diagrams/cezanne-passage.svg
+  caption_zh: 示意图：传统透视用一个消失点和连续轮廓；塞尚让轮廓断开，让色块互相咬合，空间由观看者自己搭建。
+  caption_en: 'Diagram: traditional perspective uses one vanishing point and continuous contours; Cézanne breaks the contour
+    and lets colour patches interlock, so the viewer builds the space.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: moreau-jupiter-semele-1895
+  kind: record
+  record: moreau-jupiter-semele-1895
+  caption_zh: 莫罗《朱庇特与塞墨勒》，1895，布面油画，213 × 233 厘米，巴黎·居斯塔夫·莫罗美术馆。朱庇特坐在宝座上，一条巨蛇盘在胸前；塞墨勒倒在前景，身体被神光穿透，几乎溶解；金色、蓝色和红色堆成一座没有出口的宫殿。
+  caption_en: Moreau, Jupiter and Semele, 1895, oil on canvas, 213 × 233 cm, Musée Gustave Moreau, Paris. Jupiter sits enthroned
+    with a great serpent across his chest; Semele lies in the foreground, her body pierced by divine light and almost dissolving;
+    gold, blue and red pile into a palace with no exit.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: redon-vase-flowers-1905
+  kind: record
+  record: redon-vase-flowers-1905
+  caption_zh: 雷东《瓶花》，约 1905，布面油画，克利夫兰艺术博物馆。花瓶在下方，花束向上散开：橙红的花、白色的碎花、蓝绿的叶子、几枝黄色的菊；背景是斑驳的赭色，花瓣的边缘几乎融进去。
+  caption_en: 'Redon, Vase of Flowers, c. 1905, oil on canvas, The Cleveland Museum of Art. The vase sits low, the bouquet
+    opens upward: orange-red flowers, small white blooms, blue-green leaves, a few yellow daisies; the background is mottled
+    ochre and the petal edges almost dissolve into it.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: pissarro-boulevard-montmartre-night-1897
+  kind: record
+  record: pissarro-boulevard-montmartre-night-1897
+  caption_zh: 毕沙罗《蒙马特大道·夜色》，1897，布面油画，53.3 × 64.8 厘米，伦敦·国家美术馆。上一章的结尾：同一扇窗，十四张画；冷白的电灯、暖黄的橱窗、湿路面的反光。
+  caption_en: 'Pissarro, The Boulevard Montmartre at Night, 1897, oil on canvas, 53.3 × 64.8 cm, The National Gallery, London.
+    The previous chapter''s ending: one window, fourteen paintings; cool white electric lamps, warm yellow shop windows, reflections
+    on the wet street.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: four-answers
+  kind: diagram
+  src: /assets/diagrams/four-answers.svg
+  caption_zh: 示意图：修拉用点建立系统，梵高用笔触建立方向，高更用平面建立符号，塞尚用色块建立结构；四个人没有组成一个运动。
+  caption_en: 'Diagram: Seurat builds a system from dots, Van Gogh a direction from strokes, Gauguin a symbol from flat colour,
+    Cézanne a structure from patches; the four did not form one movement.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
 key_facts:
-  - zh: 后印象派不是印象派的“下一步”，而是四种不同的不信任：对即时视觉、对客观光、对欧洲的“真实”、对单点透视。
-    en: "Post-impressionism is not the next step after impressionism but four different distrusts: of immediate vision, of objective light, of European 'truth', and of single-point perspective."
-  - zh: 修拉把光变成系统，梵高把情感变成方向，高更把神话变成平面，塞尚把观看变成结构。
-    en: "Seurat turned light into a system, Van Gogh turned feeling into direction, Gauguin turned myth into flat colour, and Cézanne turned seeing into structure."
-  - zh: “后印象派”这个名字是 1910 年罗杰·弗莱在伦敦办展时发明的；四个人生前并没有这个标签。
-    en: "The name 'post-impressionism' was invented by Roger Fry for a London exhibition in 1910; none of the four used it in their lifetime."
-  - zh: 他们的题目仍然来自具体的现实：大碗岛、阿尔勒的向日葵、塔希提、圣维克多山；梦和结构不是逃跑，是重新组织。
-    en: "Their subjects remain specific: the Grande Jatte, sunflowers at Arles, Tahiti, Mont Sainte-Victoire; dream and structure are ways of reorganising reality, not escaping it."
+- zh: 后印象派不是印象派的“下一步”，而是四种不同的不信任：对即时视觉、对客观光、对欧洲的“真实”、对单点透视。
+  en: 'Post-impressionism is not the next step after impressionism but four different distrusts: of immediate vision, of objective
+    light, of European ''truth'', and of single-point perspective.'
+- zh: 修拉把光变成系统，梵高把情感变成方向，高更把神话变成平面，塞尚把观看变成结构。
+  en: Seurat turned light into a system, Van Gogh turned feeling into direction, Gauguin turned myth into flat colour, and
+    Cézanne turned seeing into structure.
+- zh: “后印象派”这个名字是 1910 年罗杰·弗莱在伦敦办展时发明的；四个人生前并没有这个标签。
+  en: The name 'post-impressionism' was invented by Roger Fry for a London exhibition in 1910; none of the four used it in
+    their lifetime.
+- zh: 他们的题目仍然来自具体的现实：大碗岛、阿尔勒的向日葵、塔希提、圣维克多山；梦和结构不是逃跑，是重新组织。
+  en: 'Their subjects remain specific: the Grande Jatte, sunflowers at Arles, Tahiti, Mont Sainte-Victoire; dream and structure
+    are ways of reorganising reality, not escaping it.'
 sources:
-  - title: "The Art Institute of Chicago · Seurat, A Sunday on La Grande Jatte — 1884"
-    url: https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884
-  - title: "The National Gallery · Van Gogh, Sunflowers"
-    url: https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers
-  - title: "The Museum of Modern Art · Van Gogh, The Starry Night"
-    url: https://www.moma.org/collection/works/79802
-  - title: "Musée d'Orsay · Van Gogh, La Nuit étoilée"
-    url: https://www.musee-orsay.fr/en/artworks/la-nuit-etoilee-78696
-  - title: "Museum of Fine Arts, Boston · Gauguin, Where Do We Come From?"
-    url: https://collections.mfa.org/objects/32558
-  - title: "Philadelphia Museum of Art · Cézanne, Mont Sainte-Victoire"
-    url: https://philamuseum.org/collection/object/32026
-  - title: "The Cleveland Museum of Art · Cézanne, The Brook"
-    url: https://www.clevelandart.org/art/1958.20
-  - title: "Tate · Post-impressionism"
-    url: https://www.tate.org.uk/art/art-terms/p/post-impressionism
+- title: The Art Institute of Chicago · Seurat, A Sunday on La Grande Jatte — 1884
+  url: https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884
+- title: The National Gallery · Van Gogh, Sunflowers
+  url: https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers
+- title: The Museum of Modern Art · Van Gogh, The Starry Night
+  url: https://www.moma.org/collection/works/79802
+- title: Musée d'Orsay · Van Gogh, La Nuit étoilée
+  url: https://www.musee-orsay.fr/en/artworks/la-nuit-etoilee-78696
+- title: Museum of Fine Arts, Boston · Gauguin, Where Do We Come From?
+  url: https://collections.mfa.org/objects/32558
+- title: Philadelphia Museum of Art · Cézanne, Mont Sainte-Victoire
+  url: https://philamuseum.org/collection/object/32026
+- title: The Cleveland Museum of Art · Cézanne, The Brook
+  url: https://www.clevelandart.org/art/1958.20
+- title: Tate · Post-impressionism
+  url: https://www.tate.org.uk/art/art-terms/p/post-impressionism
 related:
-  - type: movements
-    id: post-impressionism
-    title: 后印象派
-  - type: movements
-    id: impressionism
-    title: 印象派
-  - type: movements
-    id: symbolism
-    title: 象征主义
-  - type: artists
-    id: van-gogh
-    title: 梵高
-  - type: artists
-    id: cezanne
-    title: 塞尚
-  - type: artists
-    id: pissarro
-    title: 毕沙罗
-  - type: artists
-    id: monet
-    title: 莫奈
-  - type: periods
-    id: 1880-1914
-    title: 1880–1914
+- type: movements
+  id: post-impressionism
+  title: 后印象派
+- type: movements
+  id: impressionism
+  title: 印象派
+- type: movements
+  id: symbolism
+  title: 象征主义
+- type: artists
+  id: van-gogh
+  title: 梵高
+- type: artists
+  id: cezanne
+  title: 塞尚
+- type: artists
+  id: pissarro
+  title: 毕沙罗
+- type: artists
+  id: monet
+  title: 莫奈
+- type: periods
+  id: 1880-1914
+  title: 1880–1914
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

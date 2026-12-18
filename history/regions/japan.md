@@ -13,7 +13,12 @@ artists:
 hero: hokusai-great-wave-1831
 title_zh: 日本
 title_en: Japan
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
 ---
+
+
 
 ## 中文
 

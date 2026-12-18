@@ -11,7 +11,12 @@ works:
 - gris-portrait-of-picasso-1912
 title_zh: 胡安·格里斯
 title_en: Juan Gris
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

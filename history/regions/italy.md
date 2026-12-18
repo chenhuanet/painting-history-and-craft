@@ -19,7 +19,12 @@ artists:
 hero: botticelli-birth-of-venus-1485
 title_zh: 意大利
 title_en: Italy
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
 ---
+
+
 
 ## 中文
 

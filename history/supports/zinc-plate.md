@@ -35,7 +35,10 @@ sources:
   title_en: Antony Griffiths, Prints and Printmaking, 1996
 - title_zh: Rutherford J. Gettens, George L. Stout, Painting Materials, 1942
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

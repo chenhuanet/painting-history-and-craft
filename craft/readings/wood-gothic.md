@@ -3,7 +3,14 @@ id: reading-wood-american-gothic-1930
 collection: readings
 source_module: paint-history/readings.py
 work: wood-american-gothic-1930
+sources:
+- title: The Oxford Companion to Western Art, 2001
+- title: The National Gallery, London, technical guides
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **问题**

@@ -40,6 +40,10 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 ---
 
+
+
+
+
 ## 中文
 
 “1980—1990 年代”覆盖1980—1999，主线是：新表现主义、全球双年展与后殖民批评。年表页不是事件清单，而是用时间轴把材料、技法、制度与图像的变迁放在一起，帮助读者理解绘画为何在这一时期呈现特定面貌。
@@ -70,10 +74,76 @@ sources:
 
 从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
+### 年表事件（30 条）
+
+| 年份 | 作品 | 作者 | 来源 |
+|---:|---|---|---|
+| 1888 | 《高架铁路的建造：万塞讷大道桥》 | 保罗·德西雷·特鲁耶贝尔 | [来源](https://clevelandart.org/art/1980.289) |
+| 1888 | 《阿尔勒的卧室》 | 文森特·梵高 | [来源](https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg) |
+| 1888 | 《罗讷河上的星夜》 | 文森特·梵高 | [来源](https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg) |
+| 1889 | 《星月夜》 | 文森特·梵高 | [来源](https://commons.wikimedia.org/wiki/File%3AVincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg) |
+| 1890 | Marius Bauer - A Street in Cairo (etching) | Marius Bauer | [来源](https://commons.wikimedia.org/wiki/File:Marius_Bauer.%27A_Street_in_Cairo%27.Etching_on_paper,28.5cm_%D1%85_23.1cm.jpg) |
+| 1893 | 《呐喊》 | 爱德华·蒙克 | [来源](https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art,_Architecture_and_Design.jpg) |
+| 1893 | 《呐喊》 | 爱德华·蒙克 | [来源](https://commons.wikimedia.org/wiki/File%3AEdvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg) |
+| 1894 | 《鲁昂大教堂，西立面，阳光》 | 克劳德·莫奈 | [来源](https://commons.wikimedia.org/wiki/File:Claude_Monet,_Rouen_Cathedral,_West_Fa%C3%A7ade,_Sunlight,_1894,_NGA_46654.jpg) |
+| 1895 | Ivan Konstantinovich Aivazovsky - Shipwreck on a Stormy Morning, 1895 | Ivan Aivazovsky | [来源](https://commons.wikimedia.org/wiki/File:Ivan_Konstantinovich_Aivazovsky_-_Shipwreck_on_a_Stormy_Morning,_1895.jpg) |
+| 1895 | 《在红磨坊》 | 亨利·德·图卢兹-洛特雷克 | [来源](https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_1928.610_-_Art_Institute_of_Chicago.jpg) |
+| 1896 | 《傍晚的忧郁 I》 | 爱德华·蒙克 | [来源](https://clevelandart.org/art/1959.82) |
+| 1896 | 《查令十字铁路桥》 | 詹姆斯·麦克尼尔·惠斯勒 | [来源](https://clevelandart.org/art/1924.5) |
+| 1897 | 《巴黎圣拉扎尔街》 | 卡米耶·毕沙罗 | [来源](https://clevelandart.org/art/1987.80) |
+| 1898 | 《溪流》 | 保罗·塞尚 | [来源](https://clevelandart.org/art/1958.20) |
+| 1900 | Edith White - Still Life with Grapes (c. 1900) | Edith White | [来源](https://commons.wikimedia.org/wiki/File:Edith_White_Still_life_with_grapes_1900.jpg) |
+| 1900 | Camille Pissarro, Still Life with a Coffeepot | Camille Pissarro | [来源](https://commons.wikimedia.org/wiki/File:Camille_Pissarro,_Still_Life_with_a_Coffeepot,_1900,_%D0%97%D0%9A%D0%A0%D1%81%D1%8D-527,_Hermitage_Museum.jpg) |
+| 1900 | Leo Tolstoy by I.S. Kazakov (1900, Odessa) | Ivan Kazakov | [来源](https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_by_I.S.Kazakov_(1900,_Odessa).jpg) |
+| 1900 | Vilhelm Arnesen - Dampskibet Annam på Mekongfloden ved Saigon - 1900 | Vilhelm Arnesen | [来源](https://commons.wikimedia.org/wiki/File:Vilhelm_Arnesen_-_Dampskibet_Annam_p%C3%A5_Mekongfloden_ved_Saigon_-_1900.png) |
+| 1900 | Heinrich Hermann - Cape Town from the Top of Kloof Street | Heinrich Hermann | [来源](https://commons.wikimedia.org/wiki/File:Heinrich_Hermann_-_Cape_Town_from_the_Top_of_Kloof_Street_-_Google_Art_Project.jpg) |
+| 1900 | Anders Zorn - Billy Mason (1900) | Anders Zorn | [来源](https://commons.wikimedia.org/wiki/File:Anders_Zorn_-_Billy_Mason_1900_-_Museum_of_New_Zealand_1971-0012-48.jpg) |
+| 1900 | 《运动》 | 翁贝托·波丘尼 | [来源](https://clevelandart.org/art/1971.38) |
+| 1904 | 《圣维克多山》 | 保罗·塞尚 | [来源](https://commons.wikimedia.org/wiki/File%3AMontagne_Sainte-Victoire%2C_par_Paul_C%C3%A9zanne_108.jpg) |
+| 1904 | 《奢华、宁静与愉悦》 | 亨利·马蒂斯 | [来源](https://commons.wikimedia.org/wiki/File:Matisse-Luxe.jpg) |
+| 1906 | 《大浴女》 | 保罗·塞尚 | [来源](https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne,_French_-_The_Large_Bathers_-_Google_Art_Project.jpg) |
+| 1906 | 《睡莲》 | 克劳德·莫奈 | [来源](https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_-_1906,_Ryerson.jpg) |
+| 1908 | 《吻》 | 古斯塔夫·克里姆特 | [来源](https://commons.wikimedia.org/wiki/File%3AThe_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg) |
+| 1909 | 《马戏团里的摔跤手》 | 恩斯特·路德维希·基尔希纳 | [来源](https://clevelandart.org/art/1966.49) |
+| 1910 | 《卡特里娜骷髅头》 | 何塞·瓜达卢佩·波萨达 | [来源](https://commons.wikimedia.org/wiki/File:Posada2.Catrina.jpeg) |
+| 1910 | 《赫苏斯·内格雷特（“圣胡利娅之虎”）的轰动阴谋》 | 何塞·瓜达卢佩·波萨达 | [来源](https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Guadalupe_Posada_-_The_very_Sensational_Plot_of_Jes%C3%BAs_Negrete,_a.k.a.,_The_Tiger_of_Santa_Julia_-_Google_Art_Project.jpg) |
+| 1911 | 《埃菲尔铁塔》 | 罗贝尔·德劳内 | [来源](https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Eiffel_Tower_-_1911_-_Solomon_R._Guggenheim_Museum.jpg) |
+
 ## English
 
-A period is a transition zone rather than a sealed box. Earlier materials, images and institutions persist while new problems already appear. Seen over longer time, technical, patronage, visual and political changes move at different speeds; some transformations are named only much later.
+This page presents one chronological slice of the painting history timeline, with each event linked to its source record. Use it with the master timeline and related period pages to compare works, artists and places across time.
 
-Timelines are interpretations. Older art history centred on Europe and stylistic revolutions; global timelines now include trade, colonialism, missions, war and migration, acknowledge different regional rhythms and avoid a single line of progress.
+### Timeline events (30)
 
-Use a period alongside maps, works, materials and documents: define geography and material conditions, check dates and people and compare regions. This turns chronology into historical understanding and provides coordinates for chapters, movements, artists and thematic routes.
+| Year | Work | Artist | Source |
+|---:|---|---|---|
+| 1888 | Construction of an Elevated Railway: Bridge over the Cours de Vincennes | Paul Désiré Trouillebert | [Source](https://clevelandart.org/art/1980.289) |
+| 1888 | The Bedroom | Vincent van Gogh | [Source](https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg) |
+| 1888 | Starry Night Over the Rhône | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg) |
+| 1889 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AVincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg) |
+| 1890 | A Street in Cairo (etching) | Marius Bauer | [Source](https://commons.wikimedia.org/wiki/File:Marius_Bauer.%27A_Street_in_Cairo%27.Etching_on_paper,28.5cm_%D1%85_23.1cm.jpg) |
+| 1893 | The Scream | Edvard Munch | [Source](https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art,_Architecture_and_Design.jpg) |
+| 1893 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AEdvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg) |
+| 1894 | Rouen Cathedral, West Façade, Sunlight | Claude Monet | [Source](https://commons.wikimedia.org/wiki/File:Claude_Monet,_Rouen_Cathedral,_West_Fa%C3%A7ade,_Sunlight,_1894,_NGA_46654.jpg) |
+| 1895 | Shipwreck on a Stormy Morning | Ivan Aivazovsky | [Source](https://commons.wikimedia.org/wiki/File:Ivan_Konstantinovich_Aivazovsky_-_Shipwreck_on_a_Stormy_Morning,_1895.jpg) |
+| 1895 | At the Moulin Rouge | Henri de Toulouse-Lautrec | [Source](https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_1928.610_-_Art_Institute_of_Chicago.jpg) |
+| 1896 | Evening, Melancholy I | Unknown artist | [Source](https://clevelandart.org/art/1959.82) |
+| 1896 | Charing Cross Railway Bridge | James McNeill Whistler | [Source](https://clevelandart.org/art/1924.5) |
+| 1897 | Rue Saint-Lazare, Paris | Camille Pissarro | [Source](https://clevelandart.org/art/1987.80) |
+| 1898 | The Brook | Paul Cezanne | [Source](https://clevelandart.org/art/1958.20) |
+| 1900 | Still Life with Grapes | Edith White | [Source](https://commons.wikimedia.org/wiki/File:Edith_White_Still_life_with_grapes_1900.jpg) |
+| 1900 | Still Life with a Coffeepot | Camille Pissarro | [Source](https://commons.wikimedia.org/wiki/File:Camille_Pissarro,_Still_Life_with_a_Coffeepot,_1900,_%D0%97%D0%9A%D0%A0%D1%81%D1%8D-527,_Hermitage_Museum.jpg) |
+| 1900 | Leo Tolstoy | Ivan Kazakov | [Source](https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_by_I.S.Kazakov_(1900,_Odessa).jpg) |
+| 1900 | The Steamer Annam on the Mekong near Saigon | Vilhelm Arnesen | [Source](https://commons.wikimedia.org/wiki/File:Vilhelm_Arnesen_-_Dampskibet_Annam_p%C3%A5_Mekongfloden_ved_Saigon_-_1900.png) |
+| 1900 | Cape Town from the Top of Kloof Street | Heinrich Hermann | [Source](https://commons.wikimedia.org/wiki/File:Heinrich_Hermann_-_Cape_Town_from_the_Top_of_Kloof_Street_-_Google_Art_Project.jpg) |
+| 1900 | Billy Mason | Anders Zorn | [Source](https://commons.wikimedia.org/wiki/File:Anders_Zorn_-_Billy_Mason_1900_-_Museum_of_New_Zealand_1971-0012-48.jpg) |
+| 1900 | Movement | Umberto Boccioni | [Source](https://clevelandart.org/art/1971.38) |
+| 1904 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AMontagne_Sainte-Victoire%2C_par_Paul_C%C3%A9zanne_108.jpg) |
+| 1904 | Luxe, calme et volupté | Henri Matisse | [Source](https://commons.wikimedia.org/wiki/File:Matisse-Luxe.jpg) |
+| 1906 | The Large Bathers | Paul Cézanne | [Source](https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne,_French_-_The_Large_Bathers_-_Google_Art_Project.jpg) |
+| 1906 | Water Lilies | Claude Monet | [Source](https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_-_1906,_Ryerson.jpg) |
+| 1908 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AThe_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg) |
+| 1909 | Wrestlers in a Circus | Unknown artist | [Source](https://clevelandart.org/art/1966.49) |
+| 1910 | Calavera de la Catrina (Skull of the Female Dandy) | José Guadalupe Posada | [Source](https://commons.wikimedia.org/wiki/File:Posada2.Catrina.jpeg) |
+| 1910 | The Very Sensational Plot of Jesús Negrete, a.k.a. The Tiger of Santa Julia | José Guadalupe Posada | [Source](https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Guadalupe_Posada_-_The_very_Sensational_Plot_of_Jes%C3%BAs_Negrete,_a.k.a.,_The_Tiger_of_Santa_Julia_-_Google_Art_Project.jpg) |
+| 1911 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Eiffel_Tower_-_1911_-_Solomon_R._Guggenheim_Museum.jpg) |

@@ -5,149 +5,170 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 看见普通人：现实主义
-title_en: "Seeing Ordinary People: Realism"
-dek_zh: >-
-  1855 年，库尔贝在巴黎搭起一座自己的棚子，把画室画成一张社会地图。从此，谁被放在画面前景，成了一场公开的争论。
-dek_en: >-
-  In 1855 Courbet built his own pavilion in Paris and turned his studio into a social map. From then on, who stood in the foreground of a painting became a public argument.
+title_en: 'Seeing Ordinary People: Realism'
+dek_zh: 1855 年，库尔贝在巴黎搭起一座自己的棚子，把画室画成一张社会地图。从此，谁被放在画面前景，成了一场公开的争论。
+dek_en: In 1855 Courbet built his own pavilion in Paris and turned his studio into a social map. From then on, who stood in
+  the foreground of a painting became a public argument.
 years_zh: 1855–1882
 years_en: 1855–1882
 difficulty: 入门
 hero: courbet-painters-studio-1855
 hero_caption_zh: 库尔贝《画室：我七年艺术生活的真实寓言》，1855，布面油画，361 × 598 厘米，巴黎·奥赛博物馆。
-hero_caption_en: "Courbet, The Painter's Studio: A Real Allegory Summing Up Seven Years of My Artistic Life, 1855, oil on canvas, 361 × 598 cm, Musée d'Orsay, Paris."
+hero_caption_en: 'Courbet, The Painter''s Studio: A Real Allegory Summing Up Seven Years of My Artistic Life, 1855, oil on
+  canvas, 361 × 598 cm, Musée d''Orsay, Paris.'
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/07-seeing-ordinary.json
 figures:
-  - id: courbet-painters-studio-1855
-    kind: record
-    record: courbet-painters-studio-1855
-    caption_zh: 库尔贝《画室》，1855，巴黎·奥赛博物馆。画家坐在中间画风景，左边是工人、农民、失业者和妓女，右边是朋友、赞助人和知识分子；孩子、模特和猫在脚边。
-    caption_en: "Courbet, The Painter's Studio, 1855, Musée d'Orsay, Paris. The painter sits at the centre painting a landscape; workers, peasants, the unemployed and a prostitute are on the left, friends, patrons and intellectuals on the right; a child, a model and a cat are at his feet."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: studio-map
-    kind: diagram
-    src: /assets/diagrams/studio-map.svg
-    caption_zh: 示意图：库尔贝画室的社会地图；左边是普通人，右边是朋友与赞助人，画家在中间，但中间不是中立。
-    caption_en: "Diagram: the social map of Courbet's studio; ordinary people at the left, friends and patrons at the right, the painter in the middle — and the middle is not neutral."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: millet-the-gleaners-1857
-    kind: record
-    record: millet-the-gleaners-1857
-    caption_zh: 米勒《拾穗者》，1857，巴黎·奥赛博物馆。三个农妇在收割后的田里捡麦穗；左边的人弯腰触地，中间的人半跪，右边的人把麦穗夹在腋下；远处是麦垛、马车和收割的人。
-    caption_en: "Millet, The Gleaners, 1857, Musée d'Orsay, Paris. Three peasant women pick leftover grain; the one at the left bends to the ground, the middle one kneels, the one at the right holds the grain under her arm; haystacks, a cart and harvesters recede behind."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: manet-olympia-1863
-    kind: record
-    record: manet-olympia-1863
-    caption_zh: 马奈《奥林匹亚》，1863，巴黎·奥赛博物馆。她半躺在白床单上，脖子上系着黑丝带，脚上穿着一只拖鞋；黑人女仆抱着花，黑猫站在床尾，她直视观众。
-    caption_en: "Manet, Olympia, 1863, Musée d'Orsay, Paris. She reclines on white sheets, a black ribbon at her neck, a slipper on one foot; a Black maid holds flowers, a black cat stands at the foot of the bed, and she looks straight at us."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: olympia-gaze
-    kind: diagram
-    src: /assets/diagrams/olympia-gaze.svg
-    caption_zh: 示意图：传统维纳斯与奥林匹亚都回看观众，但一个是神话，一个是有名字的巴黎女人；马奈改变的是回看的人是谁。
-    caption_en: "Diagram: the traditional Venus and Olympia both look back, but one is a myth and the other a named Parisian woman; what Manet changes is who is looking."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: manet-dejeuner-sur-herbe-1863
-    kind: record
-    record: manet-dejeuner-sur-herbe-1863
-    caption_zh: 马奈《草地上的午餐》，1863，巴黎·奥赛博物馆。两个穿衣男人和一个裸体女人坐在草地上，另一个女人在河里；后面的男人伸手说话，前面的女人看着我们。
-    caption_en: "Manet, Le Déjeuner sur l'herbe, 1863, Musée d'Orsay, Paris. Two clothed men and a nude woman sit on the grass, another woman wades in the river; the man behind gestures as he speaks, the woman in front looks at us."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: salon-refuses
-    kind: diagram
-    src: /assets/diagrams/salon-refuses.svg
-    caption_zh: 示意图：1863 年官方沙龙与落选者沙龙之间的门；评审决定谁进来，观众决定谁被记住。
-    caption_en: "Diagram: the gate between the official Salon and the Salon des Refusés in 1863; the jury decides who enters, the public decides who is remembered."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: manet-bar-folies-bergere-1882
-    kind: record
-    record: manet-bar-folies-bergere-1882
-    caption_zh: 马奈《福利-贝热尔酒吧》，1882，伦敦·考陶尔德美术馆。吧台女郎站在大理石台面后，台上有香槟、啤酒、橘子和一杯玫瑰；背后的镜子映出人群、吊灯和一个戴高礼帽的男人。
-    caption_en: "Manet, A Bar at the Folies-Bergère, 1882, The Courtauld Gallery, London. The barmaid stands behind a marble counter with champagne, beer, oranges and a glass of roses; the mirror behind her reflects the crowd, chandeliers and a man in a top hat."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: repin-barge-haulers-1873
-    kind: record
-    record: repin-barge-haulers-1873
-    caption_zh: 列宾《伏尔加河上的纤夫》，1870–1873，圣彼得堡·俄罗斯国家博物馆。十一个纤夫拉着绳索，沿着伏尔加河岸走；领头的人垂着手，中间一个高个男人抬起头；远处是驳船和蒸汽船。
-    caption_en: "Repin, Barge Haulers on the Volga, 1870–1873, State Russian Museum, St Petersburg. Eleven haulers pull their straps along the Volga bank; the leader's arms hang down, a tall man in the middle lifts his head; a barge and a steamboat lie beyond."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: degas-dance-class-1874
-    kind: record
-    record: degas-dance-class-1874
-    caption_zh: 德加《舞蹈课》，1874，巴黎·奥赛博物馆。绿墙的排练室里，芭蕾老师拄着拐杖；前景一个系绿腰带的舞者背对我们整理衣服，别的舞者在把杆旁休息。
-    caption_en: "Degas, The Dance Class, 1874, Musée d'Orsay, Paris. In a green rehearsal room the ballet master leans on a cane; in the foreground a dancer with a green sash turns her back to adjust her dress, while others rest by the barre."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: auto-9afb2e56
-    kind: record
-    record: auto-9afb2e56
-    caption_zh: 莱布尔《老妇人肖像》，约 1865，洛杉矶郡立美术馆。一张老妇人的侧脸，头发、皱纹和交叠的手都用细密的线描出来；背景是黑的。
-    caption_en: "Wilhelm Leibl, Portrait of an Old Woman, c. 1865, Los Angeles County Museum of Art. An old woman in profile; hair, wrinkles and clasped hands are drawn in fine lines against a dark ground."
-    credit: 洛杉矶郡立美术馆 · Public domain
-    credit_en: Los Angeles County Museum of Art · Public domain
-  - id: whistler-arrangement-grey-black-1871
-    kind: record
-    record: whistler-arrangement-grey-black-1871
-    caption_zh: 惠斯勒《灰与黑的排列一号：画家母亲的肖像》，1871，巴黎·奥赛博物馆。母亲侧坐在椅子上，黑裙、白蕾丝帽，双手放在膝上；背景是灰墙和一块黑帘。
-    caption_en: "Whistler, Arrangement in Grey and Black No. 1: Portrait of the Artist's Mother, 1871, Musée d'Orsay, Paris. His mother sits in profile, black dress and white lace cap, hands in her lap; a grey wall and a black curtain behind her."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
+- id: courbet-painters-studio-1855
+  kind: record
+  record: courbet-painters-studio-1855
+  caption_zh: 库尔贝《画室》，1855，巴黎·奥赛博物馆。画家坐在中间画风景，左边是工人、农民、失业者和妓女，右边是朋友、赞助人和知识分子；孩子、模特和猫在脚边。
+  caption_en: Courbet, The Painter's Studio, 1855, Musée d'Orsay, Paris. The painter sits at the centre painting a landscape;
+    workers, peasants, the unemployed and a prostitute are on the left, friends, patrons and intellectuals on the right; a
+    child, a model and a cat are at his feet.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: studio-map
+  kind: diagram
+  src: /assets/diagrams/studio-map.svg
+  caption_zh: 示意图：库尔贝画室的社会地图；左边是普通人，右边是朋友与赞助人，画家在中间，但中间不是中立。
+  caption_en: 'Diagram: the social map of Courbet''s studio; ordinary people at the left, friends and patrons at the right,
+    the painter in the middle — and the middle is not neutral.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: millet-the-gleaners-1857
+  kind: record
+  record: millet-the-gleaners-1857
+  caption_zh: 米勒《拾穗者》，1857，巴黎·奥赛博物馆。三个农妇在收割后的田里捡麦穗；左边的人弯腰触地，中间的人半跪，右边的人把麦穗夹在腋下；远处是麦垛、马车和收割的人。
+  caption_en: Millet, The Gleaners, 1857, Musée d'Orsay, Paris. Three peasant women pick leftover grain; the one at the left
+    bends to the ground, the middle one kneels, the one at the right holds the grain under her arm; haystacks, a cart and
+    harvesters recede behind.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: manet-olympia-1863
+  kind: record
+  record: manet-olympia-1863
+  caption_zh: 马奈《奥林匹亚》，1863，巴黎·奥赛博物馆。她半躺在白床单上，脖子上系着黑丝带，脚上穿着一只拖鞋；黑人女仆抱着花，黑猫站在床尾，她直视观众。
+  caption_en: Manet, Olympia, 1863, Musée d'Orsay, Paris. She reclines on white sheets, a black ribbon at her neck, a slipper
+    on one foot; a Black maid holds flowers, a black cat stands at the foot of the bed, and she looks straight at us.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: olympia-gaze
+  kind: diagram
+  src: /assets/diagrams/olympia-gaze.svg
+  caption_zh: 示意图：传统维纳斯与奥林匹亚都回看观众，但一个是神话，一个是有名字的巴黎女人；马奈改变的是回看的人是谁。
+  caption_en: 'Diagram: the traditional Venus and Olympia both look back, but one is a myth and the other a named Parisian
+    woman; what Manet changes is who is looking.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: manet-dejeuner-sur-herbe-1863
+  kind: record
+  record: manet-dejeuner-sur-herbe-1863
+  caption_zh: 马奈《草地上的午餐》，1863，巴黎·奥赛博物馆。两个穿衣男人和一个裸体女人坐在草地上，另一个女人在河里；后面的男人伸手说话，前面的女人看着我们。
+  caption_en: Manet, Le Déjeuner sur l'herbe, 1863, Musée d'Orsay, Paris. Two clothed men and a nude woman sit on the grass,
+    another woman wades in the river; the man behind gestures as he speaks, the woman in front looks at us.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: salon-refuses
+  kind: diagram
+  src: /assets/diagrams/salon-refuses.svg
+  caption_zh: 示意图：1863 年官方沙龙与落选者沙龙之间的门；评审决定谁进来，观众决定谁被记住。
+  caption_en: 'Diagram: the gate between the official Salon and the Salon des Refusés in 1863; the jury decides who enters,
+    the public decides who is remembered.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: manet-bar-folies-bergere-1882
+  kind: record
+  record: manet-bar-folies-bergere-1882
+  caption_zh: 马奈《福利-贝热尔酒吧》，1882，伦敦·考陶尔德美术馆。吧台女郎站在大理石台面后，台上有香槟、啤酒、橘子和一杯玫瑰；背后的镜子映出人群、吊灯和一个戴高礼帽的男人。
+  caption_en: Manet, A Bar at the Folies-Bergère, 1882, The Courtauld Gallery, London. The barmaid stands behind a marble
+    counter with champagne, beer, oranges and a glass of roses; the mirror behind her reflects the crowd, chandeliers and
+    a man in a top hat.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: repin-barge-haulers-1873
+  kind: record
+  record: repin-barge-haulers-1873
+  caption_zh: 列宾《伏尔加河上的纤夫》，1870–1873，圣彼得堡·俄罗斯国家博物馆。十一个纤夫拉着绳索，沿着伏尔加河岸走；领头的人垂着手，中间一个高个男人抬起头；远处是驳船和蒸汽船。
+  caption_en: Repin, Barge Haulers on the Volga, 1870–1873, State Russian Museum, St Petersburg. Eleven haulers pull their
+    straps along the Volga bank; the leader's arms hang down, a tall man in the middle lifts his head; a barge and a steamboat
+    lie beyond.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: degas-dance-class-1874
+  kind: record
+  record: degas-dance-class-1874
+  caption_zh: 德加《舞蹈课》，1874，巴黎·奥赛博物馆。绿墙的排练室里，芭蕾老师拄着拐杖；前景一个系绿腰带的舞者背对我们整理衣服，别的舞者在把杆旁休息。
+  caption_en: Degas, The Dance Class, 1874, Musée d'Orsay, Paris. In a green rehearsal room the ballet master leans on a cane;
+    in the foreground a dancer with a green sash turns her back to adjust her dress, while others rest by the barre.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: auto-9afb2e56
+  kind: record
+  record: auto-9afb2e56
+  caption_zh: 莱布尔《老妇人肖像》，约 1865，洛杉矶郡立美术馆。一张老妇人的侧脸，头发、皱纹和交叠的手都用细密的线描出来；背景是黑的。
+  caption_en: Wilhelm Leibl, Portrait of an Old Woman, c. 1865, Los Angeles County Museum of Art. An old woman in profile;
+    hair, wrinkles and clasped hands are drawn in fine lines against a dark ground.
+  credit: 洛杉矶郡立美术馆 · Public domain
+  credit_en: Los Angeles County Museum of Art · Public domain
+- id: whistler-arrangement-grey-black-1871
+  kind: record
+  record: whistler-arrangement-grey-black-1871
+  caption_zh: 惠斯勒《灰与黑的排列一号：画家母亲的肖像》，1871，巴黎·奥赛博物馆。母亲侧坐在椅子上，黑裙、白蕾丝帽，双手放在膝上；背景是灰墙和一块黑帘。
+  caption_en: 'Whistler, Arrangement in Grey and Black No. 1: Portrait of the Artist''s Mother, 1871, Musée d''Orsay, Paris.
+    His mother sits in profile, black dress and white lace cap, hands in her lap; a grey wall and a black curtain behind her.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
 key_facts:
-  - zh: 现实主义不是“画得脏”，而是一种选择：把学院拒绝的人、地点和身体放到画面的中心。
-    en: "Realism is not 'painting dirty'; it is a choice to put the people, places and bodies the Academy rejected at the centre of the picture."
-  - zh: 前景就是承认：谁被画得最大、最清楚，谁就获得了被看见的权利。
-    en: "The foreground is recognition: whoever is painted largest and clearest gains the right to be seen."
-  - zh: 马奈的丑闻不是裸体本身，而是裸体没有穿上神话的外衣；她看着观众，观众无处可躲。
-    en: "Manet's scandal is not nudity itself but nudity without mythological clothing; she looks at the viewer, and the viewer has nowhere to hide."
-  - zh: 现实主义不只发生在巴黎：俄国的纤夫、德国的老妇人、英美的肖像，都在问同一个问题——谁值得被画。
-    en: "Realism did not happen only in Paris: Russian barge haulers, a German old woman and Anglo-American portraits all ask the same question — who deserves to be painted."
+- zh: 现实主义不是“画得脏”，而是一种选择：把学院拒绝的人、地点和身体放到画面的中心。
+  en: Realism is not 'painting dirty'; it is a choice to put the people, places and bodies the Academy rejected at the centre
+    of the picture.
+- zh: 前景就是承认：谁被画得最大、最清楚，谁就获得了被看见的权利。
+  en: 'The foreground is recognition: whoever is painted largest and clearest gains the right to be seen.'
+- zh: 马奈的丑闻不是裸体本身，而是裸体没有穿上神话的外衣；她看着观众，观众无处可躲。
+  en: Manet's scandal is not nudity itself but nudity without mythological clothing; she looks at the viewer, and the viewer
+    has nowhere to hide.
+- zh: 现实主义不只发生在巴黎：俄国的纤夫、德国的老妇人、英美的肖像，都在问同一个问题——谁值得被画。
+  en: 'Realism did not happen only in Paris: Russian barge haulers, a German old woman and Anglo-American portraits all ask
+    the same question — who deserves to be painted.'
 sources:
-  - title: "The Metropolitan Museum of Art · Gustave Courbet"
-    url: https://www.metmuseum.org/exhibitions/listings/2008/gustave-courbet
-  - title: "The Courtauld · Édouard Manet, A Bar at the Folies-Bergère"
-    url: https://courtauld.ac.uk/highlights/a-bar-at-the-folies-bergere/
-  - title: "Virtual Russian Museum · Ilya Repin, Barge Haulers on the Volga"
-    url: https://rusmuseumvrm.ru/data/collections/painting/19_20/zh_4056/
-  - title: "LACMA · Wilhelm Leibl, Portrait of an Old Woman"
-    url: https://collections.lacma.org/object/97371
-  - title: "Art Institute of Chicago · Manet and Modern Beauty"
-    url: https://www.artic.edu/exhibitions/2822/manet-and-modern-beauty
-  - title: "Degas Catalogue Raisonné · La classe de danse"
-    url: https://www.degas-catalogue.com/fr/artworks/la-classe-de-danse-364
+- title: The Metropolitan Museum of Art · Gustave Courbet
+  url: https://www.metmuseum.org/exhibitions/listings/2008/gustave-courbet
+- title: The Courtauld · Édouard Manet, A Bar at the Folies-Bergère
+  url: https://courtauld.ac.uk/highlights/a-bar-at-the-folies-bergere/
+- title: Virtual Russian Museum · Ilya Repin, Barge Haulers on the Volga
+  url: https://rusmuseumvrm.ru/data/collections/painting/19_20/zh_4056/
+- title: LACMA · Wilhelm Leibl, Portrait of an Old Woman
+  url: https://collections.lacma.org/object/97371
+- title: Art Institute of Chicago · Manet and Modern Beauty
+  url: https://www.artic.edu/exhibitions/2822/manet-and-modern-beauty
+- title: Degas Catalogue Raisonné · La classe de danse
+  url: https://www.degas-catalogue.com/fr/artworks/la-classe-de-danse-364
 related:
-  - type: movements
-    id: realism
-    title: 现实主义
-  - type: movements
-    id: impressionism
-    title: 印象派
-  - type: artists
-    id: courbet
-    title: 库尔贝
-  - type: artists
-    id: manet
-    title: 马奈
-  - type: artists
-    id: whistler
-    title: 惠斯勒
-  - type: periods
-    id: 1800-1880
-    title: 1800–1880
+- type: movements
+  id: realism
+  title: 现实主义
+- type: movements
+  id: impressionism
+  title: 印象派
+- type: artists
+  id: courbet
+  title: 库尔贝
+- type: artists
+  id: manet
+  title: 马奈
+- type: artists
+  id: whistler
+  title: 惠斯勒
+- type: periods
+  id: 1800-1880
+  title: 1800–1880
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

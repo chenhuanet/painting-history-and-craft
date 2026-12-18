@@ -46,7 +46,10 @@ sources:
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1936
 - title_zh: National Gallery, Gilding and Painting Techniques of Italian Altarpieces, 2000s
   title_en: National Gallery, Gilding and Painting Techniques of Italian Altarpieces, 2000s
+today_ref: gilding
 ---
+
+
 
 ## 中文
 

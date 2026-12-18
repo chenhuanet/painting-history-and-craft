@@ -5,124 +5,145 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 线的觉醒：中国早期绘画
-title_en: "The Awakening of Line: Early Chinese Painting"
-dek_zh: >-
-  中国早期绘画先解决的，不是解剖和透视，而是一根线如何在绢上同时承载时间、身份与空间。
-dek_en: >-
-  Early Chinese painting did not first solve anatomy or perspective. It asked how a single line on silk could carry time, status and space at once.
+title_en: 'The Awakening of Line: Early Chinese Painting'
+dek_zh: 中国早期绘画先解决的，不是解剖和透视，而是一根线如何在绢上同时承载时间、身份与空间。
+dek_en: Early Chinese painting did not first solve anatomy or perspective. It asked how a single line on silk could carry
+  time, status and space at once.
 years_zh: 400–1113
 years_en: 400–1113
 difficulty: 入门
 hero: gu-kaizhi-admonitions-scroll-400
 hero_caption_zh: 顾恺之（传）《女史箴图》，约 380–400，唐代摹本，绢本设色，大英博物馆。
-hero_caption_en: Attributed to Gu Kaizhi, Admonitions of the Instructress to the Court Ladies, c. 380–400, Tang dynasty copy, ink and colour on silk, British Museum.
+hero_caption_en: Attributed to Gu Kaizhi, Admonitions of the Instructress to the Court Ladies, c. 380–400, Tang dynasty copy,
+  ink and colour on silk, British Museum.
 hero_credit: 大英博物馆 · Public domain
 image_pack: curation/image-packs/paint/01-line-awakening.json
 figures:
-  - id: gu-kaizhi-admonitions-scroll-400
-    kind: record
-    record: gu-kaizhi-admonitions-scroll-400
-    caption_zh: 顾恺之（传）《女史箴图》，约 380–400，唐代摹本。先看衣袖和回头，线在替文字执行规矩。
-    caption_en: "Attributed to Gu Kaizhi, Admonitions of the Instructress to the Court Ladies, c. 380–400, Tang copy. Watch the sleeves and turned heads: the line enforces the text's rules."
-    credit: 大英博物馆 · Public domain
-  - id: buddhist-retreat-by-stream-and-mountains-960
-    kind: record
-    record: buddhist-retreat-by-stream-and-mountains-960
-    caption_zh: 巨然《溪山旁的佛教静修地》，960–85。山体用披麻皴一层层压出来，寺院小到几乎看不见。
-    caption_en: Juran, Buddhist Retreat by Stream and Mountains, 960–85. The mountain is built by layered hemp-fibre strokes; the monastery almost disappears.
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: handscroll-viewing
-    kind: diagram
-    src: /assets/diagrams/handscroll-viewing.svg
-    caption_zh: 示意图：手卷从右向左展开，观看顺序与画面顺序一致；线要经得起“边走边看”。
-    caption_en: "Diagram: a handscroll is unrolled from right to left; viewing order follows the painting, and the line must work while the viewer keeps moving."
-    credit: 本站绘制 · 示意图
-  - id: fan-kuan-travelers-1025
-    kind: record
-    record: fan-kuan-travelers-1025
-    caption_zh: 范宽《溪山行旅图》，约 1025。主峰压在画面中央，行旅、驴队和寺庙小到几乎看不见。
-    caption_en: Fan Kuan, Travelers Among Mountains and Streams, c. 1025. A single peak dominates; travelers, donkeys and a temple almost vanish.
-    credit: 台北·国立故宫博物院 · Public domain
-  - id: zhang-zeduan-qingming-scroll-1100
-    kind: record
-    record: zhang-zeduan-qingming-scroll-1100
-    caption_zh: 张择端《清明上河图》，约 1085–1145。越靠近虹桥，线越密，城市的心跳也越快。
-    caption_en: Zhang Zeduan, Along the River During the Qingming Festival, c. 1085–1145. The closer we get to the Rainbow Bridge, the denser the line and the faster the city's pulse.
-    credit: 北京·故宫博物院 · Public domain
-  - id: wang-ximeng-thousand-li-1113
-    kind: record
-    record: wang-ximeng-thousand-li-1113
-    caption_zh: 王希孟《千里江山图》，1113。石青、石绿层层罩染，线的骨架还在，颜色把它变成可携带的天下。
-    caption_en: Wang Ximeng, A Thousand Li of Rivers and Mountains, 1113. Azurite and malachite are layered over the linear armature; colour turns it into a portable realm.
-    credit: 北京·故宫博物院 · Public domain
-  - id: listening-to-the-qin-zither-1150
-    kind: record
-    record: listening-to-the-qin-zither-1150
-    caption_zh: 刘松年《听琴》，1150–1225 后。人物、树石和器物都被收进一个安静的动作里。
-    caption_en: Liu Songnian, Listening to the Qin, 1150–after 1225. Figures, trees, rocks and objects are gathered into one quiet action.
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: cottages-in-a-misty-grove-in-autumn-1117
-    kind: record
-    record: cottages-in-a-misty-grove-in-autumn-1117
-    caption_zh: 李安忠《秋季迷雾丛林中的乡村小屋》，1117，绢本设色，克利夫兰艺术博物馆。只有巴掌大，雾把树分成前后两层，线细到几乎看不见。
-    caption_en: "Li Anzhong, Cottages in a Misty Grove in Autumn, 1117, ink and colour on silk, Cleveland Museum of Art. A palm-sized leaf; mist splits the trees into two planes, and the line is almost invisible."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: muqi-dragon-1260
-    kind: record
-    record: muqi-dragon-1260
-    caption_zh: 牧溪（法常）《龙图》，约 1250–79。云、爪、鳞片只画到“够用”，其余交给空白。
-    caption_en: Muqi (Fachang), Dragon, c. 1250–79. Clouds, claws and scales are painted only as far as needed; the rest is left to emptiness.
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: drinking-in-the-moonlight-1189
-    kind: record
-    record: drinking-in-the-moonlight-1189
-    caption_zh: 马远《月光下小酌》，12 世纪末–13 世纪初。一个人、一只杯、一片月，画面其余部分留给了夜。
-    caption_en: Ma Yuan, Drinking in the Moonlight, late 12th–early 13th century. One figure, one cup, one moon; the rest of the picture is night.
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: huang-gongwang-fuchun-1350
-    kind: record
-    record: huang-gongwang-fuchun-1350
-    caption_zh: 黄公望《富春山居图》，1347–1350。线不再只是轮廓，它开始记录时间和笔的速度。
-    caption_en: Huang Gongwang, Dwelling in the Fuchun Mountains, 1347–1350. Line is no longer only contour; it records time and the speed of the brush.
-    credit: 台北·国立故宫博物院 · Public domain
-  - id: ni-zan-woods-valleys-1355
-    kind: record
-    record: ni-zan-woods-valleys-1355
-    caption_zh: 倪瓒《渔庄秋霁图》，1355。树、石、亭子都被减到最少，空白变成水、雾和拒绝。
-    caption_en: Ni Zan, Woods and Valleys of Mount Yu, 1355. Trees, rocks and a pavilion are reduced to a minimum; emptiness becomes water, mist and refusal.
-    credit: 上海博物馆 · Public domain
+- id: gu-kaizhi-admonitions-scroll-400
+  kind: record
+  record: gu-kaizhi-admonitions-scroll-400
+  caption_zh: 顾恺之（传）《女史箴图》，约 380–400，唐代摹本。先看衣袖和回头，线在替文字执行规矩。
+  caption_en: 'Attributed to Gu Kaizhi, Admonitions of the Instructress to the Court Ladies, c. 380–400, Tang copy. Watch
+    the sleeves and turned heads: the line enforces the text''s rules.'
+  credit: 大英博物馆 · Public domain
+- id: buddhist-retreat-by-stream-and-mountains-960
+  kind: record
+  record: buddhist-retreat-by-stream-and-mountains-960
+  caption_zh: 巨然《溪山旁的佛教静修地》，960–85。山体用披麻皴一层层压出来，寺院小到几乎看不见。
+  caption_en: Juran, Buddhist Retreat by Stream and Mountains, 960–85. The mountain is built by layered hemp-fibre strokes;
+    the monastery almost disappears.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: handscroll-viewing
+  kind: diagram
+  src: /assets/diagrams/handscroll-viewing.svg
+  caption_zh: 示意图：手卷从右向左展开，观看顺序与画面顺序一致；线要经得起“边走边看”。
+  caption_en: 'Diagram: a handscroll is unrolled from right to left; viewing order follows the painting, and the line must
+    work while the viewer keeps moving.'
+  credit: 本站绘制 · 示意图
+- id: fan-kuan-travelers-1025
+  kind: record
+  record: fan-kuan-travelers-1025
+  caption_zh: 范宽《溪山行旅图》，约 1025。主峰压在画面中央，行旅、驴队和寺庙小到几乎看不见。
+  caption_en: Fan Kuan, Travelers Among Mountains and Streams, c. 1025. A single peak dominates; travelers, donkeys and a
+    temple almost vanish.
+  credit: 台北·国立故宫博物院 · Public domain
+- id: zhang-zeduan-qingming-scroll-1100
+  kind: record
+  record: zhang-zeduan-qingming-scroll-1100
+  caption_zh: 张择端《清明上河图》，约 1085–1145。越靠近虹桥，线越密，城市的心跳也越快。
+  caption_en: Zhang Zeduan, Along the River During the Qingming Festival, c. 1085–1145. The closer we get to the Rainbow Bridge,
+    the denser the line and the faster the city's pulse.
+  credit: 北京·故宫博物院 · Public domain
+- id: wang-ximeng-thousand-li-1113
+  kind: record
+  record: wang-ximeng-thousand-li-1113
+  caption_zh: 王希孟《千里江山图》，1113。石青、石绿层层罩染，线的骨架还在，颜色把它变成可携带的天下。
+  caption_en: Wang Ximeng, A Thousand Li of Rivers and Mountains, 1113. Azurite and malachite are layered over the linear
+    armature; colour turns it into a portable realm.
+  credit: 北京·故宫博物院 · Public domain
+- id: listening-to-the-qin-zither-1150
+  kind: record
+  record: listening-to-the-qin-zither-1150
+  caption_zh: 刘松年《听琴》，1150–1225 后。人物、树石和器物都被收进一个安静的动作里。
+  caption_en: Liu Songnian, Listening to the Qin, 1150–after 1225. Figures, trees, rocks and objects are gathered into one
+    quiet action.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cottages-in-a-misty-grove-in-autumn-1117
+  kind: record
+  record: cottages-in-a-misty-grove-in-autumn-1117
+  caption_zh: 李安忠《秋季迷雾丛林中的乡村小屋》，1117，绢本设色，克利夫兰艺术博物馆。只有巴掌大，雾把树分成前后两层，线细到几乎看不见。
+  caption_en: Li Anzhong, Cottages in a Misty Grove in Autumn, 1117, ink and colour on silk, Cleveland Museum of Art. A palm-sized
+    leaf; mist splits the trees into two planes, and the line is almost invisible.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: muqi-dragon-1260
+  kind: record
+  record: muqi-dragon-1260
+  caption_zh: 牧溪（法常）《龙图》，约 1250–79。云、爪、鳞片只画到“够用”，其余交给空白。
+  caption_en: Muqi (Fachang), Dragon, c. 1250–79. Clouds, claws and scales are painted only as far as needed; the rest is
+    left to emptiness.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: drinking-in-the-moonlight-1189
+  kind: record
+  record: drinking-in-the-moonlight-1189
+  caption_zh: 马远《月光下小酌》，12 世纪末–13 世纪初。一个人、一只杯、一片月，画面其余部分留给了夜。
+  caption_en: Ma Yuan, Drinking in the Moonlight, late 12th–early 13th century. One figure, one cup, one moon; the rest of
+    the picture is night.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: huang-gongwang-fuchun-1350
+  kind: record
+  record: huang-gongwang-fuchun-1350
+  caption_zh: 黄公望《富春山居图》，1347–1350。线不再只是轮廓，它开始记录时间和笔的速度。
+  caption_en: Huang Gongwang, Dwelling in the Fuchun Mountains, 1347–1350. Line is no longer only contour; it records time
+    and the speed of the brush.
+  credit: 台北·国立故宫博物院 · Public domain
+- id: ni-zan-woods-valleys-1355
+  kind: record
+  record: ni-zan-woods-valleys-1355
+  caption_zh: 倪瓒《渔庄秋霁图》，1355。树、石、亭子都被减到最少，空白变成水、雾和拒绝。
+  caption_en: Ni Zan, Woods and Valleys of Mount Yu, 1355. Trees, rocks and a pavilion are reduced to a minimum; emptiness
+    becomes water, mist and refusal.
+  credit: 上海博物馆 · Public domain
 key_facts:
-  - zh: 中国早期绘画的核心问题不是“画得像”，而是线如何同时说明身份、时间和空间。
-    en: The core problem of early Chinese painting was not likeness, but how line could carry status, time and space at once.
-  - zh: 手卷的观看是逐段展开的，线必须经得起“边走边看”，而不只是在一个视点里成立。
-    en: A handscroll is unrolled section by section; the line must work while the viewer keeps moving, not only from a single viewpoint.
-  - zh: 北宋山水把“中心”画成重量：主峰压住画面，人、驴、寺庙都被缩小。
-    en: "Northern Song landscape turns 'centre' into weight: the main peak dominates while people, donkeys and temples shrink."
-  - zh: 南宋以后，线开始做减法；空白不是没画，而是雾、水、距离和拒绝。
-    en: After the Southern Song, line begins to subtract; emptiness is not absence but mist, water, distance and refusal.
+- zh: 中国早期绘画的核心问题不是“画得像”，而是线如何同时说明身份、时间和空间。
+  en: The core problem of early Chinese painting was not likeness, but how line could carry status, time and space at once.
+- zh: 手卷的观看是逐段展开的，线必须经得起“边走边看”，而不只是在一个视点里成立。
+  en: A handscroll is unrolled section by section; the line must work while the viewer keeps moving, not only from a single
+    viewpoint.
+- zh: 北宋山水把“中心”画成重量：主峰压住画面，人、驴、寺庙都被缩小。
+  en: 'Northern Song landscape turns ''centre'' into weight: the main peak dominates while people, donkeys and temples shrink.'
+- zh: 南宋以后，线开始做减法；空白不是没画，而是雾、水、距离和拒绝。
+  en: After the Southern Song, line begins to subtract; emptiness is not absence but mist, water, distance and refusal.
 sources:
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
+- title: Ernst Gombrich, The Story of Art, 16th ed., 1995
+- title: The Oxford Companion to Western Art, 2001
+- title: The National Gallery, London, technical and artist records
 related:
-  - type: movements
-    id: song-landscape
-    title: 北宋山水
-  - type: movements
-    id: yuan-literati
-    title: 元人山水
-  - type: artists
-    id: fan-kuan
-    title: 范宽
-  - type: artists
-    id: gu-kaizhi
-    title: 顾恺之
-  - type: periods
-    id: 400-1300
-    title: 400–1300
-  - type: trails
-    id: nature
-    title: 自然
+- type: movements
+  id: song-landscape
+  title: 北宋山水
+- type: movements
+  id: yuan-literati
+  title: 元人山水
+- type: artists
+  id: fan-kuan
+  title: 范宽
+- type: artists
+  id: gu-kaizhi
+  title: 顾恺之
+- type: periods
+  id: 400-1300
+  title: 400–1300
+- type: trails
+  id: nature
+  title: 自然
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

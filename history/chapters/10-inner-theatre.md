@@ -5,176 +5,205 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 内心的剧场：象征、表现与新艺术
-title_en: "The Inner Theatre: Symbolism, Expressionism and Art Nouveau"
-dek_zh: >-
-  1883 年，勃克林把死亡画成一座可以走进去的岛。此后三十年，另一批画家把画面转向内部：梦、神经、装饰。
-dek_en: >-
-  In 1883 Böcklin painted death as an island you could walk into. For the next thirty years another group turned the picture inward: dream, nerve, ornament.
+title_en: 'The Inner Theatre: Symbolism, Expressionism and Art Nouveau'
+dek_zh: 1883 年，勃克林把死亡画成一座可以走进去的岛。此后三十年，另一批画家把画面转向内部：梦、神经、装饰。
+dek_en: 'In 1883 Böcklin painted death as an island you could walk into. For the next thirty years another group turned the
+  picture inward: dream, nerve, ornament.'
 years_zh: 1883–1916
 years_en: 1883–1916
 difficulty: 入门
 hero: boecklin-isle-of-the-dead-1883
 hero_caption_zh: 勃克林《死之岛》，1883，油画，80 × 150 厘米，柏林·老国家美术馆。一座被柏树覆盖的岩岛，崖壁上开着墓门；小船靠近码头，船头放着一口棺材，一个穿白衣的人站在船上。
-hero_caption_en: "Böcklin, Isle of the Dead, 1883, oil, 80 × 150 cm, Alte Nationalgalerie, Berlin. A rocky island covered with cypresses, tomb openings cut into the cliffs; a boat approaches the landing, a coffin at its bow, a white-robed figure standing."
+hero_caption_en: Böcklin, Isle of the Dead, 1883, oil, 80 × 150 cm, Alte Nationalgalerie, Berlin. A rocky island covered with
+  cypresses, tomb openings cut into the cliffs; a boat approaches the landing, a coffin at its bow, a white-robed figure standing.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/10-inner-theatre.json
 figures:
-  - id: boecklin-isle-of-the-dead-1883
-    kind: record
-    record: boecklin-isle-of-the-dead-1883
-    caption_zh: 勃克林《死之岛》，1883，油画，80 × 150 厘米，柏林·老国家美术馆。一座被柏树覆盖的岩岛，崖壁上开着墓门；小船靠近码头，船头放着一口棺材，一个穿白衣的人站在船上。
-    caption_en: "Böcklin, Isle of the Dead, 1883, oil, 80 × 150 cm, Alte Nationalgalerie, Berlin. A rocky island covered with cypresses, tomb openings cut into the cliffs; a boat approaches the landing, a coffin at its bow, a white-robed figure standing."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: moreau-jupiter-semele-1895
-    kind: record
-    record: moreau-jupiter-semele-1895
-    caption_zh: 莫罗《朱庇特与塞墨勒》，1895，布面油画，213 × 233 厘米，巴黎·居斯塔夫·莫罗美术馆。朱庇特坐在宝座上，巨蛇盘在胸前；塞墨勒倒在前景，身体被神光穿透；金色、蓝色和红色堆成一座没有出口的宫殿。
-    caption_en: "Moreau, Jupiter and Semele, 1895, oil on canvas, 213 × 233 cm, Musée Gustave Moreau, Paris. Jupiter sits enthroned with a great serpent across his chest; Semele lies in the foreground, her body pierced by divine light; gold, blue and red pile into a palace with no exit."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: redon-vase-flowers-1905
-    kind: record
-    record: redon-vase-flowers-1905
-    caption_zh: 雷东《瓶花》，约 1905，布面油画，73 × 59 厘米，克利夫兰艺术博物馆。花瓶在下方，花束向上散开：橙红的花、白色的碎花、蓝绿的叶子；背景是斑驳的赭色，花瓣的边缘几乎融进去。
-    caption_en: "Redon, Vase of Flowers, c. 1905, oil on canvas, 73 × 59 cm, The Cleveland Museum of Art. The vase sits low, the bouquet opens upward: orange-red flowers, small white blooms, blue-green leaves; the background is mottled ochre and the petal edges almost dissolve into it."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: munch-evening-melancholy-1896
-    kind: record
-    record: munch-evening-melancholy-1896
-    caption_zh: 蒙克《傍晚的忧郁 I》，1896，手工上色木刻，图像 37.7 × 45 厘米，克利夫兰艺术博物馆。一个男人坐在岸边，手托着头，望向深蓝的海；一只黄色小船停在远处，岸线弯成一条弧。
-    caption_en: "Munch, Evening, Melancholy I, 1896, hand-coloured woodcut, image 37.7 × 45 cm, The Cleveland Museum of Art. A man sits on the shore, head on his hand, looking out at a deep blue sea; a small yellow boat floats beyond, the shoreline curved like an arc."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: munch-the-scream-1893
-    kind: record
-    record: munch-the-scream-1893
-    caption_zh: 蒙克《呐喊》，1893，蛋彩与油彩（纸板），91 × 73.5 厘米，奥斯陆·挪威国家美术馆。桥栏斜切画面，人物捂住耳朵，天空是红橙条带，水面是蓝黑漩涡；远处两个人走开。
-    caption_en: "Munch, The Scream, 1893, tempera and oil on cardboard, 91 × 73.5 cm, National Museum, Oslo. The bridge rail cuts diagonally, the figure covers its ears, the sky is banded red and orange, the water blue-black; two figures walk away."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: scream-wave
-    kind: diagram
-    src: /assets/diagrams/scream-wave.svg
-    caption_zh: 示意图：桥栏的斜线、天空的红橙条带、水面的蓝黑漩涡，把一声尖叫变成向外扩散的波；远处两个人走开。
-    caption_en: "Diagram: the diagonal railing, the red-orange bands of sky and the blue-black swirls of water turn a scream into a wave travelling outward; two figures walk away."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: klimt-the-kiss-1908
-    kind: record
-    record: klimt-the-kiss-1908
-    caption_zh: 克里姆特《吻》，1908，布面油画与金箔，180 × 180 厘米，维也纳·美景宫美术馆。两个人在开满花的草地上跪着，被一件巨大的金色斗篷包住；男人的衣服是黑白矩形，女人的衣服是彩色圆点；脸、手和脚是写实的。
-    caption_en: "Klimt, The Kiss, 1908, oil and gold leaf on canvas, 180 × 180 cm, Belvedere, Vienna. A couple kneel on a flowered meadow, wrapped in a vast golden mantle; the man's robe is black-and-white rectangles, the woman's dress coloured circles; faces, hands and feet remain naturalistic."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: schiele-self-portrait-1912
-    kind: record
-    record: schiele-self-portrait-1912
-    caption_zh: 席勒《与中国灯笼花自画像》，1912，木板油画，32.2 × 39.8 厘米，维也纳·利奥波德博物馆。席勒的头转向我们，眼睛睁大，脸瘦得见骨；黑色衬衫把身体压成一块暗面；左边一株中国灯笼花，橙红色的花萼像小灯笼。
-    caption_en: "Schiele, Self-Portrait with Chinese Lantern Plant, 1912, oil on wood, 32.2 × 39.8 cm, Leopold Museum, Vienna. Schiele's head turns toward us, eyes wide, face gaunt; a black shirt presses the body into a dark mass; at the left a Chinese lantern plant, its orange-red calyxes like small lamps."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: schiele-portrait-child-1916
-    kind: record
-    record: schiele-portrait-child-1916
-    caption_zh: 席勒《儿童肖像（安东·佩施卡之子）》，1916，水粉、水彩与石墨，49.9 × 32.2 厘米，克利夫兰艺术博物馆。男孩扭着身子，穿橙色外套，身上裹着拼布一样的布；轮廓是细的、抖的，背景是空白的纸。
-    caption_en: "Schiele, Portrait of a Child (Anton Peschka Jr.), 1916, gouache, watercolour and graphite, 49.9 × 32.2 cm, The Cleveland Museum of Art. The boy twists his body, wears an orange jacket, a patchwork of cloth wrapped around him; the outlines are thin and shaky, the background blank paper."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: kirchner-street-berlin-1913
-    kind: record
-    record: kirchner-street-berlin-1913
-    caption_zh: 基尔希纳《柏林街景》，1913，布面油画，121.3 × 91.1 厘米，纽约·现代艺术博物馆。两个穿皮草、戴羽毛帽的女人迎面走来，男人像黑色柱子；街道是一条陡峭的粉红色带，房子和橱窗被压成斜的色块。
-    caption_en: "Kirchner, Street, Berlin, 1913, oil on canvas, 121.3 × 91.1 cm, The Museum of Modern Art, New York. Two women in fur coats and feathered hats walk toward us, men like black columns; the street is a steep pink band, buildings and shop windows pressed into slanted patches."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: kirchner-wrestlers-circus-1909
-    kind: record
-    record: kirchner-wrestlers-circus-1909
-    caption_zh: 基尔希纳《马戏团里的摔跤手》，1909，布面油画，克利夫兰艺术博物馆。一个巨大的裸体摔跤手弯着腰，头朝下，粉橙色的身体被蓝色线条勾住；背景是黄色的马戏场和几个穿黑衣的观众。
-    caption_en: "Kirchner, Wrestlers in a Circus, 1909, oil on canvas, The Cleveland Museum of Art. A huge nude wrestler bends forward, head down, his pink-orange body held by blue lines; behind him a yellow circus ring and a few spectators in black."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: line-four-ways
-    kind: diagram
-    src: /assets/diagrams/line-four-ways.svg
-    caption_zh: 示意图：克里姆特的线包住身体，席勒的线暴露身体，基尔希纳的线切开街道，惠斯勒的横竖线稳住房间。
-    caption_en: "Diagram: Klimt's line wraps the body, Schiele's line exposes it, Kirchner's line cuts the street, Whistler's horizontals and verticals hold the room."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: whistler-arrangement-grey-black-1871
-    kind: record
-    record: whistler-arrangement-grey-black-1871
-    caption_zh: 惠斯勒《灰与黑的协奏曲：画家母亲肖像》，1871，布面油画，144.3 × 162.4 厘米，巴黎·奥赛博物馆。母亲侧坐在椅子上，黑裙、白蕾丝帽，双脚放在脚凳上；背景是灰墙、黑帘和几幅装裱的画。
-    caption_en: "Whistler, Arrangement in Grey and Black No. 1: Portrait of the Artist's Mother, 1871, oil on canvas, 144.3 × 162.4 cm, Musée d'Orsay, Paris. His mother sits in profile, black dress and white lace cap, feet on a stool; a grey wall, a black curtain and framed prints behind her."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: inner-stage
-    kind: diagram
-    src: /assets/diagrams/inner-stage.svg
-    caption_zh: 示意图：内心的剧场由三层组成——布景（象征主义）、身体（表现主义）、表面（新艺术与唯美主义），观众在画框外面。
-    caption_en: "Diagram: the inner theatre has three layers — set (Symbolism), body (Expressionism) and surface (Art Nouveau and Aestheticism) — with the viewer outside the frame."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
+- id: boecklin-isle-of-the-dead-1883
+  kind: record
+  record: boecklin-isle-of-the-dead-1883
+  caption_zh: 勃克林《死之岛》，1883，油画，80 × 150 厘米，柏林·老国家美术馆。一座被柏树覆盖的岩岛，崖壁上开着墓门；小船靠近码头，船头放着一口棺材，一个穿白衣的人站在船上。
+  caption_en: Böcklin, Isle of the Dead, 1883, oil, 80 × 150 cm, Alte Nationalgalerie, Berlin. A rocky island covered with
+    cypresses, tomb openings cut into the cliffs; a boat approaches the landing, a coffin at its bow, a white-robed figure
+    standing.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: moreau-jupiter-semele-1895
+  kind: record
+  record: moreau-jupiter-semele-1895
+  caption_zh: 莫罗《朱庇特与塞墨勒》，1895，布面油画，213 × 233 厘米，巴黎·居斯塔夫·莫罗美术馆。朱庇特坐在宝座上，巨蛇盘在胸前；塞墨勒倒在前景，身体被神光穿透；金色、蓝色和红色堆成一座没有出口的宫殿。
+  caption_en: Moreau, Jupiter and Semele, 1895, oil on canvas, 213 × 233 cm, Musée Gustave Moreau, Paris. Jupiter sits enthroned
+    with a great serpent across his chest; Semele lies in the foreground, her body pierced by divine light; gold, blue and
+    red pile into a palace with no exit.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: redon-vase-flowers-1905
+  kind: record
+  record: redon-vase-flowers-1905
+  caption_zh: 雷东《瓶花》，约 1905，布面油画，73 × 59 厘米，克利夫兰艺术博物馆。花瓶在下方，花束向上散开：橙红的花、白色的碎花、蓝绿的叶子；背景是斑驳的赭色，花瓣的边缘几乎融进去。
+  caption_en: 'Redon, Vase of Flowers, c. 1905, oil on canvas, 73 × 59 cm, The Cleveland Museum of Art. The vase sits low,
+    the bouquet opens upward: orange-red flowers, small white blooms, blue-green leaves; the background is mottled ochre and
+    the petal edges almost dissolve into it.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: munch-evening-melancholy-1896
+  kind: record
+  record: munch-evening-melancholy-1896
+  caption_zh: 蒙克《傍晚的忧郁 I》，1896，手工上色木刻，图像 37.7 × 45 厘米，克利夫兰艺术博物馆。一个男人坐在岸边，手托着头，望向深蓝的海；一只黄色小船停在远处，岸线弯成一条弧。
+  caption_en: Munch, Evening, Melancholy I, 1896, hand-coloured woodcut, image 37.7 × 45 cm, The Cleveland Museum of Art.
+    A man sits on the shore, head on his hand, looking out at a deep blue sea; a small yellow boat floats beyond, the shoreline
+    curved like an arc.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: munch-the-scream-1893
+  kind: record
+  record: munch-the-scream-1893
+  caption_zh: 蒙克《呐喊》，1893，蛋彩与油彩（纸板），91 × 73.5 厘米，奥斯陆·挪威国家美术馆。桥栏斜切画面，人物捂住耳朵，天空是红橙条带，水面是蓝黑漩涡；远处两个人走开。
+  caption_en: Munch, The Scream, 1893, tempera and oil on cardboard, 91 × 73.5 cm, National Museum, Oslo. The bridge rail
+    cuts diagonally, the figure covers its ears, the sky is banded red and orange, the water blue-black; two figures walk
+    away.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: scream-wave
+  kind: diagram
+  src: /assets/diagrams/scream-wave.svg
+  caption_zh: 示意图：桥栏的斜线、天空的红橙条带、水面的蓝黑漩涡，把一声尖叫变成向外扩散的波；远处两个人走开。
+  caption_en: 'Diagram: the diagonal railing, the red-orange bands of sky and the blue-black swirls of water turn a scream
+    into a wave travelling outward; two figures walk away.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: klimt-the-kiss-1908
+  kind: record
+  record: klimt-the-kiss-1908
+  caption_zh: 克里姆特《吻》，1908，布面油画与金箔，180 × 180 厘米，维也纳·美景宫美术馆。两个人在开满花的草地上跪着，被一件巨大的金色斗篷包住；男人的衣服是黑白矩形，女人的衣服是彩色圆点；脸、手和脚是写实的。
+  caption_en: Klimt, The Kiss, 1908, oil and gold leaf on canvas, 180 × 180 cm, Belvedere, Vienna. A couple kneel on a flowered
+    meadow, wrapped in a vast golden mantle; the man's robe is black-and-white rectangles, the woman's dress coloured circles;
+    faces, hands and feet remain naturalistic.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: schiele-self-portrait-1912
+  kind: record
+  record: schiele-self-portrait-1912
+  caption_zh: 席勒《与中国灯笼花自画像》，1912，木板油画，32.2 × 39.8 厘米，维也纳·利奥波德博物馆。席勒的头转向我们，眼睛睁大，脸瘦得见骨；黑色衬衫把身体压成一块暗面；左边一株中国灯笼花，橙红色的花萼像小灯笼。
+  caption_en: Schiele, Self-Portrait with Chinese Lantern Plant, 1912, oil on wood, 32.2 × 39.8 cm, Leopold Museum, Vienna.
+    Schiele's head turns toward us, eyes wide, face gaunt; a black shirt presses the body into a dark mass; at the left a
+    Chinese lantern plant, its orange-red calyxes like small lamps.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: schiele-portrait-child-1916
+  kind: record
+  record: schiele-portrait-child-1916
+  caption_zh: 席勒《儿童肖像（安东·佩施卡之子）》，1916，水粉、水彩与石墨，49.9 × 32.2 厘米，克利夫兰艺术博物馆。男孩扭着身子，穿橙色外套，身上裹着拼布一样的布；轮廓是细的、抖的，背景是空白的纸。
+  caption_en: Schiele, Portrait of a Child (Anton Peschka Jr.), 1916, gouache, watercolour and graphite, 49.9 × 32.2 cm, The
+    Cleveland Museum of Art. The boy twists his body, wears an orange jacket, a patchwork of cloth wrapped around him; the
+    outlines are thin and shaky, the background blank paper.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: kirchner-street-berlin-1913
+  kind: record
+  record: kirchner-street-berlin-1913
+  caption_zh: 基尔希纳《柏林街景》，1913，布面油画，121.3 × 91.1 厘米，纽约·现代艺术博物馆。两个穿皮草、戴羽毛帽的女人迎面走来，男人像黑色柱子；街道是一条陡峭的粉红色带，房子和橱窗被压成斜的色块。
+  caption_en: Kirchner, Street, Berlin, 1913, oil on canvas, 121.3 × 91.1 cm, The Museum of Modern Art, New York. Two women
+    in fur coats and feathered hats walk toward us, men like black columns; the street is a steep pink band, buildings and
+    shop windows pressed into slanted patches.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: kirchner-wrestlers-circus-1909
+  kind: record
+  record: kirchner-wrestlers-circus-1909
+  caption_zh: 基尔希纳《马戏团里的摔跤手》，1909，布面油画，克利夫兰艺术博物馆。一个巨大的裸体摔跤手弯着腰，头朝下，粉橙色的身体被蓝色线条勾住；背景是黄色的马戏场和几个穿黑衣的观众。
+  caption_en: Kirchner, Wrestlers in a Circus, 1909, oil on canvas, The Cleveland Museum of Art. A huge nude wrestler bends
+    forward, head down, his pink-orange body held by blue lines; behind him a yellow circus ring and a few spectators in black.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: line-four-ways
+  kind: diagram
+  src: /assets/diagrams/line-four-ways.svg
+  caption_zh: 示意图：克里姆特的线包住身体，席勒的线暴露身体，基尔希纳的线切开街道，惠斯勒的横竖线稳住房间。
+  caption_en: 'Diagram: Klimt''s line wraps the body, Schiele''s line exposes it, Kirchner''s line cuts the street, Whistler''s
+    horizontals and verticals hold the room.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: whistler-arrangement-grey-black-1871
+  kind: record
+  record: whistler-arrangement-grey-black-1871
+  caption_zh: 惠斯勒《灰与黑的协奏曲：画家母亲肖像》，1871，布面油画，144.3 × 162.4 厘米，巴黎·奥赛博物馆。母亲侧坐在椅子上，黑裙、白蕾丝帽，双脚放在脚凳上；背景是灰墙、黑帘和几幅装裱的画。
+  caption_en: 'Whistler, Arrangement in Grey and Black No. 1: Portrait of the Artist''s Mother, 1871, oil on canvas, 144.3
+    × 162.4 cm, Musée d''Orsay, Paris. His mother sits in profile, black dress and white lace cap, feet on a stool; a grey
+    wall, a black curtain and framed prints behind her.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: inner-stage
+  kind: diagram
+  src: /assets/diagrams/inner-stage.svg
+  caption_zh: 示意图：内心的剧场由三层组成——布景（象征主义）、身体（表现主义）、表面（新艺术与唯美主义），观众在画框外面。
+  caption_en: 'Diagram: the inner theatre has three layers — set (Symbolism), body (Expressionism) and surface (Art Nouveau
+    and Aestheticism) — with the viewer outside the frame.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
 key_facts:
-  - zh: 象征主义不是画神话故事，而是把神话、风景和静物变成心理布景；观众走进去，故事才发生。
-    en: "Symbolism does not illustrate myths; it turns myth, landscape and still life into a psychological set. The story begins when the viewer walks in."
-  - zh: 表现主义不是“画得乱”：蒙克的尖叫有严格的斜线构图，基尔希纳的街道有测算过的透视；扭曲是计算过的。
-    en: "Expressionism is not 'painting wildly': Munch's scream has a strict diagonal structure, Kirchner's street a calculated perspective; the distortion is measured."
-  - zh: 新艺术与唯美主义不是“只有装饰”：克里姆特的金箔包住欲望，惠斯勒的灰黑是一种纪律；装饰是思考的方式。
-    en: "Art Nouveau and Aestheticism are not 'mere decoration': Klimt's gold covers desire, Whistler's grey and black are a discipline; ornament is a way of thinking."
-  - zh: 三种路线共享一个信念：颜色和线条可以像梦一样工作，画面可以是一个内心的舞台。
-    en: "The three routes share one belief: colour and line can work like a dream, and the picture can be an inner stage."
+- zh: 象征主义不是画神话故事，而是把神话、风景和静物变成心理布景；观众走进去，故事才发生。
+  en: Symbolism does not illustrate myths; it turns myth, landscape and still life into a psychological set. The story begins
+    when the viewer walks in.
+- zh: 表现主义不是“画得乱”：蒙克的尖叫有严格的斜线构图，基尔希纳的街道有测算过的透视；扭曲是计算过的。
+  en: 'Expressionism is not ''painting wildly'': Munch''s scream has a strict diagonal structure, Kirchner''s street a calculated
+    perspective; the distortion is measured.'
+- zh: 新艺术与唯美主义不是“只有装饰”：克里姆特的金箔包住欲望，惠斯勒的灰黑是一种纪律；装饰是思考的方式。
+  en: 'Art Nouveau and Aestheticism are not ''mere decoration'': Klimt''s gold covers desire, Whistler''s grey and black are
+    a discipline; ornament is a way of thinking.'
+- zh: 三种路线共享一个信念：颜色和线条可以像梦一样工作，画面可以是一个内心的舞台。
+  en: 'The three routes share one belief: colour and line can work like a dream, and the picture can be an inner stage.'
 sources:
-  - title: "Nasjonalmuseet · Edvard Munch, The Scream"
-    url: https://www.nasjonalmuseet.no/en/collection/object/ng.m.00939
-  - title: "Musée Gustave Moreau · Jupiter and Semele"
-    url: https://musee-moreau.fr/en/collection/objet/jupiter-and-semele-jupiter-et-semele
-  - title: "Belvedere · Gustav Klimt, The Kiss"
-    url: https://www.belvedere.at/en/permanent-collection
-  - title: "Leopold Museum · Egon Schiele, Self-Portrait with Chinese Lantern Plant"
-    url: https://onlinecollection.leopoldmuseum.org/en/object/528-self-portrait-with-chinese-lantern-plant/
-  - title: "The Museum of Modern Art · Kirchner, Street, Berlin"
-    url: https://www.moma.org/audio/playlist/296/4447
-  - title: "The Whistler Paintings Catalogue · Arrangement in Grey and Black"
-    url: https://www.whistlerpaintings.gla.ac.uk/catalogue/printdisplay/?mid=y101
-  - title: "The Cleveland Museum of Art · Munch, Evening, Melancholy I"
-    url: https://clevelandart.org/art/1959.82
-  - title: "Staatliche Museen zu Berlin · Böcklin, Die Toteninsel"
-    url: https://id.smb.museum/object/967648/die-toteninsel
+- title: Nasjonalmuseet · Edvard Munch, The Scream
+  url: https://www.nasjonalmuseet.no/en/collection/object/ng.m.00939
+- title: Musée Gustave Moreau · Jupiter and Semele
+  url: https://musee-moreau.fr/en/collection/objet/jupiter-and-semele-jupiter-et-semele
+- title: Belvedere · Gustav Klimt, The Kiss
+  url: https://www.belvedere.at/en/permanent-collection
+- title: Leopold Museum · Egon Schiele, Self-Portrait with Chinese Lantern Plant
+  url: https://onlinecollection.leopoldmuseum.org/en/object/528-self-portrait-with-chinese-lantern-plant/
+- title: The Museum of Modern Art · Kirchner, Street, Berlin
+  url: https://www.moma.org/audio/playlist/296/4447
+- title: The Whistler Paintings Catalogue · Arrangement in Grey and Black
+  url: https://www.whistlerpaintings.gla.ac.uk/catalogue/printdisplay/?mid=y101
+- title: The Cleveland Museum of Art · Munch, Evening, Melancholy I
+  url: https://clevelandart.org/art/1959.82
+- title: Staatliche Museen zu Berlin · Böcklin, Die Toteninsel
+  url: https://id.smb.museum/object/967648/die-toteninsel
 related:
-  - type: movements
-    id: symbolism
-    title: 象征主义
-  - type: movements
-    id: expressionism
-    title: 表现主义
-  - type: movements
-    id: art-nouveau
-    title: 新艺术运动
-  - type: movements
-    id: aestheticism
-    title: 唯美主义
-  - type: artists
-    id: munch
-    title: 蒙克
-  - type: artists
-    id: klimt
-    title: 克里姆特
-  - type: artists
-    id: schiele
-    title: 席勒
-  - type: artists
-    id: kirchner
-    title: 基尔希纳
-  - type: periods
-    id: 1880-1914
-    title: 1880–1914
+- type: movements
+  id: symbolism
+  title: 象征主义
+- type: movements
+  id: expressionism
+  title: 表现主义
+- type: movements
+  id: art-nouveau
+  title: 新艺术运动
+- type: movements
+  id: aestheticism
+  title: 唯美主义
+- type: artists
+  id: munch
+  title: 蒙克
+- type: artists
+  id: klimt
+  title: 克里姆特
+- type: artists
+  id: schiele
+  title: 席勒
+- type: artists
+  id: kirchner
+  title: 基尔希纳
+- type: periods
+  id: 1880-1914
+  title: 1880–1914
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

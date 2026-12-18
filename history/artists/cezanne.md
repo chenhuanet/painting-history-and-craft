@@ -6,118 +6,133 @@ site: paint
 tier: B
 title_zh: 保罗·塞尚
 title_en: Paul Cézanne
-dek_zh: >-
-  塞尚一辈子被沙龙拒绝，却把绘画的语法改了一遍。他不画“看到的”，他画“看的过程”：笔触一段一段地接，边缘留着缝，颜色自己长出体积。
-dek_en: >-
-  Rejected by the Salon for most of his life, Cézanne rewrote the grammar of painting. He did not paint what he saw but the act of seeing: strokes joined piece by piece, edges left open, volume grown out of colour.
+dek_zh: 塞尚一辈子被沙龙拒绝，却把绘画的语法改了一遍。他不画“看到的”，他画“看的过程”：笔触一段一段地接，边缘留着缝，颜色自己长出体积。
+dek_en: 'Rejected by the Salon for most of his life, Cézanne rewrote the grammar of painting. He did not paint what he saw
+  but the act of seeing: strokes joined piece by piece, edges left open, volume grown out of colour.'
 years_zh: 1839–1906
 years_en: 1839–1906
 difficulty: 进阶
 hero: cezanne-card-players-1892
 hero_caption_zh: 保罗·塞尚《玩牌者》，1890–1892，布面油画，65.4 × 81.9 厘米，纽约·大都会艺术博物馆。三个男人围坐在白木桌旁打牌，另一个男人抱臂站在后面抽烟斗；桌上散着纸牌和一只陶烟斗，墙上挂着四只烟斗。
-hero_caption_en: "Paul Cézanne, The Card Players, 1890–92, oil on canvas, 65.4 × 81.9 cm, The Metropolitan Museum of Art, New York. Three men sit at a white wooden table playing cards while a fourth stands behind them, arms crossed, smoking; cards and a clay pipe lie on the table, four pipes hang on the wall."
+hero_caption_en: Paul Cézanne, The Card Players, 1890–92, oil on canvas, 65.4 × 81.9 cm, The Metropolitan Museum of Art, New
+  York. Three men sit at a white wooden table playing cards while a fourth stands behind them, arms crossed, smoking; cards
+  and a clay pipe lie on the table, four pipes hang on the wall.
 hero_credit: 大都会艺术博物馆 · CC0
 hero_credit_en: The Metropolitan Museum of Art · CC0
 image_pack: curation/image-packs/paint/cezanne.json
 figures:
-  - id: cezanne-card-players-1892
-    kind: record
-    record: cezanne-card-players-1892
-    caption_zh: 塞尚《玩牌者》，1890–1892，布面油画，65.4 × 81.9 厘米，大都会艺术博物馆。三个男人坐在桌旁，一个抱臂站在后面；纸牌和烟斗摊在桌上，墙上还挂着四只烟斗。
-    caption_en: "Cézanne, The Card Players, 1890–92, oil on canvas, 65.4 × 81.9 cm, The Metropolitan Museum of Art. Three men sit at the table and one stands behind them with folded arms; cards and a pipe lie on the table, four more pipes hang on the wall."
-    credit: 大都会艺术博物馆 · CC0
-    credit_en: The Metropolitan Museum of Art · CC0
-  - id: cezanne-the-brook-1898
-    kind: record
-    record: cezanne-the-brook-1898
-    caption_zh: 塞尚《溪流》，约 1895–1900，布面油画，克利夫兰艺术博物馆。溪水、石头和两岸的树用同一套短笔触画出；水的方向由笔触的方向决定，不由透视决定。
-    caption_en: "Cézanne, The Brook, c. 1895–1900, oil on canvas, The Cleveland Museum of Art. Water, stones and bank trees are built from the same short strokes; the direction of the water is given by the strokes, not by perspective."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: cezanne-still-life-apples-1894
-    kind: record
-    record: cezanne-still-life-apples-1894
-    caption_zh: 塞尚《静物：苹果》，1893–1894，布面油画，65.4 × 81.6 厘米，洛杉矶·盖蒂博物馆。绿罐、藤编酒瓶、蓝白瓷糖罐和一盘苹果挤在蓝印花布上；白桌布堆起褶皱，桌沿看不见，空间靠布的形状撑起来。
-    caption_en: "Cézanne, Still Life with Apples, 1893–94, oil on canvas, 65.4 × 81.6 cm, J. Paul Getty Museum, Los Angeles. A green jar, wicker-wrapped bottles, a blue-and-white sugar bowl and a plate of apples crowd a printed blue cloth; the white linen piles into folds, the table edge disappears, and the space is held up by the cloth."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: cezanne-passage
-    kind: diagram
-    src: /assets/diagrams/cezanne-passage.svg
-    caption_zh: 示意图：塞尚的“过渡”——两块颜色的边缘不封死，笔触斜着搭过去，前景与背景、物体与空气在接缝处交换。
-    caption_en: "Diagram: Cézanne's 'passage' — the edge between two colour areas is left open, strokes lean across it, and foreground, background, object and air exchange places at the seam."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: cezanne-mont-sainte-victoire-1904
-    kind: record
-    record: cezanne-mont-sainte-victoire-1904
-    caption_zh: 塞尚《圣维克多山》，1902–1904，布面油画，65.4 × 81.3 厘米，费城艺术博物馆。山体被切成一块块斜向的色片，天空和山用同样的笔触；近处的树像一层网，把画面兜住。
-    caption_en: "Cézanne, Mont Sainte-Victoire, 1902–04, oil on canvas, 65.4 × 81.3 cm, Philadelphia Museum of Art. The mountain is cut into slanting patches of colour, sky and rock share the same stroke; trees in the foreground net the picture together."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: cezanne-large-bathers-1906
-    kind: record
-    record: cezanne-large-bathers-1906
-    caption_zh: 塞尚《大浴女》，1900–1906，布面油画，210.5 × 250.8 厘米，费城艺术博物馆。两排树向中间合拢，十多个裸女站在水边；天空被树枝切成一块三角形的蓝。
-    caption_en: "Cézanne, The Large Bathers, 1900–06, oil on canvas, 210.5 × 250.8 cm, Philadelphia Museum of Art. Two rows of trees close toward the centre, a dozen bathers stand at the water's edge, and the sky is cut into a blue triangle by branches."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
+- id: cezanne-card-players-1892
+  kind: record
+  record: cezanne-card-players-1892
+  caption_zh: 塞尚《玩牌者》，1890–1892，布面油画，65.4 × 81.9 厘米，大都会艺术博物馆。三个男人坐在桌旁，一个抱臂站在后面；纸牌和烟斗摊在桌上，墙上还挂着四只烟斗。
+  caption_en: Cézanne, The Card Players, 1890–92, oil on canvas, 65.4 × 81.9 cm, The Metropolitan Museum of Art. Three men
+    sit at the table and one stands behind them with folded arms; cards and a pipe lie on the table, four more pipes hang
+    on the wall.
+  credit: 大都会艺术博物馆 · CC0
+  credit_en: The Metropolitan Museum of Art · CC0
+- id: cezanne-the-brook-1898
+  kind: record
+  record: cezanne-the-brook-1898
+  caption_zh: 塞尚《溪流》，约 1895–1900，布面油画，克利夫兰艺术博物馆。溪水、石头和两岸的树用同一套短笔触画出；水的方向由笔触的方向决定，不由透视决定。
+  caption_en: Cézanne, The Brook, c. 1895–1900, oil on canvas, The Cleveland Museum of Art. Water, stones and bank trees are
+    built from the same short strokes; the direction of the water is given by the strokes, not by perspective.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: cezanne-still-life-apples-1894
+  kind: record
+  record: cezanne-still-life-apples-1894
+  caption_zh: 塞尚《静物：苹果》，1893–1894，布面油画，65.4 × 81.6 厘米，洛杉矶·盖蒂博物馆。绿罐、藤编酒瓶、蓝白瓷糖罐和一盘苹果挤在蓝印花布上；白桌布堆起褶皱，桌沿看不见，空间靠布的形状撑起来。
+  caption_en: Cézanne, Still Life with Apples, 1893–94, oil on canvas, 65.4 × 81.6 cm, J. Paul Getty Museum, Los Angeles.
+    A green jar, wicker-wrapped bottles, a blue-and-white sugar bowl and a plate of apples crowd a printed blue cloth; the
+    white linen piles into folds, the table edge disappears, and the space is held up by the cloth.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: cezanne-passage
+  kind: diagram
+  src: /assets/diagrams/cezanne-passage.svg
+  caption_zh: 示意图：塞尚的“过渡”——两块颜色的边缘不封死，笔触斜着搭过去，前景与背景、物体与空气在接缝处交换。
+  caption_en: 'Diagram: Cézanne''s ''passage'' — the edge between two colour areas is left open, strokes lean across it, and
+    foreground, background, object and air exchange places at the seam.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: cezanne-mont-sainte-victoire-1904
+  kind: record
+  record: cezanne-mont-sainte-victoire-1904
+  caption_zh: 塞尚《圣维克多山》，1902–1904，布面油画，65.4 × 81.3 厘米，费城艺术博物馆。山体被切成一块块斜向的色片，天空和山用同样的笔触；近处的树像一层网，把画面兜住。
+  caption_en: Cézanne, Mont Sainte-Victoire, 1902–04, oil on canvas, 65.4 × 81.3 cm, Philadelphia Museum of Art. The mountain
+    is cut into slanting patches of colour, sky and rock share the same stroke; trees in the foreground net the picture together.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: cezanne-large-bathers-1906
+  kind: record
+  record: cezanne-large-bathers-1906
+  caption_zh: 塞尚《大浴女》，1900–1906，布面油画，210.5 × 250.8 厘米，费城艺术博物馆。两排树向中间合拢，十多个裸女站在水边；天空被树枝切成一块三角形的蓝。
+  caption_en: Cézanne, The Large Bathers, 1900–06, oil on canvas, 210.5 × 250.8 cm, Philadelphia Museum of Art. Two rows of
+    trees close toward the centre, a dozen bathers stand at the water's edge, and the sky is cut into a blue triangle by branches.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
 key_facts:
-  - zh: 塞尚 1839 年生于普罗旺斯艾克斯，父亲是银行家；他学法律出身，1861 年才去巴黎学画。
-    en: "Born in Aix-en-Provence in 1839 to a banker father, Cézanne studied law before leaving for Paris to paint in 1861."
-  - zh: 从 1864 年到 1882 年，他多次送画给沙龙，几乎年年被拒；1874 年和 1877 年参加印象派展览，也被评论家嘲笑。
-    en: "From 1864 to 1882 he submitted to the Salon almost annually and was nearly always rejected; he showed with the Impressionists in 1874 and 1877 and was mocked there too."
-  - zh: 1872–1874 年与毕沙罗在蓬图瓦兹一起写生，他学会了把笔触分成短段，也学会了从自然里找结构。
-    en: "Painting beside Pissarro at Pontoise in 1872–74, he learned to break the stroke into short segments and to look for structure in nature."
-  - zh: 1895 年画商沃拉尔为他办第一次个展；1906 年他淋雨作画后病逝，第二年秋季沙龙办回顾展，毕加索与马蒂斯都去看了。
-    en: "The dealer Vollard gave him his first solo show in 1895; he died in 1906 after painting in the rain, and the 1907 Salon d'Automne retrospective was seen by both Picasso and Matisse."
-  - zh: 他极少画神话或历史，题材只有四类：圣维克多山、浴女、静物、身边的人。
-    en: "He painted almost no myth or history: his subjects were four — Mont Sainte-Victoire, bathers, still life, and the people around him."
+- zh: 塞尚 1839 年生于普罗旺斯艾克斯，父亲是银行家；他学法律出身，1861 年才去巴黎学画。
+  en: Born in Aix-en-Provence in 1839 to a banker father, Cézanne studied law before leaving for Paris to paint in 1861.
+- zh: 从 1864 年到 1882 年，他多次送画给沙龙，几乎年年被拒；1874 年和 1877 年参加印象派展览，也被评论家嘲笑。
+  en: From 1864 to 1882 he submitted to the Salon almost annually and was nearly always rejected; he showed with the Impressionists
+    in 1874 and 1877 and was mocked there too.
+- zh: 1872–1874 年与毕沙罗在蓬图瓦兹一起写生，他学会了把笔触分成短段，也学会了从自然里找结构。
+  en: Painting beside Pissarro at Pontoise in 1872–74, he learned to break the stroke into short segments and to look for
+    structure in nature.
+- zh: 1895 年画商沃拉尔为他办第一次个展；1906 年他淋雨作画后病逝，第二年秋季沙龙办回顾展，毕加索与马蒂斯都去看了。
+  en: The dealer Vollard gave him his first solo show in 1895; he died in 1906 after painting in the rain, and the 1907 Salon
+    d'Automne retrospective was seen by both Picasso and Matisse.
+- zh: 他极少画神话或历史，题材只有四类：圣维克多山、浴女、静物、身边的人。
+  en: 'He painted almost no myth or history: his subjects were four — Mont Sainte-Victoire, bathers, still life, and the people
+    around him.'
 sources:
-  - title: "The Metropolitan Museum of Art · Paul Cézanne, The Card Players"
-    url: https://www.metmuseum.org/art/collection/search/435868
-  - title: "J. Paul Getty Museum · Paul Cézanne, Still Life with Apples"
-    url: https://www.getty.edu/art/collection/object/103QT5
-  - title: "Philadelphia Museum of Art · Paul Cézanne, The Large Bathers"
-    url: https://philamuseum.org/collection/object/104464
-  - title: "The Cleveland Museum of Art · Paul Cézanne, The Brook"
-    url: https://www.clevelandart.org/art/1958.20
-  - title: "Wikimedia Commons · Paul Cézanne, Mont Sainte-Victoire"
-    url: https://commons.wikimedia.org/wiki/File:Montagne_Sainte-Victoire,_par_Paul_C%C3%A9zanne_108.jpg
+- title: The Metropolitan Museum of Art · Paul Cézanne, The Card Players
+  url: https://www.metmuseum.org/art/collection/search/435868
+- title: J. Paul Getty Museum · Paul Cézanne, Still Life with Apples
+  url: https://www.getty.edu/art/collection/object/103QT5
+- title: Philadelphia Museum of Art · Paul Cézanne, The Large Bathers
+  url: https://philamuseum.org/collection/object/104464
+- title: The Cleveland Museum of Art · Paul Cézanne, The Brook
+  url: https://www.clevelandart.org/art/1958.20
+- title: Wikimedia Commons · Paul Cézanne, Mont Sainte-Victoire
+  url: https://commons.wikimedia.org/wiki/File:Montagne_Sainte-Victoire,_par_Paul_C%C3%A9zanne_108.jpg
 related:
-  - type: movements
-    id: post-impressionism
-    title: 后印象主义
-  - type: movements
-    id: impressionism
-    title: 印象主义
-  - type: movements
-    id: cubism
-    title: 立体主义
-  - type: artists
-    id: monet
-    title: 莫奈
-  - type: artists
-    id: pissarro
-    title: 毕沙罗
-  - type: artists
-    id: van-gogh
-    title: 梵高
-  - type: artists
-    id: gris
-    title: 胡安·格里斯
-  - type: periods
-    id: 1880-1914
-    title: 1880–1914
-  - type: chapters
-    id: 09-dismantle-and-rebuild
-    title: 拆解与重建：后印象主义
-  - type: chapters
-    id: 11-cubism-and-abstraction
-    title: 立体主义与抽象
+- type: movements
+  id: post-impressionism
+  title: 后印象主义
+- type: movements
+  id: impressionism
+  title: 印象主义
+- type: movements
+  id: cubism
+  title: 立体主义
+- type: artists
+  id: monet
+  title: 莫奈
+- type: artists
+  id: pissarro
+  title: 毕沙罗
+- type: artists
+  id: van-gogh
+  title: 梵高
+- type: artists
+  id: gris
+  title: 胡安·格里斯
+- type: periods
+  id: 1880-1914
+  title: 1880–1914
+- type: chapters
+  id: 09-dismantle-and-rebuild
+  title: 拆解与重建：后印象主义
+- type: chapters
+  id: 11-cubism-and-abstraction
+  title: 立体主义与抽象
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

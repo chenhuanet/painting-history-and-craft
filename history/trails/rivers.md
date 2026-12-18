@@ -5,7 +5,12 @@ source_module: paint-history/trails.py
 hero: zhang-zeduan-qingming-scroll-1100
 title_zh: 河
 title_en: Rivers
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The National Gallery, London, subject and technique guides
 ---
+
+
 
 ## 中文
 

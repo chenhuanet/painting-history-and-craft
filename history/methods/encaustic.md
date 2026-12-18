@@ -47,7 +47,10 @@ sources:
   title_en: Roberta J. M. Olson, 'Encaustic Painting', The Dictionary of Art, 1996
 - title_zh: 'J. Paul Getty Museum, Ancient Faces: Mummy Portraits from Roman Egypt, 1997'
   title_en: 'J. Paul Getty Museum, Ancient Faces: Mummy Portraits from Roman Egypt, 1997'
+today_ref: pigment
 ---
+
+
 
 ## 中文
 

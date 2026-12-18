@@ -40,6 +40,10 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 ---
 
+
+
+
+
 ## 中文
 
 “1960—1970 年代”覆盖1960—1979，主线是：波普、极少主义、观念艺术与女性主义。年表页不是事件清单，而是用时间轴把材料、技法、制度与图像的变迁放在一起，帮助读者理解绘画为何在这一时期呈现特定面貌。
@@ -70,10 +74,76 @@ sources:
 
 从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
+### 年表事件（30 条）
+
+| 年份 | 作品 | 作者 | 来源 |
+|---:|---|---|---|
+| 1833 | 《庄野骤雨》 | 歌川广重 | [来源](https://clevelandart.org/art/1948.306) |
+| 1835 | 《上下议院大火》 | 约瑟夫·马洛德·威廉·透纳 | [来源](https://clevelandart.org/art/1942.647) |
+| 1839 | 《被拖去解体的无畏号》 | 约瑟夫·马洛德·威廉·特纳 | [来源](https://commons.wikimedia.org/wiki/File%3AThe_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg) |
+| 1840 | 《奴隶船》 | 约瑟夫·马洛德·威廉·透纳 | [来源](https://commons.wikimedia.org/wiki/File:Slave-ship.jpg) |
+| 1842 | 《暴风雪——港口外的汽船》 | 约瑟夫·马洛德·威廉·透纳 | [来源](https://commons.wikimedia.org/wiki/File:J.M.W._Turner_%E2%80%93_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth.jpg) |
+| 1850 | 《九级浪》 | 伊凡·艾瓦佐夫斯基 | [来源](https://commons.wikimedia.org/wiki/File%3AAivazovsky%2C_Ivan_-_The_Ninth_Wave.jpg) |
+| 1850 | Classroom 19th century English School | 作者不详（源站未著录） | [来源](https://commons.wikimedia.org/wiki/File:Classroom_19th_century_English_School.jpg) |
+| 1855 | 《画室》 | 居斯塔夫·库尔贝 | [来源](https://commons.wikimedia.org/wiki/File%3ACourbet_LAtelier_du_peintre.jpg) |
+| 1857 | 《月见台》 | 歌川广重 | [来源](https://clevelandart.org/art/152499) |
+| 1857 | 《拾穗者》 | 让-弗朗索瓦·米勒 | [来源](https://commons.wikimedia.org/wiki/File%3AJean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg) |
+| 1859 | 《晚祷》 | 让-弗朗索瓦·米勒 | [来源](https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Angelus_-_Google_Art_Project.jpg) |
+| 1863 | 《音乐的属性》 | 居斯塔夫·库尔贝 | [来源](https://clevelandart.org/art/150017) |
+| 1863 | 《奥林匹亚》 | 爱德华·马奈 | [来源](https://commons.wikimedia.org/wiki/File%3AEdouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg) |
+| 1864 | 《三等车厢》 | 奥诺雷·杜米埃 | [来源](https://www.metmuseum.org/art/collection/search/436095) |
+| 1870 | 《红围巾》 | 克劳德·莫奈 | [来源](https://clevelandart.org/art/1958.39) |
+| 1871 | 《灰与黑的协奏曲：画家母亲肖像》 | 詹姆斯·麦克尼尔·惠斯勒 | [来源](https://commons.wikimedia.org/wiki/File%3AWhistlers_Mother_high_res.jpg) |
+| 1872 | 《印象·日出》 | 克劳德·莫奈 | [来源](https://commons.wikimedia.org/wiki/File%3AMonet_-_Impression%2C_Sunrise.jpg) |
+| 1872 | 《摇篮》 | 贝尔特·莫里索 | [来源](https://commons.wikimedia.org/wiki/File%3ABerthe_Morisot_-_The_Cradle_-_Google_Art_Project.jpg) |
+| 1873 | 《伏尔加河上的纤夫》 | 伊利亚·列宾 | [来源](https://commons.wikimedia.org/wiki/File%3AIlya_Repin_-_Barge_Haulers_on_the_Volga_-_Google_Art_Project.jpg) |
+| 1876 | 《煎饼磨坊的舞会》 | 皮埃尔-奥古斯特·雷诺阿 | [来源](https://commons.wikimedia.org/wiki/File%3ARenoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg) |
+| 1877 | 《巴黎街道；雨天》 | 居斯塔夫·卡耶博特 | [来源](https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street,_Rainy_Day_-_1964.336_-_Art_Institute_of_Chicago.jpg) |
+| 1877 | 《诺曼底列车进站，圣拉扎尔车站》 | 克劳德·莫奈 | [来源](https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Arrival_of_the_Normandy_Train,_Gare_Saint-Lazare_-_Google_Art_Project.jpg) |
+| 1882 | 《女神游乐厅的吧台》 | 爱德华·马奈 | [来源](https://commons.wikimedia.org/wiki/File%3A%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg) |
+| 1883 | 《火车站》 | 西昂·朗利·温班 | [来源](https://clevelandart.org/art/1920.154) |
+| 1884 | Anders Zorn - Grandmother III (1884) | Anders Zorn | [来源](https://commons.wikimedia.org/wiki/File:Anders_Zorn_-_Grandmother_III_1884_-_Bukowskis_lot_no._534975.jpg) |
+| 1884 | Nicola Facchinetti - Lagoa Rodrigo de Freitas, Rio de Janeiro, ca. 1884 | Nicola Antonio Facchinetti | [来源](https://commons.wikimedia.org/wiki/File:Nicola_Facchinetti_-_Lagoa_Rodrigo_de_Freitas,_Rio_de_Janeiro,_ca._1884.jpg) |
+| 1884 | Giovanni Battista Castagneto - Porto do Rio de Janeiro, 1884 | Giovanni Battista Castagneto | [来源](https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Castagneto_-_Porto_do_Rio_de_Janeiro,_1884.jpg) |
+| 1884 | 《X夫人》 | 约翰·辛格·萨金特 | [来源](https://commons.wikimedia.org/wiki/File%3AMadame_X_%28Madame_Pierre_Gautreau%29%2C_John_Singer_Sargent%2C_1884_%28unfree_frame_crop%29.jpg) |
+| 1886 | 《大碗岛的星期天下午》 | 乔治·修拉 | [来源](https://commons.wikimedia.org/wiki/File%3AA_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg) |
+| 1887 | Ivan Konstantinovich Aivazovsky - Shipwreck off the Black Sea Coast | Ivan Aivazovsky | [来源](https://commons.wikimedia.org/wiki/File:Ivan_Konstantinovich_Aivazovsky_-_Shipwreck_off_the_Black_Sea_Coast.jpg) |
+
 ## English
 
-A period is a transition zone rather than a sealed box. Earlier materials, images and institutions persist while new problems already appear. Seen over longer time, technical, patronage, visual and political changes move at different speeds; some transformations are named only much later.
+This page presents one chronological slice of the painting history timeline, with each event linked to its source record. Use it with the master timeline and related period pages to compare works, artists and places across time.
 
-Timelines are interpretations. Older art history centred on Europe and stylistic revolutions; global timelines now include trade, colonialism, missions, war and migration, acknowledge different regional rhythms and avoid a single line of progress.
+### Timeline events (30)
 
-Use a period alongside maps, works, materials and documents: define geography and material conditions, check dates and people and compare regions. This turns chronology into historical understanding and provides coordinates for chapters, movements, artists and thematic routes.
+| Year | Work | Artist | Source |
+|---:|---|---|---|
+| 1833 | Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō | Unknown artist | [Source](https://clevelandart.org/art/1948.306) |
+| 1835 | The Burning of the Houses of Lords and Commons, 16 October 1834 | Unknown artist | [Source](https://clevelandart.org/art/1942.647) |
+| 1839 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AThe_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg) |
+| 1840 | Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Coming On) | J. M. W. Turner | [Source](https://commons.wikimedia.org/wiki/File:Slave-ship.jpg) |
+| 1842 | Snow Storm — Steam-Boat off a Harbour's Mouth | J. M. W. Turner | [Source](https://commons.wikimedia.org/wiki/File:J.M.W._Turner_%E2%80%93_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth.jpg) |
+| 1850 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AAivazovsky%2C_Ivan_-_The_Ninth_Wave.jpg) |
+| 1850 | A Nineteenth-Century English Classroom | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Classroom_19th_century_English_School.jpg) |
+| 1855 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3ACourbet_LAtelier_du_peintre.jpg) |
+| 1857 | The Moon-Viewing Promontory | Utagawa Hiroshige | [Source](https://clevelandart.org/art/152499) |
+| 1857 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AJean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg) |
+| 1859 | The Angelus | Jean-François Millet | [Source](https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Angelus_-_Google_Art_Project.jpg) |
+| 1863 | Attributes of Music | Gustave Courbet | [Source](https://clevelandart.org/art/150017) |
+| 1863 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AEdouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg) |
+| 1864 | The Third-Class Carriage | Honoré Daumier | [Source](https://www.metmuseum.org/art/collection/search/436095) |
+| 1870 | The Red Kerchief | Unknown artist | [Source](https://clevelandart.org/art/1958.39) |
+| 1871 | 《：》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AWhistlers_Mother_high_res.jpg) |
+| 1872 | 《·》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AMonet_-_Impression%2C_Sunrise.jpg) |
+| 1872 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3ABerthe_Morisot_-_The_Cradle_-_Google_Art_Project.jpg) |
+| 1873 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AIlya_Repin_-_Barge_Haulers_on_the_Volga_-_Google_Art_Project.jpg) |
+| 1876 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3ARenoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg) |
+| 1877 | Paris Street; Rainy Day | Gustave Caillebotte | [Source](https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street,_Rainy_Day_-_1964.336_-_Art_Institute_of_Chicago.jpg) |
+| 1877 | Arrival of the Normandy Train, Gare Saint-Lazare | Claude Monet | [Source](https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Arrival_of_the_Normandy_Train,_Gare_Saint-Lazare_-_Google_Art_Project.jpg) |
+| 1882 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3A%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg) |
+| 1883 | Railroad Station | Sion Longley Wenban | [Source](https://clevelandart.org/art/1920.154) |
+| 1884 | Grandmother III | Anders Zorn | [Source](https://commons.wikimedia.org/wiki/File:Anders_Zorn_-_Grandmother_III_1884_-_Bukowskis_lot_no._534975.jpg) |
+| 1884 | Lagoa Rodrigo de Freitas, Rio de Janeiro | Nicola Antonio Facchinetti | [Source](https://commons.wikimedia.org/wiki/File:Nicola_Facchinetti_-_Lagoa_Rodrigo_de_Freitas,_Rio_de_Janeiro,_ca._1884.jpg) |
+| 1884 | Port of Rio de Janeiro | Giovanni Battista Castagneto | [Source](https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Castagneto_-_Porto_do_Rio_de_Janeiro,_1884.jpg) |
+| 1884 | 《X》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AMadame_X_%28Madame_Pierre_Gautreau%29%2C_John_Singer_Sargent%2C_1884_%28unfree_frame_crop%29.jpg) |
+| 1886 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AA_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg) |
+| 1887 | Shipwreck off the Black Sea Coast | Ivan Aivazovsky | [Source](https://commons.wikimedia.org/wiki/File:Ivan_Konstantinovich_Aivazovsky_-_Shipwreck_off_the_Black_Sea_Coast.jpg) |

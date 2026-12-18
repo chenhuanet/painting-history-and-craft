@@ -14,7 +14,12 @@ works:
 - album-of-landscape-paintings-illustrating-old-poems-two-women--1745
 title_zh: 华喦
 title_en: Hua Yan
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

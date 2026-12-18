@@ -11,7 +11,12 @@ works:
 - klimt-the-kiss-1908
 title_zh: 古斯塔夫·克里姆特
 title_en: Gustav Klimt
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

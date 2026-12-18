@@ -4,11 +4,17 @@ collection: craft
 title_zh: 兔皮胶底
 title_en: Rabbit-Skin Glue Ground
 dek_zh: 传统动物胶底料，以兔皮胶配白垩等涂布，附着力强、吸收适中，需温控防凝胶。
-dek_en: 'Rabbit-Skin Glue Ground: material properties, conditions of use, compatibility
-  and preservation.'
+dek_en: 'Rabbit-Skin Glue Ground: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
+sources:
+- title: The Artist's Handbook of Materials and Techniques, Ralph Mayer, 5th ed., 1991
+- title: The National Gallery, London, technical guides and pigment records
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 
 
@@ -19,7 +25,6 @@ license: CC BY 4.0
 
 传统动物胶底料，以兔皮胶配白垩等涂布，附着力强、吸收适中，需温控防凝胶。
 
-本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 
 ### 延伸讲解
 
@@ -52,3 +57,5 @@ license: CC BY 4.0
 A structured reference page for Painting material: definition, key points, related entries and sources.
 
 <!-- auto-expanded-20261217 -->
+
+In studio practice, Rabbit-Skin Glue Ground belongs to the material side of painting: it affects how colour behaves, how a layer dries, and how the finished surface ages. Compare it on absorbent paper and on a primed support, vary the amount of medium, and note transparency, drying time, film strength and compatibility with adjacent layers. Keep tests labelled and small before using it in a finished work. Related entries in this section explain substitutes, safety precautions and conservation risks, while the painting-history pages show how historical workshop practice shaped the look of surviving works.

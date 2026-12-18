@@ -3,7 +3,14 @@ id: reading-matisse-luxe-calme-volupte-1904
 collection: readings
 source_module: paint-history/readings.py
 work: matisse-luxe-calme-volupte-1904
+sources:
+- title: The Oxford Companion to Western Art, 2001
+- title: The National Gallery, London, technical guides
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **问题**

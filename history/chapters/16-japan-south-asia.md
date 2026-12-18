@@ -5,187 +5,222 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 日本与南亚：屏风、书页与工坊
-title_en: "Japan and South Asia: Screens, Pages, Workshops"
-dek_zh: >-
-  一张和歌卡、一对屏风、一页手抄本、一幅宫廷肖像。日本与南亚的绘画不靠单点透视，它们靠材料、页面和工坊来组织观看。
-dek_en: >-
-  A poem card, a pair of screens, a manuscript page, a court portrait. Painting in Japan and South Asia does not rely on single-point perspective; it organises looking through material, page and workshop.
+title_en: 'Japan and South Asia: Screens, Pages, Workshops'
+dek_zh: 一张和歌卡、一对屏风、一页手抄本、一幅宫廷肖像。日本与南亚的绘画不靠单点透视，它们靠材料、页面和工坊来组织观看。
+dek_en: A poem card, a pair of screens, a manuscript page, a court portrait. Painting in Japan and South Asia does not rely
+  on single-point perspective; it organises looking through material, page and workshop.
 years_zh: 1600–1900
 years_en: 1600–1900
 difficulty: 入门
 hero: poem-card-from-the-shinkokin-wakashu-new-collection-of-japanes-1606
 hero_caption_zh: 俵屋宗达《新敕撰和歌集》和歌卡，1606，纸本水墨，画心 20 × 17.4 厘米，装裱 132.1 × 43.2 厘米，克利夫兰艺术博物馆。金云压在海滨松树上，松针用墨线勾出，和歌写在金与墨之间；卡片后来被装成挂轴。
-hero_caption_en: "Tawaraya Sōtatsu, Poem Card from the Shinkokin wakashu with Design of Pine on a Beach, 1606, ink on paper, painting 20 × 17.4 cm, mounting 132.1 × 43.2 cm, Cleveland Museum of Art. Gold clouds press on pines by the sea, needles drawn in ink, the poem written between gold and ink; the card was later mounted as a hanging scroll."
+hero_caption_en: Tawaraya Sōtatsu, Poem Card from the Shinkokin wakashu with Design of Pine on a Beach, 1606, ink on paper,
+  painting 20 × 17.4 cm, mounting 132.1 × 43.2 cm, Cleveland Museum of Art. Gold clouds press on pines by the sea, needles
+  drawn in ink, the poem written between gold and ink; the card was later mounted as a hanging scroll.
 hero_credit: 克利夫兰艺术博物馆 · CC0
 hero_credit_en: Cleveland Museum of Art · CC0
 image_pack: curation/image-packs/paint/16-japan-south-asia.json
 figures:
-  - id: poem-card-from-the-shinkokin-wakashu-new-collection-of-japanes-1606
-    kind: record
-    record: poem-card-from-the-shinkokin-wakashu-new-collection-of-japanes-1606
-    caption_zh: 俵屋宗达《新敕撰和歌集》和歌卡，1606，纸本水墨，画心 20 × 17.4 厘米，装裱 132.1 × 43.2 厘米，克利夫兰艺术博物馆。金云压在海滨松树上，松针用墨线勾出，和歌写在金与墨之间；卡片后来被装成挂轴。
-    caption_en: "Tawaraya Sōtatsu, Poem Card from the Shinkokin wakashu with Design of Pine on a Beach, 1606, ink on paper, painting 20 × 17.4 cm, mounting 132.1 × 43.2 cm, Cleveland Museum of Art. Gold clouds press on pines by the sea, needles drawn in ink, the poem written between gold and ink; the card was later mounted as a hanging scroll."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: crossing-at-sano-1600
-    kind: record
-    record: crossing-at-sano-1600
-    caption_zh: 俵屋宗达《佐野渡》，约 1600–1640，纸本设色，125.9 × 121.4 厘米（画心），克利夫兰艺术博物馆。金地上，一位贵公子骑在马上，两名随从在右侧；马用墨晕染，人物几乎只剩轮廓，金箔把整幅画变成一块会反光的地。
-    caption_en: "Tawaraya Sōtatsu, Crossing at Sano, c. 1600–1640, ink and colour on paper, 125.9 × 121.4 cm (image), Cleveland Museum of Art. On a gold ground a young nobleman rides, two attendants at the right; the horse is modelled in ink washes, the figures reduced almost to outline, gold leaf turning the whole surface into a reflective field."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: summer-and-winter-landscapes-1607
-    kind: record
-    record: summer-and-winter-landscapes-1607
-    caption_zh: 狩野尚信《夏景与冬景》，1607，纸本水墨，154.7 × 331.2 厘米（含框，每幅），克利夫兰艺术博物馆。一对六曲屏风：夏景里山寺、松树与水面；冬景里雪峰、村落与寒林；金地留出大片空，墨色只在需要的地方出现。
-    caption_en: "Kano Naonobu, Summer and Winter Landscapes, 1607, ink on paper, 154.7 × 331.2 cm (framed, each), Cleveland Museum of Art. A pair of six-panel screens: summer with a mountain temple, pines and water; winter with snow peaks, a village and bare trees; gold ground leaves large voids, ink appears only where needed."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: winter-and-summer-flowers-1595
-    kind: record
-    record: winter-and-summer-flowers-1595
-    caption_zh: 海北友松《冬夏花卉》，约 1600，纸本设色，174 × 376 厘米（每幅），克利夫兰艺术博物馆。一对六曲屏风：一幅是梅枝与白花，一幅是竹、石与绿色小叶；枝干用枯笔，花用淡彩，金地像一面暖墙。
-    caption_en: "Kaihō Yūshō, Winter and Summer Flowers, c. 1600, ink and colour on paper, 174 × 376 cm (each), Cleveland Museum of Art. A pair of six-panel screens: one with plum branch and white blossoms, one with bamboo, rocks and small green leaves; dry brush for branches, pale colour for flowers, gold ground like a warm wall."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: screen-panels
-    kind: diagram
-    src: /assets/diagrams/screen-panels.svg
-    caption_zh: 示意图：六曲屏风的结构与观看位置；六块板折起来站住，金地把光留在画里，构图必须跨过六条缝。
-    caption_en: "Diagram: the structure of a six-panel screen and the viewer's place; six panels folded to stand, gold ground holding the light, a composition that must cross six seams."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: cle-1980-188-1-1788
-    kind: record
-    record: cle-1980-188-1-1788
-    caption_zh: 谷文晁《山市晴岚》（《潇湘八景》之一），1788，纸本设色，29.6 × 49.2 厘米，克利夫兰艺术博物馆。雾里的山市、树与河，笔法来自中国山水，却挂在日本的画幅里；文人画在江户时代变成一种可以选择的风格。
-    caption_en: "Tani Bunchō, Mountain Market in Clearing Mist, from Eight Views of Xiao-Xiang, 1788, ink and colour on paper, 29.6 × 49.2 cm, Cleveland Museum of Art. A mountain market in mist, trees and river; the brushwork comes from Chinese landscape, but the format is Japanese; in Edo, literati painting became a style one could choose."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: kamisaka-chrysanthemum-boy-1909
-    kind: record
-    record: kamisaka-chrysanthemum-boy-1909
-    caption_zh: 神坂雪佳《百世界之花：菊童》，1909，木版画，尺寸未著录，克利夫兰艺术博物馆。一个男孩在菊花丛里打鼓，平涂的绿、黄、褐把画面压成图案；琳派的装饰传统在这里变成现代设计。
-    caption_en: "Kamisaka Sekka, Flowers of a Hundred Worlds: Chrysanthemum Boy, 1909, woodblock print, dimensions not recorded, Cleveland Museum of Art. A boy beats a drum in a field of chrysanthemums; flat green, yellow and brown press the image into pattern; the Rinpa decorative tradition becomes modern design."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: the-donkey-in-a-tiger-s-skin-reveals-his-identity-by-braying-a-1555
-    kind: record
-    record: the-donkey-in-a-tiger-s-skin-reveals-his-identity-by-braying-a-1555
-    caption_zh: 巴萨瓦纳《披着虎皮的驴子大声嘶鸣，暴露了自己的身份》，约 1560，纸本蛋彩，20.3 × 14 厘米（整页），克利夫兰艺术博物馆。页面上方是波斯文，下方是驴子披虎皮在林中嘶鸣；边框、文字、图像三层分明。
-    caption_en: "Basavana, The donkey in a tiger's skin reveals his identity by braying aloud, from a Tuti-nama, c. 1560, opaque watercolour on paper, 20.3 × 14 cm (page), Cleveland Museum of Art. Persian text above, the donkey in its tiger skin braying in the forest below; border, text and image read as three distinct layers."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: akbar-supervising-the-capture-of-wild-elephants-at-malwa-in-15-1596
-    kind: record
-    record: akbar-supervising-the-capture-of-wild-elephants-at-malwa-in-15-1596
-    caption_zh: 法鲁赫·切拉、戈瓦尔丹、丹拉杰《阿克巴监督在马尔瓦捕捉野象》，约 1602–1603，纸本设色，37.5 × 25.4 厘米（整页），克利夫兰艺术博物馆。左侧是围猎现场：象群、骑手、围栏与山峦；右侧是金色装饰的书法页；一幅画和一页字共同构成一个对开。
-    caption_en: "Farukh Chela, Govardhan and Dhanraj, Akbar Supervising the Capture of Wild Elephants at Malwa, c. 1602–1603, ink and colour on paper, 37.5 × 25.4 cm (page), Cleveland Museum of Art. On the left the hunt: elephants, riders, fences and hills; on the right a calligraphy page with gold illumination; image and text form one opening."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: page-layers
-    kind: diagram
-    src: /assets/diagrams/page-layers.svg
-    caption_zh: 示意图：一页手抄本的五个层——纸、线稿、设色、金、边框与文字；工种一层层叠成一件物体。
-    caption_en: "Diagram: five layers of a manuscript page — paper, drawing, colour, gold, border and text; trades stack into one object."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: a-courtier-possibly-khan-alam-holding-a-spinel-and-a-deccan-sw-1600
-    kind: record
-    record: a-courtier-possibly-khan-alam-holding-a-spinel-and-a-deccan-sw-1600
-    caption_zh: 戈瓦尔丹《一位朝臣（可能是汗·阿拉姆），手持尖晶石和德干剑》，约 1605–1610，纸本蛋彩，17.8 × 12.5 厘米（整页），克利夫兰艺术博物馆。朝臣站在金地前，右手捏着一颗红色尖晶石，左手扶着绿色剑鞘；白裙、金纹外袍、红鞋，每一件都在说明他的身份。
-    caption_en: "Govardhan, A Courtier, Possibly Khan Alam, Holding a Spinel and a Deccan Sword, c. 1605–1610, opaque watercolour on paper, 17.8 × 12.5 cm (page), Cleveland Museum of Art. The courtier stands against a gold ground, a red spinel between his fingers, his left hand on a green scabbard; white skirt, gold-figured coat, red shoes — every item states his rank."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: cle-2013-331-1640
-    kind: record
-    record: cle-2013-331-1640
-    caption_zh: 比奇特尔《奥朗则布肖像日轮》，1640 年代，纸本蛋彩，40 × 27.7 厘米（整页），克利夫兰艺术博物馆。整页是一个金色的星形图案，奥朗则布的小幅侧像嵌在中心；边框、花瓣、光背都由金线描成，肖像只是这颗星的心脏。
-    caption_en: "Bichitr, Shamsa with Portrait of Aurangzeb, 1640s, opaque watercolour on paper, 40 × 27.7 cm (page), Cleveland Museum of Art. The page is a golden sunburst; a small profile of Aurangzeb sits at the centre; border, petals and rays are drawn in gold, the portrait only the heart of the star."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: cle-2018-145-1710
-    kind: record
-    record: cle-2018-145-1710
-    caption_zh: 《梅瓦尔王桑格拉姆·辛格二世猎虎》，1710 年代，纸本蛋彩，48.3 × 53.4 厘米，克利夫兰艺术博物馆。红色边框里是一座围起来的猎场：虎、野猪、象、马和成排的侍从；王在左上方的象轿里，整个画面像一张俯视的地图。
-    caption_en: "Maharana Sangram Singh II of Mewar hunting, 1710s, opaque watercolour on paper, 48.3 × 53.4 cm, Cleveland Museum of Art. Inside a red border lies an enclosed hunting park: tigers, boars, elephants, horses and rows of attendants; the maharana is in a howdah at the upper left, and the whole scene reads like a map seen from above."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: cle-1973-104-1785
-    kind: record
-    record: cle-1973-104-1785
-    caption_zh: 《王族情侣观雨（《十二月令》之巴东月）》，1780 年代，纸本蛋彩，13 × 9 厘米（画心），克利夫兰艺术博物馆。黑云压着绿色山谷，雨丝落在河面；情侣站在白色凉台上，右侧乐师弹琴；整幅画被框在一个花边椭圆里。
-    caption_en: "Royal lovers watching rain clouds: the month of Bhadon, from a Barahmasa, 1780s, opaque watercolour on paper, 13 × 9 cm (image), Cleveland Museum of Art. Black clouds press on green valleys, rain falls on the river; the lovers stand on a white terrace, musicians play at the right; the scene is set in an oval of floral border."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: cle-1989-340-1795
-    kind: record
-    record: cle-1989-340-1795
-    caption_zh: 《拉达与黑天庆贺洒红节》，1790 年代，纸本蛋彩，26.4 × 18.4 厘米，克利夫兰艺术博物馆。蓝肤的黑天站在院子里，向楼上的拉达和女伴喷彩水；楼上楼下都在投掷颜料，白色墙面成了画布。
-    caption_en: "Radha and Krishna celebrating Holi, 1790s, opaque watercolour on paper, 26.4 × 18.4 cm, Cleveland Museum of Art. Blue-skinned Krishna stands in the courtyard, spraying coloured water at Radha and her companions on the balcony; colour is thrown from both levels, the white walls turned into a canvas."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: workshop-hands
-    kind: diagram
-    src: /assets/diagrams/workshop-hands.svg
-    caption_zh: 示意图：日本绘所与南亚书坊的分工链；署名属于师傅，起稿、上色、贴金、题字由不同的手完成。
-    caption_en: "Diagram: the chain of hands in a Japanese painting workshop and a South Asian kitabkhana; the name belongs to the master, while drawing, colour, gold and text pass through different hands."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
+- id: poem-card-from-the-shinkokin-wakashu-new-collection-of-japanes-1606
+  kind: record
+  record: poem-card-from-the-shinkokin-wakashu-new-collection-of-japanes-1606
+  caption_zh: 俵屋宗达《新敕撰和歌集》和歌卡，1606，纸本水墨，画心 20 × 17.4 厘米，装裱 132.1 × 43.2 厘米，克利夫兰艺术博物馆。金云压在海滨松树上，松针用墨线勾出，和歌写在金与墨之间；卡片后来被装成挂轴。
+  caption_en: Tawaraya Sōtatsu, Poem Card from the Shinkokin wakashu with Design of Pine on a Beach, 1606, ink on paper, painting
+    20 × 17.4 cm, mounting 132.1 × 43.2 cm, Cleveland Museum of Art. Gold clouds press on pines by the sea, needles drawn
+    in ink, the poem written between gold and ink; the card was later mounted as a hanging scroll.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: crossing-at-sano-1600
+  kind: record
+  record: crossing-at-sano-1600
+  caption_zh: 俵屋宗达《佐野渡》，约 1600–1640，纸本设色，125.9 × 121.4 厘米（画心），克利夫兰艺术博物馆。金地上，一位贵公子骑在马上，两名随从在右侧；马用墨晕染，人物几乎只剩轮廓，金箔把整幅画变成一块会反光的地。
+  caption_en: Tawaraya Sōtatsu, Crossing at Sano, c. 1600–1640, ink and colour on paper, 125.9 × 121.4 cm (image), Cleveland
+    Museum of Art. On a gold ground a young nobleman rides, two attendants at the right; the horse is modelled in ink washes,
+    the figures reduced almost to outline, gold leaf turning the whole surface into a reflective field.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: summer-and-winter-landscapes-1607
+  kind: record
+  record: summer-and-winter-landscapes-1607
+  caption_zh: 狩野尚信《夏景与冬景》，1607，纸本水墨，154.7 × 331.2 厘米（含框，每幅），克利夫兰艺术博物馆。一对六曲屏风：夏景里山寺、松树与水面；冬景里雪峰、村落与寒林；金地留出大片空，墨色只在需要的地方出现。
+  caption_en: 'Kano Naonobu, Summer and Winter Landscapes, 1607, ink on paper, 154.7 × 331.2 cm (framed, each), Cleveland
+    Museum of Art. A pair of six-panel screens: summer with a mountain temple, pines and water; winter with snow peaks, a
+    village and bare trees; gold ground leaves large voids, ink appears only where needed.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: winter-and-summer-flowers-1595
+  kind: record
+  record: winter-and-summer-flowers-1595
+  caption_zh: 海北友松《冬夏花卉》，约 1600，纸本设色，174 × 376 厘米（每幅），克利夫兰艺术博物馆。一对六曲屏风：一幅是梅枝与白花，一幅是竹、石与绿色小叶；枝干用枯笔，花用淡彩，金地像一面暖墙。
+  caption_en: 'Kaihō Yūshō, Winter and Summer Flowers, c. 1600, ink and colour on paper, 174 × 376 cm (each), Cleveland Museum
+    of Art. A pair of six-panel screens: one with plum branch and white blossoms, one with bamboo, rocks and small green leaves;
+    dry brush for branches, pale colour for flowers, gold ground like a warm wall.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: screen-panels
+  kind: diagram
+  src: /assets/diagrams/screen-panels.svg
+  caption_zh: 示意图：六曲屏风的结构与观看位置；六块板折起来站住，金地把光留在画里，构图必须跨过六条缝。
+  caption_en: 'Diagram: the structure of a six-panel screen and the viewer''s place; six panels folded to stand, gold ground
+    holding the light, a composition that must cross six seams.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: cle-1980-188-1-1788
+  kind: record
+  record: cle-1980-188-1-1788
+  caption_zh: 谷文晁《山市晴岚》（《潇湘八景》之一），1788，纸本设色，29.6 × 49.2 厘米，克利夫兰艺术博物馆。雾里的山市、树与河，笔法来自中国山水，却挂在日本的画幅里；文人画在江户时代变成一种可以选择的风格。
+  caption_en: Tani Bunchō, Mountain Market in Clearing Mist, from Eight Views of Xiao-Xiang, 1788, ink and colour on paper,
+    29.6 × 49.2 cm, Cleveland Museum of Art. A mountain market in mist, trees and river; the brushwork comes from Chinese
+    landscape, but the format is Japanese; in Edo, literati painting became a style one could choose.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: kamisaka-chrysanthemum-boy-1909
+  kind: record
+  record: kamisaka-chrysanthemum-boy-1909
+  caption_zh: 神坂雪佳《百世界之花：菊童》，1909，木版画，尺寸未著录，克利夫兰艺术博物馆。一个男孩在菊花丛里打鼓，平涂的绿、黄、褐把画面压成图案；琳派的装饰传统在这里变成现代设计。
+  caption_en: 'Kamisaka Sekka, Flowers of a Hundred Worlds: Chrysanthemum Boy, 1909, woodblock print, dimensions not recorded,
+    Cleveland Museum of Art. A boy beats a drum in a field of chrysanthemums; flat green, yellow and brown press the image
+    into pattern; the Rinpa decorative tradition becomes modern design.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: the-donkey-in-a-tiger-s-skin-reveals-his-identity-by-braying-a-1555
+  kind: record
+  record: the-donkey-in-a-tiger-s-skin-reveals-his-identity-by-braying-a-1555
+  caption_zh: 巴萨瓦纳《披着虎皮的驴子大声嘶鸣，暴露了自己的身份》，约 1560，纸本蛋彩，20.3 × 14 厘米（整页），克利夫兰艺术博物馆。页面上方是波斯文，下方是驴子披虎皮在林中嘶鸣；边框、文字、图像三层分明。
+  caption_en: Basavana, The donkey in a tiger's skin reveals his identity by braying aloud, from a Tuti-nama, c. 1560, opaque
+    watercolour on paper, 20.3 × 14 cm (page), Cleveland Museum of Art. Persian text above, the donkey in its tiger skin braying
+    in the forest below; border, text and image read as three distinct layers.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: akbar-supervising-the-capture-of-wild-elephants-at-malwa-in-15-1596
+  kind: record
+  record: akbar-supervising-the-capture-of-wild-elephants-at-malwa-in-15-1596
+  caption_zh: 法鲁赫·切拉、戈瓦尔丹、丹拉杰《阿克巴监督在马尔瓦捕捉野象》，约 1602–1603，纸本设色，37.5 × 25.4 厘米（整页），克利夫兰艺术博物馆。左侧是围猎现场：象群、骑手、围栏与山峦；右侧是金色装饰的书法页；一幅画和一页字共同构成一个对开。
+  caption_en: 'Farukh Chela, Govardhan and Dhanraj, Akbar Supervising the Capture of Wild Elephants at Malwa, c. 1602–1603,
+    ink and colour on paper, 37.5 × 25.4 cm (page), Cleveland Museum of Art. On the left the hunt: elephants, riders, fences
+    and hills; on the right a calligraphy page with gold illumination; image and text form one opening.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: page-layers
+  kind: diagram
+  src: /assets/diagrams/page-layers.svg
+  caption_zh: 示意图：一页手抄本的五个层——纸、线稿、设色、金、边框与文字；工种一层层叠成一件物体。
+  caption_en: 'Diagram: five layers of a manuscript page — paper, drawing, colour, gold, border and text; trades stack into
+    one object.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: a-courtier-possibly-khan-alam-holding-a-spinel-and-a-deccan-sw-1600
+  kind: record
+  record: a-courtier-possibly-khan-alam-holding-a-spinel-and-a-deccan-sw-1600
+  caption_zh: 戈瓦尔丹《一位朝臣（可能是汗·阿拉姆），手持尖晶石和德干剑》，约 1605–1610，纸本蛋彩，17.8 × 12.5 厘米（整页），克利夫兰艺术博物馆。朝臣站在金地前，右手捏着一颗红色尖晶石，左手扶着绿色剑鞘；白裙、金纹外袍、红鞋，每一件都在说明他的身份。
+  caption_en: Govardhan, A Courtier, Possibly Khan Alam, Holding a Spinel and a Deccan Sword, c. 1605–1610, opaque watercolour
+    on paper, 17.8 × 12.5 cm (page), Cleveland Museum of Art. The courtier stands against a gold ground, a red spinel between
+    his fingers, his left hand on a green scabbard; white skirt, gold-figured coat, red shoes — every item states his rank.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: cle-2013-331-1640
+  kind: record
+  record: cle-2013-331-1640
+  caption_zh: 比奇特尔《奥朗则布肖像日轮》，1640 年代，纸本蛋彩，40 × 27.7 厘米（整页），克利夫兰艺术博物馆。整页是一个金色的星形图案，奥朗则布的小幅侧像嵌在中心；边框、花瓣、光背都由金线描成，肖像只是这颗星的心脏。
+  caption_en: Bichitr, Shamsa with Portrait of Aurangzeb, 1640s, opaque watercolour on paper, 40 × 27.7 cm (page), Cleveland
+    Museum of Art. The page is a golden sunburst; a small profile of Aurangzeb sits at the centre; border, petals and rays
+    are drawn in gold, the portrait only the heart of the star.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: cle-2018-145-1710
+  kind: record
+  record: cle-2018-145-1710
+  caption_zh: 《梅瓦尔王桑格拉姆·辛格二世猎虎》，1710 年代，纸本蛋彩，48.3 × 53.4 厘米，克利夫兰艺术博物馆。红色边框里是一座围起来的猎场：虎、野猪、象、马和成排的侍从；王在左上方的象轿里，整个画面像一张俯视的地图。
+  caption_en: 'Maharana Sangram Singh II of Mewar hunting, 1710s, opaque watercolour on paper, 48.3 × 53.4 cm, Cleveland Museum
+    of Art. Inside a red border lies an enclosed hunting park: tigers, boars, elephants, horses and rows of attendants; the
+    maharana is in a howdah at the upper left, and the whole scene reads like a map seen from above.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: cle-1973-104-1785
+  kind: record
+  record: cle-1973-104-1785
+  caption_zh: 《王族情侣观雨（《十二月令》之巴东月）》，1780 年代，纸本蛋彩，13 × 9 厘米（画心），克利夫兰艺术博物馆。黑云压着绿色山谷，雨丝落在河面；情侣站在白色凉台上，右侧乐师弹琴；整幅画被框在一个花边椭圆里。
+  caption_en: 'Royal lovers watching rain clouds: the month of Bhadon, from a Barahmasa, 1780s, opaque watercolour on paper,
+    13 × 9 cm (image), Cleveland Museum of Art. Black clouds press on green valleys, rain falls on the river; the lovers stand
+    on a white terrace, musicians play at the right; the scene is set in an oval of floral border.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: cle-1989-340-1795
+  kind: record
+  record: cle-1989-340-1795
+  caption_zh: 《拉达与黑天庆贺洒红节》，1790 年代，纸本蛋彩，26.4 × 18.4 厘米，克利夫兰艺术博物馆。蓝肤的黑天站在院子里，向楼上的拉达和女伴喷彩水；楼上楼下都在投掷颜料，白色墙面成了画布。
+  caption_en: Radha and Krishna celebrating Holi, 1790s, opaque watercolour on paper, 26.4 × 18.4 cm, Cleveland Museum of
+    Art. Blue-skinned Krishna stands in the courtyard, spraying coloured water at Radha and her companions on the balcony;
+    colour is thrown from both levels, the white walls turned into a canvas.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: workshop-hands
+  kind: diagram
+  src: /assets/diagrams/workshop-hands.svg
+  caption_zh: 示意图：日本绘所与南亚书坊的分工链；署名属于师傅，起稿、上色、贴金、题字由不同的手完成。
+  caption_en: 'Diagram: the chain of hands in a Japanese painting workshop and a South Asian kitabkhana; the name belongs
+    to the master, while drawing, colour, gold and text pass through different hands.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
 key_facts:
-  - zh: 屏风画是建筑的一部分：金地、六曲、可折叠，观看距离由房间和坐姿决定。
-    en: "Screen painting is part of architecture: gold ground, six panels, folding leaves, with viewing distance set by the room and by sitting on the floor."
-  - zh: 手抄本的一页由文字、图像、边框、金饰多层叠成，工坊分工完成。
-    en: "A manuscript page is built from text, image, border and gold in layers, completed by a division of labour in the workshop."
-  - zh: 莫卧儿肖像用珠宝、剑、光环和位置做政治论证；比奇特尔把奥朗则布嵌进金色日轮的中心。
-    en: "Mughal portraits argue politically through jewels, swords, halos and placement; Bichitr sets Aurangzeb at the centre of a golden sunburst."
-  - zh: 拉杰普特与帕哈里绘画把史诗、季风诗和虔信主题地方化，吸收莫卧儿技法却保留强烈色彩与平面。
-    en: "Rajput and Pahari painting localises epic, monsoon poetry and devotion, absorbing Mughal techniques while keeping strong colour and flat surfaces."
+- zh: 屏风画是建筑的一部分：金地、六曲、可折叠，观看距离由房间和坐姿决定。
+  en: 'Screen painting is part of architecture: gold ground, six panels, folding leaves, with viewing distance set by the
+    room and by sitting on the floor.'
+- zh: 手抄本的一页由文字、图像、边框、金饰多层叠成，工坊分工完成。
+  en: A manuscript page is built from text, image, border and gold in layers, completed by a division of labour in the workshop.
+- zh: 莫卧儿肖像用珠宝、剑、光环和位置做政治论证；比奇特尔把奥朗则布嵌进金色日轮的中心。
+  en: Mughal portraits argue politically through jewels, swords, halos and placement; Bichitr sets Aurangzeb at the centre
+    of a golden sunburst.
+- zh: 拉杰普特与帕哈里绘画把史诗、季风诗和虔信主题地方化，吸收莫卧儿技法却保留强烈色彩与平面。
+  en: Rajput and Pahari painting localises epic, monsoon poetry and devotion, absorbing Mughal techniques while keeping strong
+    colour and flat surfaces.
 sources:
-  - title: "The Cleveland Museum of Art · Tawaraya Sōtatsu, Poem Card from the Shinkokin wakashu"
-    url: https://clevelandart.org/art/1987.60
-  - title: "The Cleveland Museum of Art · Kano Naonobu, Summer and Winter Landscapes"
-    url: https://clevelandart.org/art/2015.481
-  - title: "The Cleveland Museum of Art · Basavana, The Donkey in a Tiger's Skin"
-    url: https://clevelandart.org/art/1962.279.207.a
-  - title: "The Cleveland Museum of Art · Akbar Supervising the Capture of Wild Elephants"
-    url: https://clevelandart.org/art/2013.309
-  - title: "The Cleveland Museum of Art · Govardhan, A Courtier Holding a Spinel and a Deccan Sword"
-    url: https://clevelandart.org/art/2013.323
-  - title: "The Cleveland Museum of Art · Bichitr, Shamsa with Portrait of Aurangzeb"
-    url: https://clevelandart.org/art/2013.331
-  - title: "The Cleveland Museum of Art · Maharana Sangram Singh II Hunting"
-    url: https://clevelandart.org/art/2018.145
-  - title: "The Cleveland Museum of Art · Royal Lovers Watching Rain Clouds"
-    url: https://clevelandart.org/art/1973.104
+- title: The Cleveland Museum of Art · Tawaraya Sōtatsu, Poem Card from the Shinkokin wakashu
+  url: https://clevelandart.org/art/1987.60
+- title: The Cleveland Museum of Art · Kano Naonobu, Summer and Winter Landscapes
+  url: https://clevelandart.org/art/2015.481
+- title: The Cleveland Museum of Art · Basavana, The Donkey in a Tiger's Skin
+  url: https://clevelandart.org/art/1962.279.207.a
+- title: The Cleveland Museum of Art · Akbar Supervising the Capture of Wild Elephants
+  url: https://clevelandart.org/art/2013.309
+- title: The Cleveland Museum of Art · Govardhan, A Courtier Holding a Spinel and a Deccan Sword
+  url: https://clevelandart.org/art/2013.323
+- title: The Cleveland Museum of Art · Bichitr, Shamsa with Portrait of Aurangzeb
+  url: https://clevelandart.org/art/2013.331
+- title: The Cleveland Museum of Art · Maharana Sangram Singh II Hunting
+  url: https://clevelandart.org/art/2018.145
+- title: The Cleveland Museum of Art · Royal Lovers Watching Rain Clouds
+  url: https://clevelandart.org/art/1973.104
 related:
-  - type: movements
-    id: rinpa
-    title: 琳派
-  - type: movements
-    id: ukiyo-e
-    title: 浮世绘
-  - type: movements
-    id: mughal-miniature
-    title: 莫卧儿细密画
-  - type: movements
-    id: persian-miniature
-    title: 波斯细密画
-  - type: artists
-    id: sotatsu
-    title: 俵屋宗达
-  - type: periods
-    id: 1600-1700
-    title: 1600–1700
-  - type: periods
-    id: 1700-1800
-    title: 1700–1800
-  - type: periods
-    id: 1800-1880
-    title: 1800–1880
+- type: movements
+  id: rinpa
+  title: 琳派
+- type: movements
+  id: ukiyo-e
+  title: 浮世绘
+- type: movements
+  id: mughal-miniature
+  title: 莫卧儿细密画
+- type: movements
+  id: persian-miniature
+  title: 波斯细密画
+- type: artists
+  id: sotatsu
+  title: 俵屋宗达
+- type: periods
+  id: 1600-1700
+  title: 1600–1700
+- type: periods
+  id: 1700-1800
+  title: 1700–1800
+- type: periods
+  id: 1800-1880
+  title: 1800–1880
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

@@ -12,7 +12,11 @@ artists:
 hero: turner-fighting-temeraire-1839
 title_zh: 水彩
 title_en: Watercolour
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **摘要**

@@ -11,7 +11,12 @@ works:
 - birds-and-flowers-1440
 title_zh: 雪舟等杨
 title_en: Sesshū Tōyō
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

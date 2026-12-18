@@ -50,7 +50,10 @@ sources:
     Historical Pigments, Elsevier, 2004'
 - title_zh: 于非闇《中国画颜色的研究》，1955；修订本与各家印本
   title_en: Yu Fei'an, Zhongguo hua yanse de yanjiu [Studies in Chinese Painting Colours], 1955
+today_ref: pigment
 ---
+
+
 
 ## 中文
 

@@ -81,7 +81,11 @@ related:
   title: 罩染
 review_status: ai_pre_review
 updated: '2026-12-01'
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 湿画法要求一次性完成一个区域，笔与笔之间不留干缝。它适合画云、水、雾和快速变化的光，因为颜色在湿面上会自然过渡，也会在不经意处混脏。

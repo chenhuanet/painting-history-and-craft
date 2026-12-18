@@ -49,7 +49,10 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 - title_zh: 'Susan Stewart, ''Pigment toxicity'', in Conservation Science: Heritage Materials, 2006'
   title_en: 'Conservation Science: Heritage Materials, Royal Society of Chemistry, 2006'
+today_ref: pigment
 ---
+
+
 
 ## 中文
 

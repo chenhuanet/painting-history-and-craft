@@ -4,7 +4,14 @@ collection: conservation
 site: paint
 title_zh: 保存环境
 title_en: Environment
+sources:
+- title: The National Gallery, London, conservation and technical guides
+- title: ICOM-CC, conservation terminology and ethics resources
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **摘要**

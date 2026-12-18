@@ -12,7 +12,12 @@ works:
 - caravaggio-calling-of-matthew-1600
 title_zh: 卡拉瓦乔
 title_en: Caravaggio
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

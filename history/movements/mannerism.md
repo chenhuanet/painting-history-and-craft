@@ -18,7 +18,12 @@ artists:
 chapter: 02-from-divine-to-human
 title_zh: 矫饰主义
 title_en: Mannerism
+sources:
+- title: The Grove Encyclopedia of Western Art, Oxford University Press
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

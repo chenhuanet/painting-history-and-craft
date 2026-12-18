@@ -43,7 +43,10 @@ sources:
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
 - title_zh: 王定理《中国画颜料》，中国美术学院出版社
   title_en: Wang Dingli, Zhongguo hua yanliao, China Academy of Art Press
+today_ref: gold-leaf
 ---
+
+
 
 ## 中文
 

@@ -5,184 +5,205 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 理性与风暴：从新古典主义到浪漫主义
-title_en: "Reason and Storm: From Neoclassicism to Romanticism"
-dek_zh: >-
-  1784 年，大卫画下三兄弟的誓言；半个世纪后，艾瓦佐夫斯基画下一道要吞掉人的巨浪。中间是革命、战争、雾海和火光：理性搭起舞台，风暴把它吹开。
-dek_en: >-
-  In 1784 David painted three brothers taking an oath; half a century later Aivazovsky painted a wave about to swallow a handful of survivors. Between them lie revolution, war, fog and fire: reason built the stage, and the storm blew it open.
+title_en: 'Reason and Storm: From Neoclassicism to Romanticism'
+dek_zh: 1784 年，大卫画下三兄弟的誓言；半个世纪后，艾瓦佐夫斯基画下一道要吞掉人的巨浪。中间是革命、战争、雾海和火光：理性搭起舞台，风暴把它吹开。
+dek_en: 'In 1784 David painted three brothers taking an oath; half a century later Aivazovsky painted a wave about to swallow
+  a handful of survivors. Between them lie revolution, war, fog and fire: reason built the stage, and the storm blew it open.'
 years_zh: 1784–1850
 years_en: 1784–1850
 difficulty: 入门
 hero: david-oath-of-horatii-1784
 hero_caption_zh: 大卫《荷拉斯兄弟之誓》，1784，布面油画，330 × 425 厘米，巴黎·卢浮宫。
-hero_caption_en: "David, Oath of the Horatii, 1784, oil on canvas, 330 × 425 cm, Musée du Louvre, Paris."
+hero_caption_en: David, Oath of the Horatii, 1784, oil on canvas, 330 × 425 cm, Musée du Louvre, Paris.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/06-reason-and-storm.json
 figures:
-  - id: david-oath-of-horatii-1784
-    kind: record
-    record: david-oath-of-horatii-1784
-    caption_zh: 大卫《荷拉斯兄弟之誓》，1784，巴黎·卢浮宫。三兄弟向父亲举手，父亲举起三把剑；女人在右边低下头。三个人体、三把剑、三个拱门，构成一个几乎对称的几何结构。
-    caption_en: "David, Oath of the Horatii, 1784, Musée du Louvre, Paris. The three brothers raise their arms to their father, who lifts three swords; at the right the women bow their heads. Three bodies, three swords and three arches form an almost symmetrical geometry."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: meynier-apollo-urania-1798
-    kind: record
-    record: meynier-apollo-urania-1798
-    caption_zh: 梅尼耶《阿波罗与乌拉尼亚》，1798，克利夫兰。阿波罗举着桂冠，身旁是竖琴和箭袋；乌拉尼亚坐在云上，手托下巴，脚下是地球仪；左下角有两只天鹅。
-    caption_en: "Meynier, Apollo, God of Light, with Urania, Muse of Astronomy, 1798, Cleveland. Apollo raises a laurel wreath, a lyre and quiver beside him; Urania sits on a cloud, chin on hand, a globe beneath her; two swans at the lower left."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: david-death-of-marat-1793
-    kind: record
-    record: david-death-of-marat-1793
-    caption_zh: 大卫《马拉之死》，1793，布鲁塞尔·比利时皇家美术馆。马拉倒在浴缸里，白头巾、胸口的伤口、垂下的手臂；木箱上写着“À MARAT, DAVID”，地板上留着刀。
-    caption_en: "David, The Death of Marat, 1793, Royal Museums of Fine Arts of Belgium, Brussels. Marat slumped in the bath, white turban, wound at the chest, arm hanging down; the wooden block reads 'À MARAT, DAVID', and the knife lies on the floor."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: marat-icon
-    kind: diagram
-    src: /assets/diagrams/marat-icon.svg
-    caption_zh: 示意图：马拉之死的构图骨架；上半部留空，身体横躺，木箱竖起，视线从脸走到手，再走到信。
-    caption_en: "Diagram: the skeleton of The Death of Marat; an empty upper half, a horizontal body, a vertical block, and a sight line from face to hand to letter."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: david-cupid-psyche-1817
-    kind: record
-    record: david-cupid-psyche-1817
-    caption_zh: 大卫《丘比特与普绪克》，1817，克利夫兰。丘比特睡着了，普绪克举着灯俯身看他；翅膀、床单和红色帷幔围成一个私密的圈。
-    caption_en: "David, Cupid and Psyche, 1817, Cleveland. Cupid sleeps as Psyche leans over him with a lamp; wings, sheets and red drapery enclose a private circle."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: goya-third-of-may-1814
-    kind: record
-    record: goya-third-of-may-1814
-    caption_zh: 戈雅《1808 年 5 月 3 日》，1814，马德里·普拉多博物馆。白衣男子举起双臂，行刑队的枪口对准他；灯笼放在地上，死者在左边，教堂在远处。
-    caption_en: "Goya, The Third of May 1808, 1814, Museo del Prado, Madrid. A man in white raises his arms as the firing squad aims; a lantern on the ground, the dead at the left, a church in the distance."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: goya-saturn-1820
-    kind: record
-    record: goya-saturn-1820
-    caption_zh: 戈雅《农神吞噬其子》，1820，马德里·普拉多博物馆。一个巨人坐在黑暗里，双手抓着一个孩子；头发散乱，眼睛瞪大，背景什么都没有。
-    caption_en: "Goya, Saturn Devouring His Son, 1820, Museo del Prado, Madrid. A giant sits in darkness, a child in his hands; hair wild, eyes wide, nothing behind him."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: friedrich-wanderer-1818
-    kind: record
-    record: friedrich-wanderer-1818
-    caption_zh: 弗里德里希《雾海上的漫游者》，约 1817–1818，汉堡·汉堡美术馆。一个穿深绿外套的男人背对我们，站在岩石上，手拄拐杖；雾海铺到远山脚下。
-    caption_en: "Friedrich, Wanderer above the Sea of Fog, c. 1817–1818, Hamburger Kunsthalle, Hamburg. A man in a dark green coat stands with his back to us on a rock, leaning on a cane; a sea of fog reaches the distant mountains."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: sublime-scale
-    kind: diagram
-    src: /assets/diagrams/sublime-scale.svg
-    caption_zh: 示意图：崇高感的尺度；人物很小，雾海和远山很大，边界看不清，观众被放在人物背后。
-    caption_en: "Diagram: the scale of the sublime; the figure is small, the fog and mountains are vast, the edges are unclear, and the viewer is placed behind the figure."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: turner-fighting-temeraire-1839
-    kind: record
-    record: turner-fighting-temeraire-1839
-    caption_zh: 透纳《被拖去拆解的无畏号》，1839，伦敦·国家美术馆。老战舰被一艘蒸汽拖船拖着走，夕阳在右边；桅杆、烟囱、倒影和月光挤在同一片水面。
-    caption_en: "Turner, The Fighting Temeraire, 1839, The National Gallery, London. The old warship is towed by a steam tug, the sun setting at the right; masts, funnel, reflection and moonlight crowd the same water."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: turner-burning-houses-1835
-    kind: record
-    record: turner-burning-houses-1835
-    caption_zh: 透纳《上议院和下议院的火灾》，1835，克利夫兰。议会大厦在夜里燃烧，火光照亮河面和人群；左边的桥、右边的船，都被压成剪影。
-    caption_en: "Turner, The Burning of the Houses of Lords and Commons, 1835, Cleveland. Parliament burns at night, firelight on the river and the crowd; the bridge at the left and the boats at the right are pressed into silhouettes."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: aivazovsky-ninth-wave-1850
-    kind: record
-    record: aivazovsky-ninth-wave-1850
-    caption_zh: 艾瓦佐夫斯基《九级浪》，1850，圣彼得堡·俄罗斯国家博物馆。巨浪在左边升起，几个幸存者抓着桅杆；太阳从云里出来，海面一半是金色，一半是墨绿。
-    caption_en: "Aivazovsky, The Ninth Wave, 1850, State Russian Museum, St Petersburg. A huge wave rises at the left, a few survivors cling to a mast; the sun breaks through, half the sea gold, half dark green."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: delacroix-liberty-1830
-    kind: record
-    record: delacroix-liberty-1830
-    caption_zh: 德拉克洛瓦《自由引导人民》，1830，巴黎·卢浮宫。自由女神举着三色旗，站在街垒上；右边是一个握枪的男孩，左边是戴高礼帽的男人，脚下是死者。
-    caption_en: "Delacroix, Liberty Leading the People, 1830, Musée du Louvre, Paris. Liberty raises the tricolour on the barricade; a boy with pistols at the right, a man in a top hat at the left, the dead beneath their feet."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: ingres-grande-odalisque-1814
-    kind: record
-    record: ingres-grande-odalisque-1814
-    caption_zh: 安格尔《大宫女》，1814，巴黎·卢浮宫。一个戴蓝头巾的女人侧卧在蓝色沙发上，背对观众，手里拿着孔雀扇；背部的线条被拉得很长。
-    caption_en: "Ingres, Grande Odalisque, 1814, Musée du Louvre, Paris. A woman in a blue turban reclines on a blue sofa, her back to us, a peacock fan in her hand; the line of her back is stretched long."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: ingres-antiochus-stratonice-1838
-    kind: record
-    record: ingres-antiochus-stratonice-1838
-    caption_zh: 安格尔《安条克与斯特拉托妮可》，1838，克利夫兰。安条克躺在床上，医生站在柱子旁，王后斯特拉托妮可坐在左边，国王在右边；三个人构成一个三角形。
-    caption_en: "Ingres, Antiochus and Stratonice, 1838, Cleveland. Antiochus lies on the bed, the doctor stands by the column, Queen Stratonice sits at the left, the king at the right; three figures form a triangle."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: constable-hay-wain-1821
-    kind: record
-    record: constable-hay-wain-1821
-    caption_zh: 康斯特布尔《干草车》，1821，伦敦·国家美术馆。一辆空马车从磨坊水塘里驶过，左边是农舍，右边是草地；狗站在前景，天空占了画面一半。
-    caption_en: "Constable, The Hay Wain, 1821, The National Gallery, London. An empty wagon crosses the millpond, a farmhouse at the left, meadow at the right; a dog in the foreground, the sky taking half the canvas."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
+- id: david-oath-of-horatii-1784
+  kind: record
+  record: david-oath-of-horatii-1784
+  caption_zh: 大卫《荷拉斯兄弟之誓》，1784，巴黎·卢浮宫。三兄弟向父亲举手，父亲举起三把剑；女人在右边低下头。三个人体、三把剑、三个拱门，构成一个几乎对称的几何结构。
+  caption_en: David, Oath of the Horatii, 1784, Musée du Louvre, Paris. The three brothers raise their arms to their father,
+    who lifts three swords; at the right the women bow their heads. Three bodies, three swords and three arches form an almost
+    symmetrical geometry.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: meynier-apollo-urania-1798
+  kind: record
+  record: meynier-apollo-urania-1798
+  caption_zh: 梅尼耶《阿波罗与乌拉尼亚》，1798，克利夫兰。阿波罗举着桂冠，身旁是竖琴和箭袋；乌拉尼亚坐在云上，手托下巴，脚下是地球仪；左下角有两只天鹅。
+  caption_en: Meynier, Apollo, God of Light, with Urania, Muse of Astronomy, 1798, Cleveland. Apollo raises a laurel wreath,
+    a lyre and quiver beside him; Urania sits on a cloud, chin on hand, a globe beneath her; two swans at the lower left.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: david-death-of-marat-1793
+  kind: record
+  record: david-death-of-marat-1793
+  caption_zh: 大卫《马拉之死》，1793，布鲁塞尔·比利时皇家美术馆。马拉倒在浴缸里，白头巾、胸口的伤口、垂下的手臂；木箱上写着“À MARAT, DAVID”，地板上留着刀。
+  caption_en: David, The Death of Marat, 1793, Royal Museums of Fine Arts of Belgium, Brussels. Marat slumped in the bath,
+    white turban, wound at the chest, arm hanging down; the wooden block reads 'À MARAT, DAVID', and the knife lies on the
+    floor.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: marat-icon
+  kind: diagram
+  src: /assets/diagrams/marat-icon.svg
+  caption_zh: 示意图：马拉之死的构图骨架；上半部留空，身体横躺，木箱竖起，视线从脸走到手，再走到信。
+  caption_en: 'Diagram: the skeleton of The Death of Marat; an empty upper half, a horizontal body, a vertical block, and
+    a sight line from face to hand to letter.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: david-cupid-psyche-1817
+  kind: record
+  record: david-cupid-psyche-1817
+  caption_zh: 大卫《丘比特与普绪克》，1817，克利夫兰。丘比特睡着了，普绪克举着灯俯身看他；翅膀、床单和红色帷幔围成一个私密的圈。
+  caption_en: David, Cupid and Psyche, 1817, Cleveland. Cupid sleeps as Psyche leans over him with a lamp; wings, sheets and
+    red drapery enclose a private circle.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: goya-third-of-may-1814
+  kind: record
+  record: goya-third-of-may-1814
+  caption_zh: 戈雅《1808 年 5 月 3 日》，1814，马德里·普拉多博物馆。白衣男子举起双臂，行刑队的枪口对准他；灯笼放在地上，死者在左边，教堂在远处。
+  caption_en: Goya, The Third of May 1808, 1814, Museo del Prado, Madrid. A man in white raises his arms as the firing squad
+    aims; a lantern on the ground, the dead at the left, a church in the distance.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: goya-saturn-1820
+  kind: record
+  record: goya-saturn-1820
+  caption_zh: 戈雅《农神吞噬其子》，1820，马德里·普拉多博物馆。一个巨人坐在黑暗里，双手抓着一个孩子；头发散乱，眼睛瞪大，背景什么都没有。
+  caption_en: Goya, Saturn Devouring His Son, 1820, Museo del Prado, Madrid. A giant sits in darkness, a child in his hands;
+    hair wild, eyes wide, nothing behind him.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: friedrich-wanderer-1818
+  kind: record
+  record: friedrich-wanderer-1818
+  caption_zh: 弗里德里希《雾海上的漫游者》，约 1817–1818，汉堡·汉堡美术馆。一个穿深绿外套的男人背对我们，站在岩石上，手拄拐杖；雾海铺到远山脚下。
+  caption_en: Friedrich, Wanderer above the Sea of Fog, c. 1817–1818, Hamburger Kunsthalle, Hamburg. A man in a dark green
+    coat stands with his back to us on a rock, leaning on a cane; a sea of fog reaches the distant mountains.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: sublime-scale
+  kind: diagram
+  src: /assets/diagrams/sublime-scale.svg
+  caption_zh: 示意图：崇高感的尺度；人物很小，雾海和远山很大，边界看不清，观众被放在人物背后。
+  caption_en: 'Diagram: the scale of the sublime; the figure is small, the fog and mountains are vast, the edges are unclear,
+    and the viewer is placed behind the figure.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: turner-fighting-temeraire-1839
+  kind: record
+  record: turner-fighting-temeraire-1839
+  caption_zh: 透纳《被拖去拆解的无畏号》，1839，伦敦·国家美术馆。老战舰被一艘蒸汽拖船拖着走，夕阳在右边；桅杆、烟囱、倒影和月光挤在同一片水面。
+  caption_en: Turner, The Fighting Temeraire, 1839, The National Gallery, London. The old warship is towed by a steam tug,
+    the sun setting at the right; masts, funnel, reflection and moonlight crowd the same water.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: turner-burning-houses-1835
+  kind: record
+  record: turner-burning-houses-1835
+  caption_zh: 透纳《上议院和下议院的火灾》，1835，克利夫兰。议会大厦在夜里燃烧，火光照亮河面和人群；左边的桥、右边的船，都被压成剪影。
+  caption_en: Turner, The Burning of the Houses of Lords and Commons, 1835, Cleveland. Parliament burns at night, firelight
+    on the river and the crowd; the bridge at the left and the boats at the right are pressed into silhouettes.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: aivazovsky-ninth-wave-1850
+  kind: record
+  record: aivazovsky-ninth-wave-1850
+  caption_zh: 艾瓦佐夫斯基《九级浪》，1850，圣彼得堡·俄罗斯国家博物馆。巨浪在左边升起，几个幸存者抓着桅杆；太阳从云里出来，海面一半是金色，一半是墨绿。
+  caption_en: Aivazovsky, The Ninth Wave, 1850, State Russian Museum, St Petersburg. A huge wave rises at the left, a few
+    survivors cling to a mast; the sun breaks through, half the sea gold, half dark green.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: delacroix-liberty-1830
+  kind: record
+  record: delacroix-liberty-1830
+  caption_zh: 德拉克洛瓦《自由引导人民》，1830，巴黎·卢浮宫。自由女神举着三色旗，站在街垒上；右边是一个握枪的男孩，左边是戴高礼帽的男人，脚下是死者。
+  caption_en: Delacroix, Liberty Leading the People, 1830, Musée du Louvre, Paris. Liberty raises the tricolour on the barricade;
+    a boy with pistols at the right, a man in a top hat at the left, the dead beneath their feet.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: ingres-grande-odalisque-1814
+  kind: record
+  record: ingres-grande-odalisque-1814
+  caption_zh: 安格尔《大宫女》，1814，巴黎·卢浮宫。一个戴蓝头巾的女人侧卧在蓝色沙发上，背对观众，手里拿着孔雀扇；背部的线条被拉得很长。
+  caption_en: Ingres, Grande Odalisque, 1814, Musée du Louvre, Paris. A woman in a blue turban reclines on a blue sofa, her
+    back to us, a peacock fan in her hand; the line of her back is stretched long.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: ingres-antiochus-stratonice-1838
+  kind: record
+  record: ingres-antiochus-stratonice-1838
+  caption_zh: 安格尔《安条克与斯特拉托妮可》，1838，克利夫兰。安条克躺在床上，医生站在柱子旁，王后斯特拉托妮可坐在左边，国王在右边；三个人构成一个三角形。
+  caption_en: Ingres, Antiochus and Stratonice, 1838, Cleveland. Antiochus lies on the bed, the doctor stands by the column,
+    Queen Stratonice sits at the left, the king at the right; three figures form a triangle.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: constable-hay-wain-1821
+  kind: record
+  record: constable-hay-wain-1821
+  caption_zh: 康斯特布尔《干草车》，1821，伦敦·国家美术馆。一辆空马车从磨坊水塘里驶过，左边是农舍，右边是草地；狗站在前景，天空占了画面一半。
+  caption_en: Constable, The Hay Wain, 1821, The National Gallery, London. An empty wagon crosses the millpond, a farmhouse
+    at the left, meadow at the right; a dog in the foreground, the sky taking half the canvas.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
 key_facts:
-  - zh: 新古典主义用线、轮廓和封闭构图把历史画变成公民的学校；它的冷静是一种修辞，不是没有感情。
-    en: "Neoclassicism used line, contour and closed composition to turn history painting into a school for citizens; its calm is a rhetoric, not a lack of feeling."
-  - zh: 浪漫主义把颜色、空气和不确定的边界放回画面；风景不再是背景，而是人的内心状态。
-    en: "Romanticism put colour, atmosphere and uncertain edges back into the picture; landscape stopped being a backdrop and became a state of mind."
-  - zh: 革命和战争让画家失去旧的赞助人，也给了他们新的观众：沙龙、印刷品、博物馆和公众。
-    en: "Revolution and war took away the old patrons and gave painters a new audience: the Salon, prints, museums and the public."
-  - zh: 崇高不是“风景漂亮”，而是人意识到自己很小，却仍然想继续看。
-    en: "The sublime is not a pretty view; it is the moment a person realises how small they are and still wants to keep looking."
+- zh: 新古典主义用线、轮廓和封闭构图把历史画变成公民的学校；它的冷静是一种修辞，不是没有感情。
+  en: Neoclassicism used line, contour and closed composition to turn history painting into a school for citizens; its calm
+    is a rhetoric, not a lack of feeling.
+- zh: 浪漫主义把颜色、空气和不确定的边界放回画面；风景不再是背景，而是人的内心状态。
+  en: Romanticism put colour, atmosphere and uncertain edges back into the picture; landscape stopped being a backdrop and
+    became a state of mind.
+- zh: 革命和战争让画家失去旧的赞助人，也给了他们新的观众：沙龙、印刷品、博物馆和公众。
+  en: 'Revolution and war took away the old patrons and gave painters a new audience: the Salon, prints, museums and the public.'
+- zh: 崇高不是“风景漂亮”，而是人意识到自己很小，却仍然想继续看。
+  en: The sublime is not a pretty view; it is the moment a person realises how small they are and still wants to keep looking.
 sources:
-  - title: "Musée du Louvre · Jacques-Louis David, The Oath of the Horatii"
-    url: https://collections.louvre.fr/en/ark:/53355/cl010066868
-  - title: "Royal Museums of Fine Arts of Belgium · The Death of Marat"
-    url: https://fine-arts-museum.be/en/exhibitions/the-death-of-marat
-  - title: "Museo Nacional del Prado · The 3rd of May 1808 in Madrid"
-    url: https://www.museodelprado.es/en/the-collection/art-work/the-3rd-of-may-1808-in-madrid-or-the-executions/5e177409-2993-4240-97fb-847a02c6496c
-  - title: "Hamburger Kunsthalle · Caspar David Friedrich, Wanderer above the Sea of Fog"
-    url: https://online-sammlung.hamburger-kunsthalle.de/de/objekt/HK-5161/wanderer-ueber-dem-nebelmeer
-  - title: "The National Gallery · J. M. W. Turner, The Fighting Temeraire"
-    url: https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire
-  - title: "The National Gallery · John Constable, The Hay Wain"
-    url: https://www.nationalgallery.org.uk/paintings/john-constable-the-hay-wain
-  - title: "Musée du Louvre · Eugène Delacroix, Liberty Leading the People"
-    url: https://collections.louvre.fr/en/ark:/53355/cl010065872
-  - title: "Cleveland Museum of Art · Ingres, Antiochus and Stratonice"
-    url: https://clevelandart.org/art/1966.13
+- title: Musée du Louvre · Jacques-Louis David, The Oath of the Horatii
+  url: https://collections.louvre.fr/en/ark:/53355/cl010066868
+- title: Royal Museums of Fine Arts of Belgium · The Death of Marat
+  url: https://fine-arts-museum.be/en/exhibitions/the-death-of-marat
+- title: Museo Nacional del Prado · The 3rd of May 1808 in Madrid
+  url: https://www.museodelprado.es/en/the-collection/art-work/the-3rd-of-may-1808-in-madrid-or-the-executions/5e177409-2993-4240-97fb-847a02c6496c
+- title: Hamburger Kunsthalle · Caspar David Friedrich, Wanderer above the Sea of Fog
+  url: https://online-sammlung.hamburger-kunsthalle.de/de/objekt/HK-5161/wanderer-ueber-dem-nebelmeer
+- title: The National Gallery · J. M. W. Turner, The Fighting Temeraire
+  url: https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire
+- title: The National Gallery · John Constable, The Hay Wain
+  url: https://www.nationalgallery.org.uk/paintings/john-constable-the-hay-wain
+- title: Musée du Louvre · Eugène Delacroix, Liberty Leading the People
+  url: https://collections.louvre.fr/en/ark:/53355/cl010065872
+- title: Cleveland Museum of Art · Ingres, Antiochus and Stratonice
+  url: https://clevelandart.org/art/1966.13
 related:
-  - type: movements
-    id: neoclassicism
-    title: 新古典主义
-  - type: movements
-    id: romanticism
-    title: 浪漫主义
-  - type: artists
-    id: david
-    title: 大卫
-  - type: artists
-    id: goya
-    title: 戈雅
-  - type: artists
-    id: turner
-    title: 透纳
-  - type: artists
-    id: aivazovsky
-    title: 艾瓦佐夫斯基
-  - type: periods
-    id: 1800-1880
-    title: 1800–1880
+- type: movements
+  id: neoclassicism
+  title: 新古典主义
+- type: movements
+  id: romanticism
+  title: 浪漫主义
+- type: artists
+  id: david
+  title: 大卫
+- type: artists
+  id: goya
+  title: 戈雅
+- type: artists
+  id: turner
+  title: 透纳
+- type: artists
+  id: aivazovsky
+  title: 艾瓦佐夫斯基
+- type: periods
+  id: 1800-1880
+  title: 1800–1880
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

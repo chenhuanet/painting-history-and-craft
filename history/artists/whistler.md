@@ -12,7 +12,12 @@ works:
 - whistler-charing-cross-bridge-1896
 title_zh: 詹姆斯·麦克尼尔·惠斯勒
 title_en: James McNeill Whistler
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

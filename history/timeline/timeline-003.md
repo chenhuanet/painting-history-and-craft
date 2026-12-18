@@ -40,6 +40,10 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 ---
 
+
+
+
+
 ## 中文
 
 “中世纪早期与拜占庭”覆盖5—11 世纪，主线是：手抄本、圣像与镶嵌在宗教框架中延续古典技艺。年表页不是事件清单，而是用时间轴把材料、技法、制度与图像的变迁放在一起，帮助读者理解绘画为何在这一时期呈现特定面貌。
@@ -70,10 +74,76 @@ sources:
 
 从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
+### 年表事件（30 条）
+
+| 年份 | 作品 | 作者 | 来源 |
+|---:|---|---|---|
+| 1320 | 《漫步者穿过蜿蜒的小溪》 | 羅稚川 | [来源](https://clevelandart.org/art/1915.536) |
+| 1325 | 《第五代祖师的第二次降临》 | 因陀羅 | [来源](https://clevelandart.org/art/1967.211) |
+| 1336 | 《阿弥陀佛来迎图》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/2025.138) |
+| 1345 | 《圣母子登座》 | Master of San Lucchese | [来源](https://clevelandart.org/art/1968.206) |
+| 1350 | 《释迦三尊：文殊与普贤》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/2009.342.2) |
+| 1350 | 《富春山居图》 | 黄公望 | [来源](https://commons.wikimedia.org/wiki/File:Dwelling_in_the_Fuchun_Mountains_(first_half).JPG) |
+| 1350 | 《夏山图》 | 黄公望 | [来源](https://clevelandart.org/art/1992.1) |
+| 1350 | 《松荫著书图》 | 王蒙 | [来源](https://clevelandart.org/art/1997.94) |
+| 1355 | 《渔庄秋霁图》 | 倪瓒 | [来源](https://commons.wikimedia.org/wiki/File:Ni_Zan_-_Woods_and_Valleys_of_Mount_Yu_-_1973.120.8_-_Metropolitan_Museum_of_Art.jpg) |
+| 1366 | 《罗浮樵夫》 | 陳汝言 | [来源](https://clevelandart.org/art/1964.156) |
+| 1368 | 《扇形册页画》 | 范寬 | [来源](https://clevelandart.org/art/1952.284) |
+| 1368 | 《跃鲤》 | 劉節 | [来源](https://clevelandart.org/art/1977.55) |
+| 1368 | 《水仙花和岩石》 | 律天如 | [来源](https://clevelandart.org/art/1974.28) |
+| 1370 | 《圣母子（唱经本首字母）》 | Don Silvestro dei Gherarducci | [来源](https://clevelandart.org/art/1924.1012) |
+| 1372 | 《山川》 | 徐賁 | [来源](https://clevelandart.org/art/1997.96) |
+| 1375 | 《谦卑圣母》 | Caterino Veneziano | [来源](https://clevelandart.org/art/1963.500) |
+| 1400 | 《百鸟与三友》 | 邊文進 | [来源](https://clevelandart.org/art/1980.12) |
+| 1400 | 《主教圣人与供养人》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1927.197) |
+| 1400 | 《高士许由溪边憩息图》 | 戴进 | [来源](https://clevelandart.org/art/1974.45) |
+| 1420 | 《基督升天（时祷书叶）》 | Henri d'Orquevaulx | [来源](https://clevelandart.org/art/2001.76) |
+| 1420 | 《慈悲圣母像》 | Angelos Akotantos | [来源](https://clevelandart.org/art/2010.154) |
+| 1427 | 《摔跤比赛：〈古丽斯坦〉插图》 | Ja`far al-Baysunghuri | [来源](https://www.europeana.eu/item/1100/4292) |
+| 1427 | 《海上获救：〈古丽斯坦〉插图》 | Amir Khalil | [来源](https://www.europeana.eu/item/1100/2644) |
+| 1427 | 《贵妇向萨迪奉上冷饮》 | Ja`far al-Baysunghuri | [来源](https://www.europeana.eu/item/1100/256) |
+| 1427 | 《逐出伊甸园》 | 马萨乔 | [来源](https://commons.wikimedia.org/wiki/File%3AMasaccio-TheExpulsionOfAdamAndEveFromEden-Restoration.jpg) |
+| 1433 | 《戴红头巾的男子（自画像？）》 | 扬·凡·艾克 | [来源](https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Portrait_of_a_Man_(Self_Portrait%3F)_1433.jpg) |
+| 1434 | 《阿尔诺芬尼夫妇像》 | 扬·凡·艾克 | [来源](https://commons.wikimedia.org/wiki/File%3AEyck%2C_Jan_van_-_Arnolfini_Portrait_-_NG.jpg) |
+| 1435 | 《时祷书圣雅各叶》 | Master of the Gold Scrolls | [来源](https://clevelandart.org/art/2011.59) |
+| 1435 | 《下十字架》 | 罗希尔·凡·德·魏登 | [来源](https://commons.wikimedia.org/wiki/File:El_Descendimiento,_by_Rogier_van_der_Weyden,_from_Prado_in_Google_Earth.jpg) |
+| 1437 | 《教堂中的圣母》 | 扬·凡·艾克 | [来源](https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_The_Madonna_in_the_Church_-_Google_Art_Project.jpg) |
+
 ## English
 
-A period is a transition zone rather than a sealed box. Earlier materials, images and institutions persist while new problems already appear. Seen over longer time, technical, patronage, visual and political changes move at different speeds; some transformations are named only much later.
+This page presents one chronological slice of the painting history timeline, with each event linked to its source record. Use it with the master timeline and related period pages to compare works, artists and places across time.
 
-Timelines are interpretations. Older art history centred on Europe and stylistic revolutions; global timelines now include trade, colonialism, missions, war and migration, acknowledge different regional rhythms and avoid a single line of progress.
+### Timeline events (30)
 
-Use a period alongside maps, works, materials and documents: define geography and material conditions, check dates and people and compare regions. This turns chronology into historical understanding and provides coordinates for chapters, movements, artists and thematic routes.
+| Year | Work | Artist | Source |
+|---:|---|---|---|
+| 1320 | Ramblers over a Winding Stream | Luo Zhichuan | [Source](https://clevelandart.org/art/1915.536) |
+| 1325 | The Second Coming of the Fifth Patriarch | Yintuoluo | [Source](https://clevelandart.org/art/1967.211) |
+| 1336 | Welcoming Descent of Amida with Twenty-Five Bodhisattvas | Unknown artist | [Source](https://clevelandart.org/art/2025.138) |
+| 1345 | Madonna and Child Enthroned | Master of San Lucchese | [Source](https://clevelandart.org/art/1968.206) |
+| 1350 | Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra (Buddha) | Unknown artist | [Source](https://clevelandart.org/art/2009.342.2) |
+| 1350 | Dwelling in the Fuchun Mountains | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Dwelling_in_the_Fuchun_Mountains_(first_half).JPG) |
+| 1350 | Summer Mountains (after Dong Yuan [active c. 937–75]) | Unknown artist | [Source](https://clevelandart.org/art/1992.1) |
+| 1350 | Writing Books under the Pine Trees | Unknown artist | [Source](https://clevelandart.org/art/1997.94) |
+| 1355 | Woods and Valleys of Mount Yu | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Ni_Zan_-_Woods_and_Valleys_of_Mount_Yu_-_1973.120.8_-_Metropolitan_Museum_of_Art.jpg) |
+| 1366 | The Woodcutter of Luofu | Chen Ruyan | [Source](https://clevelandart.org/art/1964.156) |
+| 1368 | Fan-shaped Album Painting | Fan Kuan | [Source](https://clevelandart.org/art/1952.284) |
+| 1368 | Leaping Carp | Liu Jie | [Source](https://clevelandart.org/art/1977.55) |
+| 1368 | Narcissus and Rocks | Lu Tianru | [Source](https://clevelandart.org/art/1974.28) |
+| 1370 | Initial S[alve sancta parens]  from a Gradual: Madonna and Child | Don Silvestro dei Gherarducci | [Source](https://clevelandart.org/art/1924.1012) |
+| 1372 | Streams and Mountains | Xu Ben | [Source](https://clevelandart.org/art/1997.96) |
+| 1375 | Madonna of Humility | Caterino Veneziano | [Source](https://clevelandart.org/art/1963.500) |
+| 1400 | A Hundred Birds and the Three Friends | Bian Wenjin | [Source](https://clevelandart.org/art/1980.12) |
+| 1400 | A Bishop Saint with a Donor (Saint Louis of Toulouse?) | Unknown artist | [Source](https://clevelandart.org/art/1927.197) |
+| 1400 | The Hermit Xu You Resting by a Stream | Dai Jin | [Source](https://clevelandart.org/art/1974.45) |
+| 1420 | The Ascension: Leaf from a Book of Hours (4 of 6 Excised Leaves) | Henri d'Orquevaulx | [Source](https://clevelandart.org/art/2001.76) |
+| 1420 | Icon of the Mother of God and Infant Christ (Virgin Eleousa) | Angelos Akotantos | [Source](https://clevelandart.org/art/2010.154) |
+| 1427 | The wrestling match, from Prince Baysunghur's Rose Garden (Gulistan) by Sa`di. | Ja`far al-Baysunghuri | [Source](https://www.europeana.eu/item/1100/4292) |
+| 1427 | The rescue at sea, from Prince Baysunghur's Rose Garden (Gulistan) by Sa`di | Amir Khalil | [Source](https://www.europeana.eu/item/1100/2644) |
+| 1427 | A lady offers a cool drink to the poet Sa'di, from Prince Baysunghur's Rose Garden (Gulistan) by Sa`di | Ja`far al-Baysunghuri | [Source](https://www.europeana.eu/item/1100/256) |
+| 1427 | The Expulsion from the Garden of Eden | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AMasaccio-TheExpulsionOfAdamAndEveFromEden-Restoration.jpg) |
+| 1433 | Portrait of a Man (Self Portrait?) | Jan van Eyck | [Source](https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Portrait_of_a_Man_(Self_Portrait%3F)_1433.jpg) |
+| 1434 | The Arnolfini Portrait | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AEyck%2C_Jan_van_-_Arnolfini_Portrait_-_NG.jpg) |
+| 1435 | Leaf from a Book of Hours: Saint James the Greater | Master of the Gold Scrolls | [Source](https://clevelandart.org/art/2011.59) |
+| 1435 | The Descent from the Cross | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:El_Descendimiento,_by_Rogier_van_der_Weyden,_from_Prado_in_Google_Earth.jpg) |
+| 1437 | The Madonna in the Church | Jan van Eyck | [Source](https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_The_Madonna_in_the_Church_-_Google_Art_Project.jpg) |

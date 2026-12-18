@@ -81,7 +81,11 @@ related:
   title: 罩染
 review_status: ai_pre_review
 updated: '2026-12-01'
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 同样一笔颜料，可以抹平、可以堆高、可以拖出飞白。笔触既塑造形体，也暴露动作的快慢与用力，因此看画时它常常比题材更先到达眼睛。

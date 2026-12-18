@@ -13,7 +13,12 @@ works:
 - manet-bar-folies-bergere-1882
 title_zh: 爱德华·马奈
 title_en: Édouard Manet
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

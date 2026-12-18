@@ -37,7 +37,10 @@ sources:
 - title_zh: 'Martin Kemp, The Science of Art: Optical Themes in Western Art from Brunelleschi to Seurat, Yale University Press,
     1990'
   title_en: Martin Kemp, The Science of Art, Yale University Press, 1990
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

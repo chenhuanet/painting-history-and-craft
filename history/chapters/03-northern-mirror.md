@@ -5,194 +5,218 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 北方的镜子：细节、愚昧与日常
-title_en: "The Northern Mirror: Detail, Folly and the Everyday"
-dek_zh: >-
-  阿尔卑斯山以北的画家不先画一个消失点。他们先画一面镜子、一只狗、一片雪，让世界从细节里长出来。
-dek_en: >-
-  North of the Alps, painters did not begin with a vanishing point. They began with a mirror, a dog, a patch of snow, and let the world grow out of details.
+title_en: 'The Northern Mirror: Detail, Folly and the Everyday'
+dek_zh: 阿尔卑斯山以北的画家不先画一个消失点。他们先画一面镜子、一只狗、一片雪，让世界从细节里长出来。
+dek_en: North of the Alps, painters did not begin with a vanishing point. They began with a mirror, a dog, a patch of snow,
+  and let the world grow out of details.
 years_zh: 1434–1565
 years_en: 1434–1565
 difficulty: 入门
 hero: van-eyck-arnolfini-1434
 hero_caption_zh: 扬·凡·艾克《阿尔诺芬尼夫妇像》，1434，木板油画，82.2 × 60 厘米，伦敦国家美术馆。
-hero_caption_en: "Jan van Eyck, The Arnolfini Portrait, 1434, oil on panel, 82.2 × 60 cm, The National Gallery, London."
+hero_caption_en: Jan van Eyck, The Arnolfini Portrait, 1434, oil on panel, 82.2 × 60 cm, The National Gallery, London.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/03-northern-mirror.json
 figures:
-  - id: van-eyck-arnolfini-1434
-    kind: record
-    record: van-eyck-arnolfini-1434
-    caption_zh: 凡·艾克《阿尔诺芬尼夫妇像》，1434，伦敦国家美术馆。男人抬起右手，女人把绿裙提在身前；狗、木屐、橘子和黄铜吊灯各占一个位置。
-    caption_en: "Van Eyck, The Arnolfini Portrait, 1434, The National Gallery, London. The man raises his right hand, the woman gathers her green dress; dog, pattens, oranges and brass chandelier each hold a place."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: cle-2011-59-1435
-    kind: record
-    record: cle-2011-59-1435
-    caption_zh: 金卷轴大师《时祷书：圣雅各》，约 1440–1450，克利夫兰。蓝袍、红书、金色边框；圣雅各站在一小块草地上，身后是两座尖塔。
-    caption_en: "Master of the Gold Scrolls, Leaf from a Book of Hours: Saint James the Greater, c. 1440–1450, Cleveland. Blue cloak, red book, gold frame; James stands on a patch of grass, two spires behind him."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: convex-mirror-view
-    kind: diagram
-    src: /assets/diagrams/convex-mirror-view.svg
-    caption_zh: 示意图：凸面镜把一大片房间压进一块小圆镜；镜中同时出现夫妇的背面和门口的两个见证人，画外的观看者也被安置在同一个位置。
-    caption_en: "Diagram: a convex mirror compresses a wide slice of the room into a small disc; it shows the couple from behind and two witnesses at the door, placing the viewer outside the picture in the same doorway."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: weyden-descent-from-cross-1435
-    kind: record
-    record: weyden-descent-from-cross-1435
-    caption_zh: 魏登《下十字架》，约 1435，马德里·普拉多博物馆。基督的身体弯成弓，圣母向相反方向倒下，两条曲线几乎平行。
-    caption_en: "Rogier van der Weyden, The Descent from the Cross, c. 1435, Museo del Prado, Madrid. Christ's body curves like a bow; the Virgin swoons in the opposite direction, the two curves almost parallel."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: durer-melencolia-i-1514
-    kind: record
-    record: durer-melencolia-i-1514
-    caption_zh: 丢勒《忧郁 I》，1514，铜版画，克利夫兰。长翅膀的人物托腮坐着，狗睡在脚边；锯子、刨子、球体、多面体和沙漏围着她。
-    caption_en: "Dürer, Melencolia I, 1514, engraving, Cleveland. A winged figure sits with her chin on her hand, a dog asleep at her feet; saw, plane, sphere, polyhedron and hourglass surround her."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: cle-1958-117-1519
-    kind: record
-    record: cle-1958-117-1519
-    caption_zh: 丢勒《市集上的农民》，1512，铜版画，克利夫兰。两个人并排站着，男人手按腰带，女人挎着篮子；鸡蛋、陶罐和一只死鸟堆在脚边。
-    caption_en: "Dürer, The Peasants at Market, 1512, engraving, Cleveland. A man and a woman stand side by side; his hand rests on his belt, she carries a basket; eggs, a jug and a dead bird lie at their feet."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: cle-1960-30-1512
-    kind: record
-    record: cle-1960-30-1512
-    caption_zh: 汉斯·布尔克迈尔《白王：法国王与福伊尔艾森王之战》，约 1512–1516，木刻，克利夫兰。长矛排成一片斜线，前景的马匹倒在地上，帐篷和城池退到远处。
-    caption_en: "Hans Burgkmair, The White King: How the French King made war on the King of Feuereisen, c. 1512–1516, woodcut, Cleveland. Pikes form a field of diagonals; horses fall in the foreground, tents and a city recede behind."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: woodcut-vs-engraving
-    kind: diagram
-    src: /assets/diagrams/woodcut-vs-engraving.svg
-    caption_zh: 示意图：木刻靠留下的凸面吃墨，铜版靠刻出的凹槽藏墨；一个线条较粗、边缘硬，一个可以细到交叉排线。
-    caption_en: "Diagram: woodcut prints from the raised surface left standing; engraving prints from ink held in incised grooves. One gives thicker, harder lines; the other can cross-hatch almost hair-fine."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: bosch-garden-earthly-delights-1500
-    kind: record
-    record: bosch-garden-earthly-delights-1500
-    caption_zh: 博斯《人间乐园》，约 1490–1510，马德里·普拉多博物馆。左翼是伊甸园，中间是裸体、果实和巨鸟挤满的花园，右翼是暗色的地狱；合上时，外翼是一颗透明的球。
-    caption_en: "Bosch, The Garden of Earthly Delights, c. 1490–1510, Museo del Prado, Madrid. Paradise on the left wing, a garden packed with nudes, fruit and giant birds in the centre, a dark hell on the right; closed, the exterior shows the world inside a transparent sphere."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: durer-self-portrait-1500
-    kind: record
-    record: durer-self-portrait-1500
-    caption_zh: 丢勒《二十八岁自画像》，1500，慕尼黑·老绘画陈列馆。正面、对称、黑底；右手放在胸前，两侧写着年份、名字和拉丁文。
-    caption_en: "Dürer, Self-Portrait at the Age of 28, 1500, Alte Pinakothek, Munich. Frontal, symmetrical, against black; his right hand lies across his chest, with the date, his name and a Latin inscription on either side."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: terminus-the-device-of-erasmus-1527
-    kind: record
-    record: terminus-the-device-of-erasmus-1527
-    caption_zh: 小霍尔拜因《终点站，伊拉斯谟的装置》，约 1532，克利夫兰。一块 21.6 厘米见方的板上，老人的头被安在界石上；伊拉斯谟把“concedo nulli”（我不向任何人让步）当作自己的箴言。
-    caption_en: "Holbein the Younger, Terminus, the Device of Erasmus, c. 1532, Cleveland. On a panel 21.6 cm square, an old man's head sits on a boundary stone; Erasmus took the motto 'concedo nulli' (I concede to no one) as his own."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: portrait-of-maria-kitscher-frau-von-freyberg-1545
-    kind: record
-    record: portrait-of-maria-kitscher-frau-von-freyberg-1545
-    caption_zh: 汉斯·米尔利希《玛丽亚·基彻肖像》，1545，克利夫兰。黑裙、白帽、金链；左上角写着年份和年龄，双手在身前交叠，指上戴着戒指。
-    caption_en: "Hans Mielich, Portrait of Maria Kitscher, Frau von Freyberg, 1545, Cleveland. Black gown, white cap, gold chain; the date and her age are inscribed at upper left, and her hands cross in front of her, rings on the fingers."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: portrait-of-machtelt-suijs-1540
-    kind: record
-    record: portrait-of-machtelt-suijs-1540
-    caption_zh: 海姆斯克《马赫泰尔特·苏伊斯肖像》，约 1540–1545，克利夫兰。毛边袖口、珍珠项链和念珠垂在膝上；左后方是一面具和一抬纹章，右后方是一尊木雕裸女。
-    caption_en: "Maerten van Heemskerck, Portrait of Machtelt Suijs, c. 1540–1545, Cleveland. Fur-trimmed sleeves, a pearl necklace and a rosary fall across her lap; a mask and a coat of arms hang at the left, a carved nude stands at the right."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: hunting-near-hartenfels-castle-1540
-    kind: record
-    record: hunting-near-hartenfels-castle-1540
-    caption_zh: 克拉纳赫《哈尔滕费尔斯城堡附近的狩猎》，1540，克利夫兰。猎队横穿画面，长矛指向树林；城堡在远景的山坡上，天空低而灰。
-    caption_en: "Lucas Cranach the Elder, Hunting near Hartenfels Castle, 1540, Cleveland. The hunt sweeps across the picture, lances pointing into the trees; the castle sits on the distant slope under a low grey sky."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: landscape-with-saint-john-the-baptist-1535
-    kind: record
-    record: landscape-with-saint-john-the-baptist-1535
-    caption_zh: 赫里·梅特·德·布勒斯《风景与施洗约翰》，约 1540，克利夫兰。一座蓝绿色的港口城市铺到天边，船只、城墙和岩山挤在一起；前景的人群很小，约翰几乎被人群淹没。
-    caption_en: "Herri met de Bles, Landscape with Saint John the Baptist, c. 1540, Cleveland. A blue-green harbour city stretches to the horizon, ships, walls and cliffs packed together; the foreground crowd is small, and John almost disappears into it."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: bruegel-tower-of-babel-1563
-    kind: record
-    record: bruegel-tower-of-babel-1563
-    caption_zh: 勃鲁盖尔《巴别塔》，1563，维也纳·艺术史博物馆。塔身从灰石转到红砖，螺旋向上；左下角，宁录王带着随从骑马而来，工人还在搬石。
-    caption_en: "Bruegel, The Tower of Babel, 1563, Kunsthistorisches Museum, Vienna. The tower turns from grey stone to red brick as it spirals upward; at the lower left King Nimrod rides in with his retinue while workers still haul stone."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: bruegel-hunters-in-snow-1565
-    kind: record
-    record: bruegel-hunters-in-snow-1565
-    caption_zh: 勃鲁盖尔《雪中猎人》，1565，维也纳·艺术史博物馆。猎人背对观众下山，狗走在前面；左边有人在烧猪，下面冰面上的人在滑冰，山谷一直推到雪山。
-    caption_en: "Bruegel, Hunters in the Snow, 1565, Kunsthistorisches Museum, Vienna. The hunters descend with their backs to us, dogs ahead; a pig is singed at the left, skaters cross the frozen pond below, and the valley reaches the mountains."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
+- id: van-eyck-arnolfini-1434
+  kind: record
+  record: van-eyck-arnolfini-1434
+  caption_zh: 凡·艾克《阿尔诺芬尼夫妇像》，1434，伦敦国家美术馆。男人抬起右手，女人把绿裙提在身前；狗、木屐、橘子和黄铜吊灯各占一个位置。
+  caption_en: Van Eyck, The Arnolfini Portrait, 1434, The National Gallery, London. The man raises his right hand, the woman
+    gathers her green dress; dog, pattens, oranges and brass chandelier each hold a place.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: cle-2011-59-1435
+  kind: record
+  record: cle-2011-59-1435
+  caption_zh: 金卷轴大师《时祷书：圣雅各》，约 1440–1450，克利夫兰。蓝袍、红书、金色边框；圣雅各站在一小块草地上，身后是两座尖塔。
+  caption_en: 'Master of the Gold Scrolls, Leaf from a Book of Hours: Saint James the Greater, c. 1440–1450, Cleveland. Blue
+    cloak, red book, gold frame; James stands on a patch of grass, two spires behind him.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: convex-mirror-view
+  kind: diagram
+  src: /assets/diagrams/convex-mirror-view.svg
+  caption_zh: 示意图：凸面镜把一大片房间压进一块小圆镜；镜中同时出现夫妇的背面和门口的两个见证人，画外的观看者也被安置在同一个位置。
+  caption_en: 'Diagram: a convex mirror compresses a wide slice of the room into a small disc; it shows the couple from behind
+    and two witnesses at the door, placing the viewer outside the picture in the same doorway.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: weyden-descent-from-cross-1435
+  kind: record
+  record: weyden-descent-from-cross-1435
+  caption_zh: 魏登《下十字架》，约 1435，马德里·普拉多博物馆。基督的身体弯成弓，圣母向相反方向倒下，两条曲线几乎平行。
+  caption_en: Rogier van der Weyden, The Descent from the Cross, c. 1435, Museo del Prado, Madrid. Christ's body curves like
+    a bow; the Virgin swoons in the opposite direction, the two curves almost parallel.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: durer-melencolia-i-1514
+  kind: record
+  record: durer-melencolia-i-1514
+  caption_zh: 丢勒《忧郁 I》，1514，铜版画，克利夫兰。长翅膀的人物托腮坐着，狗睡在脚边；锯子、刨子、球体、多面体和沙漏围着她。
+  caption_en: Dürer, Melencolia I, 1514, engraving, Cleveland. A winged figure sits with her chin on her hand, a dog asleep
+    at her feet; saw, plane, sphere, polyhedron and hourglass surround her.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: cle-1958-117-1519
+  kind: record
+  record: cle-1958-117-1519
+  caption_zh: 丢勒《市集上的农民》，1512，铜版画，克利夫兰。两个人并排站着，男人手按腰带，女人挎着篮子；鸡蛋、陶罐和一只死鸟堆在脚边。
+  caption_en: Dürer, The Peasants at Market, 1512, engraving, Cleveland. A man and a woman stand side by side; his hand rests
+    on his belt, she carries a basket; eggs, a jug and a dead bird lie at their feet.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: cle-1960-30-1512
+  kind: record
+  record: cle-1960-30-1512
+  caption_zh: 汉斯·布尔克迈尔《白王：法国王与福伊尔艾森王之战》，约 1512–1516，木刻，克利夫兰。长矛排成一片斜线，前景的马匹倒在地上，帐篷和城池退到远处。
+  caption_en: 'Hans Burgkmair, The White King: How the French King made war on the King of Feuereisen, c. 1512–1516, woodcut,
+    Cleveland. Pikes form a field of diagonals; horses fall in the foreground, tents and a city recede behind.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: woodcut-vs-engraving
+  kind: diagram
+  src: /assets/diagrams/woodcut-vs-engraving.svg
+  caption_zh: 示意图：木刻靠留下的凸面吃墨，铜版靠刻出的凹槽藏墨；一个线条较粗、边缘硬，一个可以细到交叉排线。
+  caption_en: 'Diagram: woodcut prints from the raised surface left standing; engraving prints from ink held in incised grooves.
+    One gives thicker, harder lines; the other can cross-hatch almost hair-fine.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: bosch-garden-earthly-delights-1500
+  kind: record
+  record: bosch-garden-earthly-delights-1500
+  caption_zh: 博斯《人间乐园》，约 1490–1510，马德里·普拉多博物馆。左翼是伊甸园，中间是裸体、果实和巨鸟挤满的花园，右翼是暗色的地狱；合上时，外翼是一颗透明的球。
+  caption_en: Bosch, The Garden of Earthly Delights, c. 1490–1510, Museo del Prado, Madrid. Paradise on the left wing, a garden
+    packed with nudes, fruit and giant birds in the centre, a dark hell on the right; closed, the exterior shows the world
+    inside a transparent sphere.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: durer-self-portrait-1500
+  kind: record
+  record: durer-self-portrait-1500
+  caption_zh: 丢勒《二十八岁自画像》，1500，慕尼黑·老绘画陈列馆。正面、对称、黑底；右手放在胸前，两侧写着年份、名字和拉丁文。
+  caption_en: Dürer, Self-Portrait at the Age of 28, 1500, Alte Pinakothek, Munich. Frontal, symmetrical, against black; his
+    right hand lies across his chest, with the date, his name and a Latin inscription on either side.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: terminus-the-device-of-erasmus-1527
+  kind: record
+  record: terminus-the-device-of-erasmus-1527
+  caption_zh: 小霍尔拜因《终点站，伊拉斯谟的装置》，约 1532，克利夫兰。一块 21.6 厘米见方的板上，老人的头被安在界石上；伊拉斯谟把“concedo nulli”（我不向任何人让步）当作自己的箴言。
+  caption_en: Holbein the Younger, Terminus, the Device of Erasmus, c. 1532, Cleveland. On a panel 21.6 cm square, an old
+    man's head sits on a boundary stone; Erasmus took the motto 'concedo nulli' (I concede to no one) as his own.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: portrait-of-maria-kitscher-frau-von-freyberg-1545
+  kind: record
+  record: portrait-of-maria-kitscher-frau-von-freyberg-1545
+  caption_zh: 汉斯·米尔利希《玛丽亚·基彻肖像》，1545，克利夫兰。黑裙、白帽、金链；左上角写着年份和年龄，双手在身前交叠，指上戴着戒指。
+  caption_en: Hans Mielich, Portrait of Maria Kitscher, Frau von Freyberg, 1545, Cleveland. Black gown, white cap, gold chain;
+    the date and her age are inscribed at upper left, and her hands cross in front of her, rings on the fingers.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: portrait-of-machtelt-suijs-1540
+  kind: record
+  record: portrait-of-machtelt-suijs-1540
+  caption_zh: 海姆斯克《马赫泰尔特·苏伊斯肖像》，约 1540–1545，克利夫兰。毛边袖口、珍珠项链和念珠垂在膝上；左后方是一面具和一抬纹章，右后方是一尊木雕裸女。
+  caption_en: Maerten van Heemskerck, Portrait of Machtelt Suijs, c. 1540–1545, Cleveland. Fur-trimmed sleeves, a pearl necklace
+    and a rosary fall across her lap; a mask and a coat of arms hang at the left, a carved nude stands at the right.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: hunting-near-hartenfels-castle-1540
+  kind: record
+  record: hunting-near-hartenfels-castle-1540
+  caption_zh: 克拉纳赫《哈尔滕费尔斯城堡附近的狩猎》，1540，克利夫兰。猎队横穿画面，长矛指向树林；城堡在远景的山坡上，天空低而灰。
+  caption_en: Lucas Cranach the Elder, Hunting near Hartenfels Castle, 1540, Cleveland. The hunt sweeps across the picture,
+    lances pointing into the trees; the castle sits on the distant slope under a low grey sky.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: landscape-with-saint-john-the-baptist-1535
+  kind: record
+  record: landscape-with-saint-john-the-baptist-1535
+  caption_zh: 赫里·梅特·德·布勒斯《风景与施洗约翰》，约 1540，克利夫兰。一座蓝绿色的港口城市铺到天边，船只、城墙和岩山挤在一起；前景的人群很小，约翰几乎被人群淹没。
+  caption_en: Herri met de Bles, Landscape with Saint John the Baptist, c. 1540, Cleveland. A blue-green harbour city stretches
+    to the horizon, ships, walls and cliffs packed together; the foreground crowd is small, and John almost disappears into
+    it.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: bruegel-tower-of-babel-1563
+  kind: record
+  record: bruegel-tower-of-babel-1563
+  caption_zh: 勃鲁盖尔《巴别塔》，1563，维也纳·艺术史博物馆。塔身从灰石转到红砖，螺旋向上；左下角，宁录王带着随从骑马而来，工人还在搬石。
+  caption_en: Bruegel, The Tower of Babel, 1563, Kunsthistorisches Museum, Vienna. The tower turns from grey stone to red
+    brick as it spirals upward; at the lower left King Nimrod rides in with his retinue while workers still haul stone.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: bruegel-hunters-in-snow-1565
+  kind: record
+  record: bruegel-hunters-in-snow-1565
+  caption_zh: 勃鲁盖尔《雪中猎人》，1565，维也纳·艺术史博物馆。猎人背对观众下山，狗走在前面；左边有人在烧猪，下面冰面上的人在滑冰，山谷一直推到雪山。
+  caption_en: Bruegel, Hunters in the Snow, 1565, Kunsthistorisches Museum, Vienna. The hunters descend with their backs to
+    us, dogs ahead; a pig is singed at the left, skaters cross the frozen pond below, and the valley reaches the mountains.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
 key_facts:
-  - zh: 凡·艾克把透明油层一层层叠起来，让毛皮、黄铜、玻璃和皮肤有不同的反光；细节在这里是证据，不是装饰。
-    en: "Van Eyck stacked transparent oil layers until fur, brass, glass and skin reflected differently. Detail here is evidence, not decoration."
-  - zh: 北方画家把神圣故事放进可触的物体和面孔里；象征不离开日常，日常也不离开象征。
-    en: "Northern painters put sacred stories among touchable objects and faces; symbol does not leave the everyday, and the everyday does not leave symbol."
-  - zh: 版画让图像可以复制、携带和收藏；丢勒把签名、日期和自我意识一起印在纸上。
-    en: "Prints made images reproducible, portable and collectable; Dürer printed his signature, his date and his self-awareness with them."
-  - zh: 勃鲁盖尔把人物缩小，让季节、劳动和远景成为主角；历史画不再只画国王的事。
-    en: "Bruegel shrank the figures and let season, labour and distance take the lead; history painting no longer belonged only to kings."
+- zh: 凡·艾克把透明油层一层层叠起来，让毛皮、黄铜、玻璃和皮肤有不同的反光；细节在这里是证据，不是装饰。
+  en: Van Eyck stacked transparent oil layers until fur, brass, glass and skin reflected differently. Detail here is evidence,
+    not decoration.
+- zh: 北方画家把神圣故事放进可触的物体和面孔里；象征不离开日常，日常也不离开象征。
+  en: Northern painters put sacred stories among touchable objects and faces; symbol does not leave the everyday, and the
+    everyday does not leave symbol.
+- zh: 版画让图像可以复制、携带和收藏；丢勒把签名、日期和自我意识一起印在纸上。
+  en: Prints made images reproducible, portable and collectable; Dürer printed his signature, his date and his self-awareness
+    with them.
+- zh: 勃鲁盖尔把人物缩小，让季节、劳动和远景成为主角；历史画不再只画国王的事。
+  en: Bruegel shrank the figures and let season, labour and distance take the lead; history painting no longer belonged only
+    to kings.
 sources:
-  - title: "The National Gallery · Jan van Eyck, The Arnolfini Portrait"
-    url: https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait
-  - title: "Kunsthistorisches Museum · Pieter Bruegel the Elder, Hunters in the Snow (Winter)"
-    url: https://www.khm.at/en/objectdb/detail/327/
-  - title: "Cleveland Museum of Art · Albrecht Dürer, Melencolia I"
-    url: https://clevelandart.org/art/1926.211
-  - title: "Cleveland Museum of Art · Hans Holbein the Younger, Terminus, the Device of Erasmus"
-    url: https://clevelandart.org/art/1971.166
-  - title: "Cleveland Museum of Art · Lucas Cranach the Elder, Hunting near Hartenfels Castle"
-    url: https://clevelandart.org/art/1958.425
-  - title: "Cleveland Museum of Art · Master of the Gold Scrolls, Leaf from a Book of Hours"
-    url: https://clevelandart.org/art/2011.59
-  - title: "The Metropolitan Museum of Art · The Printed Image in the West: History and Techniques"
-    url: https://www.metmuseum.org/toah/hd/prnt/hd_prnt.htm
-  - title: "Cleveland Museum of Art · Maerten van Heemskerck, Portrait of Machtelt Suijs"
-    url: https://clevelandart.org/art/1987.136
+- title: The National Gallery · Jan van Eyck, The Arnolfini Portrait
+  url: https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait
+- title: Kunsthistorisches Museum · Pieter Bruegel the Elder, Hunters in the Snow (Winter)
+  url: https://www.khm.at/en/objectdb/detail/327/
+- title: Cleveland Museum of Art · Albrecht Dürer, Melencolia I
+  url: https://clevelandart.org/art/1926.211
+- title: Cleveland Museum of Art · Hans Holbein the Younger, Terminus, the Device of Erasmus
+  url: https://clevelandart.org/art/1971.166
+- title: Cleveland Museum of Art · Lucas Cranach the Elder, Hunting near Hartenfels Castle
+  url: https://clevelandart.org/art/1958.425
+- title: Cleveland Museum of Art · Master of the Gold Scrolls, Leaf from a Book of Hours
+  url: https://clevelandart.org/art/2011.59
+- title: 'The Metropolitan Museum of Art · The Printed Image in the West: History and Techniques'
+  url: https://www.metmuseum.org/toah/hd/prnt/hd_prnt.htm
+- title: Cleveland Museum of Art · Maerten van Heemskerck, Portrait of Machtelt Suijs
+  url: https://clevelandart.org/art/1987.136
 related:
-  - type: movements
-    id: northern-renaissance
-    title: 北方文艺复兴
-  - type: artists
-    id: van-eyck
-    title: 扬·凡·艾克
-  - type: artists
-    id: van-der-weyden
-    title: 罗希尔·范·德·魏登
-  - type: artists
-    id: durer
-    title: 丢勒
-  - type: artists
-    id: cranach
-    title: 老卢卡斯·克拉纳赫
-  - type: artists
-    id: bruegel
-    title: 老彼得·勃鲁盖尔
-  - type: periods
-    id: 1300-1500
-    title: 1300–1500
-  - type: periods
-    id: 1500-1600
-    title: 1500–1600
+- type: movements
+  id: northern-renaissance
+  title: 北方文艺复兴
+- type: artists
+  id: van-eyck
+  title: 扬·凡·艾克
+- type: artists
+  id: van-der-weyden
+  title: 罗希尔·范·德·魏登
+- type: artists
+  id: durer
+  title: 丢勒
+- type: artists
+  id: cranach
+  title: 老卢卡斯·克拉纳赫
+- type: artists
+  id: bruegel
+  title: 老彼得·勃鲁盖尔
+- type: periods
+  id: 1300-1500
+  title: 1300–1500
+- type: periods
+  id: 1500-1600
+  title: 1500–1600
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

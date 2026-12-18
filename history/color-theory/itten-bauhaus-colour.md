@@ -45,7 +45,10 @@ sources:
   title_en: Johannes Itten, The Art of Colour, trans. Ernst van Hagen, 1973
 - title_zh: Rainer K. Wick, Teaching at the Bauhaus, 2000
   title_en: Rainer K. Wick, Teaching at the Bauhaus, 2000
+today_ref: hue
 ---
+
+
 
 ## 中文
 

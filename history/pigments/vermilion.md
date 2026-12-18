@@ -46,7 +46,10 @@ sources:
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
 - title_zh: 王定理《中国画颜料》，中国美术学院出版社
   title_en: Wang Dingli, Zhongguo hua yanliao, China Academy of Art Press
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

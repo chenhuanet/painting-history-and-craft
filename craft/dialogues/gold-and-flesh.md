@@ -4,7 +4,14 @@ collection: dialogues
 source_module: paint-history/dialogues.py
 title_zh: 金箔与肉体：克里姆特与马奈
 title_en: 'Gold and Flesh: Klimt and Manet'
+sources:
+- title: The National Gallery, London, artist and technique guides
+- title: The Oxford Companion to Western Art, 2001
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 ### 1. klimt-the-kiss-1908 / manet-olympia-1863

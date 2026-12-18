@@ -34,7 +34,10 @@ sources:
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
 - title_zh: Anthea Callen, The Art of Impressionism, 2000
   title_en: Anthea Callen, The Art of Impressionism, 2000
+today_ref: easel
 ---
+
+
 
 ## 中文
 

@@ -36,7 +36,10 @@ sources:
   title_en: 'Getty Conservation Institute, acrylic emulsion paints: conservation issues'
 - title_zh: 'Tate, Modern materials: acrylic grounds and primings'
   title_en: 'Tate, modern materials: acrylic grounds and primings'
+today_ref: acrylic
 ---
+
+
 
 ## 中文
 

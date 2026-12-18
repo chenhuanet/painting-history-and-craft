@@ -12,7 +12,12 @@ works:
 - goya-saturn-1820
 title_zh: 弗朗西斯科·戈雅
 title_en: Francisco Goya
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

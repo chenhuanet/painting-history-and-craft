@@ -16,7 +16,11 @@ artists:
 hero: caravaggio-calling-of-matthew-1600
 title_zh: 明暗对照
 title_en: Chiaroscuro
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **摘要**

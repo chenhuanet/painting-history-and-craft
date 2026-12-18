@@ -6,105 +6,120 @@ site: paint
 tier: B
 title_zh: 透纳
 title_en: J. M. W. Turner
-dek_zh: >-
-  透纳一辈子在画天气：雾、雨、蒸汽、雪、火。他把风景画成事件，让光成为主角，人退到边上，甚至退到看不见。
-dek_en: >-
-  Turner spent a lifetime painting weather: fog, rain, steam, snow, fire. He turned landscape into event, made light the protagonist, and pushed people to the edge, sometimes out of sight.
+dek_zh: 透纳一辈子在画天气：雾、雨、蒸汽、雪、火。他把风景画成事件，让光成为主角，人退到边上，甚至退到看不见。
+dek_en: 'Turner spent a lifetime painting weather: fog, rain, steam, snow, fire. He turned landscape into event, made light
+  the protagonist, and pushed people to the edge, sometimes out of sight.'
 years_zh: 1775–1851
 years_en: 1775–1851
 difficulty: 入门
 hero: turner-fighting-temeraire-1839
 hero_caption_zh: 透纳《被拖去解体的无畏号》，1839，布面油画，91 × 122 厘米，伦敦·国家美术馆。老战舰被一艘小汽船拖向拆船厂，帆收着，桅杆空着；右边水面被落日烧成橙黄，左边是冷蓝的暮色。
-hero_caption_en: "Turner, The Fighting Temeraire, 1839, oil on canvas, 91 × 122 cm, The National Gallery, London. An old warship is towed to the breaker's yard by a small steamboat, sails furled, masts bare; sunset burns the water orange at the right, cold blue dusk at the left."
+hero_caption_en: Turner, The Fighting Temeraire, 1839, oil on canvas, 91 × 122 cm, The National Gallery, London. An old warship
+  is towed to the breaker's yard by a small steamboat, sails furled, masts bare; sunset burns the water orange at the right,
+  cold blue dusk at the left.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/turner.json
 figures:
-  - id: turner-fighting-temeraire-1839
-    kind: record
-    record: turner-fighting-temeraire-1839
-    caption_zh: 透纳《被拖去解体的无畏号》，1839，布面油画，91 × 122 厘米，国家美术馆。战舰的桅杆像枯树，汽船的烟像一条黑线；两个时代在同一片水上擦肩而过。
-    caption_en: "Turner, The Fighting Temeraire, 1839, oil on canvas, 91 × 122 cm, The National Gallery. The warship's masts read as dead trees and the steamboat's smoke as a black line; two eras pass each other on the same water."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: turner-burning-houses-1835
-    kind: record
-    record: turner-burning-houses-1835
-    caption_zh: 透纳《上下议院大火》，1835，布面油画，92 × 123.2 厘米，克利夫兰艺术博物馆。火光把泰晤士河照成一片橙黄，人群在岸边看；烟和云混在一起，分不清哪里是火，哪里是天。
-    caption_en: "Turner, The Burning of the Houses of Lords and Commons, 1835, oil on canvas, 92 × 123.2 cm, Cleveland Museum of Art. Fire turns the Thames orange, crowds watch from the bank, smoke and cloud merge until fire and sky cannot be told apart."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: turner-slave-ship-1840
-    kind: record
-    record: turner-slave-ship-1840
-    caption_zh: 透纳《奴隶船》，1840，布面油画，90.8 × 122.6 厘米，波士顿美术馆。落日把海面烧成橙红，船在左边，桅杆歪斜；前景的海水里露出锁链和一条腿，海鸟在低处盘旋。
-    caption_en: "Turner, Slave Ship, 1840, oil on canvas, 90.8 × 122.6 cm, Museum of Fine Arts, Boston. Sunset burns the sea orange-red, the ship lists at the left, a shackled leg shows in the foreground water, seabirds circle low."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: turner-rain-steam-speed-1844
-    kind: record
-    record: turner-rain-steam-speed-1844
-    caption_zh: 透纳《雨、蒸汽和速度——大西部铁路》，1844，布面油画，91 × 121.8 厘米，国家美术馆。机车从雨雾里正面冲来，烟和蒸汽混成一片黄灰；左边河面上有一条小船，桥的影子几乎看不见。
-    caption_en: "Turner, Rain, Steam, and Speed — The Great Western Railway, 1844, oil on canvas, 91 × 121.8 cm, The National Gallery. A locomotive drives straight out of the rain and mist, smoke and steam merging into yellow-grey; a small boat sits on the river at the left, the bridge almost invisible."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: turner-snow-storm-1842
-    kind: record
-    record: turner-snow-storm-1842
-    caption_zh: 透纳《暴风雪——港口外的汽船》，1842，布面油画，91.4 × 121.9 厘米，泰特美术馆。画面被雪、浪和蒸汽搅成漩涡，船身只剩一个模糊的黑影；桅杆倾斜，几乎要被卷进中心。
-    caption_en: "Turner, Snow Storm — Steam-Boat off a Harbour's Mouth, 1842, oil on canvas, 91.4 × 121.9 cm, Tate Britain. Snow, wave and steam churn into a vortex, the boat reduced to a blurred dark shape; the mast tilts and is almost pulled into the centre."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
+- id: turner-fighting-temeraire-1839
+  kind: record
+  record: turner-fighting-temeraire-1839
+  caption_zh: 透纳《被拖去解体的无畏号》，1839，布面油画，91 × 122 厘米，国家美术馆。战舰的桅杆像枯树，汽船的烟像一条黑线；两个时代在同一片水上擦肩而过。
+  caption_en: Turner, The Fighting Temeraire, 1839, oil on canvas, 91 × 122 cm, The National Gallery. The warship's masts
+    read as dead trees and the steamboat's smoke as a black line; two eras pass each other on the same water.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: turner-burning-houses-1835
+  kind: record
+  record: turner-burning-houses-1835
+  caption_zh: 透纳《上下议院大火》，1835，布面油画，92 × 123.2 厘米，克利夫兰艺术博物馆。火光把泰晤士河照成一片橙黄，人群在岸边看；烟和云混在一起，分不清哪里是火，哪里是天。
+  caption_en: Turner, The Burning of the Houses of Lords and Commons, 1835, oil on canvas, 92 × 123.2 cm, Cleveland Museum
+    of Art. Fire turns the Thames orange, crowds watch from the bank, smoke and cloud merge until fire and sky cannot be told
+    apart.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: turner-slave-ship-1840
+  kind: record
+  record: turner-slave-ship-1840
+  caption_zh: 透纳《奴隶船》，1840，布面油画，90.8 × 122.6 厘米，波士顿美术馆。落日把海面烧成橙红，船在左边，桅杆歪斜；前景的海水里露出锁链和一条腿，海鸟在低处盘旋。
+  caption_en: Turner, Slave Ship, 1840, oil on canvas, 90.8 × 122.6 cm, Museum of Fine Arts, Boston. Sunset burns the sea
+    orange-red, the ship lists at the left, a shackled leg shows in the foreground water, seabirds circle low.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: turner-rain-steam-speed-1844
+  kind: record
+  record: turner-rain-steam-speed-1844
+  caption_zh: 透纳《雨、蒸汽和速度——大西部铁路》，1844，布面油画，91 × 121.8 厘米，国家美术馆。机车从雨雾里正面冲来，烟和蒸汽混成一片黄灰；左边河面上有一条小船，桥的影子几乎看不见。
+  caption_en: Turner, Rain, Steam, and Speed — The Great Western Railway, 1844, oil on canvas, 91 × 121.8 cm, The National
+    Gallery. A locomotive drives straight out of the rain and mist, smoke and steam merging into yellow-grey; a small boat
+    sits on the river at the left, the bridge almost invisible.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: turner-snow-storm-1842
+  kind: record
+  record: turner-snow-storm-1842
+  caption_zh: 透纳《暴风雪——港口外的汽船》，1842，布面油画，91.4 × 121.9 厘米，泰特美术馆。画面被雪、浪和蒸汽搅成漩涡，船身只剩一个模糊的黑影；桅杆倾斜，几乎要被卷进中心。
+  caption_en: Turner, Snow Storm — Steam-Boat off a Harbour's Mouth, 1842, oil on canvas, 91.4 × 121.9 cm, Tate Britain. Snow,
+    wave and steam churn into a vortex, the boat reduced to a blurred dark shape; the mast tilts and is almost pulled into
+    the centre.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
 key_facts:
-  - zh: 透纳 1775 年生于伦敦，父亲是理发师；他十几岁进皇家艺术学院，1790 年第一次展出。
-    en: "Born in London in 1775 to a barber, Turner entered the Royal Academy schools as a teenager and first exhibited in 1790."
-  - zh: 他靠地形水彩和版画起家，1796 年展出第一张油画《海上渔夫》，后来成为学院院士。
-    en: "He began with topographical watercolours and prints, showed his first oil, Fishermen at Sea, in 1796, and later became a Royal Academician."
-  - zh: 他一生旅行：英格兰、威尔士、苏格兰、阿尔卑斯、意大利；晚年在威尼斯和瑞士画了大量水彩。
-    en: "He travelled constantly — England, Wales, Scotland, the Alps, Italy — and made quantities of watercolours in Venice and Switzerland late in life."
-  - zh: 1851 年去世时留下约三百幅油画和近两万张素描与水彩，大部分捐给国家。
-    en: "When he died in 1851 he left roughly three hundred paintings and nearly twenty thousand drawings and watercolours, most bequeathed to the nation."
-  - zh: 他要求把两张画与克劳德的画并排挂在国家美术馆，证明自己能画光；这两张画至今仍在。
-    en: "He asked that two of his paintings hang beside a Claude in the National Gallery to prove he could paint light; they still do."
+- zh: 透纳 1775 年生于伦敦，父亲是理发师；他十几岁进皇家艺术学院，1790 年第一次展出。
+  en: Born in London in 1775 to a barber, Turner entered the Royal Academy schools as a teenager and first exhibited in 1790.
+- zh: 他靠地形水彩和版画起家，1796 年展出第一张油画《海上渔夫》，后来成为学院院士。
+  en: He began with topographical watercolours and prints, showed his first oil, Fishermen at Sea, in 1796, and later became
+    a Royal Academician.
+- zh: 他一生旅行：英格兰、威尔士、苏格兰、阿尔卑斯、意大利；晚年在威尼斯和瑞士画了大量水彩。
+  en: He travelled constantly — England, Wales, Scotland, the Alps, Italy — and made quantities of watercolours in Venice
+    and Switzerland late in life.
+- zh: 1851 年去世时留下约三百幅油画和近两万张素描与水彩，大部分捐给国家。
+  en: When he died in 1851 he left roughly three hundred paintings and nearly twenty thousand drawings and watercolours, most
+    bequeathed to the nation.
+- zh: 他要求把两张画与克劳德的画并排挂在国家美术馆，证明自己能画光；这两张画至今仍在。
+  en: He asked that two of his paintings hang beside a Claude in the National Gallery to prove he could paint light; they
+    still do.
 sources:
-  - title: "The National Gallery · Turner, The Fighting Temeraire"
-    url: https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire
-  - title: "The National Gallery · Turner, Rain, Steam, and Speed"
-    url: https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-rain-steam-and-speed-the-great-western-railway
-  - title: "Museum of Fine Arts, Boston · Turner, Slave Ship"
-    url: https://collections.mfa.org/objects/31102
-  - title: "Tate · Turner, Snow Storm"
-    url: https://www.tate.org.uk/art/artworks/turner-snow-storm-steamboat-off-a-harbours-mouth-making-signals-in-shallow-water-and-going-by-the-lead-n00530
-  - title: "The Cleveland Museum of Art · Turner, The Burning of the Houses of Lords and Commons"
-    url: https://clevelandart.org/art/1942.647
+- title: The National Gallery · Turner, The Fighting Temeraire
+  url: https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire
+- title: The National Gallery · Turner, Rain, Steam, and Speed
+  url: https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-rain-steam-and-speed-the-great-western-railway
+- title: Museum of Fine Arts, Boston · Turner, Slave Ship
+  url: https://collections.mfa.org/objects/31102
+- title: Tate · Turner, Snow Storm
+  url: https://www.tate.org.uk/art/artworks/turner-snow-storm-steamboat-off-a-harbours-mouth-making-signals-in-shallow-water-and-going-by-the-lead-n00530
+- title: The Cleveland Museum of Art · Turner, The Burning of the Houses of Lords and Commons
+  url: https://clevelandart.org/art/1942.647
 related:
-  - type: movements
-    id: romanticism
-    title: 浪漫主义
-  - type: movements
-    id: impressionism
-    title: 印象主义
-  - type: movements
-    id: realism
-    title: 现实主义
-  - type: artists
-    id: aivazovsky
-    title: 艾瓦佐夫斯基
-  - type: artists
-    id: whistler
-    title: 惠斯勒
-  - type: artists
-    id: monet
-    title: 莫奈
-  - type: periods
-    id: 1800-1880
-    title: 1800–1880
-  - type: chapters
-    id: 06-reason-and-storm
-    title: 理性与风暴：从新古典主义到浪漫主义
+- type: movements
+  id: romanticism
+  title: 浪漫主义
+- type: movements
+  id: impressionism
+  title: 印象主义
+- type: movements
+  id: realism
+  title: 现实主义
+- type: artists
+  id: aivazovsky
+  title: 艾瓦佐夫斯基
+- type: artists
+  id: whistler
+  title: 惠斯勒
+- type: artists
+  id: monet
+  title: 莫奈
+- type: periods
+  id: 1800-1880
+  title: 1800–1880
+- type: chapters
+  id: 06-reason-and-storm
+  title: 理性与风暴：从新古典主义到浪漫主义
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

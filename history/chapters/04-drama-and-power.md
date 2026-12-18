@@ -5,201 +5,228 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 戏剧与权力：巴洛克
-title_en: "Drama and Power: The Baroque"
-dek_zh: >-
-  巴洛克把画变成舞台：一束光从黑暗里切下来，人物停在动作的最高点，观众被安排在舞台正前方。但最好的巴洛克画家，也都在拆自己的台。
-dek_en: >-
-  The Baroque turned the picture into a stage: a shaft of light cuts through darkness, figures stop at the peak of an action, and the viewer is seated at the front. But the best Baroque painters also dismantle their own stage.
+title_en: 'Drama and Power: The Baroque'
+dek_zh: 巴洛克把画变成舞台：一束光从黑暗里切下来，人物停在动作的最高点，观众被安排在舞台正前方。但最好的巴洛克画家，也都在拆自己的台。
+dek_en: 'The Baroque turned the picture into a stage: a shaft of light cuts through darkness, figures stop at the peak of
+  an action, and the viewer is seated at the front. But the best Baroque painters also dismantle their own stage.'
 years_zh: 1599–1669
 years_en: 1599–1669
 difficulty: 入门
 hero: caravaggio-calling-of-matthew-1600
 hero_caption_zh: 卡拉瓦乔《圣马太蒙召》，1599–1600，布面油画，322 × 340 厘米，罗马·圣路易吉·德·弗朗切西教堂·康塔雷利礼拜堂。
-hero_caption_en: "Caravaggio, The Calling of Saint Matthew, 1599–1600, oil on canvas, 322 × 340 cm, Contarelli Chapel, San Luigi dei Francesi, Rome."
+hero_caption_en: Caravaggio, The Calling of Saint Matthew, 1599–1600, oil on canvas, 322 × 340 cm, Contarelli Chapel, San
+  Luigi dei Francesi, Rome.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/04-drama-and-power.json
 figures:
-  - id: caravaggio-calling-of-matthew-1600
-    kind: record
-    record: caravaggio-calling-of-matthew-1600
-    caption_zh: 卡拉瓦乔《圣马太蒙召》，1599–1600，罗马·圣路易吉·德·弗朗切西教堂。基督从右边暗处伸出手，一束斜光落在税吏的桌上；马太指着自己，也可能指着桌尾的年轻人。
-    caption_en: "Caravaggio, The Calling of Saint Matthew, 1599–1600, San Luigi dei Francesi, Rome. Christ reaches out from the dark at the right; a shaft of light falls on the tax collector's table; Matthew points at himself, or perhaps at the young man at the end of the table."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: caravaggio-judith-1599
-    kind: record
-    record: caravaggio-judith-1599
-    caption_zh: 卡拉瓦乔《朱迪斯斩首荷罗孚尼》，约 1599，罗马·巴贝里尼宫。朱迪斯一只手抓住头发，一只手握剑；老侍女阿布拉站在她身后，白床单上溅了血。
-    caption_en: "Caravaggio, Judith Beheading Holofernes, c. 1599, Palazzo Barberini, Rome. Judith grips the hair with one hand and the sword with the other; the old maid Abra stands behind her, and blood stains the white sheet."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: tenebrism
-    kind: diagram
-    src: /assets/diagrams/tenebrism.svg
-    caption_zh: 示意图：均匀光与定向光的差别；巴洛克让光有方向，暗部不再是透明的，而是吞掉空间。
-    caption_en: "Diagram: even light versus directional light; the Baroque gives light a direction, and shadow stops being transparent and begins to swallow space."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: artemisia-judith-1620
-    kind: record
-    record: artemisia-judith-1620
-    caption_zh: 阿尔泰米西娅·真蒂莱斯基《朱迪斯斩首荷罗孚尼》，约 1620，佛罗伦萨·乌菲齐美术馆。两个女人一起按住荷罗孚尼：朱迪斯双手压剑，阿布拉从上方按住他的手臂，血喷到床单上。
-    caption_en: "Artemisia Gentileschi, Judith Beheading Holofernes, c. 1620, Uffizi, Florence. Two women hold Holofernes down: Judith presses the sword with both hands, Abra pins his arm from above, and blood sprays across the sheet."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: the-crucifixion-of-saint-andrew-1606
-    kind: record
-    record: the-crucifixion-of-saint-andrew-1606
-    caption_zh: 卡拉瓦乔《圣安德烈殉道》，1606–1607，克利夫兰。安德烈被绳绑在 X 形十字架上，行刑者穿着白衬衫、黄裤子，正用力拉紧绳索；左下角的老妇人抬头看着。
-    caption_en: "Caravaggio, The Crucifixion of Saint Andrew, 1606–1607, Cleveland. Andrew is tied, not nailed, to an X-shaped cross; the executioner in a white shirt and yellow trousers strains at the ropes, while an old woman looks up from the lower left."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: rubens-descent-from-cross-1614
-    kind: record
-    record: rubens-descent-from-cross-1614
-    caption_zh: 鲁本斯《下十字架》（三联画中幅），1612–1614，安特卫普圣母大教堂。基督的身体斜着落下，白布是画面最亮的一块；约翰的红袍、圣母的蓝袍、抹大拉跪在下面。
-    caption_en: "Rubens, The Descent from the Cross (central panel), 1612–1614, Cathedral of Our Lady, Antwerp. Christ's body descends on the diagonal, the white sheet the brightest shape; John in red, the Virgin in blue, Magdalene kneeling below."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: portrait-of-isabella-brant-1620
-    kind: record
-    record: portrait-of-isabella-brant-1620
-    caption_zh: 鲁本斯《伊莎贝拉·勃兰特肖像》，约 1620–1625，克利夫兰。黑色衣裙、透明白领、金链和珍珠耳环；她的手放在胸前，眼睛看着我们。
-    caption_en: "Rubens, Portrait of Isabella Brant, c. 1620–1625, Cleveland. Black dress, sheer white collar, gold chain and pearl earring; her hand rests at her chest, her eyes on us."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: a-genoese-lady-with-her-child-1623
-    kind: record
-    record: a-genoese-lady-with-her-child-1623
-    caption_zh: 凡·代克《热那亚贵妇与孩子》，约 1623–1625，克利夫兰。红色天鹅绒长裙占了大半画面，白轮状领托住脸；孩子穿蓝金衣服，仰头看她。
-    caption_en: "Van Dyck, A Genoese Lady with Her Child, c. 1623–1625, Cleveland. A red velvet gown fills most of the canvas, a white ruff framing her face; the child in blue and gold looks up at her."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: velazquez-las-meninas-1656
-    kind: record
-    record: velazquez-las-meninas-1656
-    caption_zh: 委拉斯开兹《宫娥》，1656，马德里·普拉多博物馆。小公主玛格丽特站在中间，女仆、侏儒、狗和画家各就各位；后墙的镜子映出国王和王后，门口站着何塞·涅托。
-    caption_en: "Velázquez, Las Meninas, 1656, Museo del Prado, Madrid. The infanta Margarita stands at the centre, surrounded by maids, dwarfs, a dog and the painter; the mirror on the back wall reflects the king and queen, and José Nieto stands in the doorway."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: velazquez-jester-calabazas-1632
-    kind: record
-    record: velazquez-jester-calabazas-1632
-    caption_zh: 委拉斯开兹《小丑卡拉巴萨斯肖像》，1632，克利夫兰。他穿黑衣、白领，右手捏着一个小物件，左手拄着一根杖；旁边是一张红皮折叠凳，影子落在灰墙上。
-    caption_en: "Velázquez, Portrait of the Jester Calabazas, 1632, Cleveland. He wears black with a white collar, a small object in his right hand and a staff in his left; a red leather folding stool stands beside him, and his shadow falls on the grey wall."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: rembrandt-night-watch-1642
-    kind: record
-    record: rembrandt-night-watch-1642
-    caption_zh: 伦勃朗《夜巡》，1642，阿姆斯特丹·国立博物馆。队长范·巴宁克·科克穿黑衣、系红带，副官范·鲁伊滕伯奇穿黄白；长矛、旗、鼓、狗和白衣女孩从暗处涌出。
-    caption_en: "Rembrandt, The Night Watch, 1642, Rijksmuseum, Amsterdam. Captain Frans Banninck Cocq in black with a red sash, Lieutenant Willem van Ruytenburch in yellow and white; pikes, flag, drum, dog and a girl in white emerge from the dark."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: rembrandt-self-portrait-1669
-    kind: record
-    record: rembrandt-self-portrait-1669
-    caption_zh: 伦勃朗《双圆自画像》，1669，伦敦·肯伍德府。他戴着白帽，穿着深色外套，左手托着调色板和画笔；身后的墙上画着两个淡淡的圆。
-    caption_en: "Rembrandt, Self-Portrait with Two Circles, 1669, Kenwood House, London. He wears a white cap and dark coat, his left hand holding palette and brushes; two faint circles are drawn on the wall behind him."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: vermeer-girl-pearl-earring-1665
-    kind: record
-    record: vermeer-girl-pearl-earring-1665
-    caption_zh: 维米尔《戴珍珠耳环的少女》，约 1665，海牙·莫瑞泰斯皇家美术馆。她转过头来，嘴唇微张；蓝黄头巾、白领和那颗过大的“珍珠”把光聚在脸上。
-    caption_en: "Vermeer, Girl with a Pearl Earring, c. 1665, Mauritshuis, The Hague. She turns her head, lips parted; the blue and yellow turban, white collar and the oversized 'pearl' gather the light on her face."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: camera-obscura
-    kind: diagram
-    src: /assets/diagrams/camera-obscura.svg
-    caption_zh: 示意图：暗箱用一个小孔或镜头把外面的景象投成倒像；维米尔是否使用暗箱仍有争论，但这种方法能解释柔和的边缘和亮点。
-    caption_en: "Diagram: a camera obscura projects the outside world through a small opening or lens as an inverted image; whether Vermeer used one is still debated, but it would explain the soft edges and points of light."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: vermeer-view-of-delft-1660
-    kind: record
-    record: vermeer-view-of-delft-1660
-    caption_zh: 维米尔《代尔夫特风景》，约 1660–1661，海牙·莫瑞泰斯皇家美术馆。水面、城市、天空三条横带；新教堂的尖塔被挪到更中间，塔身晒着太阳；前景两个女人站在沙岸上。
-    caption_en: "Vermeer, View of Delft, c. 1660–1661, Mauritshuis, The Hague. Three horizontal bands of water, city and sky; the Nieuwe Kerk spire has been shifted toward the centre and bathed in sun; two women stand on the sandy bank in the foreground."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: el-greco-view-of-toledo-1600
-    kind: record
-    record: el-greco-view-of-toledo-1600
-    caption_zh: 埃尔·格列柯《托莱多风景》，约 1599–1600，纽约·大都会艺术博物馆。城市趴在山坡上，教堂尖塔和城堡被挪动过；天空压下来，云像被撕开。
-    caption_en: "El Greco, View of Toledo, c. 1599–1600, The Metropolitan Museum of Art, New York. The city clings to the hillside, cathedral spire and Alcázar rearranged; the sky presses down, the clouds torn open."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: poussin-holy-family-steps-1648
-    kind: record
-    record: poussin-holy-family-steps-1648
-    caption_zh: 普桑《台阶上的圣家族》，1648，克利夫兰。圣母坐在台阶上，基督把苹果递给小约翰；伊丽莎白跪在左边，约瑟斜靠在右边看书；石阶、柱子、瓮和篮子把画面切成几何块。
-    caption_en: "Poussin, The Holy Family on the Steps, 1648, Cleveland. The Virgin sits on the steps as Christ hands an apple to the young John; Elizabeth kneels at the left, Joseph reclines at the right with a book; steps, column, urn and basket cut the picture into geometric blocks."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: cle-1951-454-1645
-    kind: record
-    record: cle-1951-454-1645
-    caption_zh: 拉图尔《忏悔的圣彼得》，1640 年代，克利夫兰。彼得坐在黑暗中，双手交握，抬头向上；左边桌上站着一只公鸡，身后一盏灯笼把光打在他的脸上。
-    caption_en: "Georges de La Tour, Saint Peter Repentant, 1640s, Cleveland. Peter sits in the dark, hands clasped, looking up; a rooster stands on the table at the left, and a lantern behind him throws light across his face."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
+- id: caravaggio-calling-of-matthew-1600
+  kind: record
+  record: caravaggio-calling-of-matthew-1600
+  caption_zh: 卡拉瓦乔《圣马太蒙召》，1599–1600，罗马·圣路易吉·德·弗朗切西教堂。基督从右边暗处伸出手，一束斜光落在税吏的桌上；马太指着自己，也可能指着桌尾的年轻人。
+  caption_en: Caravaggio, The Calling of Saint Matthew, 1599–1600, San Luigi dei Francesi, Rome. Christ reaches out from the
+    dark at the right; a shaft of light falls on the tax collector's table; Matthew points at himself, or perhaps at the young
+    man at the end of the table.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: caravaggio-judith-1599
+  kind: record
+  record: caravaggio-judith-1599
+  caption_zh: 卡拉瓦乔《朱迪斯斩首荷罗孚尼》，约 1599，罗马·巴贝里尼宫。朱迪斯一只手抓住头发，一只手握剑；老侍女阿布拉站在她身后，白床单上溅了血。
+  caption_en: Caravaggio, Judith Beheading Holofernes, c. 1599, Palazzo Barberini, Rome. Judith grips the hair with one hand
+    and the sword with the other; the old maid Abra stands behind her, and blood stains the white sheet.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: tenebrism
+  kind: diagram
+  src: /assets/diagrams/tenebrism.svg
+  caption_zh: 示意图：均匀光与定向光的差别；巴洛克让光有方向，暗部不再是透明的，而是吞掉空间。
+  caption_en: 'Diagram: even light versus directional light; the Baroque gives light a direction, and shadow stops being transparent
+    and begins to swallow space.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: artemisia-judith-1620
+  kind: record
+  record: artemisia-judith-1620
+  caption_zh: 阿尔泰米西娅·真蒂莱斯基《朱迪斯斩首荷罗孚尼》，约 1620，佛罗伦萨·乌菲齐美术馆。两个女人一起按住荷罗孚尼：朱迪斯双手压剑，阿布拉从上方按住他的手臂，血喷到床单上。
+  caption_en: 'Artemisia Gentileschi, Judith Beheading Holofernes, c. 1620, Uffizi, Florence. Two women hold Holofernes down:
+    Judith presses the sword with both hands, Abra pins his arm from above, and blood sprays across the sheet.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: the-crucifixion-of-saint-andrew-1606
+  kind: record
+  record: the-crucifixion-of-saint-andrew-1606
+  caption_zh: 卡拉瓦乔《圣安德烈殉道》，1606–1607，克利夫兰。安德烈被绳绑在 X 形十字架上，行刑者穿着白衬衫、黄裤子，正用力拉紧绳索；左下角的老妇人抬头看着。
+  caption_en: Caravaggio, The Crucifixion of Saint Andrew, 1606–1607, Cleveland. Andrew is tied, not nailed, to an X-shaped
+    cross; the executioner in a white shirt and yellow trousers strains at the ropes, while an old woman looks up from the
+    lower left.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: rubens-descent-from-cross-1614
+  kind: record
+  record: rubens-descent-from-cross-1614
+  caption_zh: 鲁本斯《下十字架》（三联画中幅），1612–1614，安特卫普圣母大教堂。基督的身体斜着落下，白布是画面最亮的一块；约翰的红袍、圣母的蓝袍、抹大拉跪在下面。
+  caption_en: Rubens, The Descent from the Cross (central panel), 1612–1614, Cathedral of Our Lady, Antwerp. Christ's body
+    descends on the diagonal, the white sheet the brightest shape; John in red, the Virgin in blue, Magdalene kneeling below.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: portrait-of-isabella-brant-1620
+  kind: record
+  record: portrait-of-isabella-brant-1620
+  caption_zh: 鲁本斯《伊莎贝拉·勃兰特肖像》，约 1620–1625，克利夫兰。黑色衣裙、透明白领、金链和珍珠耳环；她的手放在胸前，眼睛看着我们。
+  caption_en: Rubens, Portrait of Isabella Brant, c. 1620–1625, Cleveland. Black dress, sheer white collar, gold chain and
+    pearl earring; her hand rests at her chest, her eyes on us.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: a-genoese-lady-with-her-child-1623
+  kind: record
+  record: a-genoese-lady-with-her-child-1623
+  caption_zh: 凡·代克《热那亚贵妇与孩子》，约 1623–1625，克利夫兰。红色天鹅绒长裙占了大半画面，白轮状领托住脸；孩子穿蓝金衣服，仰头看她。
+  caption_en: Van Dyck, A Genoese Lady with Her Child, c. 1623–1625, Cleveland. A red velvet gown fills most of the canvas,
+    a white ruff framing her face; the child in blue and gold looks up at her.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: velazquez-las-meninas-1656
+  kind: record
+  record: velazquez-las-meninas-1656
+  caption_zh: 委拉斯开兹《宫娥》，1656，马德里·普拉多博物馆。小公主玛格丽特站在中间，女仆、侏儒、狗和画家各就各位；后墙的镜子映出国王和王后，门口站着何塞·涅托。
+  caption_en: Velázquez, Las Meninas, 1656, Museo del Prado, Madrid. The infanta Margarita stands at the centre, surrounded
+    by maids, dwarfs, a dog and the painter; the mirror on the back wall reflects the king and queen, and José Nieto stands
+    in the doorway.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: velazquez-jester-calabazas-1632
+  kind: record
+  record: velazquez-jester-calabazas-1632
+  caption_zh: 委拉斯开兹《小丑卡拉巴萨斯肖像》，1632，克利夫兰。他穿黑衣、白领，右手捏着一个小物件，左手拄着一根杖；旁边是一张红皮折叠凳，影子落在灰墙上。
+  caption_en: Velázquez, Portrait of the Jester Calabazas, 1632, Cleveland. He wears black with a white collar, a small object
+    in his right hand and a staff in his left; a red leather folding stool stands beside him, and his shadow falls on the
+    grey wall.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: rembrandt-night-watch-1642
+  kind: record
+  record: rembrandt-night-watch-1642
+  caption_zh: 伦勃朗《夜巡》，1642，阿姆斯特丹·国立博物馆。队长范·巴宁克·科克穿黑衣、系红带，副官范·鲁伊滕伯奇穿黄白；长矛、旗、鼓、狗和白衣女孩从暗处涌出。
+  caption_en: Rembrandt, The Night Watch, 1642, Rijksmuseum, Amsterdam. Captain Frans Banninck Cocq in black with a red sash,
+    Lieutenant Willem van Ruytenburch in yellow and white; pikes, flag, drum, dog and a girl in white emerge from the dark.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: rembrandt-self-portrait-1669
+  kind: record
+  record: rembrandt-self-portrait-1669
+  caption_zh: 伦勃朗《双圆自画像》，1669，伦敦·肯伍德府。他戴着白帽，穿着深色外套，左手托着调色板和画笔；身后的墙上画着两个淡淡的圆。
+  caption_en: Rembrandt, Self-Portrait with Two Circles, 1669, Kenwood House, London. He wears a white cap and dark coat,
+    his left hand holding palette and brushes; two faint circles are drawn on the wall behind him.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: vermeer-girl-pearl-earring-1665
+  kind: record
+  record: vermeer-girl-pearl-earring-1665
+  caption_zh: 维米尔《戴珍珠耳环的少女》，约 1665，海牙·莫瑞泰斯皇家美术馆。她转过头来，嘴唇微张；蓝黄头巾、白领和那颗过大的“珍珠”把光聚在脸上。
+  caption_en: Vermeer, Girl with a Pearl Earring, c. 1665, Mauritshuis, The Hague. She turns her head, lips parted; the blue
+    and yellow turban, white collar and the oversized 'pearl' gather the light on her face.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: camera-obscura
+  kind: diagram
+  src: /assets/diagrams/camera-obscura.svg
+  caption_zh: 示意图：暗箱用一个小孔或镜头把外面的景象投成倒像；维米尔是否使用暗箱仍有争论，但这种方法能解释柔和的边缘和亮点。
+  caption_en: 'Diagram: a camera obscura projects the outside world through a small opening or lens as an inverted image;
+    whether Vermeer used one is still debated, but it would explain the soft edges and points of light.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: vermeer-view-of-delft-1660
+  kind: record
+  record: vermeer-view-of-delft-1660
+  caption_zh: 维米尔《代尔夫特风景》，约 1660–1661，海牙·莫瑞泰斯皇家美术馆。水面、城市、天空三条横带；新教堂的尖塔被挪到更中间，塔身晒着太阳；前景两个女人站在沙岸上。
+  caption_en: Vermeer, View of Delft, c. 1660–1661, Mauritshuis, The Hague. Three horizontal bands of water, city and sky;
+    the Nieuwe Kerk spire has been shifted toward the centre and bathed in sun; two women stand on the sandy bank in the foreground.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: el-greco-view-of-toledo-1600
+  kind: record
+  record: el-greco-view-of-toledo-1600
+  caption_zh: 埃尔·格列柯《托莱多风景》，约 1599–1600，纽约·大都会艺术博物馆。城市趴在山坡上，教堂尖塔和城堡被挪动过；天空压下来，云像被撕开。
+  caption_en: El Greco, View of Toledo, c. 1599–1600, The Metropolitan Museum of Art, New York. The city clings to the hillside,
+    cathedral spire and Alcázar rearranged; the sky presses down, the clouds torn open.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: poussin-holy-family-steps-1648
+  kind: record
+  record: poussin-holy-family-steps-1648
+  caption_zh: 普桑《台阶上的圣家族》，1648，克利夫兰。圣母坐在台阶上，基督把苹果递给小约翰；伊丽莎白跪在左边，约瑟斜靠在右边看书；石阶、柱子、瓮和篮子把画面切成几何块。
+  caption_en: Poussin, The Holy Family on the Steps, 1648, Cleveland. The Virgin sits on the steps as Christ hands an apple
+    to the young John; Elizabeth kneels at the left, Joseph reclines at the right with a book; steps, column, urn and basket
+    cut the picture into geometric blocks.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: cle-1951-454-1645
+  kind: record
+  record: cle-1951-454-1645
+  caption_zh: 拉图尔《忏悔的圣彼得》，1640 年代，克利夫兰。彼得坐在黑暗中，双手交握，抬头向上；左边桌上站着一只公鸡，身后一盏灯笼把光打在他的脸上。
+  caption_en: Georges de La Tour, Saint Peter Repentant, 1640s, Cleveland. Peter sits in the dark, hands clasped, looking
+    up; a rooster stands on the table at the left, and a lantern behind him throws light across his face.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
 key_facts:
-  - zh: 巴洛克的光不是自然光，是选择：它照亮某人，也让某人消失在暗处。
-    en: "Baroque light is not natural light but a choice: it illuminates one person and lets another disappear into the dark."
-  - zh: 身体在巴洛克里旋转、下坠、被抬起；构图从稳定的三角变成对角线，观众被拉进动作。
-    en: "Bodies in the Baroque turn, fall and are lifted; composition moves from the stable triangle to the diagonal, and the viewer is pulled into the action."
-  - zh: 权力在巴洛克里既被展示也被拆穿：镜子、画布、门和观众的位置都是机关。
-    en: "Power is both displayed and exposed: mirrors, canvases, doorways and the viewer's position are all devices."
-  - zh: 北方的巴洛克把剧场缩小到房间和城市；光仍然有方向，但安静也能有权力。
-    en: "The Northern Baroque shrinks the theatre to a room and a city; light still has direction, but quietness can also hold power."
+- zh: 巴洛克的光不是自然光，是选择：它照亮某人，也让某人消失在暗处。
+  en: 'Baroque light is not natural light but a choice: it illuminates one person and lets another disappear into the dark.'
+- zh: 身体在巴洛克里旋转、下坠、被抬起；构图从稳定的三角变成对角线，观众被拉进动作。
+  en: Bodies in the Baroque turn, fall and are lifted; composition moves from the stable triangle to the diagonal, and the
+    viewer is pulled into the action.
+- zh: 权力在巴洛克里既被展示也被拆穿：镜子、画布、门和观众的位置都是机关。
+  en: 'Power is both displayed and exposed: mirrors, canvases, doorways and the viewer''s position are all devices.'
+- zh: 北方的巴洛克把剧场缩小到房间和城市；光仍然有方向，但安静也能有权力。
+  en: The Northern Baroque shrinks the theatre to a room and a city; light still has direction, but quietness can also hold
+    power.
 sources:
-  - title: "The Metropolitan Museum of Art · Baroque Rome"
-    url: https://www.metmuseum.org/toah/hd/baro/hd_baro.htm
-  - title: "Rijksmuseum · The Night Watch"
-    url: https://www.rijksmuseum.nl/en/collection/SK-C-5
-  - title: "Mauritshuis · Girl with a Pearl Earring"
-    url: https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring/
-  - title: "Mauritshuis · View of Delft"
-    url: https://www.mauritshuis.nl/en/our-collection/artworks/92-view-of-delft/
-  - title: "Uffizi Galleries · Judith Beheading Holofernes"
-    url: https://www.uffizi.it/en/artworks/judith-beheading-holofernes
-  - title: "The Metropolitan Museum of Art · View of Toledo"
-    url: https://www.metmuseum.org/art/collection/search/436575
-  - title: "Cleveland Museum of Art · The Crucifixion of Saint Andrew"
-    url: https://clevelandart.org/art/1976.2
-  - title: "Cleveland Museum of Art · Portrait of Isabella Brant"
-    url: https://clevelandart.org/art/1947.207
+- title: The Metropolitan Museum of Art · Baroque Rome
+  url: https://www.metmuseum.org/toah/hd/baro/hd_baro.htm
+- title: Rijksmuseum · The Night Watch
+  url: https://www.rijksmuseum.nl/en/collection/SK-C-5
+- title: Mauritshuis · Girl with a Pearl Earring
+  url: https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring/
+- title: Mauritshuis · View of Delft
+  url: https://www.mauritshuis.nl/en/our-collection/artworks/92-view-of-delft/
+- title: Uffizi Galleries · Judith Beheading Holofernes
+  url: https://www.uffizi.it/en/artworks/judith-beheading-holofernes
+- title: The Metropolitan Museum of Art · View of Toledo
+  url: https://www.metmuseum.org/art/collection/search/436575
+- title: Cleveland Museum of Art · The Crucifixion of Saint Andrew
+  url: https://clevelandart.org/art/1976.2
+- title: Cleveland Museum of Art · Portrait of Isabella Brant
+  url: https://clevelandart.org/art/1947.207
 related:
-  - type: movements
-    id: baroque
-    title: 巴洛克
-  - type: artists
-    id: caravaggio
-    title: 卡拉瓦乔
-  - type: artists
-    id: rubens
-    title: 鲁本斯
-  - type: artists
-    id: rembrandt
-    title: 伦勃朗
-  - type: artists
-    id: velazquez
-    title: 委拉斯开兹
-  - type: artists
-    id: vermeer
-    title: 维米尔
-  - type: artists
-    id: el-greco
-    title: 埃尔·格列柯
-  - type: periods
-    id: 1600-1700
-    title: 1600–1700
+- type: movements
+  id: baroque
+  title: 巴洛克
+- type: artists
+  id: caravaggio
+  title: 卡拉瓦乔
+- type: artists
+  id: rubens
+  title: 鲁本斯
+- type: artists
+  id: rembrandt
+  title: 伦勃朗
+- type: artists
+  id: velazquez
+  title: 委拉斯开兹
+- type: artists
+  id: vermeer
+  title: 维米尔
+- type: artists
+  id: el-greco
+  title: 埃尔·格列柯
+- type: periods
+  id: 1600-1700
+  title: 1600–1700
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

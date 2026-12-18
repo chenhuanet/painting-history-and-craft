@@ -46,7 +46,10 @@ sources:
   title_en: John Rewald, The History of Impressionism, 1946
 - title_zh: Michel Eugène Chevreul, De la loi du contraste simultané des couleurs, 1839
   title_en: Michel Eugène Chevreul, De la loi du contraste simultané des couleurs, 1839
+today_ref: impressionism
 ---
+
+
 
 ## 中文
 

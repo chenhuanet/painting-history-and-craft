@@ -5,7 +5,12 @@ source_module: paint-history/trails.py
 hero: duccio-maesta-1308
 title_zh: 信仰
 title_en: Faith
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The National Gallery, London, subject and technique guides
 ---
+
+
 
 ## 中文
 

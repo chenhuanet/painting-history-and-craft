@@ -5,7 +5,14 @@ source_module: paint-history/readings.py
 work: watching-the-deer-by-a-pine-shaded-stream-1127
 chapter: 01-line-awakening
 movement: song-landscape
+sources:
+- title: The Oxford Companion to Western Art, 2001
+- title: The National Gallery, London, technical guides
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **问题**

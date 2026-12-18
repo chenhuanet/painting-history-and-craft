@@ -5,166 +5,190 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 东洋的波浪：浮世绘
-title_en: "Waves of Ukiyo-e: The Floating World"
-dek_zh: >-
-  1793 年，江户的出版商把三位美人印在纸上，卖给城市。此后六十多年，浮世绘把海浪、雨、演员和街道变成了可以买回家的图像。
-dek_en: >-
-  In 1793 an Edo publisher printed three beauties on paper and sold them to the city. For the next six decades, ukiyo-e turned waves, rain, actors and streets into images anyone could take home.
+title_en: 'Waves of Ukiyo-e: The Floating World'
+dek_zh: 1793 年，江户的出版商把三位美人印在纸上，卖给城市。此后六十多年，浮世绘把海浪、雨、演员和街道变成了可以买回家的图像。
+dek_en: In 1793 an Edo publisher printed three beauties on paper and sold them to the city. For the next six decades, ukiyo-e
+  turned waves, rain, actors and streets into images anyone could take home.
 years_zh: 1740–1857
 years_en: 1740–1857
 difficulty: 入门
 hero: hokusai-great-wave-1831
 hero_caption_zh: 葛饰北斋《神奈川冲浪里》，约 1831，彩色木版画，25.7 × 37.9 厘米，多馆藏。巨浪像一只伸爪的兽，三艘船在浪谷里，富士山小小地停在远处；浪的弧线、船的斜线和山的三角形互相咬合。
-hero_caption_en: "Hokusai, The Great Wave off Kanagawa, c. 1831, colour woodblock print, 25.7 × 37.9 cm, various collections. The wave rises like a clawed beast, three boats in the trough, Mount Fuji small in the distance; the wave's arc, the boats' diagonals and the mountain's triangle interlock."
+hero_caption_en: Hokusai, The Great Wave off Kanagawa, c. 1831, colour woodblock print, 25.7 × 37.9 cm, various collections.
+  The wave rises like a clawed beast, three boats in the trough, Mount Fuji small in the distance; the wave's arc, the boats'
+  diagonals and the mountain's triangle interlock.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/13-waves-of-ukiyo-e.json
 figures:
-  - id: hokusai-great-wave-1831
-    kind: record
-    record: hokusai-great-wave-1831
-    caption_zh: 葛饰北斋《神奈川冲浪里》，约 1831，彩色木版画，25.7 × 37.9 厘米，多馆藏。巨浪像一只伸爪的兽，三艘船在浪谷里，富士山小小地停在远处；浪的弧线、船的斜线和山的三角形互相咬合。
-    caption_en: "Hokusai, The Great Wave off Kanagawa, c. 1831, colour woodblock print, 25.7 × 37.9 cm, various collections. The wave rises like a clawed beast, three boats in the trough, Mount Fuji small in the distance; the wave's arc, the boats' diagonals and the mountain's triangle interlock."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: cle-1916-1154-1740
-    kind: record
-    record: cle-1916-1154-1740
-    caption_zh: 奥村政信《中村剧场内部与市川虾藏》，1740，手工上色木版画，40.2 × 63.7 厘米，克利夫兰艺术博物馆。舞台在中央，两侧的包厢坐满观众，头顶一排灯笼；透视线把视线拉向舞台。
-    caption_en: "Okumura Masanobu, Perspective View of the Interior of the Nakamura Theater with Ichikawa Ebizo II as Yanone Goro, 1740, hand-coloured woodblock print, 40.2 × 63.7 cm, The Cleveland Museum of Art. The stage at the centre, boxes packed with spectators on both sides, a row of lanterns overhead; perspective lines pull the eye toward the stage."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: ukiyo-e-production
-    kind: diagram
-    src: /assets/diagrams/ukiyo-e-production.svg
-    caption_zh: 示意图：出版商、画师、雕版师、印刷师、读者；浮世绘是一条生产线。
-    caption_en: "Diagram: publisher, artist, carver, printer, viewer; a ukiyo-e print is a production line."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: utamaro-three-beauties-1793
-    kind: record
-    record: utamaro-three-beauties-1793
-    caption_zh: 喜多川歌麿《三位美人》，约 1793，木版画，38 × 25 厘米，多馆藏。三位当时有名的女性并排：不同的发型、和服花纹和目光；背景用云母粉，深色底发亮。
-    caption_en: "Utamaro, Three Beauties of the Present Day, c. 1793, woodblock print, 38 × 25 cm, various collections. Three famous women side by side: different hairstyles, kimono patterns and gazes; mica powder in the background makes the dark ground shine."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: cle-1921-345-1791
-    kind: record
-    record: cle-1921-345-1791
-    caption_zh: 喜多川歌麿《巳时（〈少女时钟〉）》，约 1791，彩色木版画，36.2 × 23.2 厘米，克利夫兰艺术博物馆。一个女子在一天中的某个时刻；动作、衣饰和目光都被时间规定。
-    caption_en: "Utamaro, The Hour of the Snake (from A Clock for Young Women), c. 1791, colour woodblock print, 36.2 × 23.2 cm, The Cleveland Museum of Art. A woman at a particular hour of the day; gesture, dress and gaze are all set by time."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: print-layers
-    kind: diagram
-    src: /assets/diagrams/print-layers.svg
-    caption_zh: 示意图：主版、蓝版、红版、黄版，套准后成为一张画；每一块版只负责一种颜色。
-    caption_en: "Diagram: keyblock, blue block, red block, yellow block; registered together they make one image, each block carrying one colour."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: cle-1921-336-1760
-    kind: record
-    record: cle-1921-336-1760
-    caption_zh: 铃木春信《主妇与女仆》，约 1760 年代后期，彩色木版画，28.3 × 20.9 厘米，克利夫兰艺术博物馆。主妇与女仆在室内；细线、淡色、小尺寸，像一页可以拿在手里的春天。
-    caption_en: "Suzuki Harunobu, Woman and Maid Servant, late 1760s, colour woodblock print, 28.3 × 20.9 cm, The Cleveland Museum of Art. A woman and her maid indoors; fine lines, pale colour, small format, like a page of spring you can hold."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: cle-1916-1150-1790
-    kind: record
-    record: cle-1916-1150-1790
-    caption_zh: 鸟文斋荣之《浅草绘马堂休憩女子图》，约 1790 年代早期，三联画之一，39.4 × 25.4 厘米，克利夫兰艺术博物馆。三个女人在绘马堂前休息，背景是松树、绘马和寺院；服饰的图案比脸更响。
-    caption_en: "Chōbunsai Eishi, Women Resting in the Votive Picture Hall at Asakusa, early 1790s, one sheet of a triptych, 39.4 × 25.4 cm, The Cleveland Museum of Art. Three women rest before the votive hall, pines, plaques and temple behind; the patterns of their dress are louder than their faces."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: cle-1921-322-1787
-    kind: record
-    record: cle-1921-322-1787
-    caption_zh: 胜川春好《市川团十郎五世扮行旅武士》，约 1780 年代后期，彩色木版画，29.9 × 14.4 厘米，克利夫兰艺术博物馆。细长的柱绘；姿势和脸谱把演员变成一张招牌。
-    caption_en: "Katsukawa Shunkō, Ichikawa Danjuro V as a Travelling Warrior, late 1780s, colour woodblock print, 29.9 × 14.4 cm, The Cleveland Museum of Art. A tall pillar print; pose and make-up turn the actor into a signboard."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: hiroshige-shono-driving-rain-1833
-    kind: record
-    record: hiroshige-shono-driving-rain-1833
-    caption_zh: 歌川广重《庄野骤雨》，1833，彩色木版画，38 × 25.4 厘米，克利夫兰艺术博物馆。《东海道五十三次》之一：斜坡从左下冲到右上，旅人披蓑衣、撑伞，雨线斜织；竹林在右侧压下来。
-    caption_en: "Hiroshige, Driving Rain at Shōno, 1833, colour woodblock print, 38 × 25.4 cm, The Cleveland Museum of Art. From the Fifty-Three Stations of the Tōkaidō: the slope rushes from lower left to upper right, travellers in straw coats and umbrellas, rain falling in diagonals; bamboo presses in from the right."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: hiroshige-sudden-shower-1857
-    kind: record
-    record: hiroshige-sudden-shower-1857
-    caption_zh: 歌川广重《大桥骤雨》，1857，木版画，36.6 × 24.4 厘米，多馆藏。新大桥与安宅的骤雨：桥面湿亮，行人缩着肩；雨是密集的斜线，河、屋顶、远岸被压成灰蓝。
-    caption_en: "Hiroshige, Sudden Shower over Shin-Ōhashi Bridge and Atake, 1857, woodblock print, 36.6 × 24.4 cm, various collections. A sudden shower at Shin-Ōhashi: the bridge deck shines wet, pedestrians hunch their shoulders; rain falls in dense diagonals, river, roofs and far bank pressed into grey-blue."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: hokusai-south-wind-clear-sky-1831
-    kind: record
-    record: hokusai-south-wind-clear-sky-1831
-    caption_zh: 葛饰北斋《南风晴空》（赤富士），约 1831，彩色木版画，25.6 × 37.5 厘米，克利夫兰艺术博物馆。《富岳三十六景》之一：富士山被染成红褐，山顶的雪像手指；深蓝天空、白色云带、左下角墨绿的森林。
-    caption_en: "Hokusai, South Wind, Clear Sky (Red Fuji), c. 1831, colour woodblock print, 25.6 × 37.5 cm, The Cleveland Museum of Art. From Thirty-Six Views of Mount Fuji: Fuji stained red-brown, snow on the peak like fingers; deep blue sky, white cloud bands, dark green forest at the lower left."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: wave-geometry
-    kind: diagram
-    src: /assets/diagrams/wave-geometry.svg
-    caption_zh: 示意图：浪尖的爪形、三条船的斜线、富士的三角形；低视点把观众放在浪脚下。
-    caption_en: "Diagram: the claw of the wave, the diagonals of the three boats, the triangle of Fuji; a low viewpoint puts the viewer at the foot of the wave."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
+- id: hokusai-great-wave-1831
+  kind: record
+  record: hokusai-great-wave-1831
+  caption_zh: 葛饰北斋《神奈川冲浪里》，约 1831，彩色木版画，25.7 × 37.9 厘米，多馆藏。巨浪像一只伸爪的兽，三艘船在浪谷里，富士山小小地停在远处；浪的弧线、船的斜线和山的三角形互相咬合。
+  caption_en: Hokusai, The Great Wave off Kanagawa, c. 1831, colour woodblock print, 25.7 × 37.9 cm, various collections.
+    The wave rises like a clawed beast, three boats in the trough, Mount Fuji small in the distance; the wave's arc, the boats'
+    diagonals and the mountain's triangle interlock.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: cle-1916-1154-1740
+  kind: record
+  record: cle-1916-1154-1740
+  caption_zh: 奥村政信《中村剧场内部与市川虾藏》，1740，手工上色木版画，40.2 × 63.7 厘米，克利夫兰艺术博物馆。舞台在中央，两侧的包厢坐满观众，头顶一排灯笼；透视线把视线拉向舞台。
+  caption_en: Okumura Masanobu, Perspective View of the Interior of the Nakamura Theater with Ichikawa Ebizo II as Yanone
+    Goro, 1740, hand-coloured woodblock print, 40.2 × 63.7 cm, The Cleveland Museum of Art. The stage at the centre, boxes
+    packed with spectators on both sides, a row of lanterns overhead; perspective lines pull the eye toward the stage.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: ukiyo-e-production
+  kind: diagram
+  src: /assets/diagrams/ukiyo-e-production.svg
+  caption_zh: 示意图：出版商、画师、雕版师、印刷师、读者；浮世绘是一条生产线。
+  caption_en: 'Diagram: publisher, artist, carver, printer, viewer; a ukiyo-e print is a production line.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: utamaro-three-beauties-1793
+  kind: record
+  record: utamaro-three-beauties-1793
+  caption_zh: 喜多川歌麿《三位美人》，约 1793，木版画，38 × 25 厘米，多馆藏。三位当时有名的女性并排：不同的发型、和服花纹和目光；背景用云母粉，深色底发亮。
+  caption_en: 'Utamaro, Three Beauties of the Present Day, c. 1793, woodblock print, 38 × 25 cm, various collections. Three
+    famous women side by side: different hairstyles, kimono patterns and gazes; mica powder in the background makes the dark
+    ground shine.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: cle-1921-345-1791
+  kind: record
+  record: cle-1921-345-1791
+  caption_zh: 喜多川歌麿《巳时（〈少女时钟〉）》，约 1791，彩色木版画，36.2 × 23.2 厘米，克利夫兰艺术博物馆。一个女子在一天中的某个时刻；动作、衣饰和目光都被时间规定。
+  caption_en: Utamaro, The Hour of the Snake (from A Clock for Young Women), c. 1791, colour woodblock print, 36.2 × 23.2
+    cm, The Cleveland Museum of Art. A woman at a particular hour of the day; gesture, dress and gaze are all set by time.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: print-layers
+  kind: diagram
+  src: /assets/diagrams/print-layers.svg
+  caption_zh: 示意图：主版、蓝版、红版、黄版，套准后成为一张画；每一块版只负责一种颜色。
+  caption_en: 'Diagram: keyblock, blue block, red block, yellow block; registered together they make one image, each block
+    carrying one colour.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: cle-1921-336-1760
+  kind: record
+  record: cle-1921-336-1760
+  caption_zh: 铃木春信《主妇与女仆》，约 1760 年代后期，彩色木版画，28.3 × 20.9 厘米，克利夫兰艺术博物馆。主妇与女仆在室内；细线、淡色、小尺寸，像一页可以拿在手里的春天。
+  caption_en: Suzuki Harunobu, Woman and Maid Servant, late 1760s, colour woodblock print, 28.3 × 20.9 cm, The Cleveland Museum
+    of Art. A woman and her maid indoors; fine lines, pale colour, small format, like a page of spring you can hold.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: cle-1916-1150-1790
+  kind: record
+  record: cle-1916-1150-1790
+  caption_zh: 鸟文斋荣之《浅草绘马堂休憩女子图》，约 1790 年代早期，三联画之一，39.4 × 25.4 厘米，克利夫兰艺术博物馆。三个女人在绘马堂前休息，背景是松树、绘马和寺院；服饰的图案比脸更响。
+  caption_en: Chōbunsai Eishi, Women Resting in the Votive Picture Hall at Asakusa, early 1790s, one sheet of a triptych,
+    39.4 × 25.4 cm, The Cleveland Museum of Art. Three women rest before the votive hall, pines, plaques and temple behind;
+    the patterns of their dress are louder than their faces.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: cle-1921-322-1787
+  kind: record
+  record: cle-1921-322-1787
+  caption_zh: 胜川春好《市川团十郎五世扮行旅武士》，约 1780 年代后期，彩色木版画，29.9 × 14.4 厘米，克利夫兰艺术博物馆。细长的柱绘；姿势和脸谱把演员变成一张招牌。
+  caption_en: Katsukawa Shunkō, Ichikawa Danjuro V as a Travelling Warrior, late 1780s, colour woodblock print, 29.9 × 14.4
+    cm, The Cleveland Museum of Art. A tall pillar print; pose and make-up turn the actor into a signboard.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: hiroshige-shono-driving-rain-1833
+  kind: record
+  record: hiroshige-shono-driving-rain-1833
+  caption_zh: 歌川广重《庄野骤雨》，1833，彩色木版画，38 × 25.4 厘米，克利夫兰艺术博物馆。《东海道五十三次》之一：斜坡从左下冲到右上，旅人披蓑衣、撑伞，雨线斜织；竹林在右侧压下来。
+  caption_en: 'Hiroshige, Driving Rain at Shōno, 1833, colour woodblock print, 38 × 25.4 cm, The Cleveland Museum of Art.
+    From the Fifty-Three Stations of the Tōkaidō: the slope rushes from lower left to upper right, travellers in straw coats
+    and umbrellas, rain falling in diagonals; bamboo presses in from the right.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: hiroshige-sudden-shower-1857
+  kind: record
+  record: hiroshige-sudden-shower-1857
+  caption_zh: 歌川广重《大桥骤雨》，1857，木版画，36.6 × 24.4 厘米，多馆藏。新大桥与安宅的骤雨：桥面湿亮，行人缩着肩；雨是密集的斜线，河、屋顶、远岸被压成灰蓝。
+  caption_en: 'Hiroshige, Sudden Shower over Shin-Ōhashi Bridge and Atake, 1857, woodblock print, 36.6 × 24.4 cm, various
+    collections. A sudden shower at Shin-Ōhashi: the bridge deck shines wet, pedestrians hunch their shoulders; rain falls
+    in dense diagonals, river, roofs and far bank pressed into grey-blue.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: hokusai-south-wind-clear-sky-1831
+  kind: record
+  record: hokusai-south-wind-clear-sky-1831
+  caption_zh: 葛饰北斋《南风晴空》（赤富士），约 1831，彩色木版画，25.6 × 37.5 厘米，克利夫兰艺术博物馆。《富岳三十六景》之一：富士山被染成红褐，山顶的雪像手指；深蓝天空、白色云带、左下角墨绿的森林。
+  caption_en: 'Hokusai, South Wind, Clear Sky (Red Fuji), c. 1831, colour woodblock print, 25.6 × 37.5 cm, The Cleveland Museum
+    of Art. From Thirty-Six Views of Mount Fuji: Fuji stained red-brown, snow on the peak like fingers; deep blue sky, white
+    cloud bands, dark green forest at the lower left.'
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: wave-geometry
+  kind: diagram
+  src: /assets/diagrams/wave-geometry.svg
+  caption_zh: 示意图：浪尖的爪形、三条船的斜线、富士的三角形；低视点把观众放在浪脚下。
+  caption_en: 'Diagram: the claw of the wave, the diagonals of the three boats, the triangle of Fuji; a low viewpoint puts
+    the viewer at the foot of the wave.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
 key_facts:
-  - zh: 浮世绘是商业艺术，不是“画家一个人的作品”：出版商、画师、雕版师、印刷师、读者，缺一不可。
-    en: "Ukiyo-e is commercial art, not one painter's work: publisher, artist, carver, printer and viewer are all necessary."
-  - zh: 一张版画可以印很多张；同一版的不同印次颜色会变，收藏家看的是“版”和“印”。
-    en: "One block can produce many impressions; colour shifts between printings, and collectors look at the block and the impression."
-  - zh: 美人画和演员画卖的是名气与时尚，不是私人肖像；脸被标准化，衣服、发型、姿态才是商品。
-    en: "Beauty prints and actor prints sell fame and fashion, not private likeness; faces are standardised, while dress, hair and pose become the commodity."
-  - zh: 北斋和广重把风景变成系列：富士三十六景、东海道五十三次；风景成为可以收集、可以旅行的东西。
-    en: "Hokusai and Hiroshige turned landscape into series: Thirty-Six Views of Fuji, Fifty-Three Stations of the Tōkaidō; landscape became something to collect and travel through."
+- zh: 浮世绘是商业艺术，不是“画家一个人的作品”：出版商、画师、雕版师、印刷师、读者，缺一不可。
+  en: 'Ukiyo-e is commercial art, not one painter''s work: publisher, artist, carver, printer and viewer are all necessary.'
+- zh: 一张版画可以印很多张；同一版的不同印次颜色会变，收藏家看的是“版”和“印”。
+  en: One block can produce many impressions; colour shifts between printings, and collectors look at the block and the impression.
+- zh: 美人画和演员画卖的是名气与时尚，不是私人肖像；脸被标准化，衣服、发型、姿态才是商品。
+  en: Beauty prints and actor prints sell fame and fashion, not private likeness; faces are standardised, while dress, hair
+    and pose become the commodity.
+- zh: 北斋和广重把风景变成系列：富士三十六景、东海道五十三次；风景成为可以收集、可以旅行的东西。
+  en: 'Hokusai and Hiroshige turned landscape into series: Thirty-Six Views of Fuji, Fifty-Three Stations of the Tōkaidō;
+    landscape became something to collect and travel through.'
 sources:
-  - title: "The Cleveland Museum of Art · Okumura Masanobu, Nakamura Theater"
-    url: https://clevelandart.org/art/1916.1154
-  - title: "The Cleveland Museum of Art · Utamaro, The Hour of the Snake"
-    url: https://clevelandart.org/art/1921.345
-  - title: "The Cleveland Museum of Art · Suzuki Harunobu, Woman and Maid Servant"
-    url: https://clevelandart.org/art/1921.336
-  - title: "The Cleveland Museum of Art · Chōbunsai Eishi, Women Resting at Asakusa"
-    url: https://clevelandart.org/art/1916.1150
-  - title: "The Cleveland Museum of Art · Katsukawa Shunkō, Ichikawa Danjuro V"
-    url: https://clevelandart.org/art/1921.322
-  - title: "The Cleveland Museum of Art · Hiroshige, Driving Rain at Shōno"
-    url: https://clevelandart.org/art/1948.306
-  - title: "The Cleveland Museum of Art · Hokusai, South Wind, Clear Sky"
-    url: https://clevelandart.org/art/1930.189
-  - title: "The Metropolitan Museum of Art · Hokusai, The Great Wave"
-    url: https://www.metmuseum.org/art/collection/search/45434
+- title: The Cleveland Museum of Art · Okumura Masanobu, Nakamura Theater
+  url: https://clevelandart.org/art/1916.1154
+- title: The Cleveland Museum of Art · Utamaro, The Hour of the Snake
+  url: https://clevelandart.org/art/1921.345
+- title: The Cleveland Museum of Art · Suzuki Harunobu, Woman and Maid Servant
+  url: https://clevelandart.org/art/1921.336
+- title: The Cleveland Museum of Art · Chōbunsai Eishi, Women Resting at Asakusa
+  url: https://clevelandart.org/art/1916.1150
+- title: The Cleveland Museum of Art · Katsukawa Shunkō, Ichikawa Danjuro V
+  url: https://clevelandart.org/art/1921.322
+- title: The Cleveland Museum of Art · Hiroshige, Driving Rain at Shōno
+  url: https://clevelandart.org/art/1948.306
+- title: The Cleveland Museum of Art · Hokusai, South Wind, Clear Sky
+  url: https://clevelandart.org/art/1930.189
+- title: The Metropolitan Museum of Art · Hokusai, The Great Wave
+  url: https://www.metmuseum.org/art/collection/search/45434
 related:
-  - type: movements
-    id: ukiyo-e
-    title: 浮世绘
-  - type: movements
-    id: rinpa
-    title: 琳派
-  - type: movements
-    id: impressionism
-    title: 印象派
-  - type: artists
-    id: hokusai
-    title: 葛饰北斋
-  - type: artists
-    id: monet
-    title: 莫奈
-  - type: artists
-    id: van-gogh
-    title: 梵高
-  - type: periods
-    id: 1700-1800
-    title: 1700–1800
-  - type: periods
-    id: 1800-1880
-    title: 1800–1880
+- type: movements
+  id: ukiyo-e
+  title: 浮世绘
+- type: movements
+  id: rinpa
+  title: 琳派
+- type: movements
+  id: impressionism
+  title: 印象派
+- type: artists
+  id: hokusai
+  title: 葛饰北斋
+- type: artists
+  id: monet
+  title: 莫奈
+- type: artists
+  id: van-gogh
+  title: 梵高
+- type: periods
+  id: 1700-1800
+  title: 1700–1800
+- type: periods
+  id: 1800-1880
+  title: 1800–1880
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

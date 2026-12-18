@@ -11,7 +11,12 @@ works:
 - beckmann-perseus-last-duty-1949
 title_zh: 马克斯·贝克曼
 title_en: Max Beckmann
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

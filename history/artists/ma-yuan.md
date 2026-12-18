@@ -14,7 +14,12 @@ works:
 - the-football-players-1189
 title_zh: 马远
 title_en: Ma Yuan
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

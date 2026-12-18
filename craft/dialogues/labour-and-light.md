@@ -4,7 +4,14 @@ collection: dialogues
 source_module: paint-history/dialogues.py
 title_zh: 劳动与光：米勒与库尔贝
 title_en: 'Labour and Light: Millet and Courbet'
+sources:
+- title: The National Gallery, London, artist and technique guides
+- title: The Oxford Companion to Western Art, 2001
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 

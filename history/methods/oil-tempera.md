@@ -47,7 +47,10 @@ sources:
   title_en: Lorne Campbell, The Fifteenth Century Netherlandish Schools, 1998
 - title_zh: Cennino Cennini, Il libro dell'arte, c. 1390
   title_en: Cennino Cennini, Il libro dell'arte, c. 1390
+today_ref: egg-tempera
 ---
+
+
 
 ## 中文
 

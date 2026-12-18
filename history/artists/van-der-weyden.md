@@ -11,7 +11,12 @@ works:
 - weyden-descent-from-cross-1435
 title_zh: 罗希尔·凡·德·魏登
 title_en: Rogier van der Weyden
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

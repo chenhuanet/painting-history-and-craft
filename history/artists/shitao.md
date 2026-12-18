@@ -11,7 +11,12 @@ works:
 - shitao-thirty-six-peaks-1705
 title_zh: 石涛
 title_en: Shitao
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

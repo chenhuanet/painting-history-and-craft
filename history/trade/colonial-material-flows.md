@@ -44,7 +44,10 @@ sources:
   title_en: Sven Beckert, Empire of Cotton, 2014
 - title_zh: Jo Kirby et al., Natural Colorants for Dyeing and Lake Pigments, 2014
   title_en: Jo Kirby et al., Natural Colorants for Dyeing and Lake Pigments, 2014
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

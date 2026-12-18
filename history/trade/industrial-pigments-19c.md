@@ -47,7 +47,10 @@ sources:
   title_en: Sally Woodcock, Contemporary History of Artistic Pigments, 1993
 - title_zh: Nicholas Eastaugh et al., Pigment Compendium, 2008
   title_en: Nicholas Eastaugh et al., Pigment Compendium, 2008
+today_ref: pigment
 ---
+
+
 
 ## 中文
 

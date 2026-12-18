@@ -6,108 +6,122 @@ site: paint
 tier: B
 title_zh: 康定斯基
 title_en: Vasily Kandinsky
-dek_zh: >-
-  康定斯基三十岁才开始正式学画，却成了抽象绘画最早的理论家之一。他相信颜色会发声、形状有性格，画面可以像音乐一样只由关系和节奏构成。
-dek_en: >-
-  Kandinsky began formal art training at thirty and became one of abstraction's first theorists. He believed colour made sound and shapes had character, and that a picture could work like music, built only from relations and rhythm.
+dek_zh: 康定斯基三十岁才开始正式学画，却成了抽象绘画最早的理论家之一。他相信颜色会发声、形状有性格，画面可以像音乐一样只由关系和节奏构成。
+dek_en: Kandinsky began formal art training at thirty and became one of abstraction's first theorists. He believed colour
+  made sound and shapes had character, and that a picture could work like music, built only from relations and rhythm.
 years_zh: 1866–1944
 years_en: 1866–1944
 difficulty: 进阶
 hero: kandinsky-composition-vii-1913
 hero_caption_zh: 瓦西里·康定斯基《构成第七号》，1913，布面油画，200.5 × 302 厘米，莫斯科·特列季亚科夫画廊。画面像一场同时发生的风暴：黑色线条、彩色块面和透明的水渍互相挤压，中心偏左有一块暗红。
-hero_caption_en: "Vasily Kandinsky, Composition VII, 1913, oil on canvas, 200.5 × 302 cm, State Tretyakov Gallery, Moscow. The canvas is a storm happening all at once: black lines, colour masses and translucent washes press against each other, a dark red patch left of centre."
+hero_caption_en: 'Vasily Kandinsky, Composition VII, 1913, oil on canvas, 200.5 × 302 cm, State Tretyakov Gallery, Moscow.
+  The canvas is a storm happening all at once: black lines, colour masses and translucent washes press against each other,
+  a dark red patch left of centre.'
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/kandinsky.json
 figures:
-  - id: kandinsky-composition-vii-1913
-    kind: record
-    record: kandinsky-composition-vii-1913
-    caption_zh: 康定斯基《构成第七号》，1913，布面油画，200.5 × 302 厘米，特列季亚科夫画廊。没有叙事，也没有中心；线条和色块同时运动，像乐队在调音。
-    caption_en: "Kandinsky, Composition VII, 1913, oil on canvas, 200.5 × 302 cm, State Tretyakov Gallery. No narrative and no centre; lines and colour masses move at once, like an orchestra tuning."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: kandinsky-composition-viii-1923
-    kind: record
-    record: kandinsky-composition-viii-1923
-    caption_zh: 康定斯基《构成第八号》，1923，布面油画，140.3 × 200.7 厘米，古根海姆博物馆。圆圈、三角、直线和色块在浅色底上分布；左下一个大圆最重，右上的锐角最响。
-    caption_en: "Kandinsky, Composition 8, 1923, oil on canvas, 140.3 × 200.7 cm, Guggenheim Museum. Circles, triangles, lines and colour patches spread across a pale ground; a large circle at the lower left carries the most weight, a sharp angle at the upper right makes the loudest sound."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: kandinsky-yellow-red-blue-1925
-    kind: record
-    record: kandinsky-yellow-red-blue-1925
-    caption_zh: 康定斯基《黄·红·蓝》，1925，布面油画，128 × 201.5 厘米，蓬皮杜中心。黄色斜向上升，蓝色大圆压住右角，红色停在中间偏下；一条细线从黄色出发，穿过整个画面。
-    caption_en: "Kandinsky, Yellow-Red-Blue, 1925, oil on canvas, 128 × 201.5 cm, Centre Pompidou. Yellow rises diagonally, a large blue circle weights the right corner, red sits low at the centre; a thin line starts from the yellow and crosses the canvas."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: kandinsky-on-white-ii-1923
-    kind: record
-    record: kandinsky-on-white-ii-1923
-    caption_zh: 康定斯基《在白之上 II》，1923，布面油画，105 × 98 厘米，蓬皮杜中心。白色底上散布黑色细线、彩色三角和十字，左下有两条交叉的粗黑线；所有形状都浮着，没有地面。
-    caption_en: "Kandinsky, On White II, 1923, oil on canvas, 105 × 98 cm, Centre Pompidou. Black lines, coloured triangles and crosses scatter across white, two thick black lines crossing at the lower left; every shape floats without a ground."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: colour-to-zero
-    kind: diagram
-    src: /assets/diagrams/colour-to-zero.svg
-    caption_zh: 示意图：从颜色到零再到网格——德劳内的色彩、康定斯基的声音、马列维奇的零、蒙德里安的网格，四条离开“画所见”的路。
-    caption_en: "Diagram: from colour to zero to grid — Delaunay's colour, Kandinsky's sound, Malevich's zero, Mondrian's grid; four ways of leaving 'painting what is seen'."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
+- id: kandinsky-composition-vii-1913
+  kind: record
+  record: kandinsky-composition-vii-1913
+  caption_zh: 康定斯基《构成第七号》，1913，布面油画，200.5 × 302 厘米，特列季亚科夫画廊。没有叙事，也没有中心；线条和色块同时运动，像乐队在调音。
+  caption_en: Kandinsky, Composition VII, 1913, oil on canvas, 200.5 × 302 cm, State Tretyakov Gallery. No narrative and no
+    centre; lines and colour masses move at once, like an orchestra tuning.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: kandinsky-composition-viii-1923
+  kind: record
+  record: kandinsky-composition-viii-1923
+  caption_zh: 康定斯基《构成第八号》，1923，布面油画，140.3 × 200.7 厘米，古根海姆博物馆。圆圈、三角、直线和色块在浅色底上分布；左下一个大圆最重，右上的锐角最响。
+  caption_en: Kandinsky, Composition 8, 1923, oil on canvas, 140.3 × 200.7 cm, Guggenheim Museum. Circles, triangles, lines
+    and colour patches spread across a pale ground; a large circle at the lower left carries the most weight, a sharp angle
+    at the upper right makes the loudest sound.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: kandinsky-yellow-red-blue-1925
+  kind: record
+  record: kandinsky-yellow-red-blue-1925
+  caption_zh: 康定斯基《黄·红·蓝》，1925，布面油画，128 × 201.5 厘米，蓬皮杜中心。黄色斜向上升，蓝色大圆压住右角，红色停在中间偏下；一条细线从黄色出发，穿过整个画面。
+  caption_en: Kandinsky, Yellow-Red-Blue, 1925, oil on canvas, 128 × 201.5 cm, Centre Pompidou. Yellow rises diagonally, a
+    large blue circle weights the right corner, red sits low at the centre; a thin line starts from the yellow and crosses
+    the canvas.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: kandinsky-on-white-ii-1923
+  kind: record
+  record: kandinsky-on-white-ii-1923
+  caption_zh: 康定斯基《在白之上 II》，1923，布面油画，105 × 98 厘米，蓬皮杜中心。白色底上散布黑色细线、彩色三角和十字，左下有两条交叉的粗黑线；所有形状都浮着，没有地面。
+  caption_en: Kandinsky, On White II, 1923, oil on canvas, 105 × 98 cm, Centre Pompidou. Black lines, coloured triangles and
+    crosses scatter across white, two thick black lines crossing at the lower left; every shape floats without a ground.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: colour-to-zero
+  kind: diagram
+  src: /assets/diagrams/colour-to-zero.svg
+  caption_zh: 示意图：从颜色到零再到网格——德劳内的色彩、康定斯基的声音、马列维奇的零、蒙德里安的网格，四条离开“画所见”的路。
+  caption_en: 'Diagram: from colour to zero to grid — Delaunay''s colour, Kandinsky''s sound, Malevich''s zero, Mondrian''s
+    grid; four ways of leaving ''painting what is seen''.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
 key_facts:
-  - zh: 康定斯基 1866 年生于莫斯科，父亲是茶商；他在莫斯科大学学法律与经济学，三十岁才去慕尼黑学画。
-    en: "Born in Moscow in 1866 to a tea merchant, Kandinsky studied law and economics at Moscow University and left for Munich to paint at thirty."
-  - zh: 1895 年他看到莫奈的《干草堆》，第一次觉得“对象可以不存在”，这成为他走向抽象的动力之一。
-    en: "Seeing Monet's Haystacks in 1895 made him feel that the object could disappear, one of the impulses toward abstraction."
-  - zh: 1911 年他与弗朗茨·马尔克成立“蓝骑士”，同年出版《论艺术的精神》，把颜色与声音、形状与性格对应起来。
-    en: "In 1911 he founded Der Blaue Reiter with Franz Marc and published Concerning the Spiritual in Art, linking colour to sound and shape to character."
-  - zh: 1922 年他到包豪斯任教，从抒情的抽象转向几何的抽象；《构成第八号》和《黄·红·蓝》都属于这一时期。
-    en: "He joined the Bauhaus in 1922 and moved from lyrical to geometric abstraction; Composition 8 and Yellow-Red-Blue belong to that period."
-  - zh: 1933 年包豪斯被关闭，他迁居巴黎，晚年画“生物形态”的抽象，1944 年在塞纳河畔讷伊去世。
-    en: "After the Bauhaus closed in 1933 he moved to Paris, where his late abstractions turned biomorphic; he died in Neuilly-sur-Seine in 1944."
+- zh: 康定斯基 1866 年生于莫斯科，父亲是茶商；他在莫斯科大学学法律与经济学，三十岁才去慕尼黑学画。
+  en: Born in Moscow in 1866 to a tea merchant, Kandinsky studied law and economics at Moscow University and left for Munich
+    to paint at thirty.
+- zh: 1895 年他看到莫奈的《干草堆》，第一次觉得“对象可以不存在”，这成为他走向抽象的动力之一。
+  en: Seeing Monet's Haystacks in 1895 made him feel that the object could disappear, one of the impulses toward abstraction.
+- zh: 1911 年他与弗朗茨·马尔克成立“蓝骑士”，同年出版《论艺术的精神》，把颜色与声音、形状与性格对应起来。
+  en: In 1911 he founded Der Blaue Reiter with Franz Marc and published Concerning the Spiritual in Art, linking colour to
+    sound and shape to character.
+- zh: 1922 年他到包豪斯任教，从抒情的抽象转向几何的抽象；《构成第八号》和《黄·红·蓝》都属于这一时期。
+  en: He joined the Bauhaus in 1922 and moved from lyrical to geometric abstraction; Composition 8 and Yellow-Red-Blue belong
+    to that period.
+- zh: 1933 年包豪斯被关闭，他迁居巴黎，晚年画“生物形态”的抽象，1944 年在塞纳河畔讷伊去世。
+  en: After the Bauhaus closed in 1933 he moved to Paris, where his late abstractions turned biomorphic; he died in Neuilly-sur-Seine
+    in 1944.
 sources:
-  - title: "Solomon R. Guggenheim Museum · Vasily Kandinsky, Composition 8"
-    url: https://www.guggenheim.org/artwork/1924
-  - title: "Centre Pompidou · Kandinsky, Yellow-Red-Blue"
-    url: https://www.centrepompidou.fr/en/ressources/oeuvre/cEpEKE
-  - title: "Centre Pompidou · Kandinsky, On White II"
-    url: https://www.centrepompidou.fr/en/ressources/oeuvre/cKaan6A
-  - title: "Wikimedia Commons · Vasily Kandinsky, Composition VII"
-    url: https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky,_GAC.jpg
-  - title: "The Guggenheim · Kandinsky and abstraction"
-    url: https://www.guggenheim.org/artwork/artist/vasily-kandinsky
+- title: Solomon R. Guggenheim Museum · Vasily Kandinsky, Composition 8
+  url: https://www.guggenheim.org/artwork/1924
+- title: Centre Pompidou · Kandinsky, Yellow-Red-Blue
+  url: https://www.centrepompidou.fr/en/ressources/oeuvre/cEpEKE
+- title: Centre Pompidou · Kandinsky, On White II
+  url: https://www.centrepompidou.fr/en/ressources/oeuvre/cKaan6A
+- title: Wikimedia Commons · Vasily Kandinsky, Composition VII
+  url: https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky,_GAC.jpg
+- title: The Guggenheim · Kandinsky and abstraction
+  url: https://www.guggenheim.org/artwork/artist/vasily-kandinsky
 related:
-  - type: movements
-    id: abstract-art
-    title: 抽象艺术
-  - type: movements
-    id: expressionism
-    title: 表现主义
-  - type: movements
-    id: cubism
-    title: 立体主义
-  - type: movements
-    id: de-stijl
-    title: 风格派
-  - type: artists
-    id: mondrian
-    title: 蒙德里安
-  - type: artists
-    id: malevich
-    title: 马列维奇
-  - type: artists
-    id: kirchner
-    title: 基尔希纳
-  - type: periods
-    id: 1914-1930
-    title: 1914–1930
-  - type: chapters
-    id: 11-cubism-and-abstraction
-    title: 拆解与纯色：立体主义与抽象
+- type: movements
+  id: abstract-art
+  title: 抽象艺术
+- type: movements
+  id: expressionism
+  title: 表现主义
+- type: movements
+  id: cubism
+  title: 立体主义
+- type: movements
+  id: de-stijl
+  title: 风格派
+- type: artists
+  id: mondrian
+  title: 蒙德里安
+- type: artists
+  id: malevich
+  title: 马列维奇
+- type: artists
+  id: kirchner
+  title: 基尔希纳
+- type: periods
+  id: 1914-1930
+  title: 1914–1930
+- type: chapters
+  id: 11-cubism-and-abstraction
+  title: 拆解与纯色：立体主义与抽象
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

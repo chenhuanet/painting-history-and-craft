@@ -5,7 +5,12 @@ source_module: paint-history/trails.py
 hero: whistler-charing-cross-bridge-1896
 title_zh: 桥
 title_en: Bridges
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The National Gallery, London, subject and technique guides
 ---
+
+
 
 ## 中文
 

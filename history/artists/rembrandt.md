@@ -6,105 +6,116 @@ site: paint
 tier: B
 title_zh: 伦勃朗
 title_en: Rembrandt van Rijn
-dek_zh: >-
-  伦勃朗画光，也画人怎么被光照着。他一生画了近百张自画像，从莱顿的年轻画家画到阿姆斯特丹的破产老人；同一个人，越画越不体面，也越画越真。
-dek_en: >-
-  Rembrandt painted light, and what light does to a face. He made nearly a hundred self-portraits, from a young painter in Leiden to a bankrupt old man in Amsterdam: the same person, less and less presentable, more and more true.
+dek_zh: 伦勃朗画光，也画人怎么被光照着。他一生画了近百张自画像，从莱顿的年轻画家画到阿姆斯特丹的破产老人；同一个人，越画越不体面，也越画越真。
+dek_en: 'Rembrandt painted light, and what light does to a face. He made nearly a hundred self-portraits, from a young painter
+  in Leiden to a bankrupt old man in Amsterdam: the same person, less and less presentable, more and more true.'
 years_zh: 1606–1669
 years_en: 1606–1669
 difficulty: 进阶
 hero: rembrandt-night-watch-1642
 hero_caption_zh: 伦勃朗《夜巡》，1642，布面油画，379.5 × 453.5 厘米，阿姆斯特丹·国立博物馆。民兵队从门洞里走出来，上尉和中尉走在最前；有人举枪，有人敲鼓，小女孩腰间挂着一只鸡，光落在她身上。
-hero_caption_en: "Rembrandt, The Night Watch, 1642, oil on canvas, 379.5 × 453.5 cm, Rijksmuseum, Amsterdam. The militia steps out of a doorway, captain and lieutenant in front; a musket is raised, a drum is struck, and a girl with a chicken at her belt catches the light."
+hero_caption_en: Rembrandt, The Night Watch, 1642, oil on canvas, 379.5 × 453.5 cm, Rijksmuseum, Amsterdam. The militia steps
+  out of a doorway, captain and lieutenant in front; a musket is raised, a drum is struck, and a girl with a chicken at her
+  belt catches the light.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/rembrandt.json
 figures:
-  - id: rembrandt-night-watch-1642
-    kind: record
-    record: rembrandt-night-watch-1642
-    caption_zh: 伦勃朗《夜巡》，1642，布面油画，379.5 × 453.5 厘米，国立博物馆。队伍在动，光也在动；最亮的不是军官，是那个挂鸡的小女孩。
-    caption_en: "Rembrandt, The Night Watch, 1642, oil on canvas, 379.5 × 453.5 cm, Rijksmuseum. The company moves and so does the light; the brightest figure is not an officer but the girl with the chicken."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: rembrandt-anatomy-lesson-1632
-    kind: record
-    record: rembrandt-anatomy-lesson-1632
-    caption_zh: 伦勃朗《杜尔普医生的解剖课》，1632，布面油画，169.5 × 216.5 厘米，莫瑞泰斯皇家美术馆。杜尔普举起被剖开的前臂肌腱，七名同行围成半圈；有人前倾，有人抬头。
-    caption_en: "Rembrandt, The Anatomy Lesson of Dr Nicolaes Tulp, 1632, oil on canvas, 169.5 × 216.5 cm, Mauritshuis. Tulp lifts the dissected tendons of the forearm while seven colleagues form a half-circle, some leaning in, one looking up."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: rembrandt-syndics-1662
-    kind: record
-    record: rembrandt-syndics-1662
-    caption_zh: 伦勃朗《呢绒商行会的理事们》，1662，布面油画，191.5 × 279 厘米，国立博物馆。五个人围坐长桌，最左边的人抬头看向我们，其余人翻账本、摸布料。
-    caption_en: "Rembrandt, The Syndics of the Drapers' Guild, 1662, oil on canvas, 191.5 × 279 cm, Rijksmuseum. Five men sit behind a long table; the man at the far left looks up at us while the others consult a ledger or touch the cloth."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: rembrandt-jewish-bride-1665
-    kind: record
-    record: rembrandt-jewish-bride-1665
-    caption_zh: 伦勃朗《犹太新娘》，约 1665，布面油画，121.5 × 166.5 厘米，国立博物馆。男人把手放在女人胸前，女人把手覆在他手上；两人的脸靠得很近，却不看对方。
-    caption_en: "Rembrandt, The Jewish Bride, c. 1665, oil on canvas, 121.5 × 166.5 cm, Rijksmuseum. The man rests a hand on the woman's breast, she covers it with hers; their faces are close but they do not look at each other."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: rembrandt-self-portrait-1669
-    kind: record
-    record: rembrandt-self-portrait-1669
-    caption_zh: 伦勃朗《双圆自画像》，约 1665–1669，布面油画，114.3 × 94 厘米，伦敦·肯伍德府。老人正面看着我们，脸被光照亮，背景两个圆圈像未完成的几何；手只画了几笔。
-    caption_en: "Rembrandt, Self-Portrait with Two Circles, c. 1665–69, oil on canvas, 114.3 × 94 cm, Kenwood House, London. The old man faces us, his face lit, two circles on the wall behind like unfinished geometry; the hands are barely painted."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
+- id: rembrandt-night-watch-1642
+  kind: record
+  record: rembrandt-night-watch-1642
+  caption_zh: 伦勃朗《夜巡》，1642，布面油画，379.5 × 453.5 厘米，国立博物馆。队伍在动，光也在动；最亮的不是军官，是那个挂鸡的小女孩。
+  caption_en: Rembrandt, The Night Watch, 1642, oil on canvas, 379.5 × 453.5 cm, Rijksmuseum. The company moves and so does
+    the light; the brightest figure is not an officer but the girl with the chicken.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: rembrandt-anatomy-lesson-1632
+  kind: record
+  record: rembrandt-anatomy-lesson-1632
+  caption_zh: 伦勃朗《杜尔普医生的解剖课》，1632，布面油画，169.5 × 216.5 厘米，莫瑞泰斯皇家美术馆。杜尔普举起被剖开的前臂肌腱，七名同行围成半圈；有人前倾，有人抬头。
+  caption_en: Rembrandt, The Anatomy Lesson of Dr Nicolaes Tulp, 1632, oil on canvas, 169.5 × 216.5 cm, Mauritshuis. Tulp
+    lifts the dissected tendons of the forearm while seven colleagues form a half-circle, some leaning in, one looking up.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: rembrandt-syndics-1662
+  kind: record
+  record: rembrandt-syndics-1662
+  caption_zh: 伦勃朗《呢绒商行会的理事们》，1662，布面油画，191.5 × 279 厘米，国立博物馆。五个人围坐长桌，最左边的人抬头看向我们，其余人翻账本、摸布料。
+  caption_en: Rembrandt, The Syndics of the Drapers' Guild, 1662, oil on canvas, 191.5 × 279 cm, Rijksmuseum. Five men sit
+    behind a long table; the man at the far left looks up at us while the others consult a ledger or touch the cloth.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: rembrandt-jewish-bride-1665
+  kind: record
+  record: rembrandt-jewish-bride-1665
+  caption_zh: 伦勃朗《犹太新娘》，约 1665，布面油画，121.5 × 166.5 厘米，国立博物馆。男人把手放在女人胸前，女人把手覆在他手上；两人的脸靠得很近，却不看对方。
+  caption_en: Rembrandt, The Jewish Bride, c. 1665, oil on canvas, 121.5 × 166.5 cm, Rijksmuseum. The man rests a hand on
+    the woman's breast, she covers it with hers; their faces are close but they do not look at each other.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: rembrandt-self-portrait-1669
+  kind: record
+  record: rembrandt-self-portrait-1669
+  caption_zh: 伦勃朗《双圆自画像》，约 1665–1669，布面油画，114.3 × 94 厘米，伦敦·肯伍德府。老人正面看着我们，脸被光照亮，背景两个圆圈像未完成的几何；手只画了几笔。
+  caption_en: Rembrandt, Self-Portrait with Two Circles, c. 1665–69, oil on canvas, 114.3 × 94 cm, Kenwood House, London.
+    The old man faces us, his face lit, two circles on the wall behind like unfinished geometry; the hands are barely painted.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
 key_facts:
-  - zh: 伦勃朗 1606 年生于莱顿，父亲是磨坊主；他在莱顿大学注册过，但很快离开去学画。
-    en: "Born in Leiden in 1606 to a miller, Rembrandt enrolled at Leiden University but left quickly to study painting."
-  - zh: 1632 年的《杜尔普医生的解剖课》让他一举成名，订单从海牙和阿姆斯特丹涌来。
-    en: "The Anatomy Lesson of Dr Nicolaes Tulp in 1632 made his name, and commissions arrived from The Hague and Amsterdam."
-  - zh: 1642 年《夜巡》完成，同年妻子萨斯基亚去世；此后他的画风变暗、变粗，订单减少。
-    en: "The Night Watch was finished in 1642, the year his wife Saskia died; afterwards his manner darkened and coarsened, and commissions fell."
-  - zh: 1656 年他申请破产，房产与藏品被清算；但他仍继续画画、教学生，直到 1669 年去世。
-    en: "He declared bankruptcy in 1656 and his house and collection were liquidated, yet he kept painting and teaching until his death in 1669."
-  - zh: 他留下约三百幅油画、三百多幅蚀刻版画和上千张素描；版画让他名声传遍欧洲。
-    en: "He left roughly three hundred paintings, more than three hundred etchings and over a thousand drawings; prints carried his fame across Europe."
+- zh: 伦勃朗 1606 年生于莱顿，父亲是磨坊主；他在莱顿大学注册过，但很快离开去学画。
+  en: Born in Leiden in 1606 to a miller, Rembrandt enrolled at Leiden University but left quickly to study painting.
+- zh: 1632 年的《杜尔普医生的解剖课》让他一举成名，订单从海牙和阿姆斯特丹涌来。
+  en: The Anatomy Lesson of Dr Nicolaes Tulp in 1632 made his name, and commissions arrived from The Hague and Amsterdam.
+- zh: 1642 年《夜巡》完成，同年妻子萨斯基亚去世；此后他的画风变暗、变粗，订单减少。
+  en: The Night Watch was finished in 1642, the year his wife Saskia died; afterwards his manner darkened and coarsened, and
+    commissions fell.
+- zh: 1656 年他申请破产，房产与藏品被清算；但他仍继续画画、教学生，直到 1669 年去世。
+  en: He declared bankruptcy in 1656 and his house and collection were liquidated, yet he kept painting and teaching until
+    his death in 1669.
+- zh: 他留下约三百幅油画、三百多幅蚀刻版画和上千张素描；版画让他名声传遍欧洲。
+  en: He left roughly three hundred paintings, more than three hundred etchings and over a thousand drawings; prints carried
+    his fame across Europe.
 sources:
-  - title: "Mauritshuis · Rembrandt, The Anatomy Lesson of Dr Nicolaes Tulp"
-    url: https://www.mauritshuis.nl/en/our-collection/artworks/146-the-anatomy-lesson-of-dr-nicolaes-tulp/
-  - title: "Rijksmuseum · Rembrandt, The Night Watch"
-    url: https://www.rijksmuseum.nl/en/collection/SK-C-5
-  - title: "Rijksmuseum · Rembrandt, The Syndics"
-    url: https://www.rijksmuseum.nl/en/collection/SK-C-6
-  - title: "English Heritage · Rembrandt, Self-Portrait with Two Circles"
-    url: https://www.english-heritage.org.uk/visit/places/kenwood/history-stories-kenwood/rembrandt-self-portrait/
-  - title: "Wikimedia Commons · Rembrandt, The Jewish Bride"
-    url: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Het_Joodse_bruidje.jpg
+- title: Mauritshuis · Rembrandt, The Anatomy Lesson of Dr Nicolaes Tulp
+  url: https://www.mauritshuis.nl/en/our-collection/artworks/146-the-anatomy-lesson-of-dr-nicolaes-tulp/
+- title: Rijksmuseum · Rembrandt, The Night Watch
+  url: https://www.rijksmuseum.nl/en/collection/SK-C-5
+- title: Rijksmuseum · Rembrandt, The Syndics
+  url: https://www.rijksmuseum.nl/en/collection/SK-C-6
+- title: English Heritage · Rembrandt, Self-Portrait with Two Circles
+  url: https://www.english-heritage.org.uk/visit/places/kenwood/history-stories-kenwood/rembrandt-self-portrait/
+- title: Wikimedia Commons · Rembrandt, The Jewish Bride
+  url: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Het_Joodse_bruidje.jpg
 related:
-  - type: movements
-    id: baroque
-    title: 巴洛克
-  - type: movements
-    id: realism
-    title: 现实主义
-  - type: artists
-    id: caravaggio
-    title: 卡拉瓦乔
-  - type: artists
-    id: rubens
-    title: 鲁本斯
-  - type: artists
-    id: vermeer
-    title: 维米尔
-  - type: artists
-    id: velazquez
-    title: 委拉斯开兹
-  - type: periods
-    id: 1600-1700
-    title: 1600–1700
-  - type: chapters
-    id: 04-drama-and-power
-    title: 戏剧与权力：巴洛克
+- type: movements
+  id: baroque
+  title: 巴洛克
+- type: movements
+  id: realism
+  title: 现实主义
+- type: artists
+  id: caravaggio
+  title: 卡拉瓦乔
+- type: artists
+  id: rubens
+  title: 鲁本斯
+- type: artists
+  id: vermeer
+  title: 维米尔
+- type: artists
+  id: velazquez
+  title: 委拉斯开兹
+- type: periods
+  id: 1600-1700
+  title: 1600–1700
+- type: chapters
+  id: 04-drama-and-power
+  title: 戏剧与权力：巴洛克
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

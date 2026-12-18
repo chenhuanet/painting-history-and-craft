@@ -6,100 +6,111 @@ site: paint
 tier: B
 title_zh: 老彼得·勃鲁盖尔
 title_en: Pieter Bruegel the Elder
-dek_zh: >-
-  勃鲁盖尔画农民，但不替农民说话；他站得很远，把整个村子放进一张画，然后让你自己去找那个正在发生的事。
-dek_en: >-
-  Bruegel painted peasants but did not speak for them; he stood far back, put a whole village into a picture, and left you to find the thing that is happening.
+dek_zh: 勃鲁盖尔画农民，但不替农民说话；他站得很远，把整个村子放进一张画，然后让你自己去找那个正在发生的事。
+dek_en: Bruegel painted peasants but did not speak for them; he stood far back, put a whole village into a picture, and left
+  you to find the thing that is happening.
 years_zh: 约1525–1569
 years_en: c. 1525–1569
 difficulty: 进阶
 hero: bruegel-tower-of-babel-1563
 hero_caption_zh: 老彼得·勃鲁盖尔《巴别塔》，1563，木板油画，114 × 155 厘米，维也纳·艺术史博物馆。塔从岩石上长出来，一圈一圈往上，顶还没封；港口里停着船，工地上到处是人。
-hero_caption_en: "Pieter Bruegel the Elder, The Tower of Babel, 1563, oil on panel, 114 × 155 cm, Kunsthistorisches Museum, Vienna. The tower rises from a rock in rings, its top still open; ships fill the harbour and workers cover the site."
+hero_caption_en: Pieter Bruegel the Elder, The Tower of Babel, 1563, oil on panel, 114 × 155 cm, Kunsthistorisches Museum,
+  Vienna. The tower rises from a rock in rings, its top still open; ships fill the harbour and workers cover the site.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/bruegel.json
 figures:
-  - id: bruegel-tower-of-babel-1563
-    kind: record
-    record: bruegel-tower-of-babel-1563
-    caption_zh: 勃鲁盖尔《巴别塔》，1563，木板油画，114 × 155 厘米，艺术史博物馆。塔身一圈圈向上，拱门和走廊像罗马斗兽场；塔顶还没封，工程还在继续。
-    caption_en: "Bruegel, The Tower of Babel, 1563, oil on panel, 114 × 155 cm, Kunsthistorisches Museum. The tower spirals upward, arches and galleries like a Roman amphitheatre; the top is still open and the work goes on."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: bruegel-hunters-in-snow-1565
-    kind: record
-    record: bruegel-hunters-in-snow-1565
-    caption_zh: 勃鲁盖尔《雪中猎人》，1565，布面油画，117 × 162 厘米，艺术史博物馆。三个猎人带着狗从雪坡上下来，远处是结冰的池塘和滑冰的人；树是黑的，天是灰绿的。
-    caption_en: "Bruegel, The Hunters in the Snow, 1565, oil on panel, 117 × 162 cm, Kunsthistorisches Museum. Three hunters come down a snowy slope with their dogs, a frozen pond and skaters beyond; trees black, sky grey-green."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: bruegel-rebel-angels-1562
-    kind: record
-    record: bruegel-rebel-angels-1562
-    caption_zh: 勃鲁盖尔《叛逆天使的堕落》，1562，木板油画，117 × 162 厘米，比利时皇家美术博物馆。上半是金色与蓝色的天使，下半是怪物、昆虫和爬行动物；天使长在左上方挥剑。
-    caption_en: "Bruegel, The Fall of the Rebel Angels, 1562, oil on panel, 117 × 162 cm, Royal Museums of Fine Arts of Belgium. Golden and blue angels above, monsters, insects and reptiles below; the archangel swings his sword at the upper left."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: bruegel-peasant-wedding-1567
-    kind: record
-    record: bruegel-peasant-wedding-1567
-    caption_zh: 勃鲁盖尔《农民的婚礼》，约 1567，木板油画，114 × 164 厘米，艺术史博物馆。婚宴摆在谷仓里，长桌从右往左延伸；新娘坐在绿布下，两个男人抬着一板食物挤进人群。
-    caption_en: "Bruegel, The Peasant Wedding, c. 1567, oil on panel, 114 × 164 cm, Kunsthistorisches Museum. The feast fills a barn, a long table running right to left; the bride sits under a green cloth while two men push through with a board of food."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: bruegel-blind-leading-blind-1568
-    kind: record
-    record: bruegel-blind-leading-blind-1568
-    caption_zh: 勃鲁盖尔《盲人的寓言》，1568，布面油画，86 × 154 厘米，卡波迪蒙特博物馆。六个盲人手搭肩膀排成一列，领头的人已经跌倒；后面的人还在往前走，脚边是一条水沟。
-    caption_en: "Bruegel, The Blind Leading the Blind, 1568, oil on canvas, 86 × 154 cm, Museo di Capodimonte. Six blind men line up with hands on the shoulder ahead; the leader has fallen and the others keep walking, a ditch at their feet."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
+- id: bruegel-tower-of-babel-1563
+  kind: record
+  record: bruegel-tower-of-babel-1563
+  caption_zh: 勃鲁盖尔《巴别塔》，1563，木板油画，114 × 155 厘米，艺术史博物馆。塔身一圈圈向上，拱门和走廊像罗马斗兽场；塔顶还没封，工程还在继续。
+  caption_en: Bruegel, The Tower of Babel, 1563, oil on panel, 114 × 155 cm, Kunsthistorisches Museum. The tower spirals upward,
+    arches and galleries like a Roman amphitheatre; the top is still open and the work goes on.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: bruegel-hunters-in-snow-1565
+  kind: record
+  record: bruegel-hunters-in-snow-1565
+  caption_zh: 勃鲁盖尔《雪中猎人》，1565，布面油画，117 × 162 厘米，艺术史博物馆。三个猎人带着狗从雪坡上下来，远处是结冰的池塘和滑冰的人；树是黑的，天是灰绿的。
+  caption_en: Bruegel, The Hunters in the Snow, 1565, oil on panel, 117 × 162 cm, Kunsthistorisches Museum. Three hunters
+    come down a snowy slope with their dogs, a frozen pond and skaters beyond; trees black, sky grey-green.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: bruegel-rebel-angels-1562
+  kind: record
+  record: bruegel-rebel-angels-1562
+  caption_zh: 勃鲁盖尔《叛逆天使的堕落》，1562，木板油画，117 × 162 厘米，比利时皇家美术博物馆。上半是金色与蓝色的天使，下半是怪物、昆虫和爬行动物；天使长在左上方挥剑。
+  caption_en: Bruegel, The Fall of the Rebel Angels, 1562, oil on panel, 117 × 162 cm, Royal Museums of Fine Arts of Belgium.
+    Golden and blue angels above, monsters, insects and reptiles below; the archangel swings his sword at the upper left.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: bruegel-peasant-wedding-1567
+  kind: record
+  record: bruegel-peasant-wedding-1567
+  caption_zh: 勃鲁盖尔《农民的婚礼》，约 1567，木板油画，114 × 164 厘米，艺术史博物馆。婚宴摆在谷仓里，长桌从右往左延伸；新娘坐在绿布下，两个男人抬着一板食物挤进人群。
+  caption_en: Bruegel, The Peasant Wedding, c. 1567, oil on panel, 114 × 164 cm, Kunsthistorisches Museum. The feast fills
+    a barn, a long table running right to left; the bride sits under a green cloth while two men push through with a board
+    of food.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: bruegel-blind-leading-blind-1568
+  kind: record
+  record: bruegel-blind-leading-blind-1568
+  caption_zh: 勃鲁盖尔《盲人的寓言》，1568，布面油画，86 × 154 厘米，卡波迪蒙特博物馆。六个盲人手搭肩膀排成一列，领头的人已经跌倒；后面的人还在往前走，脚边是一条水沟。
+  caption_en: Bruegel, The Blind Leading the Blind, 1568, oil on canvas, 86 × 154 cm, Museo di Capodimonte. Six blind men
+    line up with hands on the shoulder ahead; the leader has fallen and the others keep walking, a ditch at their feet.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
 key_facts:
-  - zh: 勃鲁盖尔约 1525 年生于布拉班特，1551 年在安特卫普成为画师，1552–1554 年游历意大利。
-    en: "Born in Brabant around 1525, Bruegel became a master in Antwerp in 1551 and travelled in Italy in 1552–54."
-  - zh: 1563 年他迁往布鲁塞尔，同年画出《巴别塔》；两个儿子小彼得和扬后来也成为画家。
-    en: "He moved to Brussels in 1563 and painted The Tower of Babel that year; his sons Pieter the Younger and Jan also became painters."
-  - zh: 他先以版画设计出名，后来才转向油画；他的画里常有几十甚至上百个人物。
-    en: "He first became known as a print designer and only later turned to painting; his pictures often contain dozens or hundreds of figures."
-  - zh: 《雪中猎人》属于一套“月份”组画，原本可能有六张或十二张，现在只剩五张。
-    en: "The Hunters in the Snow belonged to a series of months, probably six or twelve panels, of which five survive."
-  - zh: 1569 年他在布鲁塞尔去世，葬于圣母教堂；他的画在十七世纪常被复制成版画流传。
-    en: "He died in Brussels in 1569 and was buried in the Church of Our Lady; his paintings circulated widely as copies and prints in the seventeenth century."
+- zh: 勃鲁盖尔约 1525 年生于布拉班特，1551 年在安特卫普成为画师，1552–1554 年游历意大利。
+  en: Born in Brabant around 1525, Bruegel became a master in Antwerp in 1551 and travelled in Italy in 1552–54.
+- zh: 1563 年他迁往布鲁塞尔，同年画出《巴别塔》；两个儿子小彼得和扬后来也成为画家。
+  en: He moved to Brussels in 1563 and painted The Tower of Babel that year; his sons Pieter the Younger and Jan also became
+    painters.
+- zh: 他先以版画设计出名，后来才转向油画；他的画里常有几十甚至上百个人物。
+  en: He first became known as a print designer and only later turned to painting; his pictures often contain dozens or hundreds
+    of figures.
+- zh: 《雪中猎人》属于一套“月份”组画，原本可能有六张或十二张，现在只剩五张。
+  en: The Hunters in the Snow belonged to a series of months, probably six or twelve panels, of which five survive.
+- zh: 1569 年他在布鲁塞尔去世，葬于圣母教堂；他的画在十七世纪常被复制成版画流传。
+  en: He died in Brussels in 1569 and was buried in the Church of Our Lady; his paintings circulated widely as copies and
+    prints in the seventeenth century.
 sources:
-  - title: "Wikimedia Commons · Pieter Bruegel the Elder, The Tower of Babel"
-    url: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project.jpg
-  - title: "Wikimedia Commons · Pieter Bruegel the Elder, The Hunters in the Snow"
-    url: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg
-  - title: "Wikimedia Commons · Pieter Bruegel the Elder, The Peasant Wedding"
-    url: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project.jpg
-  - title: "Wikimedia Commons · Pieter Bruegel the Elder, The Blind Leading the Blind"
-    url: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_(1568)_The_Blind_Leading_the_Blind.jpg
+- title: Wikimedia Commons · Pieter Bruegel the Elder, The Tower of Babel
+  url: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project.jpg
+- title: Wikimedia Commons · Pieter Bruegel the Elder, The Hunters in the Snow
+  url: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg
+- title: Wikimedia Commons · Pieter Bruegel the Elder, The Peasant Wedding
+  url: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project.jpg
+- title: Wikimedia Commons · Pieter Bruegel the Elder, The Blind Leading the Blind
+  url: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_(1568)_The_Blind_Leading_the_Blind.jpg
 related:
-  - type: movements
-    id: northern-renaissance
-    title: 北方文艺复兴
-  - type: movements
-    id: realism
-    title: 现实主义
-  - type: artists
-    id: van-eyck
-    title: 扬·凡·艾克
-  - type: artists
-    id: durer
-    title: 丢勒
-  - type: artists
-    id: rembrandt
-    title: 伦勃朗
-  - type: periods
-    id: 1500-1600
-    title: 1500–1600
-  - type: chapters
-    id: 03-northern-mirror
-    title: 北方的镜子：细节、愚昧与日常
+- type: movements
+  id: northern-renaissance
+  title: 北方文艺复兴
+- type: movements
+  id: realism
+  title: 现实主义
+- type: artists
+  id: van-eyck
+  title: 扬·凡·艾克
+- type: artists
+  id: durer
+  title: 丢勒
+- type: artists
+  id: rembrandt
+  title: 伦勃朗
+- type: periods
+  id: 1500-1600
+  title: 1500–1600
+- type: chapters
+  id: 03-northern-mirror
+  title: 北方的镜子：细节、愚昧与日常
 review_status: ai_pre_review
 updated: 2026-11-29
 ---
+
+
 
 ## 中文
 

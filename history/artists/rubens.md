@@ -14,7 +14,12 @@ works:
 - cle-1983-69-1634
 title_zh: 彼得·保罗·鲁本斯
 title_en: Peter Paul Rubens
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

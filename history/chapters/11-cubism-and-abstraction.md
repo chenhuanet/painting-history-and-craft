@@ -5,168 +5,193 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 拆解与纯色：立体主义与抽象
-title_en: "Dismantle and Pure Colour: Cubism and Abstraction"
-dek_zh: >-
-  1907 年，毕加索和布拉克开始把脸拆成几个面。此后二十年，绘画离开“窗”，走向颜色、零和网格。
-dek_en: >-
-  In 1907 Picasso and Braque began to break the face into planes. Over the next twenty years painting left the window and moved toward colour, zero and the grid.
+title_en: 'Dismantle and Pure Colour: Cubism and Abstraction'
+dek_zh: 1907 年，毕加索和布拉克开始把脸拆成几个面。此后二十年，绘画离开“窗”，走向颜色、零和网格。
+dek_en: In 1907 Picasso and Braque began to break the face into planes. Over the next twenty years painting left the window
+  and moved toward colour, zero and the grid.
 years_zh: 1907–1930
 years_en: 1907–1930
 difficulty: 入门
 hero: gris-portrait-of-picasso-1912
 hero_caption_zh: 格里斯《毕加索肖像》，1912，布面油画，93.5 × 74.3 厘米，芝加哥艺术博物馆。毕加索的头被拆成几个面：正面的眼睛、侧面的鼻子、俯视的额头；手像一把折扇，握着调色板；背景和人物由同一套灰蓝、灰褐的切面组成。
-hero_caption_en: "Gris, Portrait of Picasso, 1912, oil on canvas, 93.5 × 74.3 cm, The Art Institute of Chicago. Picasso's head is broken into planes: a frontal eye, a profile nose, a forehead seen from above; the hand opens like a fan, holding a palette; figure and background are built from the same grey-blue and grey-brown facets."
+hero_caption_en: 'Gris, Portrait of Picasso, 1912, oil on canvas, 93.5 × 74.3 cm, The Art Institute of Chicago. Picasso''s
+  head is broken into planes: a frontal eye, a profile nose, a forehead seen from above; the hand opens like a fan, holding
+  a palette; figure and background are built from the same grey-blue and grey-brown facets.'
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/11-cubism-and-abstraction.json
 figures:
-  - id: gris-portrait-of-picasso-1912
-    kind: record
-    record: gris-portrait-of-picasso-1912
-    caption_zh: 格里斯《毕加索肖像》，1912，布面油画，93.5 × 74.3 厘米，芝加哥艺术博物馆。毕加索的头被拆成几个面：正面的眼睛、侧面的鼻子、俯视的额头；手像一把折扇，握着调色板；背景和人物由同一套灰蓝、灰褐的切面组成。
-    caption_en: "Gris, Portrait of Picasso, 1912, oil on canvas, 93.5 × 74.3 cm, The Art Institute of Chicago. Picasso's head is broken into planes: a frontal eye, a profile nose, a forehead seen from above; the hand opens like a fan, holding a palette; figure and background are built from the same grey-blue and grey-brown facets."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: cezanne-mont-sainte-victoire-1904
-    kind: record
-    record: cezanne-mont-sainte-victoire-1904
-    caption_zh: 塞尚《圣维克多山》，1902–1904，布面油画，65.4 × 81.3 厘米，费城艺术博物馆。山在远处，田野和房屋在近处；轮廓是断的，色块彼此咬合，白色画布从笔触之间露出来。
-    caption_en: "Cézanne, Mont Sainte-Victoire, 1902–04, oil on canvas, 65.4 × 81.3 cm, Philadelphia Museum of Art. The mountain in the distance, fields and houses in front; the contours are broken, the patches interlock, white canvas shows between the strokes."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: cezanne-the-brook-1898
-    kind: record
-    record: cezanne-the-brook-1898
-    caption_zh: 塞尚《溪流》，约 1895–1900，布面油画，59.2 × 81 厘米，克利夫兰艺术博物馆。溪水、岩石、树叶用同一套斜笔触画出；水没有倒影，只有另一组色块。
-    caption_en: "Cézanne, The Brook, c. 1895–1900, oil on canvas, 59.2 × 81 cm, The Cleveland Museum of Art. Stream, rocks and leaves are built from the same diagonal strokes; the water has no reflections, only another set of colour patches."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: cubist-viewpoints
-    kind: diagram
-    src: /assets/diagrams/cubist-viewpoints.svg
-    caption_zh: 示意图：传统肖像用一个视点和一条连续轮廓；立体主义把正面、侧面、俯视放进同一张脸。
-    caption_en: "Diagram: a traditional portrait uses one viewpoint and one continuous contour; Cubism puts frontal, profile and overhead views into the same face."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: analytic-synthetic
-    kind: diagram
-    src: /assets/diagrams/analytic-synthetic.svg
-    caption_zh: 示意图：分析立体主义把形体拆成灰褐的切面；综合立体主义用拼贴、字母和颜色把符号拼回去。
-    caption_en: "Diagram: analytic Cubism breaks form into grey-brown facets; synthetic Cubism puts signs back together with collage, letters and colour."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: delaunay-eiffel-tower-1911
-    kind: record
-    record: delaunay-eiffel-tower-1911
-    caption_zh: 德劳内《埃菲尔铁塔》，1911，布面油画，202.6 × 138.4 厘米，纽约·古根海姆博物馆。铁塔在画面中央，铁架被拆成红褐色的斜面；周围的房子、云和天空由白、灰、蓝的切面围住它。
-    caption_en: "Delaunay, Eiffel Tower, 1911, oil on canvas, 202.6 × 138.4 cm, Solomon R. Guggenheim Museum, New York. The tower stands at the centre, its ironwork broken into red-brown planes; houses, clouds and sky surround it in white, grey and blue facets."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: kandinsky-composition-vii-1913
-    kind: record
-    record: kandinsky-composition-vii-1913
-    caption_zh: 康定斯基《第七号构成》，1913，布面油画，200.5 × 302 厘米，莫斯科·特列季亚科夫画廊。画面没有可命名的对象：黑线、色块、圆和尖角挤在一起，中心是一团旋转的力；边缘还在继续。
-    caption_en: "Kandinsky, Composition VII, 1913, oil on canvas, 200.5 × 302 cm, State Tretyakov Gallery, Moscow. No object can be named: black lines, colour patches, circles and sharp angles crowd together, a spinning force at the centre; the edges keep going."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: malevich-black-square-1915
-    kind: record
-    record: malevich-black-square-1915
-    caption_zh: 马列维奇《黑方块》，1915，布面油画，79.5 × 79.5 厘米，莫斯科·特列季亚科夫画廊。一个深绿黑色的方块，画在米白色的底上；边缘不是尺子画的，笔触和画布的裂纹都看得见。
-    caption_en: "Malevich, Black Square, 1915, oil on canvas, 79.5 × 79.5 cm, State Tretyakov Gallery, Moscow. A dark green-black square on an off-white ground; its edges were not drawn with a ruler, and brushmarks and cracks in the canvas remain visible."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: mondrian-composition-red-yellow-blue-1927
-    kind: record
-    record: mondrian-composition-red-yellow-blue-1927
-    caption_zh: 蒙德里安《红、黄、蓝构成》，1927，布面油画，克利夫兰艺术博物馆。黑线把画面分成大小不一的矩形；左上两块红色，下方一条蓝色，右缘一条淡黄；最大的一块是白。
-    caption_en: "Mondrian, Composition with Red, Yellow, and Blue, 1927, oil on canvas, The Cleveland Museum of Art. Black lines divide the canvas into rectangles of unequal size; two red blocks at the upper left, a blue block below, a pale yellow strip at the right edge; the largest field is white."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: mondrian-composition-red-blue-yellow-1930
-    kind: record
-    record: mondrian-composition-red-blue-yellow-1930
-    caption_zh: 蒙德里安《红、蓝、黄构成》，1930，布面油画，45 × 45 厘米，苏黎世美术馆。一块大的红色占据右上，左下是蓝色，右下是一小块黄；黑线粗细不同，白块被挤到边缘。
-    caption_en: "Mondrian, Composition with Red, Blue, and Yellow, 1930, oil on canvas, 45 × 45 cm, Kunsthaus Zürich. A large red field occupies the upper right, blue sits at the lower left, a small yellow block at the lower right; black lines vary in weight, and the white fields are pushed to the edges."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: sheeler-church-street-el-1920
-    kind: record
-    record: sheeler-church-street-el-1920
-    caption_zh: 希勒《教堂街高架铁路》，1920，布面油画，克利夫兰艺术博物馆。从高处俯看，街道被压成一条窄缝；两侧的墙面向内倾，中央是一块鲑鱼粉的墙面，上方有一座红色教堂塔楼，下方是深褐色的阴影。
-    caption_en: "Sheeler, Church Street El, 1920, oil on canvas, The Cleveland Museum of Art. Looking down, the street is pressed into a narrow gap; walls lean inward on both sides, a salmon-pink wall at the centre, a red church tower above, deep brown shadows below."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: colour-to-zero
-    kind: diagram
-    src: /assets/diagrams/colour-to-zero.svg
-    caption_zh: 示意图：德劳内让颜色自己发光，康定斯基让线自己发声，马列维奇把形体减到零，蒙德里安把画面变成网格。
-    caption_en: "Diagram: Delaunay lets colour glow by itself, Kandinsky lets line sound, Malevich reduces form to zero, Mondrian turns the picture into a grid."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
+- id: gris-portrait-of-picasso-1912
+  kind: record
+  record: gris-portrait-of-picasso-1912
+  caption_zh: 格里斯《毕加索肖像》，1912，布面油画，93.5 × 74.3 厘米，芝加哥艺术博物馆。毕加索的头被拆成几个面：正面的眼睛、侧面的鼻子、俯视的额头；手像一把折扇，握着调色板；背景和人物由同一套灰蓝、灰褐的切面组成。
+  caption_en: 'Gris, Portrait of Picasso, 1912, oil on canvas, 93.5 × 74.3 cm, The Art Institute of Chicago. Picasso''s head
+    is broken into planes: a frontal eye, a profile nose, a forehead seen from above; the hand opens like a fan, holding a
+    palette; figure and background are built from the same grey-blue and grey-brown facets.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: cezanne-mont-sainte-victoire-1904
+  kind: record
+  record: cezanne-mont-sainte-victoire-1904
+  caption_zh: 塞尚《圣维克多山》，1902–1904，布面油画，65.4 × 81.3 厘米，费城艺术博物馆。山在远处，田野和房屋在近处；轮廓是断的，色块彼此咬合，白色画布从笔触之间露出来。
+  caption_en: Cézanne, Mont Sainte-Victoire, 1902–04, oil on canvas, 65.4 × 81.3 cm, Philadelphia Museum of Art. The mountain
+    in the distance, fields and houses in front; the contours are broken, the patches interlock, white canvas shows between
+    the strokes.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: cezanne-the-brook-1898
+  kind: record
+  record: cezanne-the-brook-1898
+  caption_zh: 塞尚《溪流》，约 1895–1900，布面油画，59.2 × 81 厘米，克利夫兰艺术博物馆。溪水、岩石、树叶用同一套斜笔触画出；水没有倒影，只有另一组色块。
+  caption_en: Cézanne, The Brook, c. 1895–1900, oil on canvas, 59.2 × 81 cm, The Cleveland Museum of Art. Stream, rocks and
+    leaves are built from the same diagonal strokes; the water has no reflections, only another set of colour patches.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: cubist-viewpoints
+  kind: diagram
+  src: /assets/diagrams/cubist-viewpoints.svg
+  caption_zh: 示意图：传统肖像用一个视点和一条连续轮廓；立体主义把正面、侧面、俯视放进同一张脸。
+  caption_en: 'Diagram: a traditional portrait uses one viewpoint and one continuous contour; Cubism puts frontal, profile
+    and overhead views into the same face.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: analytic-synthetic
+  kind: diagram
+  src: /assets/diagrams/analytic-synthetic.svg
+  caption_zh: 示意图：分析立体主义把形体拆成灰褐的切面；综合立体主义用拼贴、字母和颜色把符号拼回去。
+  caption_en: 'Diagram: analytic Cubism breaks form into grey-brown facets; synthetic Cubism puts signs back together with
+    collage, letters and colour.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: delaunay-eiffel-tower-1911
+  kind: record
+  record: delaunay-eiffel-tower-1911
+  caption_zh: 德劳内《埃菲尔铁塔》，1911，布面油画，202.6 × 138.4 厘米，纽约·古根海姆博物馆。铁塔在画面中央，铁架被拆成红褐色的斜面；周围的房子、云和天空由白、灰、蓝的切面围住它。
+  caption_en: Delaunay, Eiffel Tower, 1911, oil on canvas, 202.6 × 138.4 cm, Solomon R. Guggenheim Museum, New York. The tower
+    stands at the centre, its ironwork broken into red-brown planes; houses, clouds and sky surround it in white, grey and
+    blue facets.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: kandinsky-composition-vii-1913
+  kind: record
+  record: kandinsky-composition-vii-1913
+  caption_zh: 康定斯基《第七号构成》，1913，布面油画，200.5 × 302 厘米，莫斯科·特列季亚科夫画廊。画面没有可命名的对象：黑线、色块、圆和尖角挤在一起，中心是一团旋转的力；边缘还在继续。
+  caption_en: 'Kandinsky, Composition VII, 1913, oil on canvas, 200.5 × 302 cm, State Tretyakov Gallery, Moscow. No object
+    can be named: black lines, colour patches, circles and sharp angles crowd together, a spinning force at the centre; the
+    edges keep going.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: malevich-black-square-1915
+  kind: record
+  record: malevich-black-square-1915
+  caption_zh: 马列维奇《黑方块》，1915，布面油画，79.5 × 79.5 厘米，莫斯科·特列季亚科夫画廊。一个深绿黑色的方块，画在米白色的底上；边缘不是尺子画的，笔触和画布的裂纹都看得见。
+  caption_en: Malevich, Black Square, 1915, oil on canvas, 79.5 × 79.5 cm, State Tretyakov Gallery, Moscow. A dark green-black
+    square on an off-white ground; its edges were not drawn with a ruler, and brushmarks and cracks in the canvas remain visible.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: mondrian-composition-red-yellow-blue-1927
+  kind: record
+  record: mondrian-composition-red-yellow-blue-1927
+  caption_zh: 蒙德里安《红、黄、蓝构成》，1927，布面油画，克利夫兰艺术博物馆。黑线把画面分成大小不一的矩形；左上两块红色，下方一条蓝色，右缘一条淡黄；最大的一块是白。
+  caption_en: Mondrian, Composition with Red, Yellow, and Blue, 1927, oil on canvas, The Cleveland Museum of Art. Black lines
+    divide the canvas into rectangles of unequal size; two red blocks at the upper left, a blue block below, a pale yellow
+    strip at the right edge; the largest field is white.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: mondrian-composition-red-blue-yellow-1930
+  kind: record
+  record: mondrian-composition-red-blue-yellow-1930
+  caption_zh: 蒙德里安《红、蓝、黄构成》，1930，布面油画，45 × 45 厘米，苏黎世美术馆。一块大的红色占据右上，左下是蓝色，右下是一小块黄；黑线粗细不同，白块被挤到边缘。
+  caption_en: Mondrian, Composition with Red, Blue, and Yellow, 1930, oil on canvas, 45 × 45 cm, Kunsthaus Zürich. A large
+    red field occupies the upper right, blue sits at the lower left, a small yellow block at the lower right; black lines
+    vary in weight, and the white fields are pushed to the edges.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: sheeler-church-street-el-1920
+  kind: record
+  record: sheeler-church-street-el-1920
+  caption_zh: 希勒《教堂街高架铁路》，1920，布面油画，克利夫兰艺术博物馆。从高处俯看，街道被压成一条窄缝；两侧的墙面向内倾，中央是一块鲑鱼粉的墙面，上方有一座红色教堂塔楼，下方是深褐色的阴影。
+  caption_en: Sheeler, Church Street El, 1920, oil on canvas, The Cleveland Museum of Art. Looking down, the street is pressed
+    into a narrow gap; walls lean inward on both sides, a salmon-pink wall at the centre, a red church tower above, deep brown
+    shadows below.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: colour-to-zero
+  kind: diagram
+  src: /assets/diagrams/colour-to-zero.svg
+  caption_zh: 示意图：德劳内让颜色自己发光，康定斯基让线自己发声，马列维奇把形体减到零，蒙德里安把画面变成网格。
+  caption_en: 'Diagram: Delaunay lets colour glow by itself, Kandinsky lets line sound, Malevich reduces form to zero, Mondrian
+    turns the picture into a grid.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
 key_facts:
-  - zh: 立体主义不是抽象：它仍然画瓶子、吉他、人脸；它拆解对象，不是取消对象。
-    en: "Cubism is not abstraction: it still paints bottles, guitars and faces; it dismantles the object rather than abolishing it."
-  - zh: 抽象不是一种风格：从德劳内的颜色，到康定斯基的声音，到马列维奇的零，到蒙德里安的网格，方向不同。
-    en: "Abstraction is not one style: from Delaunay's colour to Kandinsky's sound, from Malevich's zero to Mondrian's grid, the directions differ."
-  - zh: 抽象不是“没有内容”：黑方块是一枚新圣像，网格是一套关系，色盘是一张乐谱。
-    en: "Abstraction is not 'without content': the black square is a new icon, the grid a set of relations, the colour disk a score."
-  - zh: 立体主义之后，绘画不再假装自己是一扇窗；它承认自己是一个平面，然后在这个平面上重建空间。
-    en: "After Cubism painting no longer pretends to be a window; it admits it is a flat surface and rebuilds space on that surface."
+- zh: 立体主义不是抽象：它仍然画瓶子、吉他、人脸；它拆解对象，不是取消对象。
+  en: 'Cubism is not abstraction: it still paints bottles, guitars and faces; it dismantles the object rather than abolishing
+    it.'
+- zh: 抽象不是一种风格：从德劳内的颜色，到康定斯基的声音，到马列维奇的零，到蒙德里安的网格，方向不同。
+  en: 'Abstraction is not one style: from Delaunay''s colour to Kandinsky''s sound, from Malevich''s zero to Mondrian''s grid,
+    the directions differ.'
+- zh: 抽象不是“没有内容”：黑方块是一枚新圣像，网格是一套关系，色盘是一张乐谱。
+  en: 'Abstraction is not ''without content'': the black square is a new icon, the grid a set of relations, the colour disk
+    a score.'
+- zh: 立体主义之后，绘画不再假装自己是一扇窗；它承认自己是一个平面，然后在这个平面上重建空间。
+  en: After Cubism painting no longer pretends to be a window; it admits it is a flat surface and rebuilds space on that surface.
 sources:
-  - title: "The Art Institute of Chicago · Juan Gris, Portrait of Pablo Picasso"
-    url: https://www.artic.edu/artworks/8624/portrait-of-pablo-picasso
-  - title: "Philadelphia Museum of Art · Cézanne, Mont Sainte-Victoire"
-    url: https://philamuseum.org/collection/object/32026
-  - title: "The Cleveland Museum of Art · Cézanne, The Brook"
-    url: https://www.clevelandart.org/art/1958.20
-  - title: "Solomon R. Guggenheim Museum · Delaunay, Eiffel Tower"
-    url: https://www.guggenheim.org/artwork/1022
-  - title: "The Tretyakov Gallery Magazine · Kandinsky, Composition VII"
-    url: https://www.tretyakovgallerymagazine.com/articles/2-2017-55/marking-the150th-anniversary-wassily-kandinskys-birth
-  - title: "The State Tretyakov Gallery · Malevich, Black Square"
-    url: https://my.tretyakov.ru/app/masterpiece/9891
-  - title: "The Cleveland Museum of Art · Mondrian, Composition with Red, Yellow, and Blue"
-    url: https://www.clevelandart.org/art/1967.215
-  - title: "Kunsthaus Zürich · Mondrian, Composition with Red, Blue, and Yellow"
-    url: https://collection.kunsthaus.ch/de/collection/item/2455/
+- title: The Art Institute of Chicago · Juan Gris, Portrait of Pablo Picasso
+  url: https://www.artic.edu/artworks/8624/portrait-of-pablo-picasso
+- title: Philadelphia Museum of Art · Cézanne, Mont Sainte-Victoire
+  url: https://philamuseum.org/collection/object/32026
+- title: The Cleveland Museum of Art · Cézanne, The Brook
+  url: https://www.clevelandart.org/art/1958.20
+- title: Solomon R. Guggenheim Museum · Delaunay, Eiffel Tower
+  url: https://www.guggenheim.org/artwork/1022
+- title: The Tretyakov Gallery Magazine · Kandinsky, Composition VII
+  url: https://www.tretyakovgallerymagazine.com/articles/2-2017-55/marking-the150th-anniversary-wassily-kandinskys-birth
+- title: The State Tretyakov Gallery · Malevich, Black Square
+  url: https://my.tretyakov.ru/app/masterpiece/9891
+- title: The Cleveland Museum of Art · Mondrian, Composition with Red, Yellow, and Blue
+  url: https://www.clevelandart.org/art/1967.215
+- title: Kunsthaus Zürich · Mondrian, Composition with Red, Blue, and Yellow
+  url: https://collection.kunsthaus.ch/de/collection/item/2455/
 related:
-  - type: movements
-    id: cubism
-    title: 立体主义
-  - type: movements
-    id: orphism
-    title: 奥尔甫斯主义
-  - type: movements
-    id: suprematism
-    title: 至上主义
-  - type: movements
-    id: de-stijl
-    title: 风格派
-  - type: movements
-    id: abstract-art
-    title: 抽象艺术
-  - type: artists
-    id: gris
-    title: 格里斯
-  - type: artists
-    id: kandinsky
-    title: 康定斯基
-  - type: artists
-    id: malevich
-    title: 马列维奇
-  - type: artists
-    id: mondrian
-    title: 蒙德里安
-  - type: periods
-    id: 1880-1914
-    title: 1880–1914
-  - type: periods
-    id: 1914-1930
-    title: 1914–1930
+- type: movements
+  id: cubism
+  title: 立体主义
+- type: movements
+  id: orphism
+  title: 奥尔甫斯主义
+- type: movements
+  id: suprematism
+  title: 至上主义
+- type: movements
+  id: de-stijl
+  title: 风格派
+- type: movements
+  id: abstract-art
+  title: 抽象艺术
+- type: artists
+  id: gris
+  title: 格里斯
+- type: artists
+  id: kandinsky
+  title: 康定斯基
+- type: artists
+  id: malevich
+  title: 马列维奇
+- type: artists
+  id: mondrian
+  title: 蒙德里安
+- type: periods
+  id: 1880-1914
+  title: 1880–1914
+- type: periods
+  id: 1914-1930
+  title: 1914–1930
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

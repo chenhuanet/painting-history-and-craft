@@ -82,7 +82,11 @@ related:
   title: 罩染
 review_status: ai_pre_review
 updated: '2026-12-01'
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 底色层通常用单色或有限的几种颜色铺出大形与明暗，再在上面罩染或覆盖。它让画家先解决结构，后处理颜色；也让后来的颜色有东西可以依靠。

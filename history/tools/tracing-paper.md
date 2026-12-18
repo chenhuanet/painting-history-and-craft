@@ -37,7 +37,10 @@ sources:
   title_en: Carmen Bambach, Drawing and Painting in the Italian Renaissance Workshop, 1999
 - title_zh: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

@@ -6,105 +6,120 @@ site: paint
 tier: B
 title_zh: 居斯塔夫·库尔贝
 title_en: Gustave Courbet
-dek_zh: >-
-  库尔贝把画架搬到现实面前，也把现实搬进了历史画的尺寸。他自称现实主义，办自己的展览，参加巴黎公社，最后流亡瑞士；画和人一样硬。
-dek_en: >-
-  Courbet set up his easel in front of the present and moved the present into history-painting scale. He called himself a Realist, mounted his own exhibition, joined the Paris Commune, and died in exile in Switzerland: the paintings are as hard as the man.
+dek_zh: 库尔贝把画架搬到现实面前，也把现实搬进了历史画的尺寸。他自称现实主义，办自己的展览，参加巴黎公社，最后流亡瑞士；画和人一样硬。
+dek_en: 'Courbet set up his easel in front of the present and moved the present into history-painting scale. He called himself
+  a Realist, mounted his own exhibition, joined the Paris Commune, and died in exile in Switzerland: the paintings are as
+  hard as the man.'
 years_zh: 1819–1877
 years_en: 1819–1877
 difficulty: 入门
 hero: courbet-painters-studio-1855
 hero_caption_zh: 库尔贝《画室：一个概括我七年艺术与道德生活的真实寓言》，1855，布面油画，361 × 598 厘米，巴黎·奥赛博物馆。库尔贝坐在中央画风景，左边是工人、穷人和乡邻，右边是朋友、赞助人与文人。
-hero_caption_en: "Courbet, The Painter's Studio: A Real Allegory Summing Up Seven Years of My Artistic and Moral Life, 1855, oil on canvas, 361 × 598 cm, Musée d'Orsay, Paris. Courbet paints a landscape at the centre, workers and the poor to the left, friends and patrons to the right."
+hero_caption_en: 'Courbet, The Painter''s Studio: A Real Allegory Summing Up Seven Years of My Artistic and Moral Life, 1855,
+  oil on canvas, 361 × 598 cm, Musée d''Orsay, Paris. Courbet paints a landscape at the centre, workers and the poor to the
+  left, friends and patrons to the right.'
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/courbet.json
 figures:
-  - id: courbet-painters-studio-1855
-    kind: record
-    record: courbet-painters-studio-1855
-    caption_zh: 库尔贝《画室》，1855，布面油画，361 × 598 厘米，奥赛博物馆。画面被分成两半：左边是穷人、工人和乡邻，右边是朋友与赞助人；中间的孩子看画家，裸体模特站在他身后。
-    caption_en: "Courbet, The Painter's Studio, 1855, oil on canvas, 361 × 598 cm, Musée d'Orsay. The canvas splits in two: workers and neighbours on the left, friends and patrons on the right; a boy watches the painter while a nude model stands behind him."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: courbet-burial-ornans-1850
-    kind: record
-    record: courbet-burial-ornans-1850
-    caption_zh: 库尔贝《奥尔南的葬礼》，1849–1850，布面油画，315 × 668 厘米，奥赛博物馆。四十多个真人大小的人物排成一条横带，天空只占上部一小条；没有人是主角。
-    caption_en: "Courbet, A Burial at Ornans, 1849–50, oil on canvas, 315 × 668 cm, Musée d'Orsay. More than forty life-size figures form a horizontal band under a narrow strip of sky; no one is the protagonist."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: courbet-cliff-etretat-1872
-    kind: record
-    record: courbet-cliff-etretat-1872
-    caption_zh: 库尔贝《埃特勒塔的悬崖》，1872 年之后，布面油画，54.5 × 65.5 厘米，克利夫兰艺术博物馆。白色悬崖从右侧伸进海面，海水是深绿与灰蓝；崖顶的草只几笔横线。
-    caption_en: "Courbet, The Cliff at Étretat, after 1872, oil on canvas, 54.5 × 65.5 cm, Cleveland Museum of Art. A white cliff reaches into the sea from the right, water deep green and grey-blue; a few horizontal strokes mark the grass on top."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: courbet-attributes-music-1863
-    kind: record
-    record: courbet-attributes-music-1863
-    caption_zh: 库尔贝《音乐的属性》，1863，布面油画，62.6 × 116 厘米，克利夫兰艺术博物馆。小提琴、乐谱、笛子和琴弓堆在深色台面上；背景是一块暗红布。
-    caption_en: "Courbet, Attributes of Music, 1863, oil on canvas, 62.6 × 116 cm, Cleveland Museum of Art. A violin, sheet music, a flute and a bow pile on a dark surface; behind them a dark red cloth."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: courbet-alps-dents-midi-1877
-    kind: record
-    record: courbet-alps-dents-midi-1877
-    caption_zh: 库尔贝《阿尔卑斯全景：南齿峰》，1877，布面油画，151.2 × 210.2 厘米，克利夫兰艺术博物馆。深色山脊横过画面，山顶还亮着；天空和水面几乎是同一种灰蓝。
-    caption_en: "Courbet, Panoramic View of the Alps, Les Dents du Midi, 1877, oil on canvas, 151.2 × 210.2 cm, Cleveland Museum of Art. A dark ridge crosses the canvas, its peaks still lit; sky and water are almost the same grey-blue."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
+- id: courbet-painters-studio-1855
+  kind: record
+  record: courbet-painters-studio-1855
+  caption_zh: 库尔贝《画室》，1855，布面油画，361 × 598 厘米，奥赛博物馆。画面被分成两半：左边是穷人、工人和乡邻，右边是朋友与赞助人；中间的孩子看画家，裸体模特站在他身后。
+  caption_en: 'Courbet, The Painter''s Studio, 1855, oil on canvas, 361 × 598 cm, Musée d''Orsay. The canvas splits in two:
+    workers and neighbours on the left, friends and patrons on the right; a boy watches the painter while a nude model stands
+    behind him.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: courbet-burial-ornans-1850
+  kind: record
+  record: courbet-burial-ornans-1850
+  caption_zh: 库尔贝《奥尔南的葬礼》，1849–1850，布面油画，315 × 668 厘米，奥赛博物馆。四十多个真人大小的人物排成一条横带，天空只占上部一小条；没有人是主角。
+  caption_en: Courbet, A Burial at Ornans, 1849–50, oil on canvas, 315 × 668 cm, Musée d'Orsay. More than forty life-size
+    figures form a horizontal band under a narrow strip of sky; no one is the protagonist.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: courbet-cliff-etretat-1872
+  kind: record
+  record: courbet-cliff-etretat-1872
+  caption_zh: 库尔贝《埃特勒塔的悬崖》，1872 年之后，布面油画，54.5 × 65.5 厘米，克利夫兰艺术博物馆。白色悬崖从右侧伸进海面，海水是深绿与灰蓝；崖顶的草只几笔横线。
+  caption_en: Courbet, The Cliff at Étretat, after 1872, oil on canvas, 54.5 × 65.5 cm, Cleveland Museum of Art. A white cliff
+    reaches into the sea from the right, water deep green and grey-blue; a few horizontal strokes mark the grass on top.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: courbet-attributes-music-1863
+  kind: record
+  record: courbet-attributes-music-1863
+  caption_zh: 库尔贝《音乐的属性》，1863，布面油画，62.6 × 116 厘米，克利夫兰艺术博物馆。小提琴、乐谱、笛子和琴弓堆在深色台面上；背景是一块暗红布。
+  caption_en: Courbet, Attributes of Music, 1863, oil on canvas, 62.6 × 116 cm, Cleveland Museum of Art. A violin, sheet music,
+    a flute and a bow pile on a dark surface; behind them a dark red cloth.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: courbet-alps-dents-midi-1877
+  kind: record
+  record: courbet-alps-dents-midi-1877
+  caption_zh: 库尔贝《阿尔卑斯全景：南齿峰》，1877，布面油画，151.2 × 210.2 厘米，克利夫兰艺术博物馆。深色山脊横过画面，山顶还亮着；天空和水面几乎是同一种灰蓝。
+  caption_en: Courbet, Panoramic View of the Alps, Les Dents du Midi, 1877, oil on canvas, 151.2 × 210.2 cm, Cleveland Museum
+    of Art. A dark ridge crosses the canvas, its peaks still lit; sky and water are almost the same grey-blue.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
 key_facts:
-  - zh: 库尔贝 1819 年生于法国东部奥尔南，1839 年到巴黎，基本靠自学和在卢浮宫临摹。
-    en: "Born in Ornans in eastern France in 1819, Courbet reached Paris in 1839 and was largely self-taught, learning by copying in the Louvre."
-  - zh: 1850–51 年，《奥尔南的葬礼》在沙龙展出，引起争议；1855 年他在官方博览会旁自建“现实主义馆”。
-    en: "A Burial at Ornans caused a scandal at the Salon of 1850–51; in 1855 he built his own Pavilion of Realism beside the official exhibition."
-  - zh: 1871 年他参加巴黎公社，被选为艺术委员会主席；公社失败后入狱，1873 年流亡瑞士。
-    en: "In 1871 he joined the Paris Commune and was elected head of its arts commission; after its fall he was imprisoned and in 1873 fled to Switzerland."
-  - zh: 他被判赔偿拆除旺多姆圆柱的费用，财产被拍卖，晚年靠画风景和静物维生。
-    en: "He was ordered to pay for the toppling of the Vendôme Column, his property was sold, and he supported himself late in life with landscapes and still lifes."
-  - zh: 1877 年他在瑞士拉图尔德佩勒去世，葬礼简单；他的画后来成为现代艺术“直面现实”的起点之一。
-    en: "He died at La Tour-de-Peilz in Switzerland in 1877 and was buried simply; his work later became one of the starting points for modern art's insistence on facing the present."
+- zh: 库尔贝 1819 年生于法国东部奥尔南，1839 年到巴黎，基本靠自学和在卢浮宫临摹。
+  en: Born in Ornans in eastern France in 1819, Courbet reached Paris in 1839 and was largely self-taught, learning by copying
+    in the Louvre.
+- zh: 1850–51 年，《奥尔南的葬礼》在沙龙展出，引起争议；1855 年他在官方博览会旁自建“现实主义馆”。
+  en: A Burial at Ornans caused a scandal at the Salon of 1850–51; in 1855 he built his own Pavilion of Realism beside the
+    official exhibition.
+- zh: 1871 年他参加巴黎公社，被选为艺术委员会主席；公社失败后入狱，1873 年流亡瑞士。
+  en: In 1871 he joined the Paris Commune and was elected head of its arts commission; after its fall he was imprisoned and
+    in 1873 fled to Switzerland.
+- zh: 他被判赔偿拆除旺多姆圆柱的费用，财产被拍卖，晚年靠画风景和静物维生。
+  en: He was ordered to pay for the toppling of the Vendôme Column, his property was sold, and he supported himself late in
+    life with landscapes and still lifes.
+- zh: 1877 年他在瑞士拉图尔德佩勒去世，葬礼简单；他的画后来成为现代艺术“直面现实”的起点之一。
+  en: He died at La Tour-de-Peilz in Switzerland in 1877 and was buried simply; his work later became one of the starting
+    points for modern art's insistence on facing the present.
 sources:
-  - title: "Wikimedia Commons · Gustave Courbet, A Burial at Ornans"
-    url: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg
-  - title: "Wikimedia Commons · Gustave Courbet, The Painter's Studio"
-    url: https://commons.wikimedia.org/wiki/File:Courbet_LAtelier_du_peintre.jpg
-  - title: "The Cleveland Museum of Art · Courbet, The Cliff at Étretat"
-    url: https://clevelandart.org/art/110953
-  - title: "The Cleveland Museum of Art · Courbet, Attributes of Music"
-    url: https://clevelandart.org/art/150017
-  - title: "The Cleveland Museum of Art · Courbet, Panoramic View of the Alps"
-    url: https://clevelandart.org/art/141168
+- title: Wikimedia Commons · Gustave Courbet, A Burial at Ornans
+  url: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg
+- title: Wikimedia Commons · Gustave Courbet, The Painter's Studio
+  url: https://commons.wikimedia.org/wiki/File:Courbet_LAtelier_du_peintre.jpg
+- title: The Cleveland Museum of Art · Courbet, The Cliff at Étretat
+  url: https://clevelandart.org/art/110953
+- title: The Cleveland Museum of Art · Courbet, Attributes of Music
+  url: https://clevelandart.org/art/150017
+- title: The Cleveland Museum of Art · Courbet, Panoramic View of the Alps
+  url: https://clevelandart.org/art/141168
 related:
-  - type: movements
-    id: realism
-    title: 现实主义
-  - type: movements
-    id: romanticism
-    title: 浪漫主义
-  - type: movements
-    id: impressionism
-    title: 印象主义
-  - type: artists
-    id: manet
-    title: 马奈
-  - type: artists
-    id: monet
-    title: 莫奈
-  - type: artists
-    id: turner
-    title: 透纳
-  - type: periods
-    id: 1800-1880
-    title: 1800–1880
-  - type: chapters
-    id: 07-seeing-ordinary
-    title: 看见普通人：现实主义
+- type: movements
+  id: realism
+  title: 现实主义
+- type: movements
+  id: romanticism
+  title: 浪漫主义
+- type: movements
+  id: impressionism
+  title: 印象主义
+- type: artists
+  id: manet
+  title: 马奈
+- type: artists
+  id: monet
+  title: 莫奈
+- type: artists
+  id: turner
+  title: 透纳
+- type: periods
+  id: 1800-1880
+  title: 1800–1880
+- type: chapters
+  id: 07-seeing-ordinary
+  title: 看见普通人：现实主义
 review_status: ai_pre_review
 updated: 2026-11-29
 ---
+
+
 
 ## 中文
 

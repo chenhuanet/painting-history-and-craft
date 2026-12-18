@@ -6,136 +6,155 @@ site: paint
 tier: A
 title_zh: 表现主义
 title_en: Expressionism
-dek_zh: >-
-  表现主义不是“画得凶”，而是把情绪放在对象前面：颜色可以不对，透视可以歪，脸可以像面具，只要那种感觉被准确地画出来。
-dek_en: >-
-  Expressionism is not "painting violently" but putting feeling before the object: colour may be wrong, perspective may tilt, a face may become a mask, as long as the feeling is painted exactly.
+dek_zh: 表现主义不是“画得凶”，而是把情绪放在对象前面：颜色可以不对，透视可以歪，脸可以像面具，只要那种感觉被准确地画出来。
+dek_en: 'Expressionism is not "painting violently" but putting feeling before the object: colour may be wrong, perspective
+  may tilt, a face may become a mask, as long as the feeling is painted exactly.'
 years_zh: 1905–1925
 years_en: 1905–1925
 difficulty: 入门
 hero: munch-scream-1893
 hero_caption_zh: 爱德华·蒙克《呐喊》，1893，蛋彩与粉彩绘于纸板，91 × 73.5 厘米，奥斯陆·挪威国家博物馆。天空被画成橙红的波纹，一个人站在桥上捂住耳朵，脸像骷髅；身后两个人继续往前走，水面是深蓝的漩涡。
-hero_caption_en: "Edvard Munch, The Scream, 1893, tempera and pastel on cardboard, 91 × 73.5 cm, National Museum, Oslo. The sky ripples orange-red, a figure stands on the bridge covering his ears, face like a skull; two others walk on behind him, the water a deep blue swirl."
+hero_caption_en: Edvard Munch, The Scream, 1893, tempera and pastel on cardboard, 91 × 73.5 cm, National Museum, Oslo. The
+  sky ripples orange-red, a figure stands on the bridge covering his ears, face like a skull; two others walk on behind him,
+  the water a deep blue swirl.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/expressionism.json
 figures:
-  - id: munch-scream-1893
-    kind: record
-    record: munch-scream-1893
-    caption_zh: 蒙克《呐喊》，1893，蛋彩与粉彩绘于纸板，91 × 73.5 厘米，挪威国家博物馆。声音被画成波纹，人捂住耳朵，天空却在喊；分不清是他在叫，还是周围的一切在叫。
-    caption_en: "Munch, The Scream, 1893, tempera and pastel on cardboard, 91 × 73.5 cm, National Museum, Oslo. Sound becomes ripple, the figure covers his ears while the sky screams; you cannot tell whether he is shouting or everything around him is."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: scream-wave
-    kind: diagram
-    src: /assets/diagrams/scream-wave.svg
-    caption_zh: 示意图：把声音画成线条——声波从人物头部向外扩散，背景的曲线、水面的曲线和人物的嘴形共用同一种节奏。
-    caption_en: "Diagram: sound drawn as line — waves radiate from the figure's head, and the curves of sky, water and mouth share one rhythm."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: munch-evening-melancholy-1896
-    kind: record
-    record: munch-evening-melancholy-1896
-    caption_zh: 蒙克《傍晚的忧郁 I》，1896，手工上色木刻，图像 37.7 × 45 厘米，克利夫兰艺术博物馆。一个人坐在海边，手托下巴，脸被画成一片阴影；岸线弯向他，天空压得很低。
-    caption_en: "Munch, Evening Melancholy I, 1896, hand-coloured woodcut, image 37.7 × 45 cm, Cleveland Museum of Art. A man sits by the shore, chin in hand, his face a patch of shadow; the shoreline curves toward him and the sky presses low."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: kirchner-street-berlin-1913
-    kind: record
-    record: kirchner-street-berlin-1913
-    caption_zh: 基尔希纳《柏林街景》，1913，布面油画，121.3 × 91.1 厘米，纽约现代艺术博物馆。两个女人裹在长外套里，像两把竖起来的刀；街道倾斜，橱窗的绿色和粉色刺眼。
-    caption_en: "Kirchner, Street, Berlin, 1913, oil on canvas, 121.3 × 91.1 cm, The Museum of Modern Art, New York. Two women in long coats stand like upright knives; the street tilts and the shop windows flash green and pink."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: kirchner-self-portrait-soldier-1915
-    kind: record
-    record: kirchner-self-portrait-soldier-1915
-    caption_zh: 基尔希纳《作为士兵的自画像》，1915，布面油画，69 × 61 厘米，奥伯林·艾伦纪念美术馆。他穿着军装站在画室里，右手举着一截断掉的手腕；墙上挂着裸女画，地上散着画具。
-    caption_en: "Kirchner, Self-Portrait as a Soldier, 1915, oil on canvas, 69 × 61 cm, Allen Memorial Art Museum, Oberlin. He stands in his studio in uniform, holding up a severed wrist; a nude hangs on the wall and painting tools scatter on the floor."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: kirchner-wrestlers-circus-1909
-    kind: record
-    record: kirchner-wrestlers-circus-1909
-    caption_zh: 基尔希纳《马戏团里的摔跤手》，1909，布面油画，克利夫兰艺术博物馆。两个摔跤手在狭窄的场地上扭在一起，身体被拉成长条；观众的脸挤在边缘，像一圈面具。
-    caption_en: "Kirchner, Wrestlers in a Circus, 1909, oil on canvas, Cleveland Museum of Art. Two wrestlers lock together in a narrow ring, bodies stretched into long shapes; faces crowd the edge like a ring of masks."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: schiele-self-portrait-1912
-    kind: record
-    record: schiele-self-portrait-1912
-    caption_zh: 席勒《与中国灯笼花自画像》，1912，木板油画，32.2 × 39.8 厘米，维也纳·利奥波德博物馆。身体被画得又瘦又扭，肩膀高耸，手指细长；背景是空的，只有几笔画出的布纹。
-    caption_en: "Schiele, Self-Portrait with Physalis, 1912, oil on wood, 32.2 × 39.8 cm, Leopold Museum, Vienna. The body is thin and twisted, shoulders hunched, fingers long; the background is empty but for a few strokes of cloth."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: schiele-portrait-child-1916
-    kind: record
-    record: schiele-portrait-child-1916
-    caption_zh: 席勒《儿童肖像（安东·佩施卡之子）》，1916，水粉、水彩与石墨，49.9 × 32.2 厘米，克利夫兰艺术博物馆。男孩坐着，眼睛睁得很大，手脚被画得细长；纸面留白很多，线条像没擦掉的草稿。
-    caption_en: "Schiele, Portrait of a Child (Son of Anton Peschka), 1916, gouache, watercolour and graphite, 49.9 × 32.2 cm, Cleveland Museum of Art. The boy sits with wide eyes, hands and feet drawn long; much of the paper is left bare and the lines look like an unerased sketch."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: beckmann-perseus-last-duty-1949
-    kind: record
-    record: beckmann-perseus-last-duty-1949
-    caption_zh: 贝克曼《珀耳修斯的最后一役》，1949，布面油画，89.4 × 142 厘米，克利夫兰艺术博物馆。一个穿盔甲的男人被绑在柱子上，周围是女人和黑影；颜色像彩色玻璃，轮廓粗黑。
-    caption_en: "Beckmann, Perseus' Last Duty, 1949, oil on canvas, 89.4 × 142 cm, Cleveland Museum of Art. An armoured man is bound to a post among women and dark figures; colour like stained glass, outlines thick and black."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
+- id: munch-scream-1893
+  kind: record
+  record: munch-scream-1893
+  caption_zh: 蒙克《呐喊》，1893，蛋彩与粉彩绘于纸板，91 × 73.5 厘米，挪威国家博物馆。声音被画成波纹，人捂住耳朵，天空却在喊；分不清是他在叫，还是周围的一切在叫。
+  caption_en: Munch, The Scream, 1893, tempera and pastel on cardboard, 91 × 73.5 cm, National Museum, Oslo. Sound becomes
+    ripple, the figure covers his ears while the sky screams; you cannot tell whether he is shouting or everything around
+    him is.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: scream-wave
+  kind: diagram
+  src: /assets/diagrams/scream-wave.svg
+  caption_zh: 示意图：把声音画成线条——声波从人物头部向外扩散，背景的曲线、水面的曲线和人物的嘴形共用同一种节奏。
+  caption_en: 'Diagram: sound drawn as line — waves radiate from the figure''s head, and the curves of sky, water and mouth
+    share one rhythm.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: munch-evening-melancholy-1896
+  kind: record
+  record: munch-evening-melancholy-1896
+  caption_zh: 蒙克《傍晚的忧郁 I》，1896，手工上色木刻，图像 37.7 × 45 厘米，克利夫兰艺术博物馆。一个人坐在海边，手托下巴，脸被画成一片阴影；岸线弯向他，天空压得很低。
+  caption_en: Munch, Evening Melancholy I, 1896, hand-coloured woodcut, image 37.7 × 45 cm, Cleveland Museum of Art. A man
+    sits by the shore, chin in hand, his face a patch of shadow; the shoreline curves toward him and the sky presses low.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: kirchner-street-berlin-1913
+  kind: record
+  record: kirchner-street-berlin-1913
+  caption_zh: 基尔希纳《柏林街景》，1913，布面油画，121.3 × 91.1 厘米，纽约现代艺术博物馆。两个女人裹在长外套里，像两把竖起来的刀；街道倾斜，橱窗的绿色和粉色刺眼。
+  caption_en: Kirchner, Street, Berlin, 1913, oil on canvas, 121.3 × 91.1 cm, The Museum of Modern Art, New York. Two women
+    in long coats stand like upright knives; the street tilts and the shop windows flash green and pink.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: kirchner-self-portrait-soldier-1915
+  kind: record
+  record: kirchner-self-portrait-soldier-1915
+  caption_zh: 基尔希纳《作为士兵的自画像》，1915，布面油画，69 × 61 厘米，奥伯林·艾伦纪念美术馆。他穿着军装站在画室里，右手举着一截断掉的手腕；墙上挂着裸女画，地上散着画具。
+  caption_en: Kirchner, Self-Portrait as a Soldier, 1915, oil on canvas, 69 × 61 cm, Allen Memorial Art Museum, Oberlin. He
+    stands in his studio in uniform, holding up a severed wrist; a nude hangs on the wall and painting tools scatter on the
+    floor.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: kirchner-wrestlers-circus-1909
+  kind: record
+  record: kirchner-wrestlers-circus-1909
+  caption_zh: 基尔希纳《马戏团里的摔跤手》，1909，布面油画，克利夫兰艺术博物馆。两个摔跤手在狭窄的场地上扭在一起，身体被拉成长条；观众的脸挤在边缘，像一圈面具。
+  caption_en: Kirchner, Wrestlers in a Circus, 1909, oil on canvas, Cleveland Museum of Art. Two wrestlers lock together in
+    a narrow ring, bodies stretched into long shapes; faces crowd the edge like a ring of masks.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: schiele-self-portrait-1912
+  kind: record
+  record: schiele-self-portrait-1912
+  caption_zh: 席勒《与中国灯笼花自画像》，1912，木板油画，32.2 × 39.8 厘米，维也纳·利奥波德博物馆。身体被画得又瘦又扭，肩膀高耸，手指细长；背景是空的，只有几笔画出的布纹。
+  caption_en: Schiele, Self-Portrait with Physalis, 1912, oil on wood, 32.2 × 39.8 cm, Leopold Museum, Vienna. The body is
+    thin and twisted, shoulders hunched, fingers long; the background is empty but for a few strokes of cloth.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: schiele-portrait-child-1916
+  kind: record
+  record: schiele-portrait-child-1916
+  caption_zh: 席勒《儿童肖像（安东·佩施卡之子）》，1916，水粉、水彩与石墨，49.9 × 32.2 厘米，克利夫兰艺术博物馆。男孩坐着，眼睛睁得很大，手脚被画得细长；纸面留白很多，线条像没擦掉的草稿。
+  caption_en: Schiele, Portrait of a Child (Son of Anton Peschka), 1916, gouache, watercolour and graphite, 49.9 × 32.2 cm,
+    Cleveland Museum of Art. The boy sits with wide eyes, hands and feet drawn long; much of the paper is left bare and the
+    lines look like an unerased sketch.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: beckmann-perseus-last-duty-1949
+  kind: record
+  record: beckmann-perseus-last-duty-1949
+  caption_zh: 贝克曼《珀耳修斯的最后一役》，1949，布面油画，89.4 × 142 厘米，克利夫兰艺术博物馆。一个穿盔甲的男人被绑在柱子上，周围是女人和黑影；颜色像彩色玻璃，轮廓粗黑。
+  caption_en: Beckmann, Perseus' Last Duty, 1949, oil on canvas, 89.4 × 142 cm, Cleveland Museum of Art. An armoured man is
+    bound to a post among women and dark figures; colour like stained glass, outlines thick and black.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
 key_facts:
-  - zh: “表现主义”最早用来形容 1905 年前后的德国艺术，也用于文学、戏剧和电影；它不是一种统一画法。
-    en: "'Expressionism' was first used for German art around 1905 and also for literature, theatre and film; it was never a single technique."
-  - zh: 德累斯顿的“桥社”成立于 1905 年，1913 年解散；慕尼黑的“蓝骑士”成立于 1911 年，被第一次世界大战打断。
-    en: "Die Brücke was founded in Dresden in 1905 and dissolved in 1913; Der Blaue Reiter was founded in Munich in 1911 and cut short by the First World War."
-  - zh: 蒙克是挪威人，比德国表现主义早十年画出《呐喊》；他的影响穿过国界，不属于任何一个团体。
-    en: "Munch was Norwegian and painted The Scream a decade before German Expressionism; his influence crossed borders and belonged to no group."
-  - zh: 表现主义把颜色、线条和构图当作情绪的直接材料，而不是描述对象的工具。
-    en: "Expressionism treats colour, line and composition as direct material for feeling rather than tools for describing objects."
-  - zh: 第一次世界大战是分水岭：基尔希纳、贝克曼、席勒都经历了战争、疾病或流亡，画面从喧闹转向破碎。
-    en: "The First World War was the divide: Kirchner, Beckmann and Schiele all passed through war, illness or exile, and their pictures moved from noise to fracture."
+- zh: “表现主义”最早用来形容 1905 年前后的德国艺术，也用于文学、戏剧和电影；它不是一种统一画法。
+  en: '''Expressionism'' was first used for German art around 1905 and also for literature, theatre and film; it was never
+    a single technique.'
+- zh: 德累斯顿的“桥社”成立于 1905 年，1913 年解散；慕尼黑的“蓝骑士”成立于 1911 年，被第一次世界大战打断。
+  en: Die Brücke was founded in Dresden in 1905 and dissolved in 1913; Der Blaue Reiter was founded in Munich in 1911 and
+    cut short by the First World War.
+- zh: 蒙克是挪威人，比德国表现主义早十年画出《呐喊》；他的影响穿过国界，不属于任何一个团体。
+  en: Munch was Norwegian and painted The Scream a decade before German Expressionism; his influence crossed borders and belonged
+    to no group.
+- zh: 表现主义把颜色、线条和构图当作情绪的直接材料，而不是描述对象的工具。
+  en: Expressionism treats colour, line and composition as direct material for feeling rather than tools for describing objects.
+- zh: 第一次世界大战是分水岭：基尔希纳、贝克曼、席勒都经历了战争、疾病或流亡，画面从喧闹转向破碎。
+  en: 'The First World War was the divide: Kirchner, Beckmann and Schiele all passed through war, illness or exile, and their
+    pictures moved from noise to fracture.'
 sources:
-  - title: "Nasjonalmuseet · Edvard Munch, The Scream"
-    url: https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939
-  - title: "The Cleveland Museum of Art · Edvard Munch, Evening Melancholy I"
-    url: https://clevelandart.org/art/1959.82
-  - title: "Wikimedia Commons · Ernst Ludwig Kirchner, Street, Berlin"
-    url: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner,_1913,_Street,_Berlin,_oil_on_canvas,_120.6_x_91.1_cm,_MoMA.jpg
-  - title: "Wikimedia Commons · Egon Schiele, Self-Portrait with Physalis"
-    url: https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg
-  - title: "The Cleveland Museum of Art · Max Beckmann, Perseus' Last Duty"
-    url: https://clevelandart.org/art/2013.7
+- title: Nasjonalmuseet · Edvard Munch, The Scream
+  url: https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939
+- title: The Cleveland Museum of Art · Edvard Munch, Evening Melancholy I
+  url: https://clevelandart.org/art/1959.82
+- title: Wikimedia Commons · Ernst Ludwig Kirchner, Street, Berlin
+  url: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner,_1913,_Street,_Berlin,_oil_on_canvas,_120.6_x_91.1_cm,_MoMA.jpg
+- title: Wikimedia Commons · Egon Schiele, Self-Portrait with Physalis
+  url: https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg
+- title: The Cleveland Museum of Art · Max Beckmann, Perseus' Last Duty
+  url: https://clevelandart.org/art/2013.7
 related:
-  - type: movements
-    id: abstract-art
-    title: 抽象艺术
-  - type: movements
-    id: cubism
-    title: 立体主义
-  - type: movements
-    id: symbolism
-    title: 象征主义
-  - type: artists
-    id: munch
-    title: 蒙克
-  - type: artists
-    id: kirchner
-    title: 基尔希纳
-  - type: artists
-    id: kandinsky
-    title: 康定斯基
-  - type: artists
-    id: beckmann
-    title: 贝克曼
-  - type: periods
-    id: 1880-1914
-    title: 1880–1914
-  - type: chapters
-    id: 17-modernism-fracture
-    title: 裂解：现代主义，1900–1945
+- type: movements
+  id: abstract-art
+  title: 抽象艺术
+- type: movements
+  id: cubism
+  title: 立体主义
+- type: movements
+  id: symbolism
+  title: 象征主义
+- type: artists
+  id: munch
+  title: 蒙克
+- type: artists
+  id: kirchner
+  title: 基尔希纳
+- type: artists
+  id: kandinsky
+  title: 康定斯基
+- type: artists
+  id: beckmann
+  title: 贝克曼
+- type: periods
+  id: 1880-1914
+  title: 1880–1914
+- type: chapters
+  id: 17-modernism-fracture
+  title: 裂解：现代主义，1900–1945
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

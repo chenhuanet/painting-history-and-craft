@@ -5,156 +5,181 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 战后与当代：一个收藏的缺口
-title_en: "Postwar and Contemporary: A Collection and Its Gaps"
-dek_zh: >-
-  1946 年，威茅斯湾的胜利日；1949 年，贝克曼把神话画成控诉；1945 年，戈尔基在具象与抽象之间；1984–2004 年，海恩斯布鲁克把风景压成图像。这个收藏没有覆盖战后艺术的全球版图；这一章从缺口开始。
-dek_en: >-
-  Weymouth Bay on Victory Day, 1946; Beckmann turning myth into indictment, 1949; Gorky between figuration and abstraction, 1945; Heijnsbroek pressing landscape into image, 1984–2004. This collection does not cover the global map of postwar art; the chapter begins with its gaps.
+title_en: 'Postwar and Contemporary: A Collection and Its Gaps'
+dek_zh: 1946 年，威茅斯湾的胜利日；1949 年，贝克曼把神话画成控诉；1945 年，戈尔基在具象与抽象之间；1984–2004 年，海恩斯布鲁克把风景压成图像。这个收藏没有覆盖战后艺术的全球版图；这一章从缺口开始。
+dek_en: Weymouth Bay on Victory Day, 1946; Beckmann turning myth into indictment, 1949; Gorky between figuration and abstraction,
+  1945; Heijnsbroek pressing landscape into image, 1984–2004. This collection does not cover the global map of postwar art;
+  the chapter begins with its gaps.
 years_zh: 1945–2026
 years_en: 1945–2026
 difficulty: 入门
 hero: bone-weymouth-victory-day-1946
 hero_caption_zh: 缪尔黑德·博恩《威茅斯湾，胜利日庆典》，1946，水彩、石墨、钢笔与墨水，尺寸依馆藏著录，克利夫兰艺术博物馆。海滩上挤满了人，海面上散着船，旗杆上挂着旗帜；远处是码头与白色海岸。
-hero_caption_en: "Muirhead Bone, Weymouth Bay, Victory Day, 1946, watercolour, graphite, pen and ink, dimensions per museum record, Cleveland Museum of Art. The beach is packed with people, boats scatter across the water, flags hang from poles; a pier and white cliffs lie beyond."
+hero_caption_en: Muirhead Bone, Weymouth Bay, Victory Day, 1946, watercolour, graphite, pen and ink, dimensions per museum
+  record, Cleveland Museum of Art. The beach is packed with people, boats scatter across the water, flags hang from poles;
+  a pier and white cliffs lie beyond.
 hero_credit: 克利夫兰艺术博物馆 · CC0
 hero_credit_en: Cleveland Museum of Art · CC0
 image_pack: curation/image-packs/paint/18-postwar-contemporary.json
 figures:
-  - id: bone-weymouth-victory-day-1946
-    kind: record
-    record: bone-weymouth-victory-day-1946
-    caption_zh: 缪尔黑德·博恩《威茅斯湾，胜利日庆典》，1946，水彩、石墨、钢笔与墨水，尺寸依馆藏著录，克利夫兰艺术博物馆。海滩上挤满了人，海面上散着船，旗杆上挂着旗帜；远处是码头与白色海岸。
-    caption_en: "Muirhead Bone, Weymouth Bay, Victory Day, 1946, watercolour, graphite, pen and ink, dimensions per museum record, Cleveland Museum of Art. The beach is packed with people, boats scatter across the water, flags hang from poles; a pier and white cliffs lie beyond."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: beckmann-perseus-last-duty-1949
-    kind: record
-    record: beckmann-perseus-last-duty-1949
-    caption_zh: 马克斯·贝克曼《珀耳修斯的最后一役》，1949，布面油画，89.4 × 142 厘米，克利夫兰艺术博物馆。珀耳修斯穿着女装，站在一个暗色的舞台上，周围是神话里并不存在的屠杀；英雄的姿态被画成控诉。
-    caption_en: "Max Beckmann, Perseus's Last Duty, 1949, oil on canvas, 89.4 × 142 cm, Cleveland Museum of Art. Perseus wears women's clothing and stands on a dark stage amid a massacre that does not exist in the myth; the heroic pose becomes an indictment."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: gorky-paesaggio-1945
-    kind: record
-    record: gorky-paesaggio-1945
-    caption_zh: 阿希尔·戈尔基《风景》，1945，油画（木板），尺寸未著录，蓬皮杜中心。细线、软形与色块像植物、器官和地形的混合体；具象的风景正在变成抽象，但还没有完全离开地面。
-    caption_en: "Arshile Gorky, Paesaggio, 1945, oil on panel, dimensions not recorded, Centre Pompidou. Thin lines, soft shapes and colour patches mix plants, organs and terrain; a figurative landscape is becoming abstract without quite leaving the ground."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: heijnsbroek-winter-1984
-    kind: record
-    record: heijnsbroek-winter-1984
-    caption_zh: 丰斯·海恩斯布鲁克《荷兰东部冬景》，1984，绘画（媒材未载），尺寸未载，艺术家自发布。红屋顶、裸树、黄绿田野，笔触粗重；这是一张从风景出发的画，还没有变成抽象。
-    caption_en: "Fons Heijnsbroek, Winter Landscape in the East of the Netherlands, 1984, painting (medium not recorded), dimensions not recorded, artist's publication. Red roofs, bare trees and yellow-green fields in heavy brushwork; a painting that starts from landscape and has not yet become abstract."
-    credit: 维基共享资源 · CC0
-    credit_en: Wikimedia Commons · CC0
-  - id: heijnsbroek-sunday-1987
-    kind: record
-    record: heijnsbroek-sunday-1987
-    caption_zh: 丰斯·海恩斯布鲁克《一个星期日下午》，1987，布面丙烯，约 66 × 50 厘米，艺术家自发布。一个人物穿着红大衣、绿衬衫，脸被涂成黄绿色；背景是红旗、树和一朵大白花。
-    caption_en: "Fons Heijnsbroek, A Sunday Afternoon, 1987, acrylic on canvas, c. 66 × 50 cm, artist's publication. A figure in a red coat and green shirt, the face painted yellow-green; behind him a red flag, trees and a large white flower."
-    credit: 维基共享资源 · CC0
-    credit_en: Wikimedia Commons · CC0
-  - id: heijnsbroek-sun-1990
-    kind: record
-    record: heijnsbroek-sun-1990
-    caption_zh: 丰斯·海恩斯布鲁克《有太阳的抽象风景》，1990，布面丙烯，尺寸未载，艺术家自发布。黄色的天空压着深绿的树带，橙色田野横在下方；风景被压成几条色带。
-    caption_en: "Fons Heijnsbroek, Abstract Landscape with Sun, 1990, acrylic on canvas, dimensions not recorded, artist's publication. A yellow sky presses on a dark green band of trees, orange fields below; landscape reduced to a few bands of colour."
-    credit: 维基共享资源 · CC0
-    credit_en: Wikimedia Commons · CC0
-  - id: heijnsbroek-horizontal-1993
-    kind: record
-    record: heijnsbroek-horizontal-1993
-    caption_zh: 丰斯·海恩斯布鲁克《水平风景》，1993，布面丙烯，尺寸未载（编号 5.075），艺术家自发布。黑、橙、黄的横向色带，几道白色竖笔像门或反光；风景只剩水平和垂直。
-    caption_en: "Fons Heijnsbroek, Horizontal Landscape, 1993, acrylic on canvas, dimensions not recorded (no. 5.075), artist's publication. Horizontal bands of black, orange and yellow, a few white vertical strokes like doors or reflections; landscape reduced to horizontal and vertical."
-    credit: 维基共享资源 · CC0
-    credit_en: Wikimedia Commons · CC0
-  - id: heijnsbroek-frame-2003
-    kind: record
-    record: heijnsbroek-frame-2003
-    caption_zh: 丰斯·海恩斯布鲁克《Frame（框）》，2003，纸本水粉，36.4 × 29.5 厘米，艺术家自发布。一条粗黑边围住灰、黄、绿的色块，白纸留出大片空白；它像屏幕上的一个图标，却是手画的。
-    caption_en: "Fons Heijnsbroek, Frame, 2003, gouache on paper, 36.4 × 29.5 cm, artist's publication. A thick black edge encloses grey, yellow and green patches, white paper left empty; it looks like an icon on a screen but is painted by hand."
-    credit: 维基共享资源 · CC0
-    credit_en: Wikimedia Commons · CC0
-  - id: heijnsbroek-crosslings-3-2004
-    kind: record
-    record: heijnsbroek-crosslings-3-2004
-    caption_zh: 丰斯·海恩斯布鲁克《Crosslings 3（交错 3）》，2004，纸本水粉，54.9 × 42.5 厘米，艺术家自发布。红、蓝、绿、黄的笔触互相穿过，像一张被拆开的字体或一个动作的轨迹。
-    caption_en: "Fons Heijnsbroek, Crosslings 3, 2004, gouache on paper, 54.9 × 42.5 cm, artist's publication. Red, blue, green and yellow strokes pass through one another, like a dismantled letterform or the trace of a gesture."
-    credit: 维基共享资源 · CC0
-    credit_en: Wikimedia Commons · CC0
-  - id: screen-layers
-    kind: diagram
-    src: /assets/diagrams/screen-layers.svg
-    caption_zh: 示意图：一张小画到屏幕的四个阶段——原作、翻拍、文件、屏幕；尺寸、光和边缘都变了。
-    caption_en: "Diagram: four stages from a small painting to a screen — original, photograph, file, screen; size, light and edge all change."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: postwar-map
-    kind: diagram
-    src: /assets/diagrams/postwar-map.svg
-    caption_zh: 示意图：这个收藏的两条轨道——有收藏（戈尔基、博恩、贝克曼、海恩斯布鲁克）与没有收藏（抽象表现主义、波普、极简主义、观念艺术、女性主义、后殖民、全球双年展）。
-    caption_en: "Diagram: two tracks of this collection — held (Gorky, Bone, Beckmann, Heijnsbroek) and not held (Abstract Expressionism, Pop, Minimalism, Conceptual art, feminism, postcolonial art, global biennials)."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: testimony-grid
-    kind: diagram
-    src: /assets/diagrams/testimony-grid.svg
-    caption_zh: 示意图：三种见证——日常（博恩）、神话（贝克曼）、图像（海恩斯布鲁克）；戈尔基在具象与抽象之间。
-    caption_en: "Diagram: three modes of witness — the everyday (Bone), myth (Beckmann), the image (Heijnsbroek); Gorky between figuration and abstraction."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
+- id: bone-weymouth-victory-day-1946
+  kind: record
+  record: bone-weymouth-victory-day-1946
+  caption_zh: 缪尔黑德·博恩《威茅斯湾，胜利日庆典》，1946，水彩、石墨、钢笔与墨水，尺寸依馆藏著录，克利夫兰艺术博物馆。海滩上挤满了人，海面上散着船，旗杆上挂着旗帜；远处是码头与白色海岸。
+  caption_en: Muirhead Bone, Weymouth Bay, Victory Day, 1946, watercolour, graphite, pen and ink, dimensions per museum record,
+    Cleveland Museum of Art. The beach is packed with people, boats scatter across the water, flags hang from poles; a pier
+    and white cliffs lie beyond.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: beckmann-perseus-last-duty-1949
+  kind: record
+  record: beckmann-perseus-last-duty-1949
+  caption_zh: 马克斯·贝克曼《珀耳修斯的最后一役》，1949，布面油画，89.4 × 142 厘米，克利夫兰艺术博物馆。珀耳修斯穿着女装，站在一个暗色的舞台上，周围是神话里并不存在的屠杀；英雄的姿态被画成控诉。
+  caption_en: Max Beckmann, Perseus's Last Duty, 1949, oil on canvas, 89.4 × 142 cm, Cleveland Museum of Art. Perseus wears
+    women's clothing and stands on a dark stage amid a massacre that does not exist in the myth; the heroic pose becomes an
+    indictment.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: gorky-paesaggio-1945
+  kind: record
+  record: gorky-paesaggio-1945
+  caption_zh: 阿希尔·戈尔基《风景》，1945，油画（木板），尺寸未著录，蓬皮杜中心。细线、软形与色块像植物、器官和地形的混合体；具象的风景正在变成抽象，但还没有完全离开地面。
+  caption_en: Arshile Gorky, Paesaggio, 1945, oil on panel, dimensions not recorded, Centre Pompidou. Thin lines, soft shapes
+    and colour patches mix plants, organs and terrain; a figurative landscape is becoming abstract without quite leaving the
+    ground.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: heijnsbroek-winter-1984
+  kind: record
+  record: heijnsbroek-winter-1984
+  caption_zh: 丰斯·海恩斯布鲁克《荷兰东部冬景》，1984，绘画（媒材未载），尺寸未载，艺术家自发布。红屋顶、裸树、黄绿田野，笔触粗重；这是一张从风景出发的画，还没有变成抽象。
+  caption_en: Fons Heijnsbroek, Winter Landscape in the East of the Netherlands, 1984, painting (medium not recorded), dimensions
+    not recorded, artist's publication. Red roofs, bare trees and yellow-green fields in heavy brushwork; a painting that
+    starts from landscape and has not yet become abstract.
+  credit: 维基共享资源 · CC0
+  credit_en: Wikimedia Commons · CC0
+- id: heijnsbroek-sunday-1987
+  kind: record
+  record: heijnsbroek-sunday-1987
+  caption_zh: 丰斯·海恩斯布鲁克《一个星期日下午》，1987，布面丙烯，约 66 × 50 厘米，艺术家自发布。一个人物穿着红大衣、绿衬衫，脸被涂成黄绿色；背景是红旗、树和一朵大白花。
+  caption_en: Fons Heijnsbroek, A Sunday Afternoon, 1987, acrylic on canvas, c. 66 × 50 cm, artist's publication. A figure
+    in a red coat and green shirt, the face painted yellow-green; behind him a red flag, trees and a large white flower.
+  credit: 维基共享资源 · CC0
+  credit_en: Wikimedia Commons · CC0
+- id: heijnsbroek-sun-1990
+  kind: record
+  record: heijnsbroek-sun-1990
+  caption_zh: 丰斯·海恩斯布鲁克《有太阳的抽象风景》，1990，布面丙烯，尺寸未载，艺术家自发布。黄色的天空压着深绿的树带，橙色田野横在下方；风景被压成几条色带。
+  caption_en: Fons Heijnsbroek, Abstract Landscape with Sun, 1990, acrylic on canvas, dimensions not recorded, artist's publication.
+    A yellow sky presses on a dark green band of trees, orange fields below; landscape reduced to a few bands of colour.
+  credit: 维基共享资源 · CC0
+  credit_en: Wikimedia Commons · CC0
+- id: heijnsbroek-horizontal-1993
+  kind: record
+  record: heijnsbroek-horizontal-1993
+  caption_zh: 丰斯·海恩斯布鲁克《水平风景》，1993，布面丙烯，尺寸未载（编号 5.075），艺术家自发布。黑、橙、黄的横向色带，几道白色竖笔像门或反光；风景只剩水平和垂直。
+  caption_en: Fons Heijnsbroek, Horizontal Landscape, 1993, acrylic on canvas, dimensions not recorded (no. 5.075), artist's
+    publication. Horizontal bands of black, orange and yellow, a few white vertical strokes like doors or reflections; landscape
+    reduced to horizontal and vertical.
+  credit: 维基共享资源 · CC0
+  credit_en: Wikimedia Commons · CC0
+- id: heijnsbroek-frame-2003
+  kind: record
+  record: heijnsbroek-frame-2003
+  caption_zh: 丰斯·海恩斯布鲁克《Frame（框）》，2003，纸本水粉，36.4 × 29.5 厘米，艺术家自发布。一条粗黑边围住灰、黄、绿的色块，白纸留出大片空白；它像屏幕上的一个图标，却是手画的。
+  caption_en: Fons Heijnsbroek, Frame, 2003, gouache on paper, 36.4 × 29.5 cm, artist's publication. A thick black edge encloses
+    grey, yellow and green patches, white paper left empty; it looks like an icon on a screen but is painted by hand.
+  credit: 维基共享资源 · CC0
+  credit_en: Wikimedia Commons · CC0
+- id: heijnsbroek-crosslings-3-2004
+  kind: record
+  record: heijnsbroek-crosslings-3-2004
+  caption_zh: 丰斯·海恩斯布鲁克《Crosslings 3（交错 3）》，2004，纸本水粉，54.9 × 42.5 厘米，艺术家自发布。红、蓝、绿、黄的笔触互相穿过，像一张被拆开的字体或一个动作的轨迹。
+  caption_en: Fons Heijnsbroek, Crosslings 3, 2004, gouache on paper, 54.9 × 42.5 cm, artist's publication. Red, blue, green
+    and yellow strokes pass through one another, like a dismantled letterform or the trace of a gesture.
+  credit: 维基共享资源 · CC0
+  credit_en: Wikimedia Commons · CC0
+- id: screen-layers
+  kind: diagram
+  src: /assets/diagrams/screen-layers.svg
+  caption_zh: 示意图：一张小画到屏幕的四个阶段——原作、翻拍、文件、屏幕；尺寸、光和边缘都变了。
+  caption_en: 'Diagram: four stages from a small painting to a screen — original, photograph, file, screen; size, light and
+    edge all change.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: postwar-map
+  kind: diagram
+  src: /assets/diagrams/postwar-map.svg
+  caption_zh: 示意图：这个收藏的两条轨道——有收藏（戈尔基、博恩、贝克曼、海恩斯布鲁克）与没有收藏（抽象表现主义、波普、极简主义、观念艺术、女性主义、后殖民、全球双年展）。
+  caption_en: 'Diagram: two tracks of this collection — held (Gorky, Bone, Beckmann, Heijnsbroek) and not held (Abstract Expressionism,
+    Pop, Minimalism, Conceptual art, feminism, postcolonial art, global biennials).'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: testimony-grid
+  kind: diagram
+  src: /assets/diagrams/testimony-grid.svg
+  caption_zh: 示意图：三种见证——日常（博恩）、神话（贝克曼）、图像（海恩斯布鲁克）；戈尔基在具象与抽象之间。
+  caption_en: 'Diagram: three modes of witness — the everyday (Bone), myth (Beckmann), the image (Heijnsbroek); Gorky between
+    figuration and abstraction.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
 key_facts:
-  - zh: 这个收藏的战后绘画只有博恩、贝克曼、戈尔基和海恩斯布鲁克几个入口；它没有覆盖抽象表现主义、波普、极简、观念、女性主义、后殖民和全球双年展。
-    en: "The collection's postwar holdings offer only a few entries — Bone, Beckmann, Gorky, Heijnsbroek; they do not cover Abstract Expressionism, Pop, Minimalism, Conceptual art, feminism, postcolonial art or global biennials."
-  - zh: 博恩的《胜利日》用水彩恢复可辨认的日常；贝克曼的《珀耳修斯》把神话变成对暴力的控诉；戈尔基的《风景》站在具象与抽象之间。
-    en: "Bone's Victory Day recovers a legible everyday in watercolour; Beckmann's Perseus turns myth into an indictment of violence; Gorky's landscape stands between figuration and abstraction."
-  - zh: 海恩斯布鲁克 1984–2004 年的六件作品从风景、肖像走到色带和“框”，展示绘画如何变成屏幕上的图像。
-    en: "Heijnsbroek's six works from 1984 to 2004 move from landscape and portrait to colour bands and a 'frame,' showing how painting becomes an image on a screen."
-  - zh: 收藏不是中立的：它决定这一章能写什么、不能写什么；缺口本身是战后艺术史的一部分。
-    en: "A collection is not neutral: it decides what this chapter can show and what it must leave out; the gap is itself part of postwar art history."
+- zh: 这个收藏的战后绘画只有博恩、贝克曼、戈尔基和海恩斯布鲁克几个入口；它没有覆盖抽象表现主义、波普、极简、观念、女性主义、后殖民和全球双年展。
+  en: The collection's postwar holdings offer only a few entries — Bone, Beckmann, Gorky, Heijnsbroek; they do not cover Abstract
+    Expressionism, Pop, Minimalism, Conceptual art, feminism, postcolonial art or global biennials.
+- zh: 博恩的《胜利日》用水彩恢复可辨认的日常；贝克曼的《珀耳修斯》把神话变成对暴力的控诉；戈尔基的《风景》站在具象与抽象之间。
+  en: Bone's Victory Day recovers a legible everyday in watercolour; Beckmann's Perseus turns myth into an indictment of violence;
+    Gorky's landscape stands between figuration and abstraction.
+- zh: 海恩斯布鲁克 1984–2004 年的六件作品从风景、肖像走到色带和“框”，展示绘画如何变成屏幕上的图像。
+  en: Heijnsbroek's six works from 1984 to 2004 move from landscape and portrait to colour bands and a 'frame,' showing how
+    painting becomes an image on a screen.
+- zh: 收藏不是中立的：它决定这一章能写什么、不能写什么；缺口本身是战后艺术史的一部分。
+  en: 'A collection is not neutral: it decides what this chapter can show and what it must leave out; the gap is itself part
+    of postwar art history.'
 sources:
-  - title: "The Cleveland Museum of Art · Muirhead Bone, Weymouth Bay, Victory Day"
-    url: https://clevelandart.org/art/1954.772
-  - title: "The Cleveland Museum of Art · Max Beckmann, Perseus's Last Duty"
-    url: https://clevelandart.org/art/2013.7
-  - title: "Wikimedia Commons · Arshile Gorky, Paesaggio"
-    url: https://commons.wikimedia.org/wiki/File:Arshile_Gorky_Paesaggio_1945.jpg
-  - title: "Wikimedia Commons · Fons Heijnsbroek"
-    url: https://commons.wikimedia.org/wiki/Category:Fons_Heijnsbroek
-  - title: "The Metropolitan Museum of Art · Abstract Expressionism"
-    url: https://www.metmuseum.org/toah/hd/abex/hd_abex.htm
-  - title: "Tate · Pop Art"
-    url: https://www.tate.org.uk/art/art-terms/p/pop-art
-  - title: "Tate · Conceptual Art"
-    url: https://www.tate.org.uk/art/art-terms/c/conceptual-art
-  - title: "Tate · Feminist Art"
-    url: https://www.tate.org.uk/art/art-terms/f/feminist-art
+- title: The Cleveland Museum of Art · Muirhead Bone, Weymouth Bay, Victory Day
+  url: https://clevelandart.org/art/1954.772
+- title: The Cleveland Museum of Art · Max Beckmann, Perseus's Last Duty
+  url: https://clevelandart.org/art/2013.7
+- title: Wikimedia Commons · Arshile Gorky, Paesaggio
+  url: https://commons.wikimedia.org/wiki/File:Arshile_Gorky_Paesaggio_1945.jpg
+- title: Wikimedia Commons · Fons Heijnsbroek
+  url: https://commons.wikimedia.org/wiki/Category:Fons_Heijnsbroek
+- title: The Metropolitan Museum of Art · Abstract Expressionism
+  url: https://www.metmuseum.org/toah/hd/abex/hd_abex.htm
+- title: Tate · Pop Art
+  url: https://www.tate.org.uk/art/art-terms/p/pop-art
+- title: Tate · Conceptual Art
+  url: https://www.tate.org.uk/art/art-terms/c/conceptual-art
+- title: Tate · Feminist Art
+  url: https://www.tate.org.uk/art/art-terms/f/feminist-art
 related:
-  - type: movements
-    id: abstract-art
-    title: 抽象艺术
-  - type: movements
-    id: expressionism
-    title: 表现主义
-  - type: movements
-    id: realism
-    title: 现实主义
-  - type: artists
-    id: beckmann
-    title: 贝克曼
-  - type: periods
-    id: 1930-1945
-    title: 1930–1945
-  - type: periods
-    id: 1945-1970
-    title: 1945–1970
-  - type: periods
-    id: 1970-2026
-    title: 1970–2026
+- type: movements
+  id: abstract-art
+  title: 抽象艺术
+- type: movements
+  id: expressionism
+  title: 表现主义
+- type: movements
+  id: realism
+  title: 现实主义
+- type: artists
+  id: beckmann
+  title: 贝克曼
+- type: periods
+  id: 1930-1945
+  title: 1930–1945
+- type: periods
+  id: 1945-1970
+  title: 1945–1970
+- type: periods
+  id: 1970-2026
+  title: 1970–2026
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

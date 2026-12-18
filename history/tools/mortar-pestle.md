@@ -37,7 +37,10 @@ sources:
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
 - title_zh: 于非闇《中国画颜色的研究》，1955
   title_en: Yu Fei'an, Zhongguo hua yanse de yanjiu, 1955
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

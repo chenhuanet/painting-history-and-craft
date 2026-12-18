@@ -5,159 +5,187 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 新大陆的寓言：从静物到地方主义
-title_en: "A New World Fable: From Still Life to Regionalism"
-dek_zh: >-
-  1815 年，费城的一位画家把半个橙子放在书上；1930 年，爱荷华的一位画家把两个人放在农舍前。中间隔着肖像、骷髅和摩天楼——新大陆一直在找一张自己的脸。
-dek_en: >-
-  In 1815 a Philadelphia painter set half an orange on a book; in 1930 an Iowa painter set two people before a farmhouse. Between them: portraits, skulls and skyscrapers — a new world looking for a face of its own.
+title_en: 'A New World Fable: From Still Life to Regionalism'
+dek_zh: 1815 年，费城的一位画家把半个橙子放在书上；1930 年，爱荷华的一位画家把两个人放在农舍前。中间隔着肖像、骷髅和摩天楼——新大陆一直在找一张自己的脸。
+dek_en: 'In 1815 a Philadelphia painter set half an orange on a book; in 1930 an Iowa painter set two people before a farmhouse.
+  Between them: portraits, skulls and skyscrapers — a new world looking for a face of its own.'
 years_zh: 1815–1930
 years_en: 1815–1930
 difficulty: 入门
 hero: wood-american-gothic-1930
 hero_caption_zh: 格兰特·伍德《美国哥特式》，1930，纤维板油画，78 × 65.3 厘米，芝加哥艺术博物馆。男人握着干草叉，女人站在他侧后，两人都不笑；身后的木屋有一扇尖拱窗，叉齿、窗棂和围裙上的竖线在同一个画面里互相应答。
-hero_caption_en: "Grant Wood, American Gothic, 1930, oil on fibreboard, 78 × 65.3 cm, Art Institute of Chicago. The man holds a pitchfork, the woman stands just behind him, neither smiles; the wooden house behind them has a pointed Gothic window, and fork tines, window mullions and the vertical seams of the apron answer one another across the picture."
+hero_caption_en: Grant Wood, American Gothic, 1930, oil on fibreboard, 78 × 65.3 cm, Art Institute of Chicago. The man holds
+  a pitchfork, the woman stands just behind him, neither smiles; the wooden house behind them has a pointed Gothic window,
+  and fork tines, window mullions and the vertical seams of the apron answer one another across the picture.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/14-new-world-fable.json
 figures:
-  - id: wood-american-gothic-1930
-    kind: record
-    record: wood-american-gothic-1930
-    caption_zh: 格兰特·伍德《美国哥特式》，1930，纤维板油画，78 × 65.3 厘米，芝加哥艺术博物馆。男人握着干草叉，女人站在他侧后，两人都不笑；身后的木屋有一扇尖拱窗，叉齿、窗棂和围裙上的竖线在同一个画面里互相应答。
-    caption_en: "Grant Wood, American Gothic, 1930, oil on fibreboard, 78 × 65.3 cm, Art Institute of Chicago. The man holds a pitchfork, the woman stands just behind him, neither smiles; the wooden house behind them has a pointed Gothic window, and fork tines, window mullions and the vertical seams of the apron answer one another across the picture."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: new-world-timeline
-    kind: diagram
-    src: /assets/diagrams/new-world-timeline.svg
-    caption_zh: 示意图：费城 1815、巴黎 1871 与 1884、墨西哥城 1910、纽约 1920、埃尔登 1930；五个地点，五种看新大陆的方法。
-    caption_en: "Diagram: Philadelphia 1815, Paris 1871 and 1884, Mexico City 1910, New York 1920, Eldon 1930; five places, five ways of looking at the New World."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: auto-d49e9fd0
-    kind: record
-    record: auto-d49e9fd0
-    caption_zh: 拉斐尔·皮尔《橙与书》静物，1815，油画，尺寸与藏地未著录。半个橙子搁在一本红封面的书上，橙皮像一条丝带从书脊垂下，在桌面上卷成一个圈；背景几乎全黑，影子短而硬。
-    caption_en: "Raphaelle Peale, Still Life with Orange and Book, 1815, oil, dimensions and collection not recorded. Half an orange rests on a red-bound book, its peel falling over the spine like a ribbon and curling on the table; the background is nearly black, the shadow short and hard."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: auto-256d170f
-    kind: record
-    record: auto-256d170f
-    caption_zh: 伊迪丝·怀特《葡萄静物》，约 1900，布面油画，30.5 × 38.1 厘米（据源站描述），藏地未著录。浅碗里堆着绿葡萄和紫葡萄，碗后立着一只高脚杯；一颗葡萄滚到桌面上，左下角有画家的签名。
-    caption_en: "Edith White, Still Life with Grapes, c. 1900, oil on canvas, 30.5 × 38.1 cm (per the source description), collection not recorded. Green and purple grapes heap in a shallow bowl, a goblet stands behind it; one grape has rolled onto the table, and the artist's signature sits at the lower left."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: still-life-order
-    kind: diagram
-    src: /assets/diagrams/still-life-order.svg
-    caption_zh: 示意图：皮尔的两件东西与怀特的一堆东西；桌面、光、影子如何把物体组织成一个整体。
-    caption_en: "Diagram: Peale's two objects and White's heap; how table, light and shadow organise things into a whole."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: whistler-arrangement-grey-black-1871
-    kind: record
-    record: whistler-arrangement-grey-black-1871
-    caption_zh: 詹姆斯·麦克尼尔·惠斯勒《灰与黑的协奏曲第一号：画家母亲肖像》，1871，布面油画，144.3 × 162.4 厘米，巴黎奥赛博物馆。母亲侧坐在椅子上，灰墙、黑裙、白蕾丝头饰；左边垂着一块带日本花纹的帘子，墙上挂着几幅小画。
-    caption_en: "James McNeill Whistler, Arrangement in Grey and Black No. 1: Portrait of the Artist's Mother, 1871, oil on canvas, 144.3 × 162.4 cm, Musée d'Orsay, Paris. His mother sits in profile, grey wall, black dress, white lace cap; a curtain with a Japanese pattern hangs at the left, small framed prints on the wall."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: sargent-madame-x-1884
-    kind: record
-    record: sargent-madame-x-1884
-    caption_zh: 约翰·辛格·萨金特《X夫人》，1883–1884，布面油画，208.6 × 109.9 厘米，纽约大都会艺术博物馆。女人侧身站立，头转向左边，皮肤白得发亮，黑裙把身体压成一条长线；今天看到的肩带是萨金特在 1884 年沙龙之后改回肩上的。
-    caption_en: "John Singer Sargent, Madame X, 1883–1884, oil on canvas, 208.6 × 109.9 cm, The Metropolitan Museum of Art, New York. The woman stands in profile, head turned left, her skin unnaturally pale, the black dress pressing her body into a long line; the strap seen today is the one Sargent repainted onto the shoulder after the 1884 Salon."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: posada-calavera-catrina-1910
-    kind: record
-    record: posada-calavera-catrina-1910
-    caption_zh: 何塞·瓜达卢佩·波萨达《卡特里娜骷髅头》，约 1910，锌版画，34.5 × 23 厘米，据 Google Art Project 数字化著录。一顶插满花与羽毛的巨大帽子压在一颗骷髅头上，耳环还在，锁骨和肋骨从帽檐下伸出来；下方印着“Calavera Catrina”。
-    caption_en: "José Guadalupe Posada, Calavera de la Catrina, c. 1910, zinc etching, 34.5 × 23 cm, digitised by Google Art Project. An enormous hat packed with flowers and feathers sits on a skull; the earrings remain, and collarbones and ribs extend below the brim; 'Calavera Catrina' is printed beneath."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: posada-jesus-negrete-1910
-    kind: record
-    record: posada-jesus-negrete-1910
-    caption_zh: 波萨达《赫苏斯·内格雷特（“圣胡利娅之虎”）的轰动阴谋》，约 1910，锌版画，尺寸未著录。上半部是插图：一个男人举着灯笼，另一个倒在地上，戴宽边帽的男人和披披肩的女人站在右侧；下半部是两栏密密麻麻的案情文字。
-    caption_en: "Posada, The Very Sensational Plot of Jesús Negrete, a.k.a. the Tiger of Santa Julia, c. 1910, zinc etching, dimensions not recorded. Above, an illustration: one man raises a lantern, another lies on the ground, a man in a wide hat and a woman in a shawl stand at the right; below, two dense columns of crime reporting."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: posada-frivolous-frog-1910
-    kind: record
-    record: posada-frivolous-frog-1910
-    caption_zh: 波萨达《轻浮的青蛙》，1913 年以前，木刻，檀香山艺术博物馆（13462.29），尺寸未著录。一只瘦长的青蛙抱着一把吉他，身体向后仰，脚下只有一小块地面；线条极省，纸的空白占了大半。
-    caption_en: "Posada, The Frivolous Frog, before 1913, woodcut, Honolulu Museum of Art (13462.29), dimensions not recorded. A thin frog hugs a guitar, leaning back on a scrap of ground; the line is spare and most of the paper is left empty."
-    credit: 维基共享资源 · CC0
-    credit_en: Wikimedia Commons · CC0
-  - id: sheeler-church-street-el-1920
-    kind: record
-    record: sheeler-church-street-el-1920
-    caption_zh: 查尔斯·希勒《教堂街高架铁路》，1920，布面油画，41 × 48.5 厘米，克利夫兰艺术博物馆。从高处往下看，街道被压成一条窄缝；粉色墙面像一块立起来的板，黑色阴影像刀口切进去；右侧高架铁轨斜着穿过画面。
-    caption_en: "Charles Sheeler, Church Street El, 1920, oil on canvas, 41 × 48.5 cm, Cleveland Museum of Art. Seen from above, the street is pressed into a narrow slot; a pink wall stands like a board, black shadows cut in like blades, and the elevated track crosses at the right."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: gothic-geometry
-    kind: diagram
-    src: /assets/diagrams/gothic-geometry.svg
-    caption_zh: 示意图：干草叉的三根齿、尖拱窗的两道竖棂、围裙上的三道竖线；三个尺度，同一个竖向节奏。
-    caption_en: "Diagram: the three tines of the pitchfork, the two mullions of the pointed window, the three vertical seams of the overalls; three scales, one vertical rhythm."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
+- id: wood-american-gothic-1930
+  kind: record
+  record: wood-american-gothic-1930
+  caption_zh: 格兰特·伍德《美国哥特式》，1930，纤维板油画，78 × 65.3 厘米，芝加哥艺术博物馆。男人握着干草叉，女人站在他侧后，两人都不笑；身后的木屋有一扇尖拱窗，叉齿、窗棂和围裙上的竖线在同一个画面里互相应答。
+  caption_en: Grant Wood, American Gothic, 1930, oil on fibreboard, 78 × 65.3 cm, Art Institute of Chicago. The man holds
+    a pitchfork, the woman stands just behind him, neither smiles; the wooden house behind them has a pointed Gothic window,
+    and fork tines, window mullions and the vertical seams of the apron answer one another across the picture.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: new-world-timeline
+  kind: diagram
+  src: /assets/diagrams/new-world-timeline.svg
+  caption_zh: 示意图：费城 1815、巴黎 1871 与 1884、墨西哥城 1910、纽约 1920、埃尔登 1930；五个地点，五种看新大陆的方法。
+  caption_en: 'Diagram: Philadelphia 1815, Paris 1871 and 1884, Mexico City 1910, New York 1920, Eldon 1930; five places,
+    five ways of looking at the New World.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: auto-d49e9fd0
+  kind: record
+  record: auto-d49e9fd0
+  caption_zh: 拉斐尔·皮尔《橙与书》静物，1815，油画，尺寸与藏地未著录。半个橙子搁在一本红封面的书上，橙皮像一条丝带从书脊垂下，在桌面上卷成一个圈；背景几乎全黑，影子短而硬。
+  caption_en: Raphaelle Peale, Still Life with Orange and Book, 1815, oil, dimensions and collection not recorded. Half an
+    orange rests on a red-bound book, its peel falling over the spine like a ribbon and curling on the table; the background
+    is nearly black, the shadow short and hard.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: auto-256d170f
+  kind: record
+  record: auto-256d170f
+  caption_zh: 伊迪丝·怀特《葡萄静物》，约 1900，布面油画，30.5 × 38.1 厘米（据源站描述），藏地未著录。浅碗里堆着绿葡萄和紫葡萄，碗后立着一只高脚杯；一颗葡萄滚到桌面上，左下角有画家的签名。
+  caption_en: Edith White, Still Life with Grapes, c. 1900, oil on canvas, 30.5 × 38.1 cm (per the source description), collection
+    not recorded. Green and purple grapes heap in a shallow bowl, a goblet stands behind it; one grape has rolled onto the
+    table, and the artist's signature sits at the lower left.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: still-life-order
+  kind: diagram
+  src: /assets/diagrams/still-life-order.svg
+  caption_zh: 示意图：皮尔的两件东西与怀特的一堆东西；桌面、光、影子如何把物体组织成一个整体。
+  caption_en: 'Diagram: Peale''s two objects and White''s heap; how table, light and shadow organise things into a whole.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: whistler-arrangement-grey-black-1871
+  kind: record
+  record: whistler-arrangement-grey-black-1871
+  caption_zh: 詹姆斯·麦克尼尔·惠斯勒《灰与黑的协奏曲第一号：画家母亲肖像》，1871，布面油画，144.3 × 162.4 厘米，巴黎奥赛博物馆。母亲侧坐在椅子上，灰墙、黑裙、白蕾丝头饰；左边垂着一块带日本花纹的帘子，墙上挂着几幅小画。
+  caption_en: 'James McNeill Whistler, Arrangement in Grey and Black No. 1: Portrait of the Artist''s Mother, 1871, oil on
+    canvas, 144.3 × 162.4 cm, Musée d''Orsay, Paris. His mother sits in profile, grey wall, black dress, white lace cap; a
+    curtain with a Japanese pattern hangs at the left, small framed prints on the wall.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: sargent-madame-x-1884
+  kind: record
+  record: sargent-madame-x-1884
+  caption_zh: 约翰·辛格·萨金特《X夫人》，1883–1884，布面油画，208.6 × 109.9 厘米，纽约大都会艺术博物馆。女人侧身站立，头转向左边，皮肤白得发亮，黑裙把身体压成一条长线；今天看到的肩带是萨金特在 1884
+    年沙龙之后改回肩上的。
+  caption_en: John Singer Sargent, Madame X, 1883–1884, oil on canvas, 208.6 × 109.9 cm, The Metropolitan Museum of Art, New
+    York. The woman stands in profile, head turned left, her skin unnaturally pale, the black dress pressing her body into
+    a long line; the strap seen today is the one Sargent repainted onto the shoulder after the 1884 Salon.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: posada-calavera-catrina-1910
+  kind: record
+  record: posada-calavera-catrina-1910
+  caption_zh: 何塞·瓜达卢佩·波萨达《卡特里娜骷髅头》，约 1910，锌版画，34.5 × 23 厘米，据 Google Art Project 数字化著录。一顶插满花与羽毛的巨大帽子压在一颗骷髅头上，耳环还在，锁骨和肋骨从帽檐下伸出来；下方印着“Calavera
+    Catrina”。
+  caption_en: José Guadalupe Posada, Calavera de la Catrina, c. 1910, zinc etching, 34.5 × 23 cm, digitised by Google Art
+    Project. An enormous hat packed with flowers and feathers sits on a skull; the earrings remain, and collarbones and ribs
+    extend below the brim; 'Calavera Catrina' is printed beneath.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: posada-jesus-negrete-1910
+  kind: record
+  record: posada-jesus-negrete-1910
+  caption_zh: 波萨达《赫苏斯·内格雷特（“圣胡利娅之虎”）的轰动阴谋》，约 1910，锌版画，尺寸未著录。上半部是插图：一个男人举着灯笼，另一个倒在地上，戴宽边帽的男人和披披肩的女人站在右侧；下半部是两栏密密麻麻的案情文字。
+  caption_en: 'Posada, The Very Sensational Plot of Jesús Negrete, a.k.a. the Tiger of Santa Julia, c. 1910, zinc etching,
+    dimensions not recorded. Above, an illustration: one man raises a lantern, another lies on the ground, a man in a wide
+    hat and a woman in a shawl stand at the right; below, two dense columns of crime reporting.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: posada-frivolous-frog-1910
+  kind: record
+  record: posada-frivolous-frog-1910
+  caption_zh: 波萨达《轻浮的青蛙》，1913 年以前，木刻，檀香山艺术博物馆（13462.29），尺寸未著录。一只瘦长的青蛙抱着一把吉他，身体向后仰，脚下只有一小块地面；线条极省，纸的空白占了大半。
+  caption_en: Posada, The Frivolous Frog, before 1913, woodcut, Honolulu Museum of Art (13462.29), dimensions not recorded.
+    A thin frog hugs a guitar, leaning back on a scrap of ground; the line is spare and most of the paper is left empty.
+  credit: 维基共享资源 · CC0
+  credit_en: Wikimedia Commons · CC0
+- id: sheeler-church-street-el-1920
+  kind: record
+  record: sheeler-church-street-el-1920
+  caption_zh: 查尔斯·希勒《教堂街高架铁路》，1920，布面油画，41 × 48.5 厘米，克利夫兰艺术博物馆。从高处往下看，街道被压成一条窄缝；粉色墙面像一块立起来的板，黑色阴影像刀口切进去；右侧高架铁轨斜着穿过画面。
+  caption_en: Charles Sheeler, Church Street El, 1920, oil on canvas, 41 × 48.5 cm, Cleveland Museum of Art. Seen from above,
+    the street is pressed into a narrow slot; a pink wall stands like a board, black shadows cut in like blades, and the elevated
+    track crosses at the right.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: gothic-geometry
+  kind: diagram
+  src: /assets/diagrams/gothic-geometry.svg
+  caption_zh: 示意图：干草叉的三根齿、尖拱窗的两道竖棂、围裙上的三道竖线；三个尺度，同一个竖向节奏。
+  caption_en: 'Diagram: the three tines of the pitchfork, the two mullions of the pointed window, the three vertical seams
+    of the overalls; three scales, one vertical rhythm.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
 key_facts:
-  - zh: 美国静物画在皮尔手里成为严肃体裁：少而硬的物体、集中的光、短而实的影子，让“物”承担肖像的功能。
-    en: "In Peale's hands American still life became a serious genre: few hard objects, concentrated light and short, solid shadows let things do the work of a portrait."
-  - zh: 惠斯勒与萨金特代表两种旅欧美国画家：一个把肖像变成形式（协奏曲），一个把肖像变成社会事件（X夫人）。
-    en: "Whistler and Sargent are two kinds of American painter abroad: one turns the portrait into form (an arrangement), the other into a social event (Madame X)."
-  - zh: 波萨达的骷髅与案件单页是大众印刷媒体：一个铜板一张，图像负责吓人，文字负责解释。
-    en: "Posada's skulls and crime sheets are mass print media: a centavo a sheet, the image does the frightening, the text does the explaining."
-  - zh: 伍德的《美国哥特式》用重复的竖向形状把两个人画成一座房子；它是构造出来的类型，不是乡村赞歌。
-    en: "Wood's American Gothic turns two people into a house through repeated vertical shapes; it is a construction of types, not a hymn to the countryside."
+- zh: 美国静物画在皮尔手里成为严肃体裁：少而硬的物体、集中的光、短而实的影子，让“物”承担肖像的功能。
+  en: 'In Peale''s hands American still life became a serious genre: few hard objects, concentrated light and short, solid
+    shadows let things do the work of a portrait.'
+- zh: 惠斯勒与萨金特代表两种旅欧美国画家：一个把肖像变成形式（协奏曲），一个把肖像变成社会事件（X夫人）。
+  en: 'Whistler and Sargent are two kinds of American painter abroad: one turns the portrait into form (an arrangement), the
+    other into a social event (Madame X).'
+- zh: 波萨达的骷髅与案件单页是大众印刷媒体：一个铜板一张，图像负责吓人，文字负责解释。
+  en: 'Posada''s skulls and crime sheets are mass print media: a centavo a sheet, the image does the frightening, the text
+    does the explaining.'
+- zh: 伍德的《美国哥特式》用重复的竖向形状把两个人画成一座房子；它是构造出来的类型，不是乡村赞歌。
+  en: Wood's American Gothic turns two people into a house through repeated vertical shapes; it is a construction of types,
+    not a hymn to the countryside.
 sources:
-  - title: "Art Institute of Chicago · Grant Wood, American Gothic"
-    url: https://www.artic.edu/artworks/6565/american-gothic
-  - title: "The Metropolitan Museum of Art · John Singer Sargent, Madame X"
-    url: https://www.metmuseum.org/art/collection/search/12127
-  - title: "Wikimedia Commons · Whistler, Arrangement in Grey and Black No. 1"
-    url: https://commons.wikimedia.org/wiki/File%3AWhistlers_Mother_high_res.jpg
-  - title: "The Cleveland Museum of Art · Charles Sheeler, Church Street El"
-    url: https://clevelandart.org/art/1977.43
-  - title: "Wikimedia Commons · Posada, Calavera de la Catrina"
-    url: https://commons.wikimedia.org/wiki/File:Posada2.Catrina.jpeg
-  - title: "Wikimedia Commons · Posada, The Frivolous Frog"
-    url: https://commons.wikimedia.org/wiki/File:The_Frivolous_Frog_by_Jos%C3%A9_Guadalupe_Posada,_woodcut,_Honolulu_Museum_of_Art.jpg
-  - title: "Wikimedia Commons · Raphaelle Peale, Still Life with Orange and Book"
-    url: https://commons.wikimedia.org/wiki/File:Still_life_with_orange_and_book-raphaelle_peale.JPG
-  - title: "Wikimedia Commons · Edith White, Still Life with Grapes"
-    url: https://commons.wikimedia.org/wiki/File:Edith_White_Still_life_with_grapes_1900.jpg
+- title: Art Institute of Chicago · Grant Wood, American Gothic
+  url: https://www.artic.edu/artworks/6565/american-gothic
+- title: The Metropolitan Museum of Art · John Singer Sargent, Madame X
+  url: https://www.metmuseum.org/art/collection/search/12127
+- title: Wikimedia Commons · Whistler, Arrangement in Grey and Black No. 1
+  url: https://commons.wikimedia.org/wiki/File%3AWhistlers_Mother_high_res.jpg
+- title: The Cleveland Museum of Art · Charles Sheeler, Church Street El
+  url: https://clevelandart.org/art/1977.43
+- title: Wikimedia Commons · Posada, Calavera de la Catrina
+  url: https://commons.wikimedia.org/wiki/File:Posada2.Catrina.jpeg
+- title: Wikimedia Commons · Posada, The Frivolous Frog
+  url: https://commons.wikimedia.org/wiki/File:The_Frivolous_Frog_by_Jos%C3%A9_Guadalupe_Posada,_woodcut,_Honolulu_Museum_of_Art.jpg
+- title: Wikimedia Commons · Raphaelle Peale, Still Life with Orange and Book
+  url: https://commons.wikimedia.org/wiki/File:Still_life_with_orange_and_book-raphaelle_peale.JPG
+- title: Wikimedia Commons · Edith White, Still Life with Grapes
+  url: https://commons.wikimedia.org/wiki/File:Edith_White_Still_life_with_grapes_1900.jpg
 related:
-  - type: movements
-    id: american-regionalism
-    title: 美国地方主义
-  - type: movements
-    id: portrait-outside-academy
-    title: 画院之外的肖像
-  - type: movements
-    id: aestheticism
-    title: 唯美主义
-  - type: artists
-    id: wood
-    title: 格兰特·伍德
-  - type: artists
-    id: whistler
-    title: 惠斯勒
-  - type: artists
-    id: posada
-    title: 波萨达
-  - type: periods
-    id: 1800-1880
-    title: 1800–1880
-  - type: periods
-    id: 1930-1945
-    title: 1930–1945
+- type: movements
+  id: american-regionalism
+  title: 美国地方主义
+- type: movements
+  id: portrait-outside-academy
+  title: 画院之外的肖像
+- type: movements
+  id: aestheticism
+  title: 唯美主义
+- type: artists
+  id: wood
+  title: 格兰特·伍德
+- type: artists
+  id: whistler
+  title: 惠斯勒
+- type: artists
+  id: posada
+  title: 波萨达
+- type: periods
+  id: 1800-1880
+  title: 1800–1880
+- type: periods
+  id: 1930-1945
+  title: 1930–1945
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

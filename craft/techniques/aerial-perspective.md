@@ -7,117 +7,140 @@ difficulty: 进阶
 title_zh: 空气透视
 title_en: Aerial perspective
 dek_zh: 远山为什么变淡？答案不只是“画虚一点”，而是空气、颜色和观看距离之间的一整套换算。
-dek_en: Why do distant mountains fade? The answer is not "paint it softer" but a working relationship between air, colour and distance.
+dek_en: Why do distant mountains fade? The answer is not "paint it softer" but a working relationship between air, colour
+  and distance.
 hero: bruegel-hunters-in-snow-1565
 hero_caption_zh: 老彼得·勃鲁盖尔《雪中猎人》，1565，木板油画，维也纳艺术史博物馆。猎人在近处，村庄在中段，山谷和雪山退到最后，三层距离一目了然。
-hero_caption_en: "Pieter Bruegel the Elder, Hunters in the Snow, 1565, oil on panel, Kunsthistorisches Museum, Vienna. Hunters in front, village in the middle, valley and peaks behind: three distances in one look."
+hero_caption_en: 'Pieter Bruegel the Elder, Hunters in the Snow, 1565, oil on panel, Kunsthistorisches Museum, Vienna. Hunters
+  in front, village in the middle, valley and peaks behind: three distances in one look.'
 hero_credit: 维基共享资源 · Public domain
 image_pack: curation/image-packs/painting/aerial-perspective.json
 figures:
-  - id: bruegel-hunters-in-snow-1565
-    kind: record
-    record: bruegel-hunters-in-snow-1565
-    caption_zh: 老彼得·勃鲁盖尔《雪中猎人》，1565。高视点让近景的黑色树干和远处的淡蓝山谷同时成立。
-    caption_en: "Pieter Bruegel the Elder, Hunters in the Snow, 1565. A high viewpoint lets black trunks in the foreground and a pale blue valley coexist."
-    credit: 维基共享资源 · Public domain
-  - id: fan-kuan-travelers-1025
-    kind: record
-    record: fan-kuan-travelers-1025
-    caption_zh: 范宽《溪山行旅图》，约1025，绢本水墨，台北国立故宫博物院。主峰压倒画面，但山脚被一道雾切断，距离靠这道雾成立。
-    caption_en: "Fan Kuan, Travelers Among Mountains and Streams, c. 1025, ink on silk, National Palace Museum, Taipei. The peak dominates, yet a band of mist cuts its base; distance is made by that gap."
-    credit: 维基共享资源 · Public domain
-  - id: buddhist-retreat-by-stream-and-mountains-960
-    kind: record
-    record: buddhist-retreat-by-stream-and-mountains-960
-    caption_zh: 巨然《溪山旁的佛教静修地》，960–85，绢本水墨，克利夫兰艺术博物馆。披麻皴画出的山体被水汽分开，前后不靠线条，靠空气。
-    caption_en: "Juran, Buddhist Retreat by Stream and Mountains, 960–85, ink on silk, Cleveland Museum of Art. Hemp-fibre texture strokes are separated by moisture; air, not line, sets the depth."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: huang-gongwang-fuchun-1350
-    kind: record
-    record: huang-gongwang-fuchun-1350
-    caption_zh: 黄公望《富春山居图》，1347–1350，纸本水墨，台北国立故宫博物院。长卷里的距离一段一段展开，墨色从浓到淡，水面留白。
-    caption_en: "Huang Gongwang, Dwelling in the Fuchun Mountains, 1347–1350, ink on paper, National Palace Museum, Taipei. Distance unfolds along the scroll as ink thins and water is left blank."
-    credit: 维基共享资源 · Public domain
-  - id: wang-ximeng-thousand-li-1113
-    kind: record
-    record: wang-ximeng-thousand-li-1113
-    caption_zh: 王希孟《千里江山图》局部，1113，绢本设色，北京故宫博物院。远山依然是浓的石青石绿，颜色在这里标记的是仙境，不是空气。
-    caption_en: "Wang Ximeng, A Thousand Li of Rivers and Mountains (detail), 1113, ink and colour on silk, Palace Museum, Beijing. Distant peaks stay saturated with azurite and malachite; colour marks a paradise, not the air."
-    credit: 维基共享资源 · Public domain
-  - id: vermeer-view-of-delft-1660
-    kind: record
-    record: vermeer-view-of-delft-1660
-    caption_zh: 维米尔《代尔夫特风景》，约1659–1661，布面油画，海牙莫瑞泰斯皇家美术馆。城墙和屋顶在远处虚掉，但虚得很轻，像光而不是雾。
-    caption_en: "Johannes Vermeer, View of Delft, c. 1659–1661, oil on canvas, Mauritshuis, The Hague. Walls and roofs soften in the distance, but lightly, like light rather than fog."
-    credit: 维基共享资源 · Public domain
-  - id: turner-fighting-temeraire-1839
-    kind: record
-    record: turner-fighting-temeraire-1839
-    caption_zh: 特纳《被拖去解体的无畏号》，1839，布面油画，伦敦国家美术馆。船、拖船和落日被同一层空气包住，轮廓在光里化开。
-    caption_en: "J. M. W. Turner, The Fighting Temeraire, 1839, oil on canvas, National Gallery, London. Ship, tug and sunset are wrapped in one body of air; outlines dissolve in the light."
-    credit: 维基共享资源 · Public domain
-  - id: el-greco-view-of-toledo-1600
-    kind: record
-    record: el-greco-view-of-toledo-1600
-    caption_zh: 埃尔·格列柯《托莱多风景》，约1599–1600，布面油画，纽约大都会艺术博物馆。远处的城没有变淡，反而更暗、更压人。
-    caption_en: "El Greco, View of Toledo, c. 1599–1600, oil on canvas, The Metropolitan Museum of Art, New York. The distant city does not pale; it darkens and presses forward."
-    credit: 维基共享资源 · Public domain
-  - id: cle-2015-517-1500
-    kind: record
-    record: cle-2015-517-1500
-    caption_zh: 朝鲜王朝《山市晴岚》，16世纪初，绢本水墨，克利夫兰艺术博物馆。屋舍压在山脚，水汽在中段铺开，远峰只剩淡墨。
-    caption_en: "Mountain Market, Clear with Rising Mist, early 16th century, Joseon dynasty, ink on silk, Cleveland Museum of Art. Market at the foot, mist at the waist: the same device in another country."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: cle-1980-188-1-1788
-    kind: record
-    record: cle-1980-188-1-1788
-    caption_zh: 谷文晁《山市晴岚》，1788，纸本设色，克利夫兰艺术博物馆。日本画家画中国的题目，雾更薄，颜色更暖。
-    caption_en: "Tani Bunchō, Mountain Market in Clearing Mist, 1788, colour on paper, Cleveland Museum of Art. A Japanese painter takes a Chinese theme; the mist is thinner, the colour warmer."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-  - id: friedrich-wanderer-1818
-    kind: record
-    record: friedrich-wanderer-1818
-    caption_zh: 弗里德里希《雾海上的漫游者》，约1818，布面油画，汉堡美术馆。前景的岩石最黑，中景整片是雾，远山只剩几笔。
-    caption_en: "Caspar David Friedrich, Wanderer above the Sea of Fog, c. 1818, oil on canvas, Hamburger Kunsthalle. The rock is the darkest note, the middle ground is all fog, the far peaks are a few strokes."
-    credit: 维基共享资源 · Public domain
-  - id: aerial-perspective-layers
-    kind: diagram
-    src: /assets/diagrams/aerial-perspective-layers.svg
-    caption_zh: 示意图：空气透视的三层距离。越远，明度越高、饱和度越低、边缘越软。非历史作品，用于说明规律。
-    caption_en: "Diagram: three depth bands in aerial perspective. Further back means lighter value, lower saturation and softer edges. Not a historical artwork."
-    credit: 本站绘制 · 示意图
+- id: bruegel-hunters-in-snow-1565
+  kind: record
+  record: bruegel-hunters-in-snow-1565
+  caption_zh: 老彼得·勃鲁盖尔《雪中猎人》，1565。高视点让近景的黑色树干和远处的淡蓝山谷同时成立。
+  caption_en: Pieter Bruegel the Elder, Hunters in the Snow, 1565. A high viewpoint lets black trunks in the foreground and
+    a pale blue valley coexist.
+  credit: 维基共享资源 · Public domain
+- id: fan-kuan-travelers-1025
+  kind: record
+  record: fan-kuan-travelers-1025
+  caption_zh: 范宽《溪山行旅图》，约1025，绢本水墨，台北国立故宫博物院。主峰压倒画面，但山脚被一道雾切断，距离靠这道雾成立。
+  caption_en: Fan Kuan, Travelers Among Mountains and Streams, c. 1025, ink on silk, National Palace Museum, Taipei. The peak
+    dominates, yet a band of mist cuts its base; distance is made by that gap.
+  credit: 维基共享资源 · Public domain
+- id: buddhist-retreat-by-stream-and-mountains-960
+  kind: record
+  record: buddhist-retreat-by-stream-and-mountains-960
+  caption_zh: 巨然《溪山旁的佛教静修地》，960–85，绢本水墨，克利夫兰艺术博物馆。披麻皴画出的山体被水汽分开，前后不靠线条，靠空气。
+  caption_en: Juran, Buddhist Retreat by Stream and Mountains, 960–85, ink on silk, Cleveland Museum of Art. Hemp-fibre texture
+    strokes are separated by moisture; air, not line, sets the depth.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: huang-gongwang-fuchun-1350
+  kind: record
+  record: huang-gongwang-fuchun-1350
+  caption_zh: 黄公望《富春山居图》，1347–1350，纸本水墨，台北国立故宫博物院。长卷里的距离一段一段展开，墨色从浓到淡，水面留白。
+  caption_en: Huang Gongwang, Dwelling in the Fuchun Mountains, 1347–1350, ink on paper, National Palace Museum, Taipei. Distance
+    unfolds along the scroll as ink thins and water is left blank.
+  credit: 维基共享资源 · Public domain
+- id: wang-ximeng-thousand-li-1113
+  kind: record
+  record: wang-ximeng-thousand-li-1113
+  caption_zh: 王希孟《千里江山图》局部，1113，绢本设色，北京故宫博物院。远山依然是浓的石青石绿，颜色在这里标记的是仙境，不是空气。
+  caption_en: Wang Ximeng, A Thousand Li of Rivers and Mountains (detail), 1113, ink and colour on silk, Palace Museum, Beijing.
+    Distant peaks stay saturated with azurite and malachite; colour marks a paradise, not the air.
+  credit: 维基共享资源 · Public domain
+- id: vermeer-view-of-delft-1660
+  kind: record
+  record: vermeer-view-of-delft-1660
+  caption_zh: 维米尔《代尔夫特风景》，约1659–1661，布面油画，海牙莫瑞泰斯皇家美术馆。城墙和屋顶在远处虚掉，但虚得很轻，像光而不是雾。
+  caption_en: Johannes Vermeer, View of Delft, c. 1659–1661, oil on canvas, Mauritshuis, The Hague. Walls and roofs soften
+    in the distance, but lightly, like light rather than fog.
+  credit: 维基共享资源 · Public domain
+- id: turner-fighting-temeraire-1839
+  kind: record
+  record: turner-fighting-temeraire-1839
+  caption_zh: 特纳《被拖去解体的无畏号》，1839，布面油画，伦敦国家美术馆。船、拖船和落日被同一层空气包住，轮廓在光里化开。
+  caption_en: J. M. W. Turner, The Fighting Temeraire, 1839, oil on canvas, National Gallery, London. Ship, tug and sunset
+    are wrapped in one body of air; outlines dissolve in the light.
+  credit: 维基共享资源 · Public domain
+- id: el-greco-view-of-toledo-1600
+  kind: record
+  record: el-greco-view-of-toledo-1600
+  caption_zh: 埃尔·格列柯《托莱多风景》，约1599–1600，布面油画，纽约大都会艺术博物馆。远处的城没有变淡，反而更暗、更压人。
+  caption_en: El Greco, View of Toledo, c. 1599–1600, oil on canvas, The Metropolitan Museum of Art, New York. The distant
+    city does not pale; it darkens and presses forward.
+  credit: 维基共享资源 · Public domain
+- id: cle-2015-517-1500
+  kind: record
+  record: cle-2015-517-1500
+  caption_zh: 朝鲜王朝《山市晴岚》，16世纪初，绢本水墨，克利夫兰艺术博物馆。屋舍压在山脚，水汽在中段铺开，远峰只剩淡墨。
+  caption_en: 'Mountain Market, Clear with Rising Mist, early 16th century, Joseon dynasty, ink on silk, Cleveland Museum
+    of Art. Market at the foot, mist at the waist: the same device in another country.'
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: cle-1980-188-1-1788
+  kind: record
+  record: cle-1980-188-1-1788
+  caption_zh: 谷文晁《山市晴岚》，1788，纸本设色，克利夫兰艺术博物馆。日本画家画中国的题目，雾更薄，颜色更暖。
+  caption_en: Tani Bunchō, Mountain Market in Clearing Mist, 1788, colour on paper, Cleveland Museum of Art. A Japanese painter
+    takes a Chinese theme; the mist is thinner, the colour warmer.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+- id: friedrich-wanderer-1818
+  kind: record
+  record: friedrich-wanderer-1818
+  caption_zh: 弗里德里希《雾海上的漫游者》，约1818，布面油画，汉堡美术馆。前景的岩石最黑，中景整片是雾，远山只剩几笔。
+  caption_en: Caspar David Friedrich, Wanderer above the Sea of Fog, c. 1818, oil on canvas, Hamburger Kunsthalle. The rock
+    is the darkest note, the middle ground is all fog, the far peaks are a few strokes.
+  credit: 维基共享资源 · Public domain
+- id: aerial-perspective-layers
+  kind: diagram
+  src: /assets/diagrams/aerial-perspective-layers.svg
+  caption_zh: 示意图：空气透视的三层距离。越远，明度越高、饱和度越低、边缘越软。非历史作品，用于说明规律。
+  caption_en: 'Diagram: three depth bands in aerial perspective. Further back means lighter value, lower saturation and softer
+    edges. Not a historical artwork.'
+  credit: 本站绘制 · 示意图
 key_facts:
-  - zh: 空气透视改动三件事：明度抬高、饱和度下降、边缘变软。线条汇不汇聚，是另一套系统（线性透视）。
-    en: Aerial perspective changes three things — lifted value, lowered saturation, softer edges. Vanishing lines belong to a separate system, linear perspective.
-  - zh: 中国画用墨的浓淡和留白做距离；欧洲油画用冷色、薄雾和层层遮挡做距离。目标相同，工具不同。
-    en: Chinese painting builds distance with ink tone and blank paper; European oil painting uses cool colour, haze and overlapping planes. Same goal, different tools.
-  - zh: 青绿山水故意反着来：远山仍然浓艳，因为颜色在这里标记的是仙境，不是空气。
-    en: Blue-and-green landscape deliberately reverses the rule. Distant peaks stay saturated because colour marks a paradisiacal distance, not air.
-  - zh: 雾不是必选项。格列柯画托莱多，越远越暗，距离变成了压迫。
-    en: Haze is optional. In El Greco's Toledo, distance grows darker and turns into pressure.
+- zh: 空气透视改动三件事：明度抬高、饱和度下降、边缘变软。线条汇不汇聚，是另一套系统（线性透视）。
+  en: Aerial perspective changes three things — lifted value, lowered saturation, softer edges. Vanishing lines belong to
+    a separate system, linear perspective.
+- zh: 中国画用墨的浓淡和留白做距离；欧洲油画用冷色、薄雾和层层遮挡做距离。目标相同，工具不同。
+  en: Chinese painting builds distance with ink tone and blank paper; European oil painting uses cool colour, haze and overlapping
+    planes. Same goal, different tools.
+- zh: 青绿山水故意反着来：远山仍然浓艳，因为颜色在这里标记的是仙境，不是空气。
+  en: Blue-and-green landscape deliberately reverses the rule. Distant peaks stay saturated because colour marks a paradisiacal
+    distance, not air.
+- zh: 雾不是必选项。格列柯画托莱多，越远越暗，距离变成了压迫。
+  en: Haze is optional. In El Greco's Toledo, distance grows darker and turns into pressure.
 sources:
+- title: The National Gallery, London, technical and artist guides
+- title: The Practical Handbook of Painting Techniques, Watson-Guptill
 related:
-  - type: techniques
-    id: linear-perspective
-    title: 线性透视
-  - type: techniques
-    id: sfumato
-    title: 晕涂
-  - type: techniques
-    id: ink
-    title: 水墨
-  - type: readings
-    id: reading-turner-fighting-temeraire-1839
-    title: 精读：被拖去解体的无畏号
-  - type: readings
-    id: reading-fan-kuan-travelers-1025
-    title: 精读：溪山行旅图
-  - type: readings
-    id: reading-wang-ximeng-thousand-li-1113
-    title: 精读：千里江山图
+- type: techniques
+  id: linear-perspective
+  title: 线性透视
+- type: techniques
+  id: sfumato
+  title: 晕涂
+- type: techniques
+  id: ink
+  title: 水墨
+- type: readings
+  id: reading-turner-fighting-temeraire-1839
+  title: 精读：被拖去解体的无畏号
+- type: readings
+  id: reading-fan-kuan-travelers-1025
+  title: 精读：溪山行旅图
+- type: readings
+  id: reading-wang-ximeng-thousand-li-1113
+  title: 精读：千里江山图
 review_status: ai_pre_review
 updated: 2026-11-28
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 

@@ -12,7 +12,12 @@ works:
 - van-gogh-starry-night-1889
 title_zh: 文森特·梵高
 title_en: Vincent van Gogh
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

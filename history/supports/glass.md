@@ -35,7 +35,10 @@ sources:
   title_en: Corning Museum of Glass, stained-glass painting technique notes
 - title_zh: 广州博物馆《广州外销玻璃画》相关研究
   title_en: Guangzhou Museum, research on Canton reverse-glass painting
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

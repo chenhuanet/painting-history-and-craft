@@ -35,7 +35,10 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 - title_zh: Jackson, David P. and Janice A. Jackson, Tibetan Thangka Painting, 1984
   title_en: David P. Jackson and Janice A. Jackson, Tibetan Thangka Painting, 1984
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

@@ -6,141 +6,159 @@ site: paint
 tier: A
 title_zh: 立体主义
 title_en: Cubism
-dek_zh: >-
-  立体主义常被写成毕加索与布拉克两个人的故事。但把物体拆开、把视点并置、把报纸贴进画面的，还有格里斯、格莱兹、莱热、德劳内、皮卡比亚和拉弗雷内。这一页从他们的作品看立体主义如何从“拆”走向“拼”。
-dek_en: >-
-  Cubism is often told as the story of Picasso and Braque. But Gris, Gleizes, Léger, Delaunay, Picabia and La Fresnaye also broke objects apart, set viewpoints side by side and pasted newspapers into the picture. This page follows their works from decomposition to construction.
+dek_zh: 立体主义常被写成毕加索与布拉克两个人的故事。但把物体拆开、把视点并置、把报纸贴进画面的，还有格里斯、格莱兹、莱热、德劳内、皮卡比亚和拉弗雷内。这一页从他们的作品看立体主义如何从“拆”走向“拼”。
+dek_en: Cubism is often told as the story of Picasso and Braque. But Gris, Gleizes, Léger, Delaunay, Picabia and La Fresnaye
+  also broke objects apart, set viewpoints side by side and pasted newspapers into the picture. This page follows their works
+  from decomposition to construction.
 years_zh: 1907–1920
 years_en: 1907–1920
 difficulty: 进阶
 hero: gris-portrait-of-picasso-1912
 hero_caption_zh: 胡安·格里斯《毕加索肖像》，1912，布面油画，93.5 × 74.3 厘米，芝加哥艺术博物馆。毕加索的脸被切成几个面：正面的眼睛、侧面的鼻子、俯视的额头；灰蓝、赭石和冷白被压成近乎单色。
-hero_caption_en: "Juan Gris, Portrait of Pablo Picasso, 1912, oil on canvas, 93.5 × 74.3 cm, Art Institute of Chicago. Picasso's face is cut into several planes: a frontal eye, a profile nose, a forehead seen from above; grey-blue, ochre and cold white are pressed into an almost monochrome chord."
+hero_caption_en: 'Juan Gris, Portrait of Pablo Picasso, 1912, oil on canvas, 93.5 × 74.3 cm, Art Institute of Chicago. Picasso''s
+  face is cut into several planes: a frontal eye, a profile nose, a forehead seen from above; grey-blue, ochre and cold white
+  are pressed into an almost monochrome chord.'
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/cubism.json
 figures:
-  - id: gris-portrait-of-picasso-1912
-    kind: record
-    record: gris-portrait-of-picasso-1912
-    caption_zh: 胡安·格里斯《毕加索肖像》，1912，布面油画，93.5 × 74.3 厘米，芝加哥艺术博物馆。脸、手和衣领被拆成互相咬合的几何面，背景的对角线把肖像变成建筑。
-    caption_en: "Juan Gris, Portrait of Pablo Picasso, 1912, oil on canvas, 93.5 × 74.3 cm, Art Institute of Chicago. Face, hand and collar are cut into interlocking geometric planes; diagonals in the background turn the portrait into architecture."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: cubist-viewpoints
-    kind: diagram
-    src: /assets/diagrams/cubist-viewpoints.svg
-    caption_zh: 示意图：传统肖像只有一个视点；立体主义把正面、侧面和俯视放进同一张脸。
-    caption_en: "Diagram: a traditional portrait has one viewpoint; Cubism puts frontal, profile and overhead views into the same face."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: gris-still-life-checked-tablecloth-1915
-    kind: record
-    record: gris-still-life-checked-tablecloth-1915
-    caption_zh: 胡安·格里斯《有格纹桌布的静物》，1915，布面油画与石墨，116.2 × 89.2 厘米，大都会艺术博物馆。绿色格纹桌布成为画面的网格；葡萄、酒杯、啤酒瓶和《Journal》被切成互相咬合的块面。
-    caption_en: "Juan Gris, Still Life with Checked Tablecloth, 1915, oil and graphite on canvas, 116.2 × 89.2 cm, The Metropolitan Museum of Art. The green checked cloth becomes the painting's grid; grapes, glasses, a beer bottle and a copy of the Journal are cut into interlocking planes."
-    credit: 大都会艺术博物馆 · CC0
-    credit_en: The Metropolitan Museum of Art · CC0
-  - id: collage-layers
-    kind: diagram
-    src: /assets/diagrams/collage-layers.svg
-    caption_zh: 示意图：拼贴把报纸、照片、色纸、文字和胶水叠成一个平面。
-    caption_en: "Diagram: collage layers newspaper, photograph, coloured paper, lettering and glue into a single plane."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: gleizes-bathers-1912
-    kind: record
-    record: gleizes-bathers-1912
-    caption_zh: 阿尔贝·格莱兹《浴者》，1912，布面油画，105 × 171 厘米，巴黎现代艺术博物馆。浴者、树石和房屋用同一种几何切面搭成。
-    caption_en: "Albert Gleizes, The Bathers, 1912, oil on canvas, 105 × 171 cm, Musée d'Art Moderne de la Ville de Paris. Bathers, trees, rocks and houses are built from the same geometric facets."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: leger-woman-in-blue-1912
-    kind: record
-    record: leger-woman-in-blue-1912
-    caption_zh: 费尔南·莱热《蓝衣女子》，1912，布面油画，193 × 129.9 厘米，巴塞尔艺术博物馆。身体被拆成圆柱、圆锥和蓝色色块。
-    caption_en: "Fernand Léger, Woman in Blue, 1912, oil on canvas, 193 × 129.9 cm, Kunstmuseum Basel. The body is broken into cylinders, cones and blue planes."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: delaunay-red-tower-1911
-    kind: record
-    record: delaunay-red-tower-1911
-    caption_zh: 罗贝尔·德劳内《战神广场：红塔》，1911，布面油画，160.7 × 128.6 厘米，芝加哥艺术博物馆。红色铁塔从城市屋顶间升起，天空、房屋和塔身在同一平面上旋转。
-    caption_en: "Robert Delaunay, Champs de Mars: The Red Tower, 1911, oil on canvas, 160.7 × 128.6 cm, Art Institute of Chicago. The red tower rises among city roofs; sky, houses and tower turn on the same plane."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: picabia-udnie-1913
-    kind: record
-    record: picabia-udnie-1913
-    caption_zh: 弗朗西斯·皮卡比亚《乌德妮（美国少女，舞蹈）》，1913，布面油画，290 × 300 厘米，蓬皮杜中心。灰黑白的切面围住中央形体，绿色、蓝色和橙色像节拍一样穿插。
-    caption_en: "Francis Picabia, Udnie (Young American Girl, The Dance), 1913, oil on canvas, 290 × 300 cm, Centre Pompidou. Grey, black and white facets surround the central form; green, blue and orange cut through like beats."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: la-fresnaye-conquest-air-1913
-    kind: record
-    record: la-fresnaye-conquest-air-1913
-    caption_zh: 罗歇·德·拉弗雷内《征服天空》，1913，布面油画，235.9 × 195.6 厘米，纽约现代艺术博物馆。三个男人围坐桌旁，背景是白云与双翼飞机。
-    caption_en: "Roger de La Fresnaye, The Conquest of the Air, 1913, oil on canvas, 235.9 × 195.6 cm, The Museum of Modern Art, New York. Three men sit at a table against clouds and a biplane."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
+- id: gris-portrait-of-picasso-1912
+  kind: record
+  record: gris-portrait-of-picasso-1912
+  caption_zh: 胡安·格里斯《毕加索肖像》，1912，布面油画，93.5 × 74.3 厘米，芝加哥艺术博物馆。脸、手和衣领被拆成互相咬合的几何面，背景的对角线把肖像变成建筑。
+  caption_en: Juan Gris, Portrait of Pablo Picasso, 1912, oil on canvas, 93.5 × 74.3 cm, Art Institute of Chicago. Face, hand
+    and collar are cut into interlocking geometric planes; diagonals in the background turn the portrait into architecture.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: cubist-viewpoints
+  kind: diagram
+  src: /assets/diagrams/cubist-viewpoints.svg
+  caption_zh: 示意图：传统肖像只有一个视点；立体主义把正面、侧面和俯视放进同一张脸。
+  caption_en: 'Diagram: a traditional portrait has one viewpoint; Cubism puts frontal, profile and overhead views into the
+    same face.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: gris-still-life-checked-tablecloth-1915
+  kind: record
+  record: gris-still-life-checked-tablecloth-1915
+  caption_zh: 胡安·格里斯《有格纹桌布的静物》，1915，布面油画与石墨，116.2 × 89.2 厘米，大都会艺术博物馆。绿色格纹桌布成为画面的网格；葡萄、酒杯、啤酒瓶和《Journal》被切成互相咬合的块面。
+  caption_en: Juan Gris, Still Life with Checked Tablecloth, 1915, oil and graphite on canvas, 116.2 × 89.2 cm, The Metropolitan
+    Museum of Art. The green checked cloth becomes the painting's grid; grapes, glasses, a beer bottle and a copy of the Journal
+    are cut into interlocking planes.
+  credit: 大都会艺术博物馆 · CC0
+  credit_en: The Metropolitan Museum of Art · CC0
+- id: collage-layers
+  kind: diagram
+  src: /assets/diagrams/collage-layers.svg
+  caption_zh: 示意图：拼贴把报纸、照片、色纸、文字和胶水叠成一个平面。
+  caption_en: 'Diagram: collage layers newspaper, photograph, coloured paper, lettering and glue into a single plane.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: gleizes-bathers-1912
+  kind: record
+  record: gleizes-bathers-1912
+  caption_zh: 阿尔贝·格莱兹《浴者》，1912，布面油画，105 × 171 厘米，巴黎现代艺术博物馆。浴者、树石和房屋用同一种几何切面搭成。
+  caption_en: Albert Gleizes, The Bathers, 1912, oil on canvas, 105 × 171 cm, Musée d'Art Moderne de la Ville de Paris. Bathers,
+    trees, rocks and houses are built from the same geometric facets.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: leger-woman-in-blue-1912
+  kind: record
+  record: leger-woman-in-blue-1912
+  caption_zh: 费尔南·莱热《蓝衣女子》，1912，布面油画，193 × 129.9 厘米，巴塞尔艺术博物馆。身体被拆成圆柱、圆锥和蓝色色块。
+  caption_en: Fernand Léger, Woman in Blue, 1912, oil on canvas, 193 × 129.9 cm, Kunstmuseum Basel. The body is broken into
+    cylinders, cones and blue planes.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: delaunay-red-tower-1911
+  kind: record
+  record: delaunay-red-tower-1911
+  caption_zh: 罗贝尔·德劳内《战神广场：红塔》，1911，布面油画，160.7 × 128.6 厘米，芝加哥艺术博物馆。红色铁塔从城市屋顶间升起，天空、房屋和塔身在同一平面上旋转。
+  caption_en: 'Robert Delaunay, Champs de Mars: The Red Tower, 1911, oil on canvas, 160.7 × 128.6 cm, Art Institute of Chicago.
+    The red tower rises among city roofs; sky, houses and tower turn on the same plane.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: picabia-udnie-1913
+  kind: record
+  record: picabia-udnie-1913
+  caption_zh: 弗朗西斯·皮卡比亚《乌德妮（美国少女，舞蹈）》，1913，布面油画，290 × 300 厘米，蓬皮杜中心。灰黑白的切面围住中央形体，绿色、蓝色和橙色像节拍一样穿插。
+  caption_en: Francis Picabia, Udnie (Young American Girl, The Dance), 1913, oil on canvas, 290 × 300 cm, Centre Pompidou.
+    Grey, black and white facets surround the central form; green, blue and orange cut through like beats.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: la-fresnaye-conquest-air-1913
+  kind: record
+  record: la-fresnaye-conquest-air-1913
+  caption_zh: 罗歇·德·拉弗雷内《征服天空》，1913，布面油画，235.9 × 195.6 厘米，纽约现代艺术博物馆。三个男人围坐桌旁，背景是白云与双翼飞机。
+  caption_en: Roger de La Fresnaye, The Conquest of the Air, 1913, oil on canvas, 235.9 × 195.6 cm, The Museum of Modern Art,
+    New York. Three men sit at a table against clouds and a biplane.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
 key_facts:
-  - zh: 立体主义兴起于 1907–1914 年的巴黎；评论家沃塞勒 1908 年讥称布拉克的风景是“立方体”，运动由此得名。
-    en: "Cubism arose in Paris between 1907 and 1914; the critic Louis Vauxcelles mocked Braque's landscapes as 'cubes' in 1908, and the name stuck."
-  - zh: 1911 年独立沙龙第 41 室、1912 年“黄金分割”展把立体主义变成公共事件；格莱兹、梅青格尔、莱热、德劳内、皮卡比亚、拉弗雷内是它的公开面孔。
-    en: "Room 41 at the 1911 Salon des Indépendants and the 1912 Section d'Or exhibition made Cubism public; Gleizes, Metzinger, Léger, Delaunay, Picabia and La Fresnaye were its public face."
-  - zh: 分析立体主义（1910–1912）把对象拆成多视点、近乎单色的切面；综合立体主义（1913–1914）用拼贴、字母和更亮的颜色重新组装。
-    en: "Analytical Cubism (1910–12) broke objects into multi-viewpoint, almost monochrome facets; Synthetic Cubism (1913–14) reassembled them with collage, letters and brighter colour."
-  - zh: 格里斯把立体主义变成建筑：格纹、桌角、阴影都按网格排列，物体的影子被画成和物体一样重的色块。
-    en: "Gris turned Cubism into architecture: checks, table edges and shadows are arranged on a grid, and a shadow is painted as a solid shape as heavy as the object."
-  - zh: 立体主义没有走向纯抽象：它始终保留杯子、瓶子、脸、报纸和字母，抽象是下一步，不是同一步。
-    en: "Cubism did not become pure abstraction: cups, bottles, faces, newspapers and letters remain. Abstraction was the next step, not the same one."
-  - zh: 1912 年格莱兹与梅青格尔出版《论立体主义》，这是运动最早的理论著作之一。
-    en: "In 1912 Gleizes and Metzinger published Du Cubisme, one of the movement's earliest theoretical books."
+- zh: 立体主义兴起于 1907–1914 年的巴黎；评论家沃塞勒 1908 年讥称布拉克的风景是“立方体”，运动由此得名。
+  en: Cubism arose in Paris between 1907 and 1914; the critic Louis Vauxcelles mocked Braque's landscapes as 'cubes' in 1908,
+    and the name stuck.
+- zh: 1911 年独立沙龙第 41 室、1912 年“黄金分割”展把立体主义变成公共事件；格莱兹、梅青格尔、莱热、德劳内、皮卡比亚、拉弗雷内是它的公开面孔。
+  en: Room 41 at the 1911 Salon des Indépendants and the 1912 Section d'Or exhibition made Cubism public; Gleizes, Metzinger,
+    Léger, Delaunay, Picabia and La Fresnaye were its public face.
+- zh: 分析立体主义（1910–1912）把对象拆成多视点、近乎单色的切面；综合立体主义（1913–1914）用拼贴、字母和更亮的颜色重新组装。
+  en: Analytical Cubism (1910–12) broke objects into multi-viewpoint, almost monochrome facets; Synthetic Cubism (1913–14)
+    reassembled them with collage, letters and brighter colour.
+- zh: 格里斯把立体主义变成建筑：格纹、桌角、阴影都按网格排列，物体的影子被画成和物体一样重的色块。
+  en: 'Gris turned Cubism into architecture: checks, table edges and shadows are arranged on a grid, and a shadow is painted
+    as a solid shape as heavy as the object.'
+- zh: 立体主义没有走向纯抽象：它始终保留杯子、瓶子、脸、报纸和字母，抽象是下一步，不是同一步。
+  en: 'Cubism did not become pure abstraction: cups, bottles, faces, newspapers and letters remain. Abstraction was the next
+    step, not the same one.'
+- zh: 1912 年格莱兹与梅青格尔出版《论立体主义》，这是运动最早的理论著作之一。
+  en: In 1912 Gleizes and Metzinger published Du Cubisme, one of the movement's earliest theoretical books.
 sources:
-  - title: "MoMA · Cubism"
-    url: https://www.moma.org/collection/terms/cubism
-  - title: "The Metropolitan Museum of Art · Juan Gris, Still Life with Checked Tablecloth"
-    url: https://www.metmuseum.org/art/collection/search/646469
-  - title: "Art Institute of Chicago · Robert Delaunay, Champs de Mars: The Red Tower"
-    url: https://www.artic.edu/artworks/9503
-  - title: "Centre Pompidou · Francis Picabia, Udnie"
-    url: https://www.centrepompidou.fr/en/ressources/oeuvre/A6Zfdvn
-  - title: "MoMA · Roger de La Fresnaye, The Conquest of the Air"
-    url: https://www.moma.org/collection/works/79181
+- title: MoMA · Cubism
+  url: https://www.moma.org/collection/terms/cubism
+- title: The Metropolitan Museum of Art · Juan Gris, Still Life with Checked Tablecloth
+  url: https://www.metmuseum.org/art/collection/search/646469
+- title: 'Art Institute of Chicago · Robert Delaunay, Champs de Mars: The Red Tower'
+  url: https://www.artic.edu/artworks/9503
+- title: Centre Pompidou · Francis Picabia, Udnie
+  url: https://www.centrepompidou.fr/en/ressources/oeuvre/A6Zfdvn
+- title: MoMA · Roger de La Fresnaye, The Conquest of the Air
+  url: https://www.moma.org/collection/works/79181
 related:
-  - type: movements
-    id: post-impressionism
-    title: 后印象派
-  - type: movements
-    id: abstract-art
-    title: 抽象艺术
-  - type: movements
-    id: expressionism
-    title: 表现主义
-  - type: artists
-    id: cezanne
-    title: 塞尚
-  - type: artists
-    id: gris
-    title: 胡安·格里斯
-  - type: artists
-    id: kandinsky
-    title: 康定斯基
-  - type: chapters
-    id: 17-modernism-fracture
-    title: 现代主义的断裂
-  - type: chapters
-    id: 11-cubism-and-abstraction
-    title: 拆解与纯色
-  - type: periods
-    id: 1880-1914
-    title: 1880–1914
-  - type: regions
-    id: france
-    title: 法国
+- type: movements
+  id: post-impressionism
+  title: 后印象派
+- type: movements
+  id: abstract-art
+  title: 抽象艺术
+- type: movements
+  id: expressionism
+  title: 表现主义
+- type: artists
+  id: cezanne
+  title: 塞尚
+- type: artists
+  id: gris
+  title: 胡安·格里斯
+- type: artists
+  id: kandinsky
+  title: 康定斯基
+- type: chapters
+  id: 17-modernism-fracture
+  title: 现代主义的断裂
+- type: chapters
+  id: 11-cubism-and-abstraction
+  title: 拆解与纯色
+- type: periods
+  id: 1880-1914
+  title: 1880–1914
+- type: regions
+  id: france
+  title: 法国
 review_status: ai_pre_review
 updated: 2026-11-29
 ---
+
+
 
 ## 中文
 

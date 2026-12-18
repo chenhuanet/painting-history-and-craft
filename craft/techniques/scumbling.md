@@ -84,7 +84,11 @@ related:
   title: 罩染
 review_status: ai_pre_review
 updated: '2026-12-01'
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 薄涂不是覆盖，而是筛。笔上颜料少、动作轻，画面留下半透明的雾。它常用来提亮暗部、制造空气感，或让过于锐利的边缘柔下来。

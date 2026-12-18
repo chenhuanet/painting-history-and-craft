@@ -12,7 +12,12 @@ works:
 - hunting-near-hartenfels-castle-1540
 title_zh: 老卢卡斯·克拉纳赫
 title_en: Lucas Cranach the Elder
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

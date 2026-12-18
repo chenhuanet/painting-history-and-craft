@@ -5,7 +5,12 @@ source_module: paint-history/trails.py
 hero: delacroix-liberty-1830
 title_zh: 战争
 title_en: War
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The National Gallery, London, subject and technique guides
 ---
+
+
 
 ## 中文
 

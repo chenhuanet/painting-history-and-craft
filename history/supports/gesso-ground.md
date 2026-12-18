@@ -36,7 +36,10 @@ sources:
   title_en: Cennino Cennini, Il libro dell'arte, c. 1400
 - title_zh: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
   title_en: Daniel V. Thompson, The Materials and Techniques of Medieval Painting, 1956
+today_ref: panel
 ---
+
+
 
 ## 中文
 

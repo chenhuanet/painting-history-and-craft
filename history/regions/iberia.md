@@ -14,7 +14,12 @@ artists:
 hero: velazquez-las-meninas-1656
 title_zh: 伊比利亚
 title_en: Iberia
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
 ---
+
+
 
 ## 中文
 

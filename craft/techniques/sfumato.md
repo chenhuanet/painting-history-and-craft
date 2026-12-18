@@ -13,7 +13,11 @@ artists:
 hero: leonardo-mona-lisa-1503
 title_zh: 晕涂
 title_en: Sfumato
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **摘要**

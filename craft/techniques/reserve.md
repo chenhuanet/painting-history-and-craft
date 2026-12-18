@@ -81,7 +81,11 @@ related:
   title: 罩染
 review_status: ai_pre_review
 updated: '2026-12-01'
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 留白不是偷懒，而是把观众的想象纳入构图。中国画和日本画用得多，水彩也依赖它；空白的大小、形状和位置，决定画面哪里可以呼吸。

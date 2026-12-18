@@ -36,7 +36,10 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 - title_zh: Antony Griffiths, Prints and Printmaking, 1996
   title_en: Antony Griffiths, Prints and Printmaking, 1996
+today_ref: copper
 ---
+
+
 
 ## 中文
 

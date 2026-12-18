@@ -45,7 +45,10 @@ sources:
   title_en: Frederick Hartt, History of Italian Renaissance Art, 4th ed. 1994
 - title_zh: Paul Philippot, 'Fresco' in Conservation of Wall Paintings, 1984
   title_en: Paul Philippot, 'Fresco' in Conservation of Wall Paintings, 1984
+today_ref: fresco
 ---
+
+
 
 ## 中文
 

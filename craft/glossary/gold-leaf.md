@@ -4,7 +4,14 @@ collection: glossary
 site: paint
 title_zh: 金箔
 title_en: Gold Leaf
+sources:
+- title: The Oxford Dictionary of Art and Artists, Oxford University Press
+- title: The National Gallery, London, glossary and technical guides
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 

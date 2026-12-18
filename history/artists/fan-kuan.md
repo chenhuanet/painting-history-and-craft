@@ -6,115 +6,136 @@ site: paint
 tier: B
 title_zh: 范宽
 title_en: Fan Kuan
-dek_zh: >-
-  范宽留下的名字比作品多。一件《溪山行旅图》被当作北宋山水的顶点，另外几件挂着“范宽”的画，可能出自他的手，也可能出自后来人。看范宽，先要分清山、风格和名字。
-dek_en: >-
-  More works bear Fan Kuan's name than can securely be given to him. One masterpiece, Travelers among Mountains and Streams, stands as the peak of Northern Song landscape; the others may be by his hand or by later followers. To look at Fan Kuan is to separate mountain, style and name.
+dek_zh: 范宽留下的名字比作品多。一件《溪山行旅图》被当作北宋山水的顶点，另外几件挂着“范宽”的画，可能出自他的手，也可能出自后来人。看范宽，先要分清山、风格和名字。
+dek_en: More works bear Fan Kuan's name than can securely be given to him. One masterpiece, Travelers among Mountains and
+  Streams, stands as the peak of Northern Song landscape; the others may be by his hand or by later followers. To look at
+  Fan Kuan is to separate mountain, style and name.
 years_zh: 约960–1030
 years_en: c. 960–1030
 difficulty: 进阶
 hero: fan-kuan-travelers-1025
 hero_caption_zh: 范宽《溪山行旅图》，约 1025，绢本浅设色，206.3 × 103.3 厘米，台北故宫博物院。主峰几乎占满画面中央，右侧一缝瀑布垂下；山脚小路上，两个旅人和驮驴队小到几乎看不见。
-hero_caption_en: "Fan Kuan, Travelers among Mountains and Streams, c. 1025, ink and light colour on silk, 206.3 × 103.3 cm, National Palace Museum, Taipei. The central peak fills almost the whole upper half; a thread of waterfall drops at the right, while two travellers and a donkey train on the road below are almost invisible."
+hero_caption_en: Fan Kuan, Travelers among Mountains and Streams, c. 1025, ink and light colour on silk, 206.3 × 103.3 cm,
+  National Palace Museum, Taipei. The central peak fills almost the whole upper half; a thread of waterfall drops at the right,
+  while two travellers and a donkey train on the road below are almost invisible.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/fan-kuan.json
 figures:
-  - id: fan-kuan-travelers-1025
-    kind: record
-    record: fan-kuan-travelers-1025
-    caption_zh: 范宽《溪山行旅图》，约 1025，绢本浅设色，206.3 × 103.3 厘米，台北故宫博物院。主峰、瀑布、驮队与寺庙被放在同一个垂直轴上；人只有米粒大。
-    caption_en: "Fan Kuan, Travelers among Mountains and Streams, c. 1025, ink and light colour on silk, 206.3 × 103.3 cm, National Palace Museum, Taipei. Peak, waterfall, donkey train and temple are stacked on one vertical axis; the people are the size of grains of rice."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: three-distances
-    kind: diagram
-    src: /assets/diagrams/three-distances.svg
-    caption_zh: 示意图：郭熙在《林泉高致》中提出的“三远”——高远、深远、平远；《溪山行旅图》主要用高远。
-    caption_en: "Diagram: Guo Xi's three distances — high, deep, level; Travelers among Mountains and Streams works mainly through the high distance."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: fan-kuan-snow-forest-1025
-    kind: record
-    record: fan-kuan-snow-forest-1025
-    caption_zh: 范宽《雪景寒林图》，北宋，绢本设色，193.5 × 160.3 厘米，天津博物馆。三拼绢大幅；雪峰、寒林、寺院与村落分层排列，水面和云气留白。
-    caption_en: "Fan Kuan, Snow Scene with Cold Forest, Northern Song, ink and colour on silk, 193.5 × 160.3 cm, Tianjin Museum. A large scroll of three joined silk panels: snowy peaks, cold forest, a temple and a village in layers, water and mist left blank."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: fan-kuan-sitting-alone-1025
-    kind: record
-    record: fan-kuan-sitting-alone-1025
-    caption_zh: 范宽（传）《临流独坐图》，北宋，绢本浅设色，156.1 × 106.3 厘米，台北故宫博物院。近景六株老树，水榭里一位文士临流独坐；远处层峦与飞瀑。
-    caption_en: "Attributed to Fan Kuan, Sitting Alone by a Stream, Northern Song, ink and light colour on silk, 156.1 × 106.3 cm, National Palace Museum, Taipei. Six old trees in the foreground, a scholar seated alone in a pavilion facing the stream; layered peaks and a waterfall beyond."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: fan-kuan-autumn-waterfall-1025
-    kind: record
-    record: fan-kuan-autumn-waterfall-1025
-    caption_zh: 范宽（传）《秋林飞瀑图》，北宋，绢本淡设色，181 × 99.5 厘米，台北故宫博物院。中央巨岩耸立，秋林密布，瀑布从岩脚跌落。
-    caption_en: "Attributed to Fan Kuan, Autumn Forest and Flying Waterfall, Northern Song, ink and light colour on silk, 181 × 99.5 cm, National Palace Museum, Taipei. A huge rock rises at the centre, autumn forest dense around it, a waterfall falling at its foot."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: fan-shaped-album-painting-1368
-    kind: record
-    record: fan-shaped-album-painting-1368
-    caption_zh: 传为范宽风格的《扇形册页画》（含装裱），明，绢本设色，27.9 × 23 厘米，克利夫兰艺术博物馆。巨大的北宋山水被压缩进一页扇面，山成了可以拿在手里的物件。
-    caption_en: "Fan-shaped Album Painting in the style of Fan Kuan (including its mount), Ming dynasty, ink and colour on silk, 27.9 × 23 cm, Cleveland Museum of Art. The monumental Northern Song landscape is compressed into a fan leaf; the mountain becomes an object you can hold."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
+- id: fan-kuan-travelers-1025
+  kind: record
+  record: fan-kuan-travelers-1025
+  caption_zh: 范宽《溪山行旅图》，约 1025，绢本浅设色，206.3 × 103.3 厘米，台北故宫博物院。主峰、瀑布、驮队与寺庙被放在同一个垂直轴上；人只有米粒大。
+  caption_en: Fan Kuan, Travelers among Mountains and Streams, c. 1025, ink and light colour on silk, 206.3 × 103.3 cm, National
+    Palace Museum, Taipei. Peak, waterfall, donkey train and temple are stacked on one vertical axis; the people are the size
+    of grains of rice.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: three-distances
+  kind: diagram
+  src: /assets/diagrams/three-distances.svg
+  caption_zh: 示意图：郭熙在《林泉高致》中提出的“三远”——高远、深远、平远；《溪山行旅图》主要用高远。
+  caption_en: 'Diagram: Guo Xi''s three distances — high, deep, level; Travelers among Mountains and Streams works mainly
+    through the high distance.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: fan-kuan-snow-forest-1025
+  kind: record
+  record: fan-kuan-snow-forest-1025
+  caption_zh: 范宽《雪景寒林图》，北宋，绢本设色，193.5 × 160.3 厘米，天津博物馆。三拼绢大幅；雪峰、寒林、寺院与村落分层排列，水面和云气留白。
+  caption_en: 'Fan Kuan, Snow Scene with Cold Forest, Northern Song, ink and colour on silk, 193.5 × 160.3 cm, Tianjin Museum.
+    A large scroll of three joined silk panels: snowy peaks, cold forest, a temple and a village in layers, water and mist
+    left blank.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: fan-kuan-sitting-alone-1025
+  kind: record
+  record: fan-kuan-sitting-alone-1025
+  caption_zh: 范宽（传）《临流独坐图》，北宋，绢本浅设色，156.1 × 106.3 厘米，台北故宫博物院。近景六株老树，水榭里一位文士临流独坐；远处层峦与飞瀑。
+  caption_en: Attributed to Fan Kuan, Sitting Alone by a Stream, Northern Song, ink and light colour on silk, 156.1 × 106.3
+    cm, National Palace Museum, Taipei. Six old trees in the foreground, a scholar seated alone in a pavilion facing the stream;
+    layered peaks and a waterfall beyond.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: fan-kuan-autumn-waterfall-1025
+  kind: record
+  record: fan-kuan-autumn-waterfall-1025
+  caption_zh: 范宽（传）《秋林飞瀑图》，北宋，绢本淡设色，181 × 99.5 厘米，台北故宫博物院。中央巨岩耸立，秋林密布，瀑布从岩脚跌落。
+  caption_en: Attributed to Fan Kuan, Autumn Forest and Flying Waterfall, Northern Song, ink and light colour on silk, 181
+    × 99.5 cm, National Palace Museum, Taipei. A huge rock rises at the centre, autumn forest dense around it, a waterfall
+    falling at its foot.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: fan-shaped-album-painting-1368
+  kind: record
+  record: fan-shaped-album-painting-1368
+  caption_zh: 传为范宽风格的《扇形册页画》（含装裱），明，绢本设色，27.9 × 23 厘米，克利夫兰艺术博物馆。巨大的北宋山水被压缩进一页扇面，山成了可以拿在手里的物件。
+  caption_en: Fan-shaped Album Painting in the style of Fan Kuan (including its mount), Ming dynasty, ink and colour on silk,
+    27.9 × 23 cm, Cleveland Museum of Art. The monumental Northern Song landscape is compressed into a fan leaf; the mountain
+    becomes an object you can hold.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
 key_facts:
-  - zh: 范宽是华原（今陕西耀县）人，活动于十世纪至十一世纪初，长期隐居终南山、太华山。
-    en: "Fan Kuan came from Huayuan in Shaanxi and was active from the tenth to the early eleventh century; he lived for years in the Zhongnan and Taihua mountains."
-  - zh: 旧籍说他名中正、字中立，因性情宽厚，人称“范宽”；他嗜酒好道，初学李成，后主张“师诸物”与“师诸心”。
-    en: "Old sources give his name as Fan Zhongzheng, courtesy name Zhongli; his generosity earned him the name 'Kuan' (broad). He loved wine and Daoism, first studied Li Cheng, and later argued for learning from things and from the mind."
-  - zh: 《溪山行旅图》被台北故宫称为范宽“唯一传世名迹”，206.3 × 103.3 厘米，画幅右角树阴藏有“范宽”二字款。
-    en: "The National Palace Museum calls Travelers among Mountains and Streams Fan Kuan's only surviving masterpiece, 206.3 × 103.3 cm; the signature 'Fan Kuan' is hidden in the foliage at the lower right."
-  - zh: 他用短促密集的墨点（雨点皴、豆瓣皴）堆出山石体积，山顶密林像一顶沉重的帽子。
-    en: "He built the volume of rocks from short, dense ink dots — 'rain-drop' or 'bean' texture strokes — with dense forest at the summit sitting like a heavy cap."
-  - zh: 传为范宽的作品还有《雪景寒林图》（天津博物馆）、《临流独坐图》《秋林飞瀑图》（台北故宫），归属与年代都有讨论。
-    en: "Further works attributed to him include Snow Scene with Cold Forest in Tianjin and Sitting Alone by a Stream and Autumn Forest and Flying Waterfall in Taipei; their attribution and dating are debated."
-  - zh: 后世“仿范宽”成为山水画的一种模板，明代册页与清初正统派都借用他的主峰、雨点皴和极小的人物。
-    en: "Later 'after Fan Kuan' paintings turned his manner into a template; Ming album leaves and early Qing orthodox painters borrowed his central peak, rain-drop strokes and tiny figures."
+- zh: 范宽是华原（今陕西耀县）人，活动于十世纪至十一世纪初，长期隐居终南山、太华山。
+  en: Fan Kuan came from Huayuan in Shaanxi and was active from the tenth to the early eleventh century; he lived for years
+    in the Zhongnan and Taihua mountains.
+- zh: 旧籍说他名中正、字中立，因性情宽厚，人称“范宽”；他嗜酒好道，初学李成，后主张“师诸物”与“师诸心”。
+  en: Old sources give his name as Fan Zhongzheng, courtesy name Zhongli; his generosity earned him the name 'Kuan' (broad).
+    He loved wine and Daoism, first studied Li Cheng, and later argued for learning from things and from the mind.
+- zh: 《溪山行旅图》被台北故宫称为范宽“唯一传世名迹”，206.3 × 103.3 厘米，画幅右角树阴藏有“范宽”二字款。
+  en: The National Palace Museum calls Travelers among Mountains and Streams Fan Kuan's only surviving masterpiece, 206.3
+    × 103.3 cm; the signature 'Fan Kuan' is hidden in the foliage at the lower right.
+- zh: 他用短促密集的墨点（雨点皴、豆瓣皴）堆出山石体积，山顶密林像一顶沉重的帽子。
+  en: He built the volume of rocks from short, dense ink dots — 'rain-drop' or 'bean' texture strokes — with dense forest
+    at the summit sitting like a heavy cap.
+- zh: 传为范宽的作品还有《雪景寒林图》（天津博物馆）、《临流独坐图》《秋林飞瀑图》（台北故宫），归属与年代都有讨论。
+  en: Further works attributed to him include Snow Scene with Cold Forest in Tianjin and Sitting Alone by a Stream and Autumn
+    Forest and Flying Waterfall in Taipei; their attribution and dating are debated.
+- zh: 后世“仿范宽”成为山水画的一种模板，明代册页与清初正统派都借用他的主峰、雨点皴和极小的人物。
+  en: Later 'after Fan Kuan' paintings turned his manner into a template; Ming album leaves and early Qing orthodox painters
+    borrowed his central peak, rain-drop strokes and tiny figures.
 sources:
-  - title: "国立故宫博物院 · 精选赏析 · 谿山行旅图"
-    url: https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000959
-  - title: "天津博物馆 · 宋 范宽 雪景寒林图轴"
-    url: https://www.tjbwg.cn/cn/collectionInfo.aspx?id=2379
-  - title: "Wikimedia Commons · Fan Kuan, Sitting Alone by a Stream"
-    url: https://commons.wikimedia.org/wiki/File:Fan_Kuan-Sitting_Alone_by_a_Stream.jpg
-  - title: "Wikimedia Commons · 宋范宽秋林飞瀑图轴"
-    url: https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E8%8C%83%E5%AF%AC%E7%A7%8B%E6%9E%97%E9%A3%9B%E7%80%91_%E8%BB%B8.jpg
+- title: 国立故宫博物院 · 精选赏析 · 谿山行旅图
+  url: https://theme.npm.edu.tw/selection/Article.aspx?sNo=04000959
+- title: 天津博物馆 · 宋 范宽 雪景寒林图轴
+  url: https://www.tjbwg.cn/cn/collectionInfo.aspx?id=2379
+- title: Wikimedia Commons · Fan Kuan, Sitting Alone by a Stream
+  url: https://commons.wikimedia.org/wiki/File:Fan_Kuan-Sitting_Alone_by_a_Stream.jpg
+- title: Wikimedia Commons · 宋范宽秋林飞瀑图轴
+  url: https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E8%8C%83%E5%AF%AC%E7%A7%8B%E6%9E%97%E9%A3%9B%E7%80%91_%E8%BB%B8.jpg
 related:
-  - type: movements
-    id: song-landscape
-    title: 宋代山水
-  - type: movements
-    id: song-bluegreen
-    title: 宋代青绿山水
-  - type: artists
-    id: ma-yuan
-    title: 马远
-  - type: artists
-    id: zhang-zeduan
-    title: 张择端
-  - type: artists
-    id: shen-zhou
-    title: 沈周
-  - type: artists
-    id: gu-kaizhi
-    title: 顾恺之
-  - type: chapters
-    id: 12-mountains-and-scrolls
-    title: 山与长卷：中国山水
-  - type: periods
-    id: 400-1300
-    title: 400–1300
-  - type: regions
-    id: china
-    title: 中国
+- type: movements
+  id: song-landscape
+  title: 宋代山水
+- type: movements
+  id: song-bluegreen
+  title: 宋代青绿山水
+- type: artists
+  id: ma-yuan
+  title: 马远
+- type: artists
+  id: zhang-zeduan
+  title: 张择端
+- type: artists
+  id: shen-zhou
+  title: 沈周
+- type: artists
+  id: gu-kaizhi
+  title: 顾恺之
+- type: chapters
+  id: 12-mountains-and-scrolls
+  title: 山与长卷：中国山水
+- type: periods
+  id: 400-1300
+  title: 400–1300
+- type: regions
+  id: china
+  title: 中国
 review_status: ai_pre_review
 updated: 2026-11-29
 ---
+
+
 
 ## 中文
 

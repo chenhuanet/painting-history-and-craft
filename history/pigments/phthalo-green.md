@@ -39,7 +39,10 @@ sources:
   title_en: Willy Herbst and Klaus Hunger, Industrial Organic Pigments, 2004
 - title_zh: Nicholas Eastaugh et al., The Pigment Compendium, 2004
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

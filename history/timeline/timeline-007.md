@@ -40,6 +40,10 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 ---
 
+
+
+
+
 ## 中文
 
 “启蒙、洛可可与新古典”覆盖18 世纪，主线是：沙龙、市民趣味与古典复兴并置。年表页不是事件清单，而是用时间轴把材料、技法、制度与图像的变迁放在一起，帮助读者理解绘画为何在这一时期呈现特定面貌。
@@ -70,10 +74,76 @@ sources:
 
 从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
+### 年表事件（30 条）
+
+| 年份 | 作品 | 作者 | 来源 |
+|---:|---|---|---|
+| 1555 | 《女仆再次恳求处死王子，选自鹦鹉记（Tuti-nama）：第八夜》 | Lalu | [来源](https://clevelandart.org/art/1962.279.71.b) |
+| 1555 | 《猴子被杀，其血液将用于医治被它咬伤的病弱王子，选自鹦鹉记（鹦鹉的故事）：第五夜》 | Basawan​ | [来源](https://clevelandart.org/art/1962.279.33.b) |
+| 1555 | 《鹦鹉记（鹦鹉的故事）中鹦鹉在第十一夜开始时对胡贾斯塔（Khujasta）说的话》 | Banavari 2 | [来源](https://clevelandart.org/art/1962.279.87.a) |
+| 1555 | 《鹦鹉妈妈告诫幼鸟不要与狐狸玩耍，来自鹦鹉记（鹦鹉的故事）：第五夜》 | Dasavanta | [来源](https://clevelandart.org/art/1962.279.32.a) |
+| 1555 | 《王子的磨难仍在继续，他被下令第五次去处决，选自鹦鹉记（Tuti-nama）：第八夜》 | Ghulam 'Ali | [来源](https://clevelandart.org/art/1962.279.66.a) |
+| 1555 | 《宰相之子的妻子将神奇的木鹦鹉带给她的情人——僧侣，后者用仿制品与她交换，出自鹦鹉记（鹦鹉的故事）：》 | Lalu | [来源](https://clevelandart.org/art/1962.279.83.b) |
+| 1555 | 《受伤的猴子在众宾客面前咬了王子（他的棋友）的手，出自鹦鹉记（Tuti-nama）：第五夜》 | Dasavanta | [来源](https://clevelandart.org/art/1962.279.32.b) |
+| 1555 | 《年轻的王子加冕，邪恶的女仆被处决，选自鹦鹉记（鹦鹉的故事）：第八夜》 | Suraju | [来源](https://clevelandart.org/art/1962.279.73.a) |
+| 1562 | 《叛逆天使的堕落》 | 老彼得·勃鲁盖尔 | [来源](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Fall_of_the_Rebel_Angels_-_Google_Art_Project.jpg) |
+| 1563 | 《巴别塔》 | 老彼得·勃鲁盖尔 | [来源](https://commons.wikimedia.org/wiki/File%3APieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project.jpg) |
+| 1567 | 《农民的婚礼》 | 老彼得·勃鲁盖尔 | [来源](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project.jpg) |
+| 1568 | 《盲人的寓言》 | 老彼得·勃鲁盖尔 | [来源](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_(1568)_The_Blind_Leading_the_Blind.jpg) |
+| 1570 | 《莫卧儿廷臣》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/2013.294) |
+| 1570 | 《库查尔·奥格兰肖像：萨利姆画册中的一页》 | Nanha | [来源](https://www.metmuseum.org/art/collection/search/822698) |
+| 1571 | 《阿戈斯蒂诺·巴尔巴里戈肖像》 | Paolo Veronese | [来源](https://clevelandart.org/art/1928.16) |
+| 1575 | 《文人赴山寺》 | Kano Hidemasa | [来源](https://clevelandart.org/art/2015.480) |
+| 1575 | 《贝里尼画册中的一页》 | 作者不详（源站未著录） | [来源](https://www.metmuseum.org/art/collection/search/451964) |
+| 1575 | 《天使报喜，贝里尼画册中的一页》 | 作者不详（源站未著录） | [来源](https://www.metmuseum.org/art/collection/search/451969) |
+| 1575 | 《画册页，描绘两个基督教主题》 | 作者不详（源站未著录） | [来源](https://www.metmuseum.org/art/collection/search/457782) |
+| 1576 | 《崎岖地貌中的狮子和狐狸》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/2024.13) |
+| 1580 | 《圣母子、圣人与供养人》 | Andrea Andreani | [来源](https://clevelandart.org/art/1925.985) |
+| 1580 | 《岩景中的狩猎王子》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1940.1197) |
+| 1580 | 《野雁》 | 狩野山楽 | [来源](https://clevelandart.org/art/1987.9) |
+| 1580 | 《墨葡萄图》 | 徐渭 | [来源](https://commons.wikimedia.org/wiki/File:%E5%BE%90%E6%B8%AD%E6%B0%B4%E5%A2%A8%E8%91%A1%E8%90%84%E5%9B%BE%E8%BD%B4.png) |
+| 1583 | 《董山（石窟山）》 | Song Xu | [来源](https://clevelandart.org/art/1998.78.5) |
+| 1583 | 《湖州十八景》 | 宋旭 | [来源](https://clevelandart.org/art/1998.78) |
+| 1586 | 《苏切维察修道院：德行之梯（局部）》 | 作者不详（源站未著录） | [来源](https://www.europeana.eu/item/1190/INP_postcards_6033) |
+| 1590 | 《欧洲服饰场景》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1971.89) |
+| 1595 | 《骑马的王子在岩石景观中猎狮》 | Khem Karan | [来源](https://clevelandart.org/art/2013.310) |
+| 1595 | 《冬夏花卉》 | 海北友松 | [来源](https://clevelandart.org/art/1987.40) |
+
 ## English
 
-A period is a transition zone rather than a sealed box. Earlier materials, images and institutions persist while new problems already appear. Seen over longer time, technical, patronage, visual and political changes move at different speeds; some transformations are named only much later.
+This page presents one chronological slice of the painting history timeline, with each event linked to its source record. Use it with the master timeline and related period pages to compare works, artists and places across time.
 
-Timelines are interpretations. Older art history centred on Europe and stylistic revolutions; global timelines now include trade, colonialism, missions, war and migration, acknowledge different regional rhythms and avoid a single line of progress.
+### Timeline events (30)
 
-Use a period alongside maps, works, materials and documents: define geography and material conditions, check dates and people and compare regions. This turns chronology into historical understanding and provides coordinates for chapters, movements, artists and thematic routes.
+| Year | Work | Artist | Source |
+|---:|---|---|---|
+| 1555 | The handmaiden again pleads for the death of the prince, from a Tuti-nama (Tales of a Parrot): Eighth Night | Lalu | [Source](https://clevelandart.org/art/1962.279.71.b) |
+| 1555 | The monkey slain, his blood to be used as medicine for the ailing prince he has bitten, from a Tuti-nama (Tales of a Parrot): Fifth Night | Basawan​ | [Source](https://clevelandart.org/art/1962.279.33.b) |
+| 1555 | The Parrot Addresses Khujasta at the Beginning of the Eleventh Night, from a Tuti-nama (Tales of a Parrot) | Banavari 2 | [Source](https://clevelandart.org/art/1962.279.87.a) |
+| 1555 | The parrot mother cautions her young on the danger of playing with foxes, from a Tuti-nama (Tales of a Parrot): Fifth Night | Dasavanta | [Source](https://clevelandart.org/art/1962.279.32.a) |
+| 1555 | The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama (Tales of a Parrot): Eighth Night | Ghulam 'Ali | [Source](https://clevelandart.org/art/1962.279.66.a) |
+| 1555 | The wife of the son of the vizier brings the magic wooden parrot to her lover, the monk, who exchanges it for the replica, from a Tuti-nama (Tales of a Parrot): Tenth Night | Lalu | [Source](https://clevelandart.org/art/1962.279.83.b) |
+| 1555 | The wounded monkey bites the hand of the prince, his chessmate, in the presence of guests, from a Tuti-nama (Tales of a Parrot): Fifth Night | Dasavanta | [Source](https://clevelandart.org/art/1962.279.32.b) |
+| 1555 | The young prince is crowned and the wicked handmaiden is executed, from a Tuti-nama (Tales of a Parrot): Eighth Night | Suraju | [Source](https://clevelandart.org/art/1962.279.73.a) |
+| 1562 | The Fall of the Rebel Angels | Pieter Bruegel the Elder | [Source](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Fall_of_the_Rebel_Angels_-_Google_Art_Project.jpg) |
+| 1563 | The Tower of Babel | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3APieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project.jpg) |
+| 1567 | The Peasant Wedding | Pieter Bruegel the Elder | [Source](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project.jpg) |
+| 1568 | The Blind Leading the Blind | Pieter Bruegel the Elder | [Source](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_(1568)_The_Blind_Leading_the_Blind.jpg) |
+| 1570 | A Mughal courtier | Unknown artist | [Source](https://clevelandart.org/art/2013.294) |
+| 1570 | Portrait of Kuchal Oghlan: Folio from Salim's Album | Nanha | [Source](https://www.metmuseum.org/art/collection/search/822698) |
+| 1571 | Portrait of Agostino Barbarigo | Paolo Veronese | [Source](https://clevelandart.org/art/1928.16) |
+| 1575 | Chinese Literatus Traveling to a Mountain Temple | Kano Hidemasa | [Source](https://clevelandart.org/art/2015.480) |
+| 1575 | Folio from the Bellini Album | Unknown artist | [Source](https://www.metmuseum.org/art/collection/search/451964) |
+| 1575 | "The Annunciation," Folio from the Bellini Album | Unknown artist | [Source](https://www.metmuseum.org/art/collection/search/451969) |
+| 1575 | Album Page with Two Christian Subjects | Unknown artist | [Source](https://www.metmuseum.org/art/collection/search/457782) |
+| 1576 | Lions and Fox in a Rugged Landscape | Unknown artist | [Source](https://clevelandart.org/art/2024.13) |
+| 1580 | The Virgin and Child with Saints and a Donor (after a drawing by Girolamo da Treviso) | Andrea Andreani | [Source](https://clevelandart.org/art/1925.985) |
+| 1580 | Princes hunting in a rocky landscape | Unknown artist | [Source](https://clevelandart.org/art/1940.1197) |
+| 1580 | Wild Geese | Kano Sanraku | [Source](https://clevelandart.org/art/1987.9) |
+| 1580 | Ink Grapes | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:%E5%BE%90%E6%B8%AD%E6%B0%B4%E5%A2%A8%E8%91%A1%E8%90%84%E5%9B%BE%E8%BD%B4.png) |
+| 1583 | Mt. Dong (Grotto Mountain) | Song Xu | [Source](https://clevelandart.org/art/1998.78.5) |
+| 1583 | Eighteen Views of Huzhou | Song Xu | [Source](https://clevelandart.org/art/1998.78) |
+| 1586 | Mânăstirea Sucevița (sec. XVI). Scara Virtuților (detaliu) | Unknown artist | [Source](https://www.europeana.eu/item/1190/INP_postcards_6033) |
+| 1590 | European Costume Scene | Unknown artist | [Source](https://clevelandart.org/art/1971.89) |
+| 1595 | A Mounted Prince Hunting Lion in a Rocky Landscape | Khem Karan | [Source](https://clevelandart.org/art/2013.310) |
+| 1595 | Winter and Summer Flowers | Kaihō Yūshō | [Source](https://clevelandart.org/art/1987.40) |

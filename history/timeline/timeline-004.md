@@ -40,6 +40,10 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 ---
 
+
+
+
+
 ## 中文
 
 “中世纪盛期与哥特”覆盖11—14 世纪，主线是：教堂彩窗、祭坛画与金底细密画兴起。年表页不是事件清单，而是用时间轴把材料、技法、制度与图像的变迁放在一起，帮助读者理解绘画为何在这一时期呈现特定面貌。
@@ -70,10 +74,76 @@ sources:
 
 从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
+### 年表事件（30 条）
+
+| 年份 | 作品 | 作者 | 来源 |
+|---:|---|---|---|
+| 1440 | 《鸟语花香》 | 雪舟等楊 | [来源](https://clevelandart.org/art/1964.157.1) |
+| 1440 | 《福音书圣路加像单叶》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1999.212) |
+| 1445 | 《四位大师就座》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1960.209) |
+| 1445 | 《桃花源》 | 石銳 | [来源](https://clevelandart.org/art/1952.283) |
+| 1445 | 《金刚手、那洛巴和两位大成就者毗卢巴和康巴》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1960.206) |
+| 1450 | 《四季风景》 | Yi Sumun | [来源](https://clevelandart.org/art/1976.92) |
+| 1455 | 《圣司提反葬礼》 | Fra Filippo Lippi | [来源](https://clevelandart.org/art/1947.70) |
+| 1460 | 《布袋和尚》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1988.17) |
+| 1460 | 《明皇授杨贵妃吹笛图》 | Choryusai | [来源](https://clevelandart.org/art/1987.36) |
+| 1460 | 《朱庇特（木星），天球系列第46号》 | E 系列塔罗奇大师 | [来源](https://clevelandart.org/art/1924.432.46) |
+| 1460 | 《卢娜（月亮），天球系列第41号》 | E 系列塔罗奇大师 | [来源](https://clevelandart.org/art/1924.432.41) |
+| 1460 | 《玛尔斯（火星），天球系列第45号》 | E 系列塔罗奇大师 | [来源](https://clevelandart.org/art/1924.432.45) |
+| 1460 | 《索尔（太阳），天球系列第44号》 | E 系列塔罗奇大师 | [来源](https://clevelandart.org/art/1924.432.44) |
+| 1460 | 《维纳斯（金星），天球系列第43号》 | E 系列塔罗奇大师 | [来源](https://clevelandart.org/art/1924.432.43) |
+| 1467 | 《庐山高图》 | 沈周 | [来源](https://commons.wikimedia.org/wiki/File:Lofty_Mt.Lu_by_Shen_Zhou.jpg) |
+| 1470 | 《劫波经》抄本与二十四幅插图 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1932.119) |
+| 1475 | 《皇家营地外景与波斯书法（双页左幅）》 | Bihzad | [来源](https://clevelandart.org/art/1944.490) |
+| 1475 | 《布袋和尚》 | 得中 | [来源](https://clevelandart.org/art/2015.497) |
+| 1475 | 《暴雨中的河畔村庄》 | 呂文英 | [来源](https://clevelandart.org/art/1970.76) |
+| 1478 | 《潇湘景观》 | 賢江 祥啓 | [来源](https://clevelandart.org/art/1997.113) |
+| 1480 | 《春》 | 桑德罗·波提切利 | [来源](https://commons.wikimedia.org/wiki/File%3ASandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg) |
+| 1485 | 《维纳斯的诞生》 | 桑德罗·波提切利 | [来源](https://commons.wikimedia.org/wiki/File%3AThe_Birth_of_Venus_%28Botticelli%29_1.jpg) |
+| 1485 | 《妇女肖像，可能是圣塞孔多的一名见习修女》 | Jacometto Veneziano | [来源](https://clevelandart.org/art/1976.9) |
+| 1486 | 《岩间圣母》（卢浮宫本） | 列奥纳多·达·芬奇 | [来源](https://commons.wikimedia.org/wiki/File:Leonardo_Da_Vinci_-_Vergine_delle_Rocce_(Louvre).jpg) |
+| 1488 | 《圣家族与施洗约翰、圣玛格丽特》 | Filippino Lippi | [来源](https://clevelandart.org/art/1932.227) |
+| 1488 | 《墨梅》 | 彭勖 | [来源](https://clevelandart.org/art/1970.80) |
+| 1490 | 《水月观音》 | 岳翁蔵丘 | [来源](https://clevelandart.org/art/1985.110) |
+| 1491 | 《姑苏繁华图之虎丘竹亭》 | 沈周 | [来源](https://clevelandart.org/art/1964.371.11) |
+| 1491 | 《姑苏台十二景·虎丘远眺》 | 沈周 | [来源](https://clevelandart.org/art/1964.371.1) |
+| 1491 | 《姑苏台十二景·洗心亭》 | 沈周 | [来源](https://clevelandart.org/art/1964.371.4) |
+
 ## English
 
-A period is a transition zone rather than a sealed box. Earlier materials, images and institutions persist while new problems already appear. Seen over longer time, technical, patronage, visual and political changes move at different speeds; some transformations are named only much later.
+This page presents one chronological slice of the painting history timeline, with each event linked to its source record. Use it with the master timeline and related period pages to compare works, artists and places across time.
 
-Timelines are interpretations. Older art history centred on Europe and stylistic revolutions; global timelines now include trade, colonialism, missions, war and migration, acknowledge different regional rhythms and avoid a single line of progress.
+### Timeline events (30)
 
-Use a period alongside maps, works, materials and documents: define geography and material conditions, check dates and people and compare regions. This turns chronology into historical understanding and provides coordinates for chapters, movements, artists and thematic routes.
+| Year | Work | Artist | Source |
+|---:|---|---|---|
+| 1440 | Birds and Flowers | Sesshū Tōyō | [Source](https://clevelandart.org/art/1964.157.1) |
+| 1440 | Single Leaf from a Gospel Book with a  Portrait of Saint Luke | Unknown artist | [Source](https://clevelandart.org/art/1999.212) |
+| 1445 | Four seated Masters | Unknown artist | [Source](https://clevelandart.org/art/1960.209) |
+| 1445 | The Haven of the Peach-Blossom Spring | Shi Rui | [Source](https://clevelandart.org/art/1952.283) |
+| 1445 | Vajradhara, Nairatmya, and mahasiddhas Virupa and Kanha | Unknown artist | [Source](https://clevelandart.org/art/1960.206) |
+| 1450 | Landscape of the Four Seasons | Yi Sumun | [Source](https://clevelandart.org/art/1976.92) |
+| 1455 | The Funeral of Saint Stephen | Fra Filippo Lippi | [Source](https://clevelandart.org/art/1947.70) |
+| 1460 | Budai | Unknown artist | [Source](https://clevelandart.org/art/1988.17) |
+| 1460 | Emperor Minghuang Teaching Yang Gueifei to Play the Flute | Choryusai | [Source](https://clevelandart.org/art/1987.36) |
+| 1460 | Jupiter (from the Tarocchi, series A: Firmaments of the Universe, #46) | Master of the E-Series Tarocchi | [Source](https://clevelandart.org/art/1924.432.46) |
+| 1460 | Luna (from the Tarocchi, series A: Firmaments of the Universe, #41) | Master of the E-Series Tarocchi | [Source](https://clevelandart.org/art/1924.432.41) |
+| 1460 | Mars (from the Tarocchi, series A: Firmaments of the Universe, #45) | Master of the E-Series Tarocchi | [Source](https://clevelandart.org/art/1924.432.45) |
+| 1460 | Sun (from the Tarocchi, series A: Firmaments of the Universe, #44) | Master of the E-Series Tarocchi | [Source](https://clevelandart.org/art/1924.432.44) |
+| 1460 | Venus (from the Tarocchi, series A: Firmaments of the Universe, #43) | Master of the E-Series Tarocchi | [Source](https://clevelandart.org/art/1924.432.43) |
+| 1467 | Lofty Mount Lu | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Lofty_Mt.Lu_by_Shen_Zhou.jpg) |
+| 1470 | Kalpa-sutra manuscript with 24 illuminations | Unknown artist | [Source](https://clevelandart.org/art/1932.119) |
+| 1475 | Left side of a double-page album folio: Outside a Royal Encampment (recto) and Calligraphy, Persian Verses (verso) | Bihzad | [Source](https://clevelandart.org/art/1944.490) |
+| 1475 | Hotei | Tokuchū | [Source](https://clevelandart.org/art/2015.497) |
+| 1475 | River Village in a Rainstorm | Lu Wenying | [Source](https://clevelandart.org/art/1970.76) |
+| 1478 | View of Xiao Xiang | Kenkō Shōkei | [Source](https://clevelandart.org/art/1997.113) |
+| 1480 | Primavera | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3ASandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg) |
+| 1485 | The Birth of Venus | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AThe_Birth_of_Venus_%28Botticelli%29_1.jpg) |
+| 1485 | Portrait of a Woman, Possibly a Novice of San Secondo | Jacometto Veneziano | [Source](https://clevelandart.org/art/1976.9) |
+| 1486 | The Virgin of the Rocks (Louvre) | Leonardo da Vinci | [Source](https://commons.wikimedia.org/wiki/File:Leonardo_Da_Vinci_-_Vergine_delle_Rocce_(Louvre).jpg) |
+| 1488 | The Holy Family with Saint John the Baptist and Saint Margaret | Filippino Lippi | [Source](https://clevelandart.org/art/1932.227) |
+| 1488 | Ink Plum | Peng Xu | [Source](https://clevelandart.org/art/1970.80) |
+| 1490 | Water-Moon Kannon | Gakuō Zōkyū | [Source](https://clevelandart.org/art/1985.110) |
+| 1491 | Bamboo Pavilion, Tiger Hill, from Twelve Views of Tiger Hill, Suzhou | Shen Zhou | [Source](https://clevelandart.org/art/1964.371.11) |
+| 1491 | Distant View of Tiger Hill from the Canal Mooring, from Twelve Views of Tiger Hill, Suzhou | Shen Zhou | [Source](https://clevelandart.org/art/1964.371.1) |
+| 1491 | The Enlightened Stone Retreat, from Twelve Views of Tiger Hill, Suzhou | Shen Zhou | [Source](https://clevelandart.org/art/1964.371.4) |

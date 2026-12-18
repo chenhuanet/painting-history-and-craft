@@ -2,6 +2,14 @@
 id: art-events
 collection: calendar
 source_module: paint-history/calendar.py
+sources:
+- title: The Oxford Companion to Western Art, 2001
+- title: The Metropolitan Museum of Art, Heilbrunn Timeline of Art History
+title_zh: 绘画史艺术日历
+title_en: Painting History Art Calendar
+dek_zh: 按日期排列的绘画史事件：艺术家生卒、展览开幕、机构成立与作品完成。
+dek_en: 'A day-by-day calendar of art-historical events: artists'' births and deaths, exhibition openings, institutions and
+  completed works.'
 ---
 
 # 艺术日历
@@ -151,3 +159,7 @@ source_module: paint-history/calendar.py
 | 12-29 | 1825 | 雅克-路易·大卫去世 | Jacques-Louis David dies |
 | 12-31 | 1869 | 马蒂斯出生 | Matisse is born |
 | 12-31 | 1877 | 库尔贝去世 | Courbet dies |
+
+## English
+
+This art calendar lists painting-historical events by date, including artists' births and deaths, exhibition openings and institutional milestones. Each row pairs the Chinese and English event description; use it for daily reference, teaching warm-ups and cross-checking dates against museum and library records. The table is intended for daily reference, classroom warm-ups, exhibition planning and cross-checking key dates against museum, library and scholarly records before publication.

@@ -11,7 +11,12 @@ works:
 - schiele-self-portrait-1912
 title_zh: 埃贡·席勒
 title_en: Egon Schiele
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

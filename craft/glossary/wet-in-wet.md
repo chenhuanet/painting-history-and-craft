@@ -4,7 +4,14 @@ collection: glossary
 site: paint
 title_zh: 湿接湿
 title_en: Wet-in-Wet
+sources:
+- title: The Oxford Dictionary of Art and Artists, Oxford University Press
+- title: The National Gallery, London, glossary and technical guides
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 ## 中文
 
 **定义**

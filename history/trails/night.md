@@ -5,7 +5,12 @@ source_module: paint-history/trails.py
 hero: van-gogh-starry-night-1889
 title_zh: 夜
 title_en: Night
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: The National Gallery, London, subject and technique guides
 ---
+
+
 
 ## 中文
 

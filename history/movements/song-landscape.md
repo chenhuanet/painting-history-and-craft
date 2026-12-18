@@ -18,7 +18,12 @@ artists:
 chapter: 01-line-awakening
 title_zh: 北宋山水
 title_en: Northern Song landscape
+sources:
+- title: The Grove Encyclopedia of Western Art, Oxford University Press
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

@@ -38,7 +38,10 @@ sources:
   title_en: Rutherford J. Gettens and George L. Stout, Painting Materials, 1942
 - title_zh: Nicholas Eastaugh et al., The Pigment Compendium, 2004
   title_en: Nicholas Eastaugh et al., The Pigment Compendium, 2004
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

@@ -7,11 +7,17 @@ dek_zh: 绘画练习条目。
 dek_en: Painting exercise reference entry.
 date: '2026-12-16'
 license: CC BY 4.0
+sources:
+- title: The National Gallery, London, practical guides
+- title: Tate, art and making resources for learners
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 
-本页为绘画练习条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 
 ### 延伸讲解
 
@@ -44,3 +50,5 @@ license: CC BY 4.0
 A structured reference page for Painting exercise: definition, key points, related entries and sources.
 
 <!-- auto-expanded-20261217 -->
+
+The exercise Painting exercise 042 is designed to be repeated, not merely read. Before starting, gather the listed materials, protect the work surface, and make a small test so that mistakes stay cheap. Follow the steps in order once, then run a second version changing one factor such as water, pressure, drying time or support. Compare the two results under the same light and record the difference in your log. A successful exercise leaves you able to explain the cause of the effect and to repeat it deliberately, not merely to produce one attractive sample.

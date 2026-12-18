@@ -5,175 +5,200 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 裂解：现代主义，1900–1945
-title_en: "The Fracture: Modernism, 1900–1945"
-dek_zh: >-
-  1905 年，马蒂斯把颜色从描述里解放出来；1909 年，未来主义在报纸上发宣言；1919 年，一张海报用红三角击溃白军；1937 年，纳粹把现代艺术赶出美术馆。现代主义不是一种风格，而是一连串裂开。
-dek_en: >-
-  In 1905 Matisse freed colour from description; in 1909 the Futurists published a manifesto in a newspaper; in 1919 a poster drove a red wedge into the Whites; in 1937 the Nazis drove modern art out of the museum. Modernism is not a style but a series of fractures.
+title_en: 'The Fracture: Modernism, 1900–1945'
+dek_zh: 1905 年，马蒂斯把颜色从描述里解放出来；1909 年，未来主义在报纸上发宣言；1919 年，一张海报用红三角击溃白军；1937 年，纳粹把现代艺术赶出美术馆。现代主义不是一种风格，而是一连串裂开。
+dek_en: In 1905 Matisse freed colour from description; in 1909 the Futurists published a manifesto in a newspaper; in 1919
+  a poster drove a red wedge into the Whites; in 1937 the Nazis drove modern art out of the museum. Modernism is not a style
+  but a series of fractures.
 years_zh: 1900–1945
 years_en: 1900–1945
 difficulty: 入门
 hero: matisse-luxe-calme-volupte-1904
 hero_caption_zh: 亨利·马蒂斯《奢华、宁静与愉悦》，1904，布面油画，98.5 × 118.5 厘米，蓬皮杜中心。海滨、裸女、小船与松树被点彩笔触和粉紫、橙黄、蓝绿压成一块装饰性的画面；标题来自波德莱尔的诗。
-hero_caption_en: "Henri Matisse, Luxe, calme et volupté, 1904, oil on canvas, 98.5 × 118.5 cm, Centre Pompidou. Bathers, a boat and a pine on the shore are pressed by pointillist touches and pink, orange and blue-green into a decorative surface; the title comes from Baudelaire."
+hero_caption_en: Henri Matisse, Luxe, calme et volupté, 1904, oil on canvas, 98.5 × 118.5 cm, Centre Pompidou. Bathers, a
+  boat and a pine on the shore are pressed by pointillist touches and pink, orange and blue-green into a decorative surface;
+  the title comes from Baudelaire.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/17-modernism-fracture.json
 figures:
-  - id: matisse-luxe-calme-volupte-1904
-    kind: record
-    record: matisse-luxe-calme-volupte-1904
-    caption_zh: 亨利·马蒂斯《奢华、宁静与愉悦》，1904，布面油画，98.5 × 118.5 厘米，蓬皮杜中心。海滨、裸女、小船与松树被点彩笔触和粉紫、橙黄、蓝绿压成一块装饰性的画面；标题来自波德莱尔的诗。
-    caption_en: "Henri Matisse, Luxe, calme et volupté, 1904, oil on canvas, 98.5 × 118.5 cm, Centre Pompidou. Bathers, a boat and a pine on the shore are pressed by pointillist touches and pink, orange and blue-green into a decorative surface; the title comes from Baudelaire."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: manifesto-map
-    kind: diagram
-    src: /assets/diagrams/manifesto-map.svg
-    caption_zh: 示意图：1905–1940 年间现代主义运动的地图；野兽派、桥社、未来主义、俄耳甫斯主义、达达、构成主义、包豪斯、超现实主义、堕落艺术与流亡。
-    caption_en: "Diagram: a map of modernist movements, 1905–1940; Fauvism, Die Brücke, Futurism, Orphism, Dada, Constructivism, the Bauhaus, Surrealism, Degenerate Art and exile."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: boccioni-movement-1900
-    kind: record
-    record: boccioni-movement-1900
-    caption_zh: 翁贝托·波丘尼《运动》，1900 年代初，石版画，尺寸未著录，克利夫兰艺术博物馆。骑手俯身在车把上，身体与车轮被拉成速度的斜线。
-    caption_en: "Umberto Boccioni, Movement, early 1900s, lithograph, dimensions not recorded, Cleveland Museum of Art. A rider bends over the handlebars, body and wheels stretched into lines of speed."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: kirchner-street-berlin-1913
-    kind: record
-    record: kirchner-street-berlin-1913
-    caption_zh: 恩斯特·路德维希·基尔希纳《柏林街景》，1913，布面油画，121.3 × 91.1 厘米，纽约现代艺术博物馆。两个女人裹在长外套里，像两把竖起来的刀；街道倾斜，橱窗的绿色和粉色刺眼。
-    caption_en: "Ernst Ludwig Kirchner, Street, Berlin, 1913, oil on canvas, 121.3 × 91.1 cm, The Museum of Modern Art, New York. Two women in long coats stand like upright knives; the street tilts, and the shop windows flash green and pink."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: delaunay-eiffel-tower-1911
-    kind: record
-    record: delaunay-eiffel-tower-1911
-    caption_zh: 罗贝尔·德劳内《埃菲尔铁塔》，1911，布面油画，202.6 × 138.4 厘米，纽约古根海姆博物馆。铁塔被画成半透明的骨架，窗格、拱与色块在塔身周围交叠；红、蓝、绿同时发光；它不是从一处看的塔，而是从许多时刻看的塔。
-    caption_en: "Robert Delaunay, Eiffel Tower, 1911, oil on canvas, 202.6 × 138.4 cm, Solomon R. Guggenheim Museum, New York. The tower is drawn as a semi-transparent skeleton, window grids, arches and colour patches overlapping around it; red, blue and green glow at once; it is a tower seen from many moments, not one viewpoint."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: lissitzky-beat-whites-red-wedge-1919
-    kind: record
-    record: lissitzky-beat-whites-red-wedge-1919
-    caption_zh: 埃尔·利西茨基《用红色楔子击溃白军》，1919，石版画海报，尺寸未著录。红三角从右侧楔入白圆，白色区域被切开；俄文标语沿斜线排列。
-    caption_en: "El Lissitzky, Beat the Whites with the Red Wedge, 1919, lithograph poster, dimensions not recorded. A red triangle drives into a white circle from the right, splitting the white field; Russian slogans run along diagonals."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: schwitters-little-dance-1920
-    kind: record
-    record: schwitters-little-dance-1920
-    caption_zh: 库尔特·施维特斯《小舞蹈》，1920，拼贴，13.1 × 10.4 厘米（纸），23 × 17 厘米（装裱），克利夫兰艺术博物馆。车票、报纸、色纸和印刷字贴在一起，边缘参差；他把这类作品叫作“Merz”。
-    caption_en: "Kurt Schwitters, Little Dance, 1920, collage, 13.1 × 10.4 cm (sheet), 23 × 17 cm (mount), Cleveland Museum of Art. Tickets, newspaper, coloured paper and printed letters pasted together with ragged edges; he called such works 'Merz'."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: collage-layers
-    kind: diagram
-    src: /assets/diagrams/collage-layers.svg
-    caption_zh: 示意图：拼贴的五层材料——报纸与车票、照片、色纸、文字、胶；一张画由别的画组成。
-    caption_en: "Diagram: five layers of a collage — printed matter, photograph, coloured paper, letters, glue; a picture made of other pictures."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: klee-tightrope-walker-1923
-    kind: record
-    record: klee-tightrope-walker-1923
-    caption_zh: 保罗·克利《走钢丝的人》，1923，彩色石版画，尺寸未著录，克利夫兰艺术博物馆。一根细线横过画面，线上一个简笔人；箭头、靶心和色块像黑板上的图解。
-    caption_en: "Paul Klee, Tightrope Walker, 1923, colour lithograph, dimensions not recorded, Cleveland Museum of Art. A thin line crosses the sheet with a stick figure on it; arrows, a target and colour patches read like a diagram on a blackboard."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: modigliani-portrait-woman-1917
-    kind: record
-    record: modigliani-portrait-woman-1917
-    caption_zh: 阿梅代奥·莫迪利亚尼《女子肖像》，约 1917–1918，布面油画，65 × 48.3 厘米，克利夫兰艺术博物馆。长颈、杏仁眼、没有瞳孔；脸被拉成一条竖线，背景是暖褐与赭石。
-    caption_en: "Amedeo Modigliani, Portrait of a Woman, c. 1917–18, oil on canvas, 65 × 48.3 cm, Cleveland Museum of Art. Long neck, almond eyes without pupils; the face is stretched into a vertical line against warm brown and ochre."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: xu-beihong-tianheng-five-hundred-1930
-    kind: record
-    record: xu-beihong-tianheng-five-hundred-1930
-    caption_zh: 徐悲鸿《田横五百士》，1930，布面油画，尺寸未著录，原件藏地未著录（据维基共享资源）。田横与五百士在岛上告别，人物排成一条横向的队列；西式的解剖和透视，讲的是一个中国旧故事。
-    caption_en: "Xu Beihong, Tianheng and His Five Hundred Followers, 1930, oil on canvas, dimensions and current collection not recorded (per Wikimedia Commons). Tianheng and his followers take leave on an island, the figures ranged in a horizontal frieze; Western anatomy and perspective tell an old Chinese story."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: kirchner-mountain-landscape-1918
-    kind: record
-    record: kirchner-mountain-landscape-1918
-    caption_zh: 恩斯特·路德维希·基尔希纳《冷杉山景》，1918/19，石墨、毛笔与墨，34.6 × 50.7 厘米，克利夫兰艺术博物馆。山坡上的冷杉被画成密集的折线，山体几乎抽象；这是城市之外的另一种德国。
-    caption_en: "Ernst Ludwig Kirchner, Mountain Landscape with Fir Trees, 1918/19, graphite, brush and ink, 34.6 × 50.7 cm, Cleveland Museum of Art. Firs on the slope are drawn as dense zigzags, the mountain almost abstract; this is another Germany, outside the city."
-    credit: 克利夫兰艺术博物馆 · CC0
-    credit_en: Cleveland Museum of Art · CC0
-  - id: fracture-grid
-    kind: diagram
-    src: /assets/diagrams/fracture-grid.svg
-    caption_zh: 示意图：现代主义裂解画面的四种方式——色、速、字、线；没有一种“正确”的裂法。
-    caption_en: "Diagram: four ways modernism took the picture apart — colour, speed, word, line; there is no single correct fracture."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
+- id: matisse-luxe-calme-volupte-1904
+  kind: record
+  record: matisse-luxe-calme-volupte-1904
+  caption_zh: 亨利·马蒂斯《奢华、宁静与愉悦》，1904，布面油画，98.5 × 118.5 厘米，蓬皮杜中心。海滨、裸女、小船与松树被点彩笔触和粉紫、橙黄、蓝绿压成一块装饰性的画面；标题来自波德莱尔的诗。
+  caption_en: Henri Matisse, Luxe, calme et volupté, 1904, oil on canvas, 98.5 × 118.5 cm, Centre Pompidou. Bathers, a boat
+    and a pine on the shore are pressed by pointillist touches and pink, orange and blue-green into a decorative surface;
+    the title comes from Baudelaire.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: manifesto-map
+  kind: diagram
+  src: /assets/diagrams/manifesto-map.svg
+  caption_zh: 示意图：1905–1940 年间现代主义运动的地图；野兽派、桥社、未来主义、俄耳甫斯主义、达达、构成主义、包豪斯、超现实主义、堕落艺术与流亡。
+  caption_en: 'Diagram: a map of modernist movements, 1905–1940; Fauvism, Die Brücke, Futurism, Orphism, Dada, Constructivism,
+    the Bauhaus, Surrealism, Degenerate Art and exile.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: boccioni-movement-1900
+  kind: record
+  record: boccioni-movement-1900
+  caption_zh: 翁贝托·波丘尼《运动》，1900 年代初，石版画，尺寸未著录，克利夫兰艺术博物馆。骑手俯身在车把上，身体与车轮被拉成速度的斜线。
+  caption_en: Umberto Boccioni, Movement, early 1900s, lithograph, dimensions not recorded, Cleveland Museum of Art. A rider
+    bends over the handlebars, body and wheels stretched into lines of speed.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: kirchner-street-berlin-1913
+  kind: record
+  record: kirchner-street-berlin-1913
+  caption_zh: 恩斯特·路德维希·基尔希纳《柏林街景》，1913，布面油画，121.3 × 91.1 厘米，纽约现代艺术博物馆。两个女人裹在长外套里，像两把竖起来的刀；街道倾斜，橱窗的绿色和粉色刺眼。
+  caption_en: Ernst Ludwig Kirchner, Street, Berlin, 1913, oil on canvas, 121.3 × 91.1 cm, The Museum of Modern Art, New York.
+    Two women in long coats stand like upright knives; the street tilts, and the shop windows flash green and pink.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: delaunay-eiffel-tower-1911
+  kind: record
+  record: delaunay-eiffel-tower-1911
+  caption_zh: 罗贝尔·德劳内《埃菲尔铁塔》，1911，布面油画，202.6 × 138.4 厘米，纽约古根海姆博物馆。铁塔被画成半透明的骨架，窗格、拱与色块在塔身周围交叠；红、蓝、绿同时发光；它不是从一处看的塔，而是从许多时刻看的塔。
+  caption_en: Robert Delaunay, Eiffel Tower, 1911, oil on canvas, 202.6 × 138.4 cm, Solomon R. Guggenheim Museum, New York.
+    The tower is drawn as a semi-transparent skeleton, window grids, arches and colour patches overlapping around it; red,
+    blue and green glow at once; it is a tower seen from many moments, not one viewpoint.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: lissitzky-beat-whites-red-wedge-1919
+  kind: record
+  record: lissitzky-beat-whites-red-wedge-1919
+  caption_zh: 埃尔·利西茨基《用红色楔子击溃白军》，1919，石版画海报，尺寸未著录。红三角从右侧楔入白圆，白色区域被切开；俄文标语沿斜线排列。
+  caption_en: El Lissitzky, Beat the Whites with the Red Wedge, 1919, lithograph poster, dimensions not recorded. A red triangle
+    drives into a white circle from the right, splitting the white field; Russian slogans run along diagonals.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: schwitters-little-dance-1920
+  kind: record
+  record: schwitters-little-dance-1920
+  caption_zh: 库尔特·施维特斯《小舞蹈》，1920，拼贴，13.1 × 10.4 厘米（纸），23 × 17 厘米（装裱），克利夫兰艺术博物馆。车票、报纸、色纸和印刷字贴在一起，边缘参差；他把这类作品叫作“Merz”。
+  caption_en: Kurt Schwitters, Little Dance, 1920, collage, 13.1 × 10.4 cm (sheet), 23 × 17 cm (mount), Cleveland Museum of
+    Art. Tickets, newspaper, coloured paper and printed letters pasted together with ragged edges; he called such works 'Merz'.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: collage-layers
+  kind: diagram
+  src: /assets/diagrams/collage-layers.svg
+  caption_zh: 示意图：拼贴的五层材料——报纸与车票、照片、色纸、文字、胶；一张画由别的画组成。
+  caption_en: 'Diagram: five layers of a collage — printed matter, photograph, coloured paper, letters, glue; a picture made
+    of other pictures.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: klee-tightrope-walker-1923
+  kind: record
+  record: klee-tightrope-walker-1923
+  caption_zh: 保罗·克利《走钢丝的人》，1923，彩色石版画，尺寸未著录，克利夫兰艺术博物馆。一根细线横过画面，线上一个简笔人；箭头、靶心和色块像黑板上的图解。
+  caption_en: Paul Klee, Tightrope Walker, 1923, colour lithograph, dimensions not recorded, Cleveland Museum of Art. A thin
+    line crosses the sheet with a stick figure on it; arrows, a target and colour patches read like a diagram on a blackboard.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: modigliani-portrait-woman-1917
+  kind: record
+  record: modigliani-portrait-woman-1917
+  caption_zh: 阿梅代奥·莫迪利亚尼《女子肖像》，约 1917–1918，布面油画，65 × 48.3 厘米，克利夫兰艺术博物馆。长颈、杏仁眼、没有瞳孔；脸被拉成一条竖线，背景是暖褐与赭石。
+  caption_en: Amedeo Modigliani, Portrait of a Woman, c. 1917–18, oil on canvas, 65 × 48.3 cm, Cleveland Museum of Art. Long
+    neck, almond eyes without pupils; the face is stretched into a vertical line against warm brown and ochre.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: xu-beihong-tianheng-five-hundred-1930
+  kind: record
+  record: xu-beihong-tianheng-five-hundred-1930
+  caption_zh: 徐悲鸿《田横五百士》，1930，布面油画，尺寸未著录，原件藏地未著录（据维基共享资源）。田横与五百士在岛上告别，人物排成一条横向的队列；西式的解剖和透视，讲的是一个中国旧故事。
+  caption_en: Xu Beihong, Tianheng and His Five Hundred Followers, 1930, oil on canvas, dimensions and current collection
+    not recorded (per Wikimedia Commons). Tianheng and his followers take leave on an island, the figures ranged in a horizontal
+    frieze; Western anatomy and perspective tell an old Chinese story.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: kirchner-mountain-landscape-1918
+  kind: record
+  record: kirchner-mountain-landscape-1918
+  caption_zh: 恩斯特·路德维希·基尔希纳《冷杉山景》，1918/19，石墨、毛笔与墨，34.6 × 50.7 厘米，克利夫兰艺术博物馆。山坡上的冷杉被画成密集的折线，山体几乎抽象；这是城市之外的另一种德国。
+  caption_en: Ernst Ludwig Kirchner, Mountain Landscape with Fir Trees, 1918/19, graphite, brush and ink, 34.6 × 50.7 cm,
+    Cleveland Museum of Art. Firs on the slope are drawn as dense zigzags, the mountain almost abstract; this is another Germany,
+    outside the city.
+  credit: 克利夫兰艺术博物馆 · CC0
+  credit_en: Cleveland Museum of Art · CC0
+- id: fracture-grid
+  kind: diagram
+  src: /assets/diagrams/fracture-grid.svg
+  caption_zh: 示意图：现代主义裂解画面的四种方式——色、速、字、线；没有一种“正确”的裂法。
+  caption_en: 'Diagram: four ways modernism took the picture apart — colour, speed, word, line; there is no single correct
+    fracture.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
 key_facts:
-  - zh: 1905 年前后，野兽派把颜色从描述中解放；马蒂斯的《奢华、宁静与愉悦》用点彩和纯色把海滨变成装饰性的画面。
-    en: "Around 1905 Fauvism freed colour from description; Matisse's Luxe, calme et volupté turns the shore into a decorative surface of dots and pure colour."
-  - zh: 未来主义（1909）和表现主义（桥社，1905）都把城市当成速度与焦虑的现场，但一个歌颂机器与战争，一个诊断都市的孤独。
-    en: "Futurism (1909) and Expressionism (Die Brücke, 1905) both make the city a site of speed and anxiety, but one celebrates machines and war while the other diagnoses urban loneliness."
-  - zh: 1919 年，构成主义与达达用同一种材料（印刷品、拼贴、标语）做了相反的事：一个建设新秩序，一个拆掉艺术。
-    en: "In 1919 Constructivism and Dada used the same materials — print, collage, slogans — for opposite ends: one built a new order, the other dismantled art."
-  - zh: 1937 年纳粹的“堕落艺术”展把现代主义变成政治敌人；基尔希纳 1938 年自杀，现代主义的裂解以流亡和压制收场。
-    en: "The Nazis' 1937 Degenerate Art exhibition turned modernism into a political enemy; Kirchner killed himself in 1938, and the fracture ended in exile and suppression."
+- zh: 1905 年前后，野兽派把颜色从描述中解放；马蒂斯的《奢华、宁静与愉悦》用点彩和纯色把海滨变成装饰性的画面。
+  en: Around 1905 Fauvism freed colour from description; Matisse's Luxe, calme et volupté turns the shore into a decorative
+    surface of dots and pure colour.
+- zh: 未来主义（1909）和表现主义（桥社，1905）都把城市当成速度与焦虑的现场，但一个歌颂机器与战争，一个诊断都市的孤独。
+  en: Futurism (1909) and Expressionism (Die Brücke, 1905) both make the city a site of speed and anxiety, but one celebrates
+    machines and war while the other diagnoses urban loneliness.
+- zh: 1919 年，构成主义与达达用同一种材料（印刷品、拼贴、标语）做了相反的事：一个建设新秩序，一个拆掉艺术。
+  en: 'In 1919 Constructivism and Dada used the same materials — print, collage, slogans — for opposite ends: one built a
+    new order, the other dismantled art.'
+- zh: 1937 年纳粹的“堕落艺术”展把现代主义变成政治敌人；基尔希纳 1938 年自杀，现代主义的裂解以流亡和压制收场。
+  en: The Nazis' 1937 Degenerate Art exhibition turned modernism into a political enemy; Kirchner killed himself in 1938,
+    and the fracture ended in exile and suppression.
 sources:
-  - title: "Centre Pompidou · Henri Matisse, Luxe, calme et volupté"
-    url: https://www.centrepompidou.fr/fr/ressources/oeuvre/cBAL4XK
-  - title: "The Cleveland Museum of Art · Umberto Boccioni, Movement"
-    url: https://clevelandart.org/art/1971.38
-  - title: "Wikimedia Commons · El Lissitzky, Beat the Whites with the Red Wedge"
-    url: https://commons.wikimedia.org/wiki/File:Beat_the_Whites_with_the_Red_Wedge.jpg
-  - title: "The Cleveland Museum of Art · Paul Klee, Tightrope Walker"
-    url: https://clevelandart.org/art/1961.154
-  - title: "The Cleveland Museum of Art · Kurt Schwitters, Little Dance"
-    url: https://clevelandart.org/art/1963.1
-  - title: "The Cleveland Museum of Art · Amedeo Modigliani, Portrait of a Woman"
-    url: https://clevelandart.org/art/1951.358
-  - title: "Wikimedia Commons · Ernst Ludwig Kirchner, Street, Berlin"
-    url: https://commons.wikimedia.org/wiki/File:Kirchner_-_Stra%C3%9Fenszene_Berlin.jpg
-  - title: "Wikimedia Commons · Robert Delaunay, Eiffel Tower"
-    url: https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Eiffel_Tower_-_1911.jpg
+- title: Centre Pompidou · Henri Matisse, Luxe, calme et volupté
+  url: https://www.centrepompidou.fr/fr/ressources/oeuvre/cBAL4XK
+- title: The Cleveland Museum of Art · Umberto Boccioni, Movement
+  url: https://clevelandart.org/art/1971.38
+- title: Wikimedia Commons · El Lissitzky, Beat the Whites with the Red Wedge
+  url: https://commons.wikimedia.org/wiki/File:Beat_the_Whites_with_the_Red_Wedge.jpg
+- title: The Cleveland Museum of Art · Paul Klee, Tightrope Walker
+  url: https://clevelandart.org/art/1961.154
+- title: The Cleveland Museum of Art · Kurt Schwitters, Little Dance
+  url: https://clevelandart.org/art/1963.1
+- title: The Cleveland Museum of Art · Amedeo Modigliani, Portrait of a Woman
+  url: https://clevelandart.org/art/1951.358
+- title: Wikimedia Commons · Ernst Ludwig Kirchner, Street, Berlin
+  url: https://commons.wikimedia.org/wiki/File:Kirchner_-_Stra%C3%9Fenszene_Berlin.jpg
+- title: Wikimedia Commons · Robert Delaunay, Eiffel Tower
+  url: https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Eiffel_Tower_-_1911.jpg
 related:
-  - type: movements
-    id: expressionism
-    title: 表现主义
-  - type: movements
-    id: orphism
-    title: 俄耳甫斯主义
-  - type: movements
-    id: cubism
-    title: 立体主义
-  - type: movements
-    id: abstract-art
-    title: 抽象艺术
-  - type: movements
-    id: de-stijl
-    title: 风格派
-  - type: movements
-    id: suprematism
-    title: 至上主义
-  - type: artists
-    id: kirchner
-    title: 基尔希纳
-  - type: artists
-    id: xu-beihong
-    title: 徐悲鸿
-  - type: periods
-    id: 1880-1914
-    title: 1880–1914
-  - type: periods
-    id: 1914-1930
-    title: 1914–1930
-  - type: periods
-    id: 1930-1945
-    title: 1930–1945
+- type: movements
+  id: expressionism
+  title: 表现主义
+- type: movements
+  id: orphism
+  title: 俄耳甫斯主义
+- type: movements
+  id: cubism
+  title: 立体主义
+- type: movements
+  id: abstract-art
+  title: 抽象艺术
+- type: movements
+  id: de-stijl
+  title: 风格派
+- type: movements
+  id: suprematism
+  title: 至上主义
+- type: artists
+  id: kirchner
+  title: 基尔希纳
+- type: artists
+  id: xu-beihong
+  title: 徐悲鸿
+- type: periods
+  id: 1880-1914
+  title: 1880–1914
+- type: periods
+  id: 1914-1930
+  title: 1914–1930
+- type: periods
+  id: 1930-1945
+  title: 1930–1945
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

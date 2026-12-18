@@ -36,7 +36,10 @@ sources:
   title_en: 'Pan Jixing, History of Chinese Science and Technology: Textiles'
 - title_zh: 湖南省博物馆《马王堆汉墓帛画》研究资料
   title_en: Hunan Museum, Mawangdui silk banner research
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

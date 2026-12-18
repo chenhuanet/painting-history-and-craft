@@ -6,105 +6,118 @@ site: paint
 tier: B
 title_zh: 扬·凡·艾克
 title_en: Jan van Eyck
-dek_zh: >-
-  凡·艾克不是“发明油画”的人，但他把油这种材料用到了别人到不了的地方：一层一层罩染，让光从画里面透出来，让布、金属、皮肤和镜子里的反射都落在同一个空气里。
-dek_en: >-
-  Van Eyck did not invent oil painting, but he took the medium further than anyone else: layer upon layer of glaze, light coming from inside the picture, cloth, metal, skin and mirror reflections all held in the same air.
+dek_zh: 凡·艾克不是“发明油画”的人，但他把油这种材料用到了别人到不了的地方：一层一层罩染，让光从画里面透出来，让布、金属、皮肤和镜子里的反射都落在同一个空气里。
+dek_en: 'Van Eyck did not invent oil painting, but he took the medium further than anyone else: layer upon layer of glaze,
+  light coming from inside the picture, cloth, metal, skin and mirror reflections all held in the same air.'
 years_zh: 约1390–1441
 years_en: c. 1390–1441
 difficulty: 进阶
 hero: van-eyck-ghent-altarpiece-1432
 hero_caption_zh: 扬·凡·艾克（胡伯特·凡·艾克可能参与）《根特祭坛画（打开状态）》，1432，木板油画，350 × 461 厘米，根特·圣巴沃大教堂。上层是天使、亚当夏娃与圣母，下层中央是羔羊祭坛，四组人群跪在两侧。
-hero_caption_en: "Jan van Eyck (possibly with Hubert van Eyck), The Ghent Altarpiece (open), 1432, oil on panel, 350 × 461 cm, St Bavo's Cathedral, Ghent. Angels, Adam and Eve and the Virgin above; the Lamb on an altar at the centre below, four groups kneeling on either side."
+hero_caption_en: Jan van Eyck (possibly with Hubert van Eyck), The Ghent Altarpiece (open), 1432, oil on panel, 350 × 461
+  cm, St Bavo's Cathedral, Ghent. Angels, Adam and Eve and the Virgin above; the Lamb on an altar at the centre below, four
+  groups kneeling on either side.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/van-eyck.json
 figures:
-  - id: van-eyck-ghent-altarpiece-1432
-    kind: record
-    record: van-eyck-ghent-altarpiece-1432
-    caption_zh: 凡·艾克《根特祭坛画（打开状态）》，1432，木板油画，350 × 461 厘米，圣巴沃大教堂。羔羊站在祭坛上，血流入圣杯；四周的人群、草地上的花、远处的塔，都被画到可以逐一辨认。
-    caption_en: "Van Eyck, The Ghent Altarpiece (open), 1432, oil on panel, 350 × 461 cm, St Bavo's Cathedral. The Lamb stands on the altar, blood flowing into the chalice; the crowds, the flowers in the meadow and the distant towers are painted so that each can be identified."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: van-eyck-arnolfini-1434
-    kind: record
-    record: van-eyck-arnolfini-1434
-    caption_zh: 凡·艾克《阿尔诺芬尼夫妇像》，1434，木板油画，82.2 × 60 厘米，伦敦国家美术馆。夫妇站在房间里，手牵在一起；两人中间的镜子里映出两个人影，墙上写着“扬·凡·艾克曾在此”。
-    caption_en: "Van Eyck, The Arnolfini Portrait, 1434, oil on panel, 82.2 × 60 cm, The National Gallery, London. The couple stand in a room, hands joined; the mirror between them reflects two figures, and the wall reads 'Jan van Eyck was here'."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: van-eyck-rolin-madonna-1435
-    kind: record
-    record: van-eyck-rolin-madonna-1435
-    caption_zh: 凡·艾克《罗兰大臣的圣母》，约 1435，木板油画，66 × 62 厘米，卢浮宫。罗兰跪在左边，圣母抱着圣婴坐在右边；拱廊外是河流、城市和远山。
-    caption_en: "Van Eyck, The Madonna of Chancellor Rolin, c. 1435, oil on panel, 66 × 62 cm, Musée du Louvre. Rolin kneels at the left, the Virgin and Child sit at the right; beyond the arcade lie a river, a city and distant hills."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: van-eyck-portrait-man-1433
-    kind: record
-    record: van-eyck-portrait-man-1433
-    caption_zh: 凡·艾克《戴红头巾的男子（自画像？）》，1433，木板油画，26 × 19 厘米，伦敦国家美术馆。男人戴着红色头巾，脸微微转向左边；顶部有一行拉丁文，写着“如我所能够”。
-    caption_en: "Van Eyck, Portrait of a Man (Self Portrait?), 1433, oil on panel, 26 × 19 cm, The National Gallery, London. A man in a red turban turns slightly left; along the top a Latin inscription ends 'as I can'."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: van-eyck-madonna-church-1437
-    kind: record
-    record: van-eyck-madonna-church-1437
-    caption_zh: 凡·艾克《教堂中的圣母》，约 1437，木板油画，31 × 14 厘米，柏林绘画陈列馆。圣母抱着圣婴站在中殿，身体被画得比柱子还高；阳光从高窗斜射进来。
-    caption_en: "Van Eyck, The Madonna in the Church, c. 1437, oil on panel, 31 × 14 cm, Gemäldegalerie, Berlin. The Virgin holds the Child in the nave, her body taller than the columns; sunlight slants through a high window."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
+- id: van-eyck-ghent-altarpiece-1432
+  kind: record
+  record: van-eyck-ghent-altarpiece-1432
+  caption_zh: 凡·艾克《根特祭坛画（打开状态）》，1432，木板油画，350 × 461 厘米，圣巴沃大教堂。羔羊站在祭坛上，血流入圣杯；四周的人群、草地上的花、远处的塔，都被画到可以逐一辨认。
+  caption_en: Van Eyck, The Ghent Altarpiece (open), 1432, oil on panel, 350 × 461 cm, St Bavo's Cathedral. The Lamb stands
+    on the altar, blood flowing into the chalice; the crowds, the flowers in the meadow and the distant towers are painted
+    so that each can be identified.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: van-eyck-arnolfini-1434
+  kind: record
+  record: van-eyck-arnolfini-1434
+  caption_zh: 凡·艾克《阿尔诺芬尼夫妇像》，1434，木板油画，82.2 × 60 厘米，伦敦国家美术馆。夫妇站在房间里，手牵在一起；两人中间的镜子里映出两个人影，墙上写着“扬·凡·艾克曾在此”。
+  caption_en: Van Eyck, The Arnolfini Portrait, 1434, oil on panel, 82.2 × 60 cm, The National Gallery, London. The couple
+    stand in a room, hands joined; the mirror between them reflects two figures, and the wall reads 'Jan van Eyck was here'.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: van-eyck-rolin-madonna-1435
+  kind: record
+  record: van-eyck-rolin-madonna-1435
+  caption_zh: 凡·艾克《罗兰大臣的圣母》，约 1435，木板油画，66 × 62 厘米，卢浮宫。罗兰跪在左边，圣母抱着圣婴坐在右边；拱廊外是河流、城市和远山。
+  caption_en: Van Eyck, The Madonna of Chancellor Rolin, c. 1435, oil on panel, 66 × 62 cm, Musée du Louvre. Rolin kneels
+    at the left, the Virgin and Child sit at the right; beyond the arcade lie a river, a city and distant hills.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: van-eyck-portrait-man-1433
+  kind: record
+  record: van-eyck-portrait-man-1433
+  caption_zh: 凡·艾克《戴红头巾的男子（自画像？）》，1433，木板油画，26 × 19 厘米，伦敦国家美术馆。男人戴着红色头巾，脸微微转向左边；顶部有一行拉丁文，写着“如我所能够”。
+  caption_en: Van Eyck, Portrait of a Man (Self Portrait?), 1433, oil on panel, 26 × 19 cm, The National Gallery, London.
+    A man in a red turban turns slightly left; along the top a Latin inscription ends 'as I can'.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: van-eyck-madonna-church-1437
+  kind: record
+  record: van-eyck-madonna-church-1437
+  caption_zh: 凡·艾克《教堂中的圣母》，约 1437，木板油画，31 × 14 厘米，柏林绘画陈列馆。圣母抱着圣婴站在中殿，身体被画得比柱子还高；阳光从高窗斜射进来。
+  caption_en: Van Eyck, The Madonna in the Church, c. 1437, oil on panel, 31 × 14 cm, Gemäldegalerie, Berlin. The Virgin holds
+    the Child in the nave, her body taller than the columns; sunlight slants through a high window.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
 key_facts:
-  - zh: 凡·艾克约 1390 年生于马斯河畔的马塞克，1425 年起任勃艮第公爵菲利普三世宫廷画家，同时承担外交任务。
-    en: "Born around 1390 at Maaseik on the Meuse, Van Eyck became court painter to Philip the Good, Duke of Burgundy, in 1425 and also served on diplomatic missions."
-  - zh: 他 1430 年前后定居布鲁日，1441 年去世；《根特祭坛画》1432 年完成，铭文说胡伯特开始、扬完成。
-    en: "He settled in Bruges around 1430 and died in 1441; the Ghent Altarpiece was completed in 1432, its inscription saying Hubert began and Jan finished it."
-  - zh: 油画并非他发明，但他用油性罩染和极细笔触把细节、光泽和空气推到前所未有的程度。
-    en: "Oil painting was not his invention, but his oil glazes and minute brushwork pushed detail, lustre and atmosphere further than before."
-  - zh: 他在画上签名，有时还写日期和铭文；这在十五世纪是罕见的自我意识。
-    en: "He signed his pictures, sometimes with dates and inscriptions, an unusual self-awareness for the fifteenth century."
-  - zh: 他的画被反复修复和研究；《根特祭坛画》的修复与数字化让肉眼看不见的细节重新可见。
-    en: "His paintings have been repeatedly restored and studied; conservation and digitisation of the Ghent Altarpiece have made details visible again."
+- zh: 凡·艾克约 1390 年生于马斯河畔的马塞克，1425 年起任勃艮第公爵菲利普三世宫廷画家，同时承担外交任务。
+  en: Born around 1390 at Maaseik on the Meuse, Van Eyck became court painter to Philip the Good, Duke of Burgundy, in 1425
+    and also served on diplomatic missions.
+- zh: 他 1430 年前后定居布鲁日，1441 年去世；《根特祭坛画》1432 年完成，铭文说胡伯特开始、扬完成。
+  en: He settled in Bruges around 1430 and died in 1441; the Ghent Altarpiece was completed in 1432, its inscription saying
+    Hubert began and Jan finished it.
+- zh: 油画并非他发明，但他用油性罩染和极细笔触把细节、光泽和空气推到前所未有的程度。
+  en: Oil painting was not his invention, but his oil glazes and minute brushwork pushed detail, lustre and atmosphere further
+    than before.
+- zh: 他在画上签名，有时还写日期和铭文；这在十五世纪是罕见的自我意识。
+  en: He signed his pictures, sometimes with dates and inscriptions, an unusual self-awareness for the fifteenth century.
+- zh: 他的画被反复修复和研究；《根特祭坛画》的修复与数字化让肉眼看不见的细节重新可见。
+  en: His paintings have been repeatedly restored and studied; conservation and digitisation of the Ghent Altarpiece have
+    made details visible again.
 sources:
-  - title: "The National Gallery · Jan van Eyck, The Arnolfini Portrait"
-    url: https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait
-  - title: "Closer to Van Eyck · The Ghent Altarpiece"
-    url: https://closertovaneyck.kikirpa.be/ghentaltarpiece/
-  - title: "Musée du Louvre · Jan van Eyck, The Madonna of Chancellor Rolin"
-    url: https://collections.louvre.fr/en/ark:/53355/cl010062370
-  - title: "The National Gallery · Jan van Eyck, Portrait of a Man (Self Portrait?)"
-    url: https://www.nationalgallery.org.uk/paintings/jan-van-eyck-portrait-of-a-man-self-portrait
-  - title: "Wikimedia Commons · Jan van Eyck, The Madonna in the Church"
-    url: https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_The_Madonna_in_the_Church_-_Google_Art_Project.jpg
+- title: The National Gallery · Jan van Eyck, The Arnolfini Portrait
+  url: https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait
+- title: Closer to Van Eyck · The Ghent Altarpiece
+  url: https://closertovaneyck.kikirpa.be/ghentaltarpiece/
+- title: Musée du Louvre · Jan van Eyck, The Madonna of Chancellor Rolin
+  url: https://collections.louvre.fr/en/ark:/53355/cl010062370
+- title: The National Gallery · Jan van Eyck, Portrait of a Man (Self Portrait?)
+  url: https://www.nationalgallery.org.uk/paintings/jan-van-eyck-portrait-of-a-man-self-portrait
+- title: Wikimedia Commons · Jan van Eyck, The Madonna in the Church
+  url: https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_The_Madonna_in_the_Church_-_Google_Art_Project.jpg
 related:
-  - type: movements
-    id: northern-renaissance
-    title: 北方文艺复兴
-  - type: movements
-    id: early-renaissance
-    title: 早期文艺复兴
-  - type: artists
-    id: van-der-weyden
-    title: 罗希尔·范德魏登
-  - type: artists
-    id: bruegel
-    title: 老彼得·勃鲁盖尔
-  - type: artists
-    id: durer
-    title: 丢勒
-  - type: periods
-    id: 1300-1500
-    title: 1300–1500
-  - type: chapters
-    id: 03-northern-mirror
-    title: 北方的镜子：细节、愚昧与日常
-  - type: chapters
-    id: 02-from-divine-to-human
-    title: 从神性到人性：意大利文艺复兴
+- type: movements
+  id: northern-renaissance
+  title: 北方文艺复兴
+- type: movements
+  id: early-renaissance
+  title: 早期文艺复兴
+- type: artists
+  id: van-der-weyden
+  title: 罗希尔·范德魏登
+- type: artists
+  id: bruegel
+  title: 老彼得·勃鲁盖尔
+- type: artists
+  id: durer
+  title: 丢勒
+- type: periods
+  id: 1300-1500
+  title: 1300–1500
+- type: chapters
+  id: 03-northern-mirror
+  title: 北方的镜子：细节、愚昧与日常
+- type: chapters
+  id: 02-from-divine-to-human
+  title: 从神性到人性：意大利文艺复兴
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

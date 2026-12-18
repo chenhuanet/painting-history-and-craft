@@ -5,197 +5,219 @@ source_module: paint-history/chapters.py
 site: paint
 tier: S
 title_zh: 从神性到人性：意大利文艺复兴
-title_en: "From Divine to Human: The Italian Renaissance"
-dek_zh: >-
-  文艺复兴并不是把神赶下画布，而是让神、圣人和赞助人站在同一块地面上：有影子，有体重，也有一个固定的观看位置。
-dek_en: >-
-  The Renaissance did not push God out of the picture. It put God, saints and patrons on the same ground, with shadows, weight and a fixed place for the viewer.
+title_en: 'From Divine to Human: The Italian Renaissance'
+dek_zh: 文艺复兴并不是把神赶下画布，而是让神、圣人和赞助人站在同一块地面上：有影子，有体重，也有一个固定的观看位置。
+dek_en: The Renaissance did not push God out of the picture. It put God, saints and patrons on the same ground, with shadows,
+  weight and a fixed place for the viewer.
 years_zh: 1305–1511
 years_en: 1305–1511
 difficulty: 入门
 hero: duccio-maesta-1308
 hero_caption_zh: 杜乔《圣母登宝座》（《马埃斯塔》）正面板，1308–1311，蛋彩与金箔，214 × 412 厘米，锡耶纳大教堂歌剧博物馆。
-hero_caption_en: "Duccio, Maestà (Madonna Enthroned with Saints and Angels), 1308–1311, tempera and gold on panel, 214 × 412 cm, Museo dell'Opera Metropolitana del Duomo, Siena."
+hero_caption_en: Duccio, Maestà (Madonna Enthroned with Saints and Angels), 1308–1311, tempera and gold on panel, 214 × 412
+  cm, Museo dell'Opera Metropolitana del Duomo, Siena.
 hero_credit: 维基共享资源 · Public domain
 hero_credit_en: Wikimedia Commons · Public domain
 image_pack: curation/image-packs/paint/02-from-divine-to-human.json
 figures:
-  - id: duccio-maesta-1308
-    kind: record
-    record: duccio-maesta-1308
-    caption_zh: 杜乔《圣母登宝座》正面板，1308–1311。圣徒排成两堵人墙，只有宝座和衣褶悄悄给出一点深度。
-    caption_en: "Duccio, Maestà, 1308–1311. The saints form two walls of bodies; only the throne and the folds quietly admit a little depth."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: giotto-lamentation-1305
-    kind: record
-    record: giotto-lamentation-1305
-    caption_zh: 乔托《哀悼基督》，约 1305，帕多瓦·斯克罗维尼礼拜堂。斜岩把视线推到基督的头，两个背对观众的人压住前景。
-    caption_en: "Giotto, Lamentation, c. 1305, Scrovegni Chapel, Padua. A diagonal rock pushes the eye to Christ's head; two figures with their backs to us anchor the foreground."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: masaccio-expulsion-1427
-    kind: record
-    record: masaccio-expulsion-1427
-    caption_zh: 马萨乔《逐出伊甸园》，1425–1427，佛罗伦萨·布兰卡奇礼拜堂。没有风景，只有地面、影子和两张找不到地方放的脸。
-    caption_en: "Masaccio, The Expulsion from Eden, 1425–1427, Brancacci Chapel, Florence. No landscape: only ground, shadow and two faces with nowhere to hide."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: one-point-perspective
-    kind: diagram
-    src: /assets/diagrams/one-point-perspective.svg
-    caption_zh: 示意图：一点透视把视平线、灭点和退线绑在一起；房间的深度由线的间距决定，而不是由细节多少决定。
-    caption_en: "Diagram: one-point perspective ties horizon, vanishing point and orthogonals together; depth comes from the spacing of lines, not the amount of detail."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: botticelli-primavera-1480
-    kind: record
-    record: botticelli-primavera-1480
-    caption_zh: 波提切利《春》，约 1480，佛罗伦萨·乌菲齐美术馆。九个人物站在同一片橘园里，脚几乎不落地，动作像一段没有台词的舞。
-    caption_en: "Botticelli, Primavera, c. 1480, Uffizi, Florence. Nine figures share one orange grove; their feet barely touch the ground, and the action is like a dance without words."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: botticelli-birth-of-venus-1485
-    kind: record
-    record: botticelli-birth-of-venus-1485
-    caption_zh: 波提切利《维纳斯的诞生》，约 1485，乌菲齐。维纳斯站在贝壳上，风神把她吹向岸边；画面没有投影，只有金发上的光。
-    caption_en: "Botticelli, The Birth of Venus, c. 1485, Uffizi. Venus stands on a shell as the winds blow her ashore; there is no cast shadow, only light in her hair."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: portrait-of-a-woman-possibly-a-novice-of-san-secondo-1485
-    kind: record
-    record: portrait-of-a-woman-possibly-a-novice-of-san-secondo-1485
-    caption_zh: 雅科梅托·韦内齐亚诺《妇女肖像》，约 1490，克利夫兰艺术博物馆。黑底、白头巾、白褶衣；一道纵向裂纹从额头穿过鼻梁。
-    caption_en: "Jacometto Veneziano, Portrait of a Woman, c. 1490, Cleveland Museum of Art. Black ground, white veil, pleated white dress; a vertical crack runs through forehead and nose."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: portrait-of-a-man-1510
-    kind: record
-    record: portrait-of-a-man-1510
-    caption_zh: 巴托洛梅奥·韦内托《男子肖像》，约 1510 年代，克利夫兰。饱和的蓝底把黑帽、粉红上衣和白领口分得干干净净。
-    caption_en: "Bartolomeo Veneto, Portrait of a Man, c. 1510s, Cleveland. A saturated blue ground separates black hat, pink doublet and white collar."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: portrait-of-a-woman-1513
-    kind: record
-    record: portrait-of-a-woman-1513
-    caption_zh: 安德烈亚·德尔·萨托《妇女肖像》，约 1518，克利夫兰。黑衣、白袖、红内袖；两只手在右下角交叠，戒指很小。
-    caption_en: "Andrea del Sarto, Portrait of a Woman, c. 1518, Cleveland. Black gown, white sleeves, red under-sleeves; two hands overlap at the lower right, and the ring is small."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: leonardo-last-supper-1495
-    kind: record
-    record: leonardo-last-supper-1495
-    caption_zh: 达·芬奇《最后的晚餐》，约 1495–1498，米兰·恩宠圣母教堂。桌子是一道长白线，十二个人分成四组，基督的头落在中间窗框里。
-    caption_en: "Leonardo, The Last Supper, c. 1495–1498, Santa Maria delle Grazie, Milan. The table is one long white line; twelve men divide into four groups, and Christ's head sits inside the central window."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: fresco-vs-oil
-    kind: diagram
-    src: /assets/diagrams/fresco-vs-oil.svg
-    caption_zh: 示意图：湿壁画的颜料与石灰一起固化，油画则靠透明油层一层层叠出深度；两种材料对应两种工作节奏。
-    caption_en: "Diagram: fresco pigment sets with the lime plaster, while oil paint builds depth through transparent layers; two materials, two working rhythms."
-    credit: 本站绘制 · 示意图
-    credit_en: Drawn for this site · Diagram
-  - id: leonardo-mona-lisa-1503
-    kind: record
-    record: leonardo-mona-lisa-1503
-    caption_zh: 达·芬奇《蒙娜丽莎》，约 1503–1519，巴黎·卢浮宫。两侧地平线不在同一高度，嘴角没有硬边，微笑因此一直在移动。
-    caption_en: "Leonardo, Mona Lisa, c. 1503–1519, Louvre, Paris. The two horizons do not align and the mouth has no hard edge, so the smile keeps moving."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: michelangelo-creation-of-adam-1511
-    kind: record
-    record: michelangelo-creation-of-adam-1511
-    caption_zh: 米开朗基罗《创造亚当》，1511–1512，梵蒂冈·西斯廷礼拜堂。两根手指之间留着一道缝，整幅画的张力都停在那里。
-    caption_en: "Michelangelo, The Creation of Adam, 1511–1512, Sistine Chapel, Vatican. A gap remains between two fingers, and the whole picture holds its breath there."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: raphael-school-of-athens-1511
-    kind: record
-    record: raphael-school-of-athens-1511
-    caption_zh: 拉斐尔《雅典学院》，1509–1511，梵蒂冈·签字厅。柏拉图指天，亚里士多德指地，第欧根尼躺在台阶上，欧几里得俯身画圆。
-    caption_en: "Raphael, The School of Athens, 1509–1511, Stanza della Segnatura, Vatican. Plato points up, Aristotle down, Diogenes sprawls on the steps, Euclid bends to draw a circle."
-    credit: 维基共享资源 · Public domain
-    credit_en: Wikimedia Commons · Public domain
-  - id: titian-adoration-magi-1520
-    kind: record
-    record: titian-adoration-magi-1520
-    caption_zh: 提香（及工作室）《三王来朝》，1500 年代，克利夫兰。深色马厩里挤满马匹和人，前景一匹白马低下头；馆方著录还特意提到梁上撒尿的小狗。
-    caption_en: "Titian and workshop, Adoration of the Magi, 1500s, Cleveland. Horses and people crowd the dark stable; a white horse lowers its head, and the museum note mentions the small dog urinating on a beam."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: virgin-and-child-with-saints-and-donors-1510
-    kind: record
-    record: virgin-and-child-with-saints-and-donors-1510
-    caption_zh: 奇马·达·科内利亚诺（及工作室）《圣母子与圣人和捐赠者》，约 1515，克利夫兰。圣母的红衣、绿披和绿帷幕贴在一起，两位捐赠者跪在左右下角，背景是一座塔和蓝色的山。
-    caption_en: "Cima da Conegliano and workshop, Virgin and Child with Saints and Donors, c. 1515, Cleveland. The Virgin's red dress, green mantle and green cloth of honour press together; two donors kneel at the lower corners, with a tower and blue hills behind."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
-  - id: parmigianino-entombment-1529
-    kind: record
-    record: parmigianino-entombment-1529
-    caption_zh: 帕米贾尼诺《下葬》，1529–1530，蚀刻版画，克利夫兰。身体被拉长，空间被压扁，线条像一张收得太紧的网。
-    caption_en: "Parmigianino, The Entombment, 1529–1530, etching, Cleveland. Bodies stretch, space flattens, and the lines pull like a net drawn too tight."
-    credit: 克利夫兰艺术博物馆 · CC0 1.0
-    credit_en: Cleveland Museum of Art · CC0 1.0
+- id: duccio-maesta-1308
+  kind: record
+  record: duccio-maesta-1308
+  caption_zh: 杜乔《圣母登宝座》正面板，1308–1311。圣徒排成两堵人墙，只有宝座和衣褶悄悄给出一点深度。
+  caption_en: Duccio, Maestà, 1308–1311. The saints form two walls of bodies; only the throne and the folds quietly admit
+    a little depth.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: giotto-lamentation-1305
+  kind: record
+  record: giotto-lamentation-1305
+  caption_zh: 乔托《哀悼基督》，约 1305，帕多瓦·斯克罗维尼礼拜堂。斜岩把视线推到基督的头，两个背对观众的人压住前景。
+  caption_en: Giotto, Lamentation, c. 1305, Scrovegni Chapel, Padua. A diagonal rock pushes the eye to Christ's head; two
+    figures with their backs to us anchor the foreground.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: masaccio-expulsion-1427
+  kind: record
+  record: masaccio-expulsion-1427
+  caption_zh: 马萨乔《逐出伊甸园》，1425–1427，佛罗伦萨·布兰卡奇礼拜堂。没有风景，只有地面、影子和两张找不到地方放的脸。
+  caption_en: 'Masaccio, The Expulsion from Eden, 1425–1427, Brancacci Chapel, Florence. No landscape: only ground, shadow
+    and two faces with nowhere to hide.'
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: one-point-perspective
+  kind: diagram
+  src: /assets/diagrams/one-point-perspective.svg
+  caption_zh: 示意图：一点透视把视平线、灭点和退线绑在一起；房间的深度由线的间距决定，而不是由细节多少决定。
+  caption_en: 'Diagram: one-point perspective ties horizon, vanishing point and orthogonals together; depth comes from the
+    spacing of lines, not the amount of detail.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: botticelli-primavera-1480
+  kind: record
+  record: botticelli-primavera-1480
+  caption_zh: 波提切利《春》，约 1480，佛罗伦萨·乌菲齐美术馆。九个人物站在同一片橘园里，脚几乎不落地，动作像一段没有台词的舞。
+  caption_en: Botticelli, Primavera, c. 1480, Uffizi, Florence. Nine figures share one orange grove; their feet barely touch
+    the ground, and the action is like a dance without words.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: botticelli-birth-of-venus-1485
+  kind: record
+  record: botticelli-birth-of-venus-1485
+  caption_zh: 波提切利《维纳斯的诞生》，约 1485，乌菲齐。维纳斯站在贝壳上，风神把她吹向岸边；画面没有投影，只有金发上的光。
+  caption_en: Botticelli, The Birth of Venus, c. 1485, Uffizi. Venus stands on a shell as the winds blow her ashore; there
+    is no cast shadow, only light in her hair.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: portrait-of-a-woman-possibly-a-novice-of-san-secondo-1485
+  kind: record
+  record: portrait-of-a-woman-possibly-a-novice-of-san-secondo-1485
+  caption_zh: 雅科梅托·韦内齐亚诺《妇女肖像》，约 1490，克利夫兰艺术博物馆。黑底、白头巾、白褶衣；一道纵向裂纹从额头穿过鼻梁。
+  caption_en: Jacometto Veneziano, Portrait of a Woman, c. 1490, Cleveland Museum of Art. Black ground, white veil, pleated
+    white dress; a vertical crack runs through forehead and nose.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: portrait-of-a-man-1510
+  kind: record
+  record: portrait-of-a-man-1510
+  caption_zh: 巴托洛梅奥·韦内托《男子肖像》，约 1510 年代，克利夫兰。饱和的蓝底把黑帽、粉红上衣和白领口分得干干净净。
+  caption_en: Bartolomeo Veneto, Portrait of a Man, c. 1510s, Cleveland. A saturated blue ground separates black hat, pink
+    doublet and white collar.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: portrait-of-a-woman-1513
+  kind: record
+  record: portrait-of-a-woman-1513
+  caption_zh: 安德烈亚·德尔·萨托《妇女肖像》，约 1518，克利夫兰。黑衣、白袖、红内袖；两只手在右下角交叠，戒指很小。
+  caption_en: Andrea del Sarto, Portrait of a Woman, c. 1518, Cleveland. Black gown, white sleeves, red under-sleeves; two
+    hands overlap at the lower right, and the ring is small.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: leonardo-last-supper-1495
+  kind: record
+  record: leonardo-last-supper-1495
+  caption_zh: 达·芬奇《最后的晚餐》，约 1495–1498，米兰·恩宠圣母教堂。桌子是一道长白线，十二个人分成四组，基督的头落在中间窗框里。
+  caption_en: Leonardo, The Last Supper, c. 1495–1498, Santa Maria delle Grazie, Milan. The table is one long white line;
+    twelve men divide into four groups, and Christ's head sits inside the central window.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: fresco-vs-oil
+  kind: diagram
+  src: /assets/diagrams/fresco-vs-oil.svg
+  caption_zh: 示意图：湿壁画的颜料与石灰一起固化，油画则靠透明油层一层层叠出深度；两种材料对应两种工作节奏。
+  caption_en: 'Diagram: fresco pigment sets with the lime plaster, while oil paint builds depth through transparent layers;
+    two materials, two working rhythms.'
+  credit: 本站绘制 · 示意图
+  credit_en: Drawn for this site · Diagram
+- id: leonardo-mona-lisa-1503
+  kind: record
+  record: leonardo-mona-lisa-1503
+  caption_zh: 达·芬奇《蒙娜丽莎》，约 1503–1519，巴黎·卢浮宫。两侧地平线不在同一高度，嘴角没有硬边，微笑因此一直在移动。
+  caption_en: Leonardo, Mona Lisa, c. 1503–1519, Louvre, Paris. The two horizons do not align and the mouth has no hard edge,
+    so the smile keeps moving.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: michelangelo-creation-of-adam-1511
+  kind: record
+  record: michelangelo-creation-of-adam-1511
+  caption_zh: 米开朗基罗《创造亚当》，1511–1512，梵蒂冈·西斯廷礼拜堂。两根手指之间留着一道缝，整幅画的张力都停在那里。
+  caption_en: Michelangelo, The Creation of Adam, 1511–1512, Sistine Chapel, Vatican. A gap remains between two fingers, and
+    the whole picture holds its breath there.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: raphael-school-of-athens-1511
+  kind: record
+  record: raphael-school-of-athens-1511
+  caption_zh: 拉斐尔《雅典学院》，1509–1511，梵蒂冈·签字厅。柏拉图指天，亚里士多德指地，第欧根尼躺在台阶上，欧几里得俯身画圆。
+  caption_en: Raphael, The School of Athens, 1509–1511, Stanza della Segnatura, Vatican. Plato points up, Aristotle down,
+    Diogenes sprawls on the steps, Euclid bends to draw a circle.
+  credit: 维基共享资源 · Public domain
+  credit_en: Wikimedia Commons · Public domain
+- id: titian-adoration-magi-1520
+  kind: record
+  record: titian-adoration-magi-1520
+  caption_zh: 提香（及工作室）《三王来朝》，1500 年代，克利夫兰。深色马厩里挤满马匹和人，前景一匹白马低下头；馆方著录还特意提到梁上撒尿的小狗。
+  caption_en: Titian and workshop, Adoration of the Magi, 1500s, Cleveland. Horses and people crowd the dark stable; a white
+    horse lowers its head, and the museum note mentions the small dog urinating on a beam.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: virgin-and-child-with-saints-and-donors-1510
+  kind: record
+  record: virgin-and-child-with-saints-and-donors-1510
+  caption_zh: 奇马·达·科内利亚诺（及工作室）《圣母子与圣人和捐赠者》，约 1515，克利夫兰。圣母的红衣、绿披和绿帷幕贴在一起，两位捐赠者跪在左右下角，背景是一座塔和蓝色的山。
+  caption_en: Cima da Conegliano and workshop, Virgin and Child with Saints and Donors, c. 1515, Cleveland. The Virgin's red
+    dress, green mantle and green cloth of honour press together; two donors kneel at the lower corners, with a tower and
+    blue hills behind.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
+- id: parmigianino-entombment-1529
+  kind: record
+  record: parmigianino-entombment-1529
+  caption_zh: 帕米贾尼诺《下葬》，1529–1530，蚀刻版画，克利夫兰。身体被拉长，空间被压扁，线条像一张收得太紧的网。
+  caption_en: Parmigianino, The Entombment, 1529–1530, etching, Cleveland. Bodies stretch, space flattens, and the lines pull
+    like a net drawn too tight.
+  credit: 克利夫兰艺术博物馆 · CC0 1.0
+  credit_en: Cleveland Museum of Art · CC0 1.0
 key_facts:
-  - zh: 文艺复兴的“人性”不是把神赶走，而是让神圣人物拥有体重、影子，以及一个可以站立的地面。
-    en: "The Renaissance did not expel God from the picture. It gave sacred figures weight, shadow and a ground to stand on."
-  - zh: 一点透视不是“真实”，它把观看者固定在一个位置上，并让画面服从这个位置。
-    en: "One-point perspective is not truth; it fixes the viewer in one place and makes the picture obey that place."
-  - zh: 湿壁画必须趁湿一次画完，油画可以慢慢罩染；材料决定了画面的时间、边缘和保存方式。
-    en: "Fresco must be finished while the plaster is wet; oil can be glazed slowly. Material decides a picture's time, edges and survival."
-  - zh: 盛期文艺复兴的稳定空间在 1520 年代开始弯曲：身体变长，构图失去中心，线条变得不安。
-    en: "In the 1520s the stable space of the High Renaissance begins to bend: bodies stretch, compositions lose their centre, lines grow restless."
+- zh: 文艺复兴的“人性”不是把神赶走，而是让神圣人物拥有体重、影子，以及一个可以站立的地面。
+  en: The Renaissance did not expel God from the picture. It gave sacred figures weight, shadow and a ground to stand on.
+- zh: 一点透视不是“真实”，它把观看者固定在一个位置上，并让画面服从这个位置。
+  en: One-point perspective is not truth; it fixes the viewer in one place and makes the picture obey that place.
+- zh: 湿壁画必须趁湿一次画完，油画可以慢慢罩染；材料决定了画面的时间、边缘和保存方式。
+  en: Fresco must be finished while the plaster is wet; oil can be glazed slowly. Material decides a picture's time, edges
+    and survival.
+- zh: 盛期文艺复兴的稳定空间在 1520 年代开始弯曲：身体变长，构图失去中心，线条变得不安。
+  en: 'In the 1520s the stable space of the High Renaissance begins to bend: bodies stretch, compositions lose their centre,
+    lines grow restless.'
 sources:
-  - title: "The Metropolitan Museum of Art · Heilbrunn Timeline: Renaissance Painting"
-    url: https://www.metmuseum.org/toah/hd/renp/hd_renp.htm
-  - title: "Uffizi Galleries · The Birth of Venus"
-    url: https://www.uffizi.it/en/artworks/birth-of-venus
-  - title: "Uffizi Galleries · Spring"
-    url: https://www.uffizi.it/en/artworks/botticelli-spring
-  - title: "Louvre Collections · Portrait of Lisa Gherardini (Mona Lisa)"
-    url: https://collections.louvre.fr/en/ark:/53355/cl010062370
-  - title: "Musei Vaticani · Sistine Chapel"
-    url: https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina.html
-  - title: "Musei Vaticani · Stanza della Segnatura"
-    url: https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura.html
-  - title: "Cleveland Museum of Art · Adoration of the Magi"
-    url: https://www.clevelandart.org/art/1957.150
-  - title: "Cleveland Museum of Art · The Entombment"
-    url: https://www.clevelandart.org/art/1985.10
+- title: 'The Metropolitan Museum of Art · Heilbrunn Timeline: Renaissance Painting'
+  url: https://www.metmuseum.org/toah/hd/renp/hd_renp.htm
+- title: Uffizi Galleries · The Birth of Venus
+  url: https://www.uffizi.it/en/artworks/birth-of-venus
+- title: Uffizi Galleries · Spring
+  url: https://www.uffizi.it/en/artworks/botticelli-spring
+- title: Louvre Collections · Portrait of Lisa Gherardini (Mona Lisa)
+  url: https://collections.louvre.fr/en/ark:/53355/cl010062370
+- title: Musei Vaticani · Sistine Chapel
+  url: https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina.html
+- title: Musei Vaticani · Stanza della Segnatura
+  url: https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura.html
+- title: Cleveland Museum of Art · Adoration of the Magi
+  url: https://www.clevelandart.org/art/1957.150
+- title: Cleveland Museum of Art · The Entombment
+  url: https://www.clevelandart.org/art/1985.10
 related:
-  - type: movements
-    id: early-renaissance
-    title: 早期文艺复兴
-  - type: movements
-    id: high-renaissance
-    title: 盛期文艺复兴
-  - type: movements
-    id: mannerism
-    title: 矫饰主义
-  - type: artists
-    id: giotto
-    title: 乔托
-  - type: artists
-    id: botticelli
-    title: 波提切利
-  - type: artists
-    id: leonardo
-    title: 达·芬奇
-  - type: artists
-    id: michelangelo
-    title: 米开朗基罗
-  - type: artists
-    id: raphael
-    title: 拉斐尔
-  - type: periods
-    id: 1300-1500
-    title: 1300–1500
+- type: movements
+  id: early-renaissance
+  title: 早期文艺复兴
+- type: movements
+  id: high-renaissance
+  title: 盛期文艺复兴
+- type: movements
+  id: mannerism
+  title: 矫饰主义
+- type: artists
+  id: giotto
+  title: 乔托
+- type: artists
+  id: botticelli
+  title: 波提切利
+- type: artists
+  id: leonardo
+  title: 达·芬奇
+- type: artists
+  id: michelangelo
+  title: 米开朗基罗
+- type: artists
+  id: raphael
+  title: 拉斐尔
+- type: periods
+  id: 1300-1500
+  title: 1300–1500
 review_status: ai_pre_review
 updated: 2026-11-28
 ---
+
+
 
 ## 中文
 

@@ -13,7 +13,12 @@ works:
 - posada-frivolous-frog-1910
 title_zh: 何塞·瓜达卢佩·波萨达
 title_en: José Guadalupe Posada
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

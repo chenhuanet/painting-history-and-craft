@@ -47,7 +47,10 @@ sources:
   title_en: 'Ernst van de Wetering, Rembrandt: The Painter at Work, 1997'
 - title_zh: Jonathan Israel, The Dutch Republic, 1995
   title_en: Jonathan Israel, The Dutch Republic, 1995
+today_ref: pigment
 ---
+
+
 
 ## 中文
 

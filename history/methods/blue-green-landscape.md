@@ -47,7 +47,10 @@ sources:
   title_en: Michael Sullivan, The Arts of China, 5th ed. 2008
 - title_zh: 'Maxwell K. Hearn, Along the Riverbank: Chinese Painting, 1999'
   title_en: 'Maxwell K. Hearn, Along the Riverbank: Chinese Painting, 1999'
+today_ref: material-001
 ---
+
+
 
 ## 中文
 

@@ -15,7 +15,11 @@ artists:
 hero: van-gogh-sunflowers-1888
 title_zh: 厚涂
 title_en: Impasto
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 **摘要**

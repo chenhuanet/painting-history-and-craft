@@ -7,11 +7,17 @@ dek_zh: 学习路径条目。
 dek_en: Painting curriculum reference entry.
 date: '2026-12-16'
 license: CC BY 4.0
+sources:
+- title: The National Gallery, London, teaching resources
+- title: Tate, art and making resources for learners
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 
-本页为学习路径条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 
 ### 延伸讲解
 
@@ -44,3 +50,5 @@ license: CC BY 4.0
 A structured reference page for Painting curriculum: definition, key points, related entries and sources.
 
 <!-- auto-expanded-20261217 -->
+
+This curriculum page, Painting curriculum 037, lays out a sequence of study rather than a single fact to memorise. Work through the stated goals, key terms and exercises in order, keeping a sketchbook or process log so that progress can be reviewed. Each stage should connect a material property, a handling skill and a visual problem: try the exercise, compare two attempts, and write a short note on what changed. Teachers can use the unit as a short module or combine it with close-looking and material pages; learners should revisit earlier exercises after several weeks to see what has become automatic.

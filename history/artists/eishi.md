@@ -13,7 +13,12 @@ works:
 - cle-1916-1153-1792
 title_zh: 鸟文斋荣之
 title_en: Chōbunsai Eishi
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

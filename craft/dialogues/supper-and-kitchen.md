@@ -4,7 +4,14 @@ collection: dialogues
 source_module: paint-history/dialogues.py
 title_zh: 晚餐与厨房：达·芬奇与夏尔丹
 title_en: 'Supper and Kitchen: Leonardo and Chardin'
+sources:
+- title: The National Gallery, London, artist and technique guides
+- title: The Oxford Companion to Western Art, 2001
+image_policy: link_only
+image_status: link_only_no_embedded_image
 ---
+
+
 
 ## 中文
 ### 1. leonardo-last-supper-1495 / chardin-kitchen-utensils-1734

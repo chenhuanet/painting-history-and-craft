@@ -14,7 +14,12 @@ artists:
 chapter: 15-ming-qing-literati
 title_zh: 吴门文人画
 title_en: Wu School Literati Painting
+sources:
+- title: The Grove Encyclopedia of Western Art, Oxford University Press
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

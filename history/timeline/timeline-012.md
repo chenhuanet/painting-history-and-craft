@@ -40,6 +40,10 @@ sources:
   title_en: The Dictionary of Art, ed. Jane Turner, 1996
 ---
 
+
+
+
+
 ## 中文
 
 “战后与冷战”覆盖1945—1960，主线是：抽象表现主义、非形式艺术与全球现代主义。年表页不是事件清单，而是用时间轴把材料、技法、制度与图像的变迁放在一起，帮助读者理解绘画为何在这一时期呈现特定面貌。
@@ -70,10 +74,76 @@ sources:
 
 从研究方法看，本页把图像分析、材料史与制度史放在同一框架中：先确认作品的年代、作者或归属、基底与颜料，再考察它原本所在的空间、赞助人与观众，最后比较后世收藏、修复和展览如何改变其面貌。这样的多层阅读能避免把绘画史简化为名家名作的线性清单，也能让读者看见作品在不同历史阶段被赋予的不同意义。
 
+### 年表事件（30 条）
+
+| 年份 | 作品 | 作者 | 来源 |
+|---:|---|---|---|
+| 1777 | 《汤加独木舟》 | J. Basire | [来源](https://www.europeana.eu/item/9200579/vtj7d7cj) |
+| 1777 | 《新西兰毛利男子像》 | William Hodges | [来源](https://www.europeana.eu/item/9200579/hx6n3yzk) |
+| 1782 | 《披红衬斗篷的男孩》 | 让-奥诺雷·弗拉戈纳尔 | [来源](https://clevelandart.org/art/1942.49) |
+| 1784 | 《荷拉斯兄弟之誓》 | 雅克-路易·大卫 | [来源](https://commons.wikimedia.org/wiki/File%3A%22Oath_of_the_Horatii%22_by_Jacques-Louis_David.jpg) |
+| 1785 | 《拉达梳妆》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1969.35) |
+| 1785 | 《王族情侣观雨（《十二月令》）》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1973.104) |
+| 1787 | 《市川团十郎五世扮行旅武士》 | Katsukawa Shunkō | [来源](https://clevelandart.org/art/1921.322) |
+| 1788 | 《卢仝与侍者》 | Min Zhen | [来源](https://clevelandart.org/art/1985.71.2) |
+| 1789 | 《奥海特佩哈首领瓦海阿多阿》 | John Webber | [来源](https://www.europeana.eu/item/15508/https___id_kulturpool_at_b3d4b6f1_dab5_4fd2_991f_f60941a81464_cho) |
+| 1790 | 《浅草绘马堂休憩女子图》 | Chōbunsai Eishi | [来源](https://clevelandart.org/art/1916.1150) |
+| 1791 | 《友好群岛的舟船》 | John Webber | [来源](https://www.europeana.eu/item/15508/https___id_kulturpool_at_ba392872_a05d_4a7a_9dda_15e1aafe7101_cho) |
+| 1791 | 《巳时（《少女时钟》）》 | Kitagawa Utamaro | [来源](https://clevelandart.org/art/1921.345) |
+| 1792 | 《隅田川新大桥游船图》 | Chōbunsai Eishi | [来源](https://clevelandart.org/art/1916.1152) |
+| 1792 | 《隅田川新大桥游船图（最左幅）》 | Chōbunsai Eishi | [来源](https://clevelandart.org/art/1916.1153) |
+| 1793 | 《三位美人》 | 喜多川歌麿 | [来源](https://commons.wikimedia.org/wiki/File:Kitagawa_Utamaro_-_Toji_san_bijin_(Three_Beauties_of_the_Present_Day)From_Bijin-ga_(Pictures_of_Beautiful_Women),_published_by_Tsutaya_Juzaburo_-_Google_Art_Project.jpg) |
+| 1794 | 《大谷德次饰演苍助》 | 东洲斋写乐 | [来源](https://clevelandart.org/art/111676) |
+| 1795 | 《凯瑟琳·克莱门斯与子》 | Richard Cosway | [来源](https://clevelandart.org/art/1941.552) |
+| 1795 | 《黑天与长者交谈》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1987.161) |
+| 1795 | 《行旅武士歇脚农舍》 | 作者不详（源站未著录） | [来源](https://clevelandart.org/art/1992.84) |
+| 1796 | 《苏珊·科伦·托尔斯肖像》 | James Peale | [来源](https://clevelandart.org/art/1942.1151) |
+| 1797 | 《巴利经藏与帕玛莱故事：抄本插图（二）》 | 作者不详（源站未著录） | [来源](https://www.europeana.eu/item/1100/3321) |
+| 1798 | 《阿波罗与乌剌尼亚》 | 夏尔·梅尼耶 | [来源](https://clevelandart.org/art/2003.6.3) |
+| 1814 | 《1808年5月3日》 | 弗朗西斯科·戈雅 | [来源](https://commons.wikimedia.org/wiki/File%3AEl_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_%28cropped%29.jpg) |
+| 1815 | Still life with orange and book | Raphaelle Peale | [来源](https://commons.wikimedia.org/wiki/File:Still_life_with_orange_and_book-raphaelle_peale.JPG) |
+| 1817 | 《丘比特与普绪克》 | 雅克-路易·大卫 | [来源](https://clevelandart.org/art/1962.37) |
+| 1820 | The School Room | 作者不详（源站未著录） | [来源](https://commons.wikimedia.org/wiki/File:The_School_Room_-_Anon-c1820-70027.jpg) |
+| 1820 | 《农神吞噬其子》 | 弗朗西斯科·戈雅 | [来源](https://commons.wikimedia.org/wiki/File:Francisco_de_Goya,_Saturno_devorando_a_su_hijo_(1819-1823).jpg) |
+| 1821 | 《干草车》 | 约翰·康斯太勃尔 | [来源](https://commons.wikimedia.org/wiki/File%3AJohn-constable-the-hay-wain.jpg) |
+| 1831 | 《神奈川冲浪里》 | 葛饰北斋 | [来源](https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Thirty-Six_Views_of_Mount_Fuji-_The_Great_Wave_Off_the_Coast_of_Kanagawa_-_Google_Art_Project.jpg) |
+| 1831 | 《南风晴空》（赤富士） | 葛饰北斋 | [来源](https://clevelandart.org/art/1930.189) |
+
 ## English
 
-A period is a transition zone rather than a sealed box. Earlier materials, images and institutions persist while new problems already appear. Seen over longer time, technical, patronage, visual and political changes move at different speeds; some transformations are named only much later.
+This page presents one chronological slice of the painting history timeline, with each event linked to its source record. Use it with the master timeline and related period pages to compare works, artists and places across time.
 
-Timelines are interpretations. Older art history centred on Europe and stylistic revolutions; global timelines now include trade, colonialism, missions, war and migration, acknowledge different regional rhythms and avoid a single line of progress.
+### Timeline events (30)
 
-Use a period alongside maps, works, materials and documents: define geography and material conditions, check dates and people and compare regions. This turns chronology into historical understanding and provides coordinates for chapters, movements, artists and thematic routes.
+| Year | Work | Artist | Source |
+|---:|---|---|---|
+| 1777 | Boats fromTonga (Polynesia), encountered by Cook on his second voyage, 1772-1775. Engraving by W. Watts after W. Hodges, 1 February 1777. | J. Basire | [Source](https://www.europeana.eu/item/9200579/vtj7d7cj) |
+| 1777 | A man from New Zealand (Maori ?) with tattoos on his face, encountered by Cook on his second voyage, 1772-1775. Engraving by Michel after W. Hodges, 1 February 1777. | William Hodges | [Source](https://www.europeana.eu/item/9200579/hx6n3yzk) |
+| 1782 | A Boy in a Red-Lined Cloak | Unknown artist | [Source](https://clevelandart.org/art/1942.49) |
+| 1784 | Oath of the Horatii | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3A%22Oath_of_the_Horatii%22_by_Jacques-Louis_David.jpg) |
+| 1785 | Radha's hair being dressed | Unknown artist | [Source](https://clevelandart.org/art/1969.35) |
+| 1785 | Royal lovers watching rain clouds: The month of Bhadon, from a Barahmasa | Unknown artist | [Source](https://clevelandart.org/art/1973.104) |
+| 1787 | Ichikawa Danjuro V as a Travelling Warrior | Katsukawa Shunkō | [Source](https://clevelandart.org/art/1921.322) |
+| 1788 | Lu Tong and Servant | Min Zhen | [Source](https://clevelandart.org/art/1985.71.2) |
+| 1789 | Waheiadooa, Chief of Oheitepeha | John Webber | [Source](https://www.europeana.eu/item/15508/https___id_kulturpool_at_b3d4b6f1_dab5_4fd2_991f_f60941a81464_cho) |
+| 1790 | Print from Women Resting in the Votive Picture Hall at Asakusa | Chōbunsai Eishi | [Source](https://clevelandart.org/art/1916.1150) |
+| 1791 | Boats of the Friendly Islands | John Webber | [Source](https://www.europeana.eu/item/15508/https___id_kulturpool_at_ba392872_a05d_4a7a_9dda_15e1aafe7101_cho) |
+| 1791 | The Hour of the Snake (from the series A Clock for Young Women) | Kitagawa Utamaro | [Source](https://clevelandart.org/art/1921.345) |
+| 1792 | Print from Pleasure Boats on the Sumida River beneath Shin-Ōhashi Bridge | Chōbunsai Eishi | [Source](https://clevelandart.org/art/1916.1152) |
+| 1792 | Leftmost Print from Pleasure Boats on the Sumida River beneath Shin-Ōhashi Bridge | Chōbunsai Eishi | [Source](https://clevelandart.org/art/1916.1153) |
+| 1793 | Three Beauties of the Present Day | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Kitagawa_Utamaro_-_Toji_san_bijin_(Three_Beauties_of_the_Present_Day)From_Bijin-ga_(Pictures_of_Beautiful_Women),_published_by_Tsutaya_Juzaburo_-_Google_Art_Project.jpg) |
+| 1794 | Otani Tokuji I as the Retainer Sodesuke | Toshusai Sharaku | [Source](https://clevelandart.org/art/111676) |
+| 1795 | Portrait of Catherine Clemens and Her Son, John Marcus Clemens | Richard Cosway | [Source](https://clevelandart.org/art/1941.552) |
+| 1795 | Hindu God Krishna Talking to Elders | Unknown artist | [Source](https://clevelandart.org/art/1987.161) |
+| 1795 | Traveling Warriors Stopping at a Farm | Unknown artist | [Source](https://clevelandart.org/art/1992.84) |
+| 1796 | Portrait of Susan Coren Towers | James Peale | [Source](https://clevelandart.org/art/1942.1151) |
+| 1797 | Extracts from the Pali canon (Tipitaka) and Story of Phra Malai | Unknown artist | [Source](https://www.europeana.eu/item/1100/3321) |
+| 1798 | Apollo, God of Light, Eloquence, Poetry, and the Fine Arts with Urania, Muse of Astronomy | Charles Meynier | [Source](https://clevelandart.org/art/2003.6.3) |
+| 1814 | 《180853》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AEl_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_%28cropped%29.jpg) |
+| 1815 | Still Life with Orange and Book | Raphaelle Peale | [Source](https://commons.wikimedia.org/wiki/File:Still_life_with_orange_and_book-raphaelle_peale.JPG) |
+| 1817 | Cupid and Psyche | Unknown artist | [Source](https://clevelandart.org/art/1962.37) |
+| 1820 | The School Room | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:The_School_Room_-_Anon-c1820-70027.jpg) |
+| 1820 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Francisco_de_Goya,_Saturno_devorando_a_su_hijo_(1819-1823).jpg) |
+| 1821 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File%3AJohn-constable-the-hay-wain.jpg) |
+| 1831 | 《》 | Unknown artist | [Source](https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Thirty-Six_Views_of_Mount_Fuji-_The_Great_Wave_Off_the_Coast_of_Kanagawa_-_Google_Art_Project.jpg) |
+| 1831 | South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji | Unknown artist | [Source](https://clevelandart.org/art/1930.189) |

@@ -11,7 +11,12 @@ works:
 - wood-american-gothic-1930
 title_zh: 格兰特·伍德
 title_en: Grant Wood
+sources:
+- title: The Dictionary of Art, ed. Jane Turner, 1996
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 

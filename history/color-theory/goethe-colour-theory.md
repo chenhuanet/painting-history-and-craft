@@ -46,7 +46,10 @@ sources:
   title_en: Johann Wolfgang von Goethe, Theory of Colours, trans. Charles Lock Eastlake, 1840
 - title_zh: Rupprecht Matthaei, Goethe's Color Theory, 1971
   title_en: Rupprecht Matthaei, Goethe's Color Theory, 1971
+today_ref: color
 ---
+
+
 
 ## 中文
 

@@ -17,7 +17,12 @@ artists:
 chapter: 12-mountains-and-scrolls
 title_zh: 元代文人山水
 title_en: Yuan Literati Landscape
+sources:
+- title: The Grove Encyclopedia of Western Art, Oxford University Press
+- title: Hugh Honour & John Fleming, A World History of Art, 7th ed., 2005
 ---
+
+
 
 ## 中文
 
