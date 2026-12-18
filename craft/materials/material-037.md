@@ -3,7 +3,7 @@ id: material-037
 collection: craft
 title_zh: 绢
 title_en: Silk Support
-dek_zh: 绢：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 绢帛类绘画基底，经胶矾处理后可供工笔设色，质地细密、可反复渲染。
 dek_en: 'Silk Support: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+绢帛类绘画基底，经胶矾处理后可供工笔设色，质地细密、可反复渲染。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

@@ -3,7 +3,7 @@ id: material-090
 collection: craft
 title_zh: 催干剂
 title_en: Driers
-dek_zh: 催干剂：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 含钴、锰、锆等金属皂的添加剂，催化干性油氧化干燥，过量会导致皱皮与变暗。
 dek_en: 'Driers: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+含钴、锰、锆等金属皂的添加剂，催化干性油氧化干燥，过量会导致皱皮与变暗。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

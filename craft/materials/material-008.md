@@ -3,7 +3,7 @@ id: material-008
 collection: craft
 title_zh: 芦苇笔
 title_en: Reed Pen
-dek_zh: 芦苇笔：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 削尖芦苇杆制成的古老硬笔，笔触带自然纤维纹理与弹性，适合速写与书法性线条。
 dek_en: 'Reed Pen: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+削尖芦苇杆制成的古老硬笔，笔触带自然纤维纹理与弹性，适合速写与书法性线条。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

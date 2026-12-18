@@ -3,7 +3,7 @@ id: material-023
 collection: craft
 title_zh: 画刀
 title_en: Palette Knife
-dek_zh: 画刀：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 弹性钢片制成的刮涂工具，可厚堆颜料、刮出肌理或清理画面，边缘有锋利与圆钝之分。
 dek_en: 'Palette Knife: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+弹性钢片制成的刮涂工具，可厚堆颜料、刮出肌理或清理画面，边缘有锋利与圆钝之分。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

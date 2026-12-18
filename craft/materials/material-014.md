@@ -3,7 +3,7 @@ id: material-014
 collection: craft
 title_zh: 油画笔
 title_en: Oil Painting Brush
-dek_zh: 油画笔：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 鬃毛或合成毛油画笔，分硬毛与软毛，能承载厚重颜料并留下明确笔触。
 dek_en: 'Oil Painting Brush: material properties, conditions of use, compatibility
   and preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+鬃毛或合成毛油画笔，分硬毛与软毛，能承载厚重颜料并留下明确笔触。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

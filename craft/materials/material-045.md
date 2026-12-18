@@ -3,7 +3,7 @@ id: material-045
 collection: craft
 title_zh: 金属板
 title_en: Metal Panel
-dek_zh: 金属板：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 铝板、铜板或铁板等金属基底，平整不吸水，可作油画、丙烯或蚀刻版画的承载体。
 dek_en: 'Metal Panel: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+铝板、铜板或铁板等金属基底，平整不吸水，可作油画、丙烯或蚀刻版画的承载体。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

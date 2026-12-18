@@ -3,7 +3,7 @@ id: material-002
 collection: craft
 title_zh: 炭条
 title_en: Charcoal Stick
-dek_zh: 炭条：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 柳枝或葡萄藤烧成的多孔炭质画材，色黑、覆盖力强、易晕染也易吹散，需定画液固定。
 dek_en: 'Charcoal Stick: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+柳枝或葡萄藤烧成的多孔炭质画材，色黑、覆盖力强、易晕染也易吹散，需定画液固定。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

@@ -3,7 +3,7 @@ id: material-025
 collection: craft
 title_zh: 调色板
 title_en: Palette
-dek_zh: 调色板：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 供挤放与混合颜料的板面，木质、塑料或玻璃皆可，油画常用浅色木质并分冷暖区。
 dek_en: 'Palette: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+供挤放与混合颜料的板面，木质、塑料或玻璃皆可，油画常用浅色木质并分冷暖区。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

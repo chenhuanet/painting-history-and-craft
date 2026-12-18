@@ -3,7 +3,7 @@ id: material-079
 collection: craft
 title_zh: 丙烯媒介
 title_en: Acrylic Medium
-dek_zh: 丙烯媒介：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 用于稀释、调稠、延缓干燥或改变光泽的丙烯添加剂，须与丙烯颜料兼容。
 dek_en: 'Acrylic Medium: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+用于稀释、调稠、延缓干燥或改变光泽的丙烯添加剂，须与丙烯颜料兼容。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

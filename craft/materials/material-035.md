@@ -3,7 +3,7 @@ id: material-035
 collection: craft
 title_zh: 水粉纸
 title_en: Gouache Paper
-dek_zh: 水粉纸：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 表面有细小凹凸、耐水性较好的厚纸，能承载水粉的覆盖与叠加，吸水性介于素描纸与水彩纸之间。
 dek_en: 'Gouache Paper: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+表面有细小凹凸、耐水性较好的厚纸，能承载水粉的覆盖与叠加，吸水性介于素描纸与水彩纸之间。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

@@ -3,7 +3,7 @@ id: material-098
 collection: craft
 title_zh: 钉枪
 title_en: Staple Gun
-dek_zh: 钉枪：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 用于把画布钉牢在画框背面的气动或手动工具，需控制钉距与力度防止撕裂。
 dek_en: 'Staple Gun: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+用于把画布钉牢在画框背面的气动或手动工具，需控制钉距与力度防止撕裂。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

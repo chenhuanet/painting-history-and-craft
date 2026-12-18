@@ -3,7 +3,7 @@ id: material-091
 collection: craft
 title_zh: 隔离清漆
 title_en: Isolation Varnish
-dek_zh: 隔离清漆：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 在画层之间形成的透明隔膜，用于隔开不同介质或防止渗色，需选择可逆性好的配方。
 dek_en: 'Isolation Varnish: material properties, conditions of use, compatibility
   and preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+在画层之间形成的透明隔膜，用于隔开不同介质或防止渗色，需选择可逆性好的配方。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

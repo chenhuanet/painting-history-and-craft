@@ -3,7 +3,7 @@ id: material-047
 collection: craft
 title_zh: 丙烯底
 title_en: Acrylic Ground
-dek_zh: 丙烯底：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 以丙烯乳液配体质颜料制成的水性底料，干燥快、柔韧，可刷涂于画布与木板。
 dek_en: 'Acrylic Ground: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+以丙烯乳液配体质颜料制成的水性底料，干燥快、柔韧，可刷涂于画布与木板。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

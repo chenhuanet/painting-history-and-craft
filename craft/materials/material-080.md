@@ -3,7 +3,7 @@ id: material-080
 collection: craft
 title_zh: 丙烯缓干剂
 title_en: Acrylic Retarder
-dek_zh: 丙烯缓干剂：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 加入丙烯颜料中延缓结膜的添加剂，便于混色与过渡，但不会永久阻止干燥。
 dek_en: 'Acrylic Retarder: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+加入丙烯颜料中延缓结膜的添加剂，便于混色与过渡，但不会永久阻止干燥。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

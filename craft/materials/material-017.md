@@ -3,7 +3,7 @@ id: material-017
 collection: craft
 title_zh: 圆头笔
 title_en: Round Brush
-dek_zh: 圆头笔：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 笔毛聚拢呈尖圆形的画笔，适合勾线、点触与细节塑形，含水量由笔尖控制。
 dek_en: 'Round Brush: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+笔毛聚拢呈尖圆形的画笔，适合勾线、点触与细节塑形，含水量由笔尖控制。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

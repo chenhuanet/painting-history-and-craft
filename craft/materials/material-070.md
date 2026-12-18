@@ -3,7 +3,7 @@ id: material-070
 collection: craft
 title_zh: 松节油
 title_en: Turpentine
-dek_zh: 松节油：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 从松树树脂蒸馏得到的挥发性溶剂，用于稀释油画颜料与清洗画笔，需通风防火。
 dek_en: 'Turpentine: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+从松树树脂蒸馏得到的挥发性溶剂，用于稀释油画颜料与清洗画笔，需通风防火。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

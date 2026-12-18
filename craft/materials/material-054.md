@@ -3,7 +3,7 @@ id: material-054
 collection: craft
 title_zh: 丙烯颜料
 title_en: Acrylic Paint
-dek_zh: 丙烯颜料：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 以丙烯酸乳液为成膜物的水性颜料，干得快、干燥后耐水，可薄涂如水彩或厚涂如油画。
 dek_en: 'Acrylic Paint: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+以丙烯酸乳液为成膜物的水性颜料，干得快、干燥后耐水，可薄涂如水彩或厚涂如油画。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

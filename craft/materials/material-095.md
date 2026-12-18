@@ -3,7 +3,7 @@ id: material-095
 collection: craft
 title_zh: 遮蔽胶带
 title_en: Masking Tape
-dek_zh: 遮蔽胶带：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 纸基或膜基的临时遮蔽带，用于留白边界与分区涂色，需在干后及时揭除。
 dek_en: 'Masking Tape: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+纸基或膜基的临时遮蔽带，用于留白边界与分区涂色，需在干后及时揭除。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

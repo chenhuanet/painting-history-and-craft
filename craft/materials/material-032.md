@@ -3,7 +3,7 @@ id: material-032
 collection: craft
 title_zh: 画凳
 title_en: Studio Stool
-dek_zh: 画凳：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 供画者坐立的低凳或高脚凳，稳定高度影响长期作画的姿势与视线角度。
 dek_en: 'Studio Stool: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+供画者坐立的低凳或高脚凳，稳定高度影响长期作画的姿势与视线角度。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

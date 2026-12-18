@@ -3,7 +3,7 @@ id: material-029
 collection: craft
 title_zh: 画架
 title_en: Easel
-dek_zh: 画架：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 支撑画板或画布的架子，分三脚、H 形与桌面式，可调高度与倾角控制作画姿势。
 dek_en: 'Easel: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+支撑画板或画布的架子，分三脚、H 形与桌面式，可调高度与倾角控制作画姿势。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

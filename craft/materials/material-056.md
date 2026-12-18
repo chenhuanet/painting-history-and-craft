@@ -3,7 +3,7 @@ id: material-056
 collection: craft
 title_zh: 水彩颜料
 title_en: Watercolour Paint
-dek_zh: 水彩颜料：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 以水溶性胶（阿拉伯胶）调和颜料制成，透明、靠水稀释与纸白显色，分管装与块装。
 dek_en: 'Watercolour Paint: material properties, conditions of use, compatibility
   and preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+以水溶性胶（阿拉伯胶）调和颜料制成，透明、靠水稀释与纸白显色，分管装与块装。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

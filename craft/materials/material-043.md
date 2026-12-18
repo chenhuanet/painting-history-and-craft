@@ -3,7 +3,7 @@ id: material-043
 collection: craft
 title_zh: 胶合板画板
 title_en: Plywood Panel
-dek_zh: 胶合板画板：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 多层薄木片胶合而成的板面，轻便廉价、平整度较好，需防潮与适当涂底。
 dek_en: 'Plywood Panel: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+多层薄木片胶合而成的板面，轻便廉价、平整度较好，需防潮与适当涂底。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

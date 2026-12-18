@@ -3,7 +3,7 @@ id: material-093
 collection: craft
 title_zh: 复写纸
 title_en: Carbon Paper
-dek_zh: 复写纸：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 涂有蜡性色层的薄纸，压在底纸与图纸间描线复写，适合多次复制定位。
 dek_en: 'Carbon Paper: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+涂有蜡性色层的薄纸，压在底纸与图纸间描线复写，适合多次复制定位。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

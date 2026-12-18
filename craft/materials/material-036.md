@@ -3,7 +3,7 @@ id: material-036
 collection: craft
 title_zh: 宣纸
 title_en: Xuan Paper
-dek_zh: 宣纸：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 以青檀皮和沙田稻草等为原料的中国传统书画纸，分生宣（渗墨）与熟宣（施胶矾）。
 dek_en: 'Xuan Paper: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+以青檀皮和沙田稻草等为原料的中国传统书画纸，分生宣（渗墨）与熟宣（施胶矾）。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

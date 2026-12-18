@@ -3,7 +3,7 @@ id: material-028
 collection: craft
 title_zh: 笔搁
 title_en: Brush Rest
-dek_zh: 笔搁：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 放置湿笔的小架或带凹槽器皿，防止笔头接触桌面污染或压弯笔锋。
 dek_en: 'Brush Rest: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+放置湿笔的小架或带凹槽器皿，防止笔头接触桌面污染或压弯笔锋。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

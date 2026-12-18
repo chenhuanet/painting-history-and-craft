@@ -3,7 +3,7 @@ id: material-071
 collection: craft
 title_zh: 矿物酒精
 title_en: Mineral Spirits
-dek_zh: 矿物酒精：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 石油分馏得到的精制溶剂，溶解力稳定、气味较松节油轻，用于油画稀释与洗笔。
 dek_en: 'Mineral Spirits: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+石油分馏得到的精制溶剂，溶解力稳定、气味较松节油轻，用于油画稀释与洗笔。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

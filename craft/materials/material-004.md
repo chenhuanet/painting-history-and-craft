@@ -3,7 +3,7 @@ id: material-004
 collection: craft
 title_zh: 油画棒
 title_en: Oil Pastel
-dek_zh: 油画棒：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 油性颜料与蜡混合制成的棒状画材，色彩饱和、覆盖力强，可用溶剂晕开并叠厚。
 dek_en: 'Oil Pastel: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+油性颜料与蜡混合制成的棒状画材，色彩饱和、覆盖力强，可用溶剂晕开并叠厚。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

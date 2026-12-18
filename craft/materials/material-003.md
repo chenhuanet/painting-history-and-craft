@@ -3,7 +3,7 @@ id: material-003
 collection: craft
 title_zh: 粉彩棒
 title_en: Pastel Stick
-dek_zh: 粉彩棒：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 颜料粉与少量胶黏剂压成的干性色棒，可叠色揉擦，分软粉彩与硬粉彩，需防尘与定画。
 dek_en: 'Pastel Stick: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+颜料粉与少量胶黏剂压成的干性色棒，可叠色揉擦，分软粉彩与硬粉彩，需防尘与定画。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

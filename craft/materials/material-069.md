@@ -3,7 +3,7 @@ id: material-069
 collection: craft
 title_zh: 蜡笔
 title_en: Wax Crayon
-dek_zh: 蜡笔：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 蜡与颜料混合制成的油性画材，笔触粗犷、覆盖力强，适合肌理与儿童绘画。
 dek_en: 'Wax Crayon: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+蜡与颜料混合制成的油性画材，笔触粗犷、覆盖力强，适合肌理与儿童绘画。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

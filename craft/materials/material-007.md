@@ -3,7 +3,7 @@ id: material-007
 collection: craft
 title_zh: 钢笔
 title_en: Ink Pen
-dek_zh: 钢笔：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 金属笔尖蘸墨或吸墨书写的硬笔，线条粗细随压力变化，需耐水或快干墨水配合。
 dek_en: 'Ink Pen: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+金属笔尖蘸墨或吸墨书写的硬笔，线条粗细随压力变化，需耐水或快干墨水配合。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

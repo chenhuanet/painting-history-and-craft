@@ -3,7 +3,7 @@ id: material-086
 collection: craft
 title_zh: 水粉媒介
 title_en: Gouache Medium
-dek_zh: 水粉媒介：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 调节水粉透明度、流平性与附着力的胶液添加剂，可防干裂并改善叠色。
 dek_en: 'Gouache Medium: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+调节水粉透明度、流平性与附着力的胶液添加剂，可防干裂并改善叠色。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

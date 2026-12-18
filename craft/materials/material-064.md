@@ -3,7 +3,7 @@ id: material-064
 collection: craft
 title_zh: 彩色墨水
 title_en: Coloured Ink
-dek_zh: 彩色墨水：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 透明水性或酒精性着色液体，可叠色与渐变，耐光性依染料不同差异较大。
 dek_en: 'Coloured Ink: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+透明水性或酒精性着色液体，可叠色与渐变，耐光性依染料不同差异较大。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

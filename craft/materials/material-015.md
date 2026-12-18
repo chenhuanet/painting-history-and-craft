@@ -3,7 +3,7 @@ id: material-015
 collection: craft
 title_zh: 榛形笔
 title_en: Filbert Brush
-dek_zh: 榛形笔：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 笔头呈椭圆尖叶形的油画或水粉笔，兼顾铺色与收边，笔触圆润且方向多变。
 dek_en: 'Filbert Brush: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+笔头呈椭圆尖叶形的油画或水粉笔，兼顾铺色与收边，笔触圆润且方向多变。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

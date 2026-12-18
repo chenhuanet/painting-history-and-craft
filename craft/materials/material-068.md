@@ -3,7 +3,7 @@ id: material-068
 collection: craft
 title_zh: 水溶性彩色铅笔
 title_en: Water-Soluble Coloured Pencil
-dek_zh: 水溶性彩色铅笔：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 遇水可晕化为水彩效果的彩铅，既可直接干画排线，也可局部加水过渡。
 dek_en: 'Water-Soluble Coloured Pencil: material properties, conditions of use, compatibility
   and preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+遇水可晕化为水彩效果的彩铅，既可直接干画排线，也可局部加水过渡。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

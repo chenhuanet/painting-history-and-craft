@@ -3,7 +3,7 @@ id: material-087
 collection: craft
 title_zh: 油画罩染媒介
 title_en: Glazing Medium
-dek_zh: 油画罩染媒介：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 由干性油与树脂等配制、用于薄层透明罩染的媒介，需控制比例防开裂与过度发亮。
 dek_en: 'Glazing Medium: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+由干性油与树脂等配制、用于薄层透明罩染的媒介，需控制比例防开裂与过度发亮。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

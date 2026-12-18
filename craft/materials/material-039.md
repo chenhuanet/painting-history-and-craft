@@ -3,7 +3,7 @@ id: material-039
 collection: craft
 title_zh: 版画纸
 title_en: Printmaking Paper
-dek_zh: 版画纸：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 耐水、耐压、吸墨性稳定的厚纸，供木刻、铜版、石版或丝网印刷，需测试显墨与套准。
 dek_en: 'Printmaking Paper: material properties, conditions of use, compatibility
   and preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+耐水、耐压、吸墨性稳定的厚纸，供木刻、铜版、石版或丝网印刷，需测试显墨与套准。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

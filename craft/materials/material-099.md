@@ -3,7 +3,7 @@ id: material-099
 collection: craft
 title_zh: 砂纸
 title_en: Sandpaper
-dek_zh: 砂纸：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 涂有磨料颗粒的打磨纸，用于底材处理、底料打磨和木框修正，目数决定粗细。
 dek_en: 'Sandpaper: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+涂有磨料颗粒的打磨纸，用于底材处理、底料打磨和木框修正，目数决定粗细。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

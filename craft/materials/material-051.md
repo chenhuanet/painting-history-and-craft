@@ -3,7 +3,7 @@ id: material-051
 collection: craft
 title_zh: 有色底
 title_en: Tinted Ground
-dek_zh: 有色底：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 在基底上先涂赭石、土红或灰等有色底料，统一画面色调并减少白色反光。
 dek_en: 'Tinted Ground: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+在基底上先涂赭石、土红或灰等有色底料，统一画面色调并减少白色反光。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

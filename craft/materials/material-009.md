@@ -3,7 +3,7 @@ id: material-009
 collection: craft
 title_zh: 羽毛笔
 title_en: Quill
-dek_zh: 羽毛笔：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 禽鸟羽轴削尖制成的蘸水笔，笔锋弹性大、储墨有限，线条富粗细变化。
 dek_en: 'Quill: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+禽鸟羽轴削尖制成的蘸水笔，笔锋弹性大、储墨有限，线条富粗细变化。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

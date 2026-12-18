@@ -3,7 +3,7 @@ id: material-082
 collection: craft
 title_zh: 水彩媒介
 title_en: Watercolour Medium
-dek_zh: 水彩媒介：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 用于调节水彩流动、光泽或干燥速度的添加材料，如阿拉伯胶、牛胆汁与甘油。
 dek_en: 'Watercolour Medium: material properties, conditions of use, compatibility
   and preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+用于调节水彩流动、光泽或干燥速度的添加材料，如阿拉伯胶、牛胆汁与甘油。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

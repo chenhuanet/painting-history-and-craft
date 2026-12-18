@@ -3,7 +3,7 @@ id: material-048
 collection: craft
 title_zh: 油画底
 title_en: Oil Ground
-dek_zh: 油画底：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 油性底料，由干性油与铅白或锌白等制成，封闭性与弹性好，但干燥慢且需充分固化。
 dek_en: 'Oil Ground: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+油性底料，由干性油与铅白或锌白等制成，封闭性与弹性好，但干燥慢且需充分固化。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

@@ -3,7 +3,7 @@ id: material-012
 collection: craft
 title_zh: 水粉画笔
 title_en: Gouache Brush
-dek_zh: 水粉画笔：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 用于浓稠水粉颜料的有弹性画笔，多为尼龙或混合毛，平头与圆头便于铺色塑形。
 dek_en: 'Gouache Brush: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+用于浓稠水粉颜料的有弹性画笔，多为尼龙或混合毛，平头与圆头便于铺色塑形。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

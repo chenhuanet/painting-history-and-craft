@@ -3,7 +3,7 @@ id: material-059
 collection: craft
 title_zh: 矿物颜料
 title_en: Mineral Pigment
-dek_zh: 矿物颜料：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 以天然矿石研磨而成的粉状颜料，色相稳定、耐光遮盖力强，如石青、石绿、赭石。
 dek_en: 'Mineral Pigment: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+以天然矿石研磨而成的粉状颜料，色相稳定、耐光遮盖力强，如石青、石绿、赭石。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

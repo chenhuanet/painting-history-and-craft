@@ -3,7 +3,7 @@ id: material-021
 collection: craft
 title_zh: 喷笔
 title_en: Airbrush
-dek_zh: 喷笔：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 借压缩空气把颜料雾化喷射的工具，过渡细腻无笔触，适合商业插画与模型上色。
 dek_en: 'Airbrush: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+借压缩空气把颜料雾化喷射的工具，过渡细腻无笔触，适合商业插画与模型上色。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

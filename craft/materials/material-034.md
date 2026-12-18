@@ -3,7 +3,7 @@ id: material-034
 collection: craft
 title_zh: 水彩纸
 title_en: Watercolour Paper
-dek_zh: 水彩纸：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 高吸水、耐反复湿画的水彩纸，分冷压、粗纹与热压，克重通常 300g 左右以防起皱。
 dek_en: 'Watercolour Paper: material properties, conditions of use, compatibility
   and preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+高吸水、耐反复湿画的水彩纸，分冷压、粗纹与热压，克重通常 300g 左右以防起皱。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

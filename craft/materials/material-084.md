@@ -3,7 +3,7 @@ id: material-084
 collection: craft
 title_zh: 牛胆汁
 title_en: Ox Gall
-dek_zh: 牛胆汁：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 从牛胆中提取的表面活性剂，加入水彩后降低表面张力，改善在油腻或难附着纸面的铺展。
 dek_en: 'Ox Gall: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+从牛胆中提取的表面活性剂，加入水彩后降低表面张力，改善在油腻或难附着纸面的铺展。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

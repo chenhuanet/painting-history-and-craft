@@ -3,7 +3,7 @@ id: material-016
 collection: craft
 title_zh: 平头笔
 title_en: Flat Brush
-dek_zh: 平头笔：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 笔毛齐平呈方头的画笔，适合大面积平涂、块面塑造与几何边缘。
 dek_en: 'Flat Brush: material properties, conditions of use, compatibility and preservation.'
 date: '2026-12-16'
 license: CC BY 4.0
@@ -13,6 +13,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+笔毛齐平呈方头的画笔，适合大面积平涂、块面塑造与几何边缘。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

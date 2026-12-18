@@ -3,7 +3,7 @@ id: material-005
 collection: craft
 title_zh: 色粉铅笔
 title_en: Pastel Pencil
-dek_zh: 色粉铅笔：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 粉彩颜料制成笔芯的铅笔，适合精细勾线与局部揉染，兼具干粉彩与铅笔控制性。
 dek_en: 'Pastel Pencil: material properties, conditions of use, compatibility and
   preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+粉彩颜料制成笔芯的铅笔，适合精细勾线与局部揉染，兼具干粉彩与铅笔控制性。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 

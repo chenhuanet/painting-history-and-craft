@@ -3,7 +3,7 @@ id: material-067
 collection: craft
 title_zh: 固体水彩
 title_en: Solid Watercolour
-dek_zh: 固体水彩：材料特性、使用条件、兼容性与保存要点。
+dek_zh: 将水彩颜料与阿拉伯胶压成块状，便于携带，需用水活化并在调色盒中调浓淡。
 dek_en: 'Solid Watercolour: material properties, conditions of use, compatibility
   and preservation.'
 date: '2026-12-16'
@@ -14,6 +14,10 @@ license: CC BY 4.0
 
 
 ## 中文
+
+**词条定义**
+
+将水彩颜料与阿拉伯胶压成块状，便于携带，需用水活化并在调色盒中调浓淡。
 
 本页为绘画材料条目的结构化内容页，记录基本定义、操作或历史要点、关联条目与参考来源。
 
