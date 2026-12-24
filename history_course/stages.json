@@ -1,0 +1,72 @@
+{
+  "title_zh": "绘画通史",
+  "title_en": "A General History of Painting",
+  "intro_zh": "8 卷 40 讲，从史前洞窟到数字与人工智能时代；以现有 40 章通史为读本，每讲配导学、三条线索、看图方法、练习、自检与来源。",
+  "intro_en": "Eight volumes and 40 lectures, from prehistoric caves to the digital and AI era; each lecture pairs with one of the 40 history chapters as its reading, adding orientation, three lines of inquiry, close looking, practice, self-check and sources.",
+  "stages": [
+    {
+      "n": 1,
+      "title_zh": "从洞窟到帝国（史前—5 世纪）",
+      "title_en": "From Caves to Empire (Prehistory–5th Century)",
+      "goal_zh": "理解绘画如何在宗教、王权与城市空间中诞生，并形成最早的图像规范。",
+      "goal_en": "Understand how painting emerged within religion, kingship and urban space, and how the earliest image conventions took shape.",
+      "lessons": 5
+    },
+    {
+      "n": 2,
+      "title_zh": "中古世界与跨文化图像（5—15 世纪）",
+      "title_en": "Medieval Worlds and Cross-Cultural Images (5th–15th Century)",
+      "goal_zh": "比较宗教图像在拜占庭、西欧、中国、非洲与东南亚的不同组织方式。",
+      "goal_en": "Compare how religious and courtly images were organised across Byzantium, Western Europe, China, Africa and Southeast Asia.",
+      "lessons": 5
+    },
+    {
+      "n": 3,
+      "title_zh": "文艺复兴：视角、市场与宫廷（14—16 世纪）",
+      "title_en": "The Renaissance: Perspective, Market and Court (14th–16th Century)",
+      "goal_zh": "掌握透视、油画技法、宫廷趣味与艺术家身份的形成。",
+      "goal_en": "Grasp the formation of perspective, oil technique, court taste and the artist's social identity.",
+      "lessons": 5
+    },
+    {
+      "n": 4,
+      "title_zh": "巴洛克与全球流通（17 世纪）",
+      "title_en": "Baroque and Global Circulation (17th Century)",
+      "goal_zh": "理解戏剧性光线、权力展示，以及绘画在荷兰、西班牙、拉美与亚洲市场的流通。",
+      "goal_en": "Understand dramatic light, displays of power, and the circulation of painting in Dutch, Spanish, Latin American and Asian markets.",
+      "lessons": 5
+    },
+    {
+      "n": 5,
+      "title_zh": "东方笔墨与启蒙世界（14—19 世纪）",
+      "title_en": "Eastern Brushwork and the Enlightenment World (14th–19th Century)",
+      "goal_zh": "从长卷、文人画、浮世绘到洛可可与新古典，理解不同观看制度与艺术市场。",
+      "goal_en": "Move from handscrolls, literati painting and ukiyo-e to Rococo and Neoclassicism, comparing viewing regimes and art markets.",
+      "lessons": 5
+    },
+    {
+      "n": 6,
+      "title_zh": "革命、工业与观看的转变（1780—1900）",
+      "title_en": "Revolution, Industry and the Transformation of Seeing (1780–1900)",
+      "goal_zh": "梳理从新古典、浪漫、前拉斐尔派、现实主义到摄影冲击的视觉转型。",
+      "goal_en": "Trace the visual transformations from Neoclassicism and Romanticism through the Pre-Raphaelites and Realism to the impact of photography.",
+      "lessons": 5
+    },
+    {
+      "n": 7,
+      "title_zh": "现代绘画的裂变（1850—1945）",
+      "title_en": "The Fracture of Modern Painting (1850–1945)",
+      "goal_zh": "掌握印象派、后印象派、象征表现、立体主义与抽象的基本问题。",
+      "goal_en": "Master the core problems of Impressionism, Post-Impressionism, Symbolism and Expressionism, Cubism and abstraction.",
+      "lessons": 5
+    },
+    {
+      "n": 8,
+      "title_zh": "全球现代与当代（1800—2026）",
+      "title_en": "Global Modern and Contemporary Painting (1800–2026)",
+      "goal_zh": "把美国、装置、战后、全球双年展与数字/AI 绘画放在同一全球视野中理解。",
+      "goal_en": "Place American painting, installation, the postwar period, global biennials and digital/AI painting within one global frame.",
+      "lessons": 5
+    }
+  ]
+}
